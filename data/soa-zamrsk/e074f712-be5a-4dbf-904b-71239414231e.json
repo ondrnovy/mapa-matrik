@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e074f712-be5a-4dbf-904b-71239414231e",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e074f712-be5a-4dbf-904b-71239414231e",
+ "signature": "84-10",
+ "parish": "Miřejov",
+ "records": {
+  "Z": "1822–1848"
+ },
+ "scans": 145,
+ "points": [
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1837,
+   "year_to": 1838,
+   "page": "182",
+   "place": "Doubravice (Poličanská)",
+   "note": "pag. 182–183",
+   "by": "vmachek"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "page": "192",
+   "place": "Doubravice (Poličanská)",
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-11-29"
+  }
+ ]
+}

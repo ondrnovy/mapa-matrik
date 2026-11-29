@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "b2977291-77dc-4bba-98c2-5997e283eeb2",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/b2977291-77dc-4bba-98c2-5997e283eeb2",
+ "signature": "84-9",
+ "parish": "Lanžov",
+ "records": {
+  "Z": "1784–1821"
+ },
+ "scans": 122,
+ "points": [
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1813,
+   "place": "Zábřezí",
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-11-29"
+  }
+ ]
+}

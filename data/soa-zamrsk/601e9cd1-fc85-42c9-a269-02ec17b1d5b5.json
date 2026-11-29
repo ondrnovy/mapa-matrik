@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "601e9cd1-fc85-42c9-a269-02ec17b1d5b5",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/601e9cd1-fc85-42c9-a269-02ec17b1d5b5",
+ "signature": "43-4",
+ "parish": "Horní Brusnice",
+ "records": {
+  "N": "1816–1842",
+  "iN": "1816–1842"
+ },
+ "scans": 237,
+ "points": [
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1820,
+   "place": "Horní Brusnice",
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-11-29"
+  }
+ ]
+}

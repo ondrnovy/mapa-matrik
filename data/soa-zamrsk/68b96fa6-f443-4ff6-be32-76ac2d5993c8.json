@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "68b96fa6-f443-4ff6-be32-76ac2d5993c8",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/68b96fa6-f443-4ff6-be32-76ac2d5993c8",
+ "signature": "84-2",
+ "parish": "Bílé Poličany",
+ "records": {
+  "N": "1715–1766",
+  "Z": "1715–1766",
+  "O": "1715–1766"
+ },
+ "scans": 433,
+ "points": [
+  {
+   "scan": 203,
+   "type": "N",
+   "year": 1759,
+   "by": "vmachek"
+  },
+  {
+   "scan": 298,
+   "type": "O",
+   "year": 1752,
+   "by": "vmachek"
+  },
+  {
+   "scan": 300,
+   "type": "O",
+   "year": 1753,
+   "by": "vmachek"
+  },
+  {
+   "scan": 301,
+   "type": "O",
+   "year": 1754,
+   "by": "vmachek"
+  },
+  {
+   "scan": 303,
+   "type": "O",
+   "year": 1755,
+   "place": "Zábřezí",
+   "by": "vmachek"
+  },
+  {
+   "scan": 306,
+   "type": "O",
+   "year": 1756,
+   "by": "vmachek"
+  },
+  {
+   "scan": 313,
+   "type": "O",
+   "year": 1758,
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-11-29"
+  }
+ ]
+}

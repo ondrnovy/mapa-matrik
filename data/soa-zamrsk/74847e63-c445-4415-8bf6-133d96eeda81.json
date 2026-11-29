@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "74847e63-c445-4415-8bf6-133d96eeda81",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/74847e63-c445-4415-8bf6-133d96eeda81",
+ "signature": "84-4",
+ "parish": "Lanžov",
+ "records": {
+  "N": "1784–1803"
+ },
+ "scans": 141,
+ "points": [
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1790,
+   "year_to": 1791,
+   "page": "129",
+   "place": "Zábřezí",
+   "note": "fol. 128v/129 (horní číslo)",
+   "by": "vmachek"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1787,
+   "year_to": 1788,
+   "page": "139",
+   "place": "Sedlec",
+   "by": "vmachek"
+  },
+  {
+   "scan": 126,
+   "type": "title",
+   "year": 1784,
+   "page": "150",
+   "place": "Lhotka",
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-11-29"
+  }
+ ]
+}

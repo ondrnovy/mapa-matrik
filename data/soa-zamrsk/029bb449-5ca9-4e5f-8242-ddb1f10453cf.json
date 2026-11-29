@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "029bb449-5ca9-4e5f-8242-ddb1f10453cf",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/029bb449-5ca9-4e5f-8242-ddb1f10453cf",
+ "signature": "84-12",
+ "parish": "Bílé Poličany",
+ "records": {
+  "iN": "1822–1849",
+  "iZ": "1822–1849",
+  "iO": "1822–1849"
+ },
+ "points": [
+  {
+   "scan": 48,
+   "type": "iN",
+   "year": 1822,
+   "year_to": 1825,
+   "letters": "M",
+   "note": "společný rejstřík N/O/Z",
+   "by": "vmachek"
+  },
+  {
+   "scan": 50,
+   "type": "iN",
+   "year": 1833,
+   "year_to": 1838,
+   "letters": "M",
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-11-29"
+  }
+ ]
+}

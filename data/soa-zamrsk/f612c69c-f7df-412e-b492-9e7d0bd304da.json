@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "f612c69c-f7df-412e-b492-9e7d0bd304da",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/f612c69c-f7df-412e-b492-9e7d0bd304da",
+ "signature": "84-4553",
+ "parish": "Miřejov",
+ "records": {
+  "N": "1803–1821"
+ },
+ "scans": 117,
+ "points": [
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1808,
+   "by": "vmachek"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1809,
+   "by": "vmachek"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1811,
+   "by": "vmachek"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1812,
+   "by": "vmachek"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1814,
+   "by": "vmachek"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1815,
+   "by": "vmachek"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1818,
+   "by": "vmachek"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1819,
+   "by": "vmachek"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1821,
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-11-28"
+  }
+ ]
+}

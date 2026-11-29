@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a09017a1-0843-4575-8f35-7cb2062d87e7",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a09017a1-0843-4575-8f35-7cb2062d87e7",
+ "signature": "84-7141",
+ "parish": "Doubravice - panství Bílé Poličany",
+ "records": {
+  "N": "1836–1909"
+ },
+ "scans": 195,
+ "points": [
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1854,
+   "place": "Doubravice",
+   "by": "vmachek"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1857,
+   "place": "Doubravice",
+   "by": "vmachek"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1859,
+   "place": "Doubravice",
+   "by": "vmachek"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1862,
+   "place": "Doubravice",
+   "by": "vmachek"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1865,
+   "place": "Doubravice",
+   "by": "vmachek"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1868,
+   "place": "Doubravice",
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-11-27"
+  }
+ ]
+}

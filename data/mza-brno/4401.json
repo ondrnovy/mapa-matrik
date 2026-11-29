@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4401",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4401",
+ "signature": "Telnice, kn. 1880, N+O+Z 1757–1784",
+ "parish": "Telnice",
+ "records": {
+  "N": "1757–1784",
+  "O": "1757–1784",
+  "Z": "1757–1784"
+ },
+ "scans": 209,
+ "points": [
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1782,
+   "months": "I",
+   "by": "vmachek"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1782,
+   "months": "IX–XII",
+   "page": "52",
+   "by": "vmachek"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1784,
+   "months": "I–II",
+   "by": "vmachek"
+  },
+  {
+   "scan": 80,
+   "type": "iN",
+   "letters": "N–O",
+   "by": "vmachek"
+  },
+  {
+   "scan": 87,
+   "type": "iN",
+   "letters": "S",
+   "by": "vmachek"
+  },
+  {
+   "scan": 90,
+   "type": "iN",
+   "letters": "T–U",
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-11-18"
+  }
+ ]
+}

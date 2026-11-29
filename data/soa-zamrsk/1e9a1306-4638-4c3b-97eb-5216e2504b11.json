@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "1e9a1306-4638-4c3b-97eb-5216e2504b11",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/1e9a1306-4638-4c3b-97eb-5216e2504b11",
+ "signature": "84-6",
+ "parish": "Lanžov",
+ "records": {
+  "O": "1784–1821"
+ },
+ "scans": 72,
+ "points": [
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1808,
+   "by": "vmachek"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1813,
+   "by": "vmachek"
+  },
+  {
+   "scan": 49,
+   "type": "title",
+   "year": 1784,
+   "page": "120",
+   "place": "Zdobín",
+   "by": "vmachek"
+  },
+  {
+   "scan": 52,
+   "type": "title",
+   "year": 1784,
+   "year_to": 1787,
+   "page": "133",
+   "place": "Zábřezí",
+   "by": "vmachek"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1820,
+   "year_to": 1821,
+   "page": "136",
+   "by": "vmachek"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1801,
+   "year_to": 1808,
+   "page": "144",
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-11-28"
+  },
+  {
+   "by": "vmachek",
+   "date": "2026-11-29"
+  }
+ ]
+}

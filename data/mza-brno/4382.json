@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4382",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4382",
+ "signature": "Šlapanice, kn. 1845, N 1769–1812",
+ "parish": "Šlapanice",
+ "records": {
+  "N": "1769–1812"
+ },
+ "scans": 283,
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1769,
+   "months": "I–II",
+   "by": "vmachek"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1770,
+   "months": "XII",
+   "by": "vmachek"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1771,
+   "months": "I–II",
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-11-18"
+  }
+ ]
+}

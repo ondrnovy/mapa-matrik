@@ -1,0 +1,212 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4381",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4381",
+ "signature": "Šlapanice, kn. 1844",
+ "parish": "Šlapanice",
+ "records": {
+  "N": "1689–1768",
+  "O": "1689–1768",
+  "Z": "1722–1768"
+ },
+ "places": [
+  "Šlapanice",
+  "Bedřichovice",
+  "Jiříkovice",
+  "Kobylnice",
+  "Podolí",
+  "Ponětovice",
+  "Prace",
+  "Slatina"
+ ],
+ "place_codes": {
+  "Šlapanice": 412040,
+  "Bedřichovice": 1384,
+  "Jiříkovice": 61093,
+  "Kobylnice": 67474,
+  "Ponětovice": 125644,
+  "Prace": 126918
+ },
+ "points": [
+  {
+   "scan": 140,
+   "type": "N",
+   "months": "XI–XII",
+   "note": "konec oddílu, souhrn 132",
+   "by": "vmachek"
+  },
+  {
+   "scan": 141,
+   "type": "blank",
+   "note": "strany 396–448 nepopsány",
+   "by": "vmachek"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1729,
+   "months": "I",
+   "by": "vmachek"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1729,
+   "months": "I–IV",
+   "by": "vmachek"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1733,
+   "months": "I",
+   "by": "vmachek"
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1733,
+   "months": "IV–VII",
+   "by": "vmachek"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1733,
+   "months": "VII–IX",
+   "by": "vmachek"
+  },
+  {
+   "scan": 183,
+   "type": "N",
+   "year": 1736,
+   "months": "X–XII",
+   "note": "souhrn křtů a soupis farníků",
+   "by": "vmachek"
+  },
+  {
+   "scan": 184,
+   "type": "N",
+   "year": 1737,
+   "months": "I–III",
+   "by": "vmachek"
+  },
+  {
+   "scan": 483,
+   "type": "O",
+   "year": 1756,
+   "note": "začátek roku 1756 (vpravo)",
+   "by": "vmachek"
+  },
+  {
+   "scan": 487,
+   "type": "O",
+   "year": 1757,
+   "note": "začátek roku 1757 (vpravo)",
+   "by": "vmachek"
+  },
+  {
+   "scan": 490,
+   "type": "O",
+   "year": 1758,
+   "note": "začátek roku 1758 (vpravo)",
+   "by": "vmachek"
+  },
+  {
+   "scan": 493,
+   "type": "O",
+   "year": 1759,
+   "note": "začátek roku 1759 (vpravo)",
+   "by": "vmachek"
+  },
+  {
+   "scan": 496,
+   "type": "O",
+   "year": 1760,
+   "note": "začátek roku 1760 (vpravo)",
+   "by": "vmachek"
+  },
+  {
+   "scan": 498,
+   "type": "O",
+   "year": 1761,
+   "note": "začátek roku 1761 (vpravo)",
+   "by": "vmachek"
+  },
+  {
+   "scan": 502,
+   "type": "O",
+   "year": 1762,
+   "note": "začátek roku 1762 (vpravo)",
+   "by": "vmachek"
+  },
+  {
+   "scan": 505,
+   "type": "O",
+   "year": 1763,
+   "note": "začátek roku 1763 (vpravo)",
+   "by": "vmachek"
+  },
+  {
+   "scan": 510,
+   "type": "O",
+   "year": 1764,
+   "note": "začátek roku 1764 (vpravo)",
+   "by": "vmachek"
+  },
+  {
+   "scan": 514,
+   "type": "O",
+   "year": 1765,
+   "note": "začátek roku 1765 (vpravo)",
+   "by": "vmachek"
+  },
+  {
+   "scan": 517,
+   "type": "O",
+   "year": 1766,
+   "note": "začátek roku 1766 (vpravo)",
+   "by": "vmachek"
+  },
+  {
+   "scan": 519,
+   "type": "O",
+   "year": 1767,
+   "note": "začátek roku 1767 (vpravo)",
+   "by": "vmachek"
+  },
+  {
+   "scan": 522,
+   "type": "O",
+   "year": 1768,
+   "note": "začátek roku 1768 (vpravo)",
+   "by": "vmachek"
+  },
+  {
+   "scan": 525,
+   "type": "O",
+   "year": 1768,
+   "months": "IX–XI",
+   "note": "poslední zápis oddílu O",
+   "by": "vmachek"
+  },
+  {
+   "scan": 526,
+   "type": "blank",
+   "note": "strany 1264–1328 nepopsány",
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-11-18"
+  },
+  {
+   "by": "vmachek",
+   "date": "2026-11-25"
+  }
+ ]
+}
