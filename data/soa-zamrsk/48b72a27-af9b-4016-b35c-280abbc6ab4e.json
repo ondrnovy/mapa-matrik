@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "48b72a27-af9b-4016-b35c-280abbc6ab4e",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/48b72a27-af9b-4016-b35c-280abbc6ab4e",
+ "signature": "108-3",
+ "parish": "Nechanice",
+ "records": {
+  "N": "1730–1762"
+ },
+ "points": [
+  {
+   "scan": 207,
+   "type": "N",
+   "year": 1750,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 224,
+   "type": "N",
+   "year": 1753,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 270,
+   "type": "N",
+   "year": 1760,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-29"
+  }
+ ]
+}

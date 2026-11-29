@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "petrovice-07",
+ "url": "https://www.portafontium.eu/register/soap-pn/petrovice-07",
+ "signature": "Petrovice 07",
+ "parish": "Petrovice u Sušice",
+ "records": {
+  "Z": "1769–1785"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1771,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-29"
+  }
+ ]
+}

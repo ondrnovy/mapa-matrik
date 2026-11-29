@@ -7,7 +7,8 @@
  "signature": "2151",
  "parish": "Chroustovice + filiální obvody Radhošť a Uhersko",
  "records": {
-  "N": "1742–1778"
+  "N": "1742–1778",
+  "O": "1756–1770"
  },
  "points": [
   {
@@ -21,24 +22,10 @@
    "scan": 67,
    "type": "N",
    "year": 1757,
-   "months": "VIII",
-   "by": "matriky-index"
-  },
-  {
-   "scan": 67,
-   "type": "N",
-   "year": 1757,
    "months": "VII–VIII",
    "page": "fol. 66",
    "note": "číslo listu = původní foliace nahoře (rejstřík ve sign. 2152 na ni odkazuje)",
    "by": "xrojar-byte"
-  },
-  {
-   "scan": 68,
-   "type": "N",
-   "year": 1757,
-   "months": "IX",
-   "by": "matriky-index"
   },
   {
    "scan": 68,
@@ -67,13 +54,6 @@
    "scan": 96,
    "type": "N",
    "year": 1763,
-   "months": "IV",
-   "by": "matriky-index"
-  },
-  {
-   "scan": 96,
-   "type": "N",
-   "year": 1763,
    "months": "III–IV",
    "page": "fol. 95",
    "by": "xrojar-byte"
@@ -90,6 +70,27 @@
    "type": "N",
    "year": 1776,
    "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 257,
+   "type": "O",
+   "year": 1756,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 259,
+   "type": "O",
+   "year": 1756,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 280,
+   "type": "O",
+   "year": 1765,
+   "months": "XI",
    "by": "matriky-index"
   },
   {

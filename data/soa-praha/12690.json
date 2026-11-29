@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12690",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12690",
+ "signature": "Svaté Pole 02",
+ "parish": "Svaté Pole",
+ "records": {
+  "N": "1806–1840"
+ },
+ "points": [
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1822,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-29"
+  }
+ ]
+}

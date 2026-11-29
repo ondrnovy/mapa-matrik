@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "62b5c4f2-6a63-4d63-8954-4c1a4c6d0cec",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/62b5c4f2-6a63-4d63-8954-4c1a4c6d0cec",
+ "signature": "88-3",
+ "parish": "Libčany",
+ "records": {
+  "O": "1767–1786"
+ },
+ "points": [
+  {
+   "scan": 149,
+   "type": "O",
+   "year": 1772,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-29"
+  }
+ ]
+}

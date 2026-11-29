@@ -7,15 +7,36 @@
  "signature": "Petrovice 01",
  "parish": "Petrovice u Sušice",
  "records": {
-  "N": "1764",
-  "O": "1751–1758"
+  "N": "1759–1764",
+  "O": "1743–1758"
  },
  "points": [
+  {
+   "scan": 332,
+   "type": "N",
+   "year": 1759,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 349,
+   "type": "N",
+   "year": 1761,
+   "months": "III",
+   "by": "matriky-index"
+  },
   {
    "scan": 370,
    "type": "N",
    "year": 1764,
    "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 486,
+   "type": "O",
+   "year": 1743,
+   "months": "X",
    "by": "matriky-index"
   },
   {

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "cd5fca4f-3a4d-4849-b8c6-41eab60f22d8",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/cd5fca4f-3a4d-4849-b8c6-41eab60f22d8",
+ "signature": "1517",
+ "parish": "Pardubice",
+ "records": {
+  "O": "1737–1784"
+ },
+ "points": [
+  {
+   "scan": 161,
+   "type": "O",
+   "year": 1761,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-29"
+  }
+ ]
+}
