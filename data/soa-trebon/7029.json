@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7029",
+ "url": "https://digi.ceskearchivy.cz/7029",
+ "signature": "Rychnov nad Malší 5 1647-1729",
+ "parish": "Rychnov nad Malší 5",
+ "records": {
+  "O": "1647–1729"
+ },
+ "points": [
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1708,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-29"
+  }
+ ]
+}

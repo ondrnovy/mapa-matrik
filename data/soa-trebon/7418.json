@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7418",
+ "url": "https://digi.ceskearchivy.cz/7418",
+ "signature": "Strakonice 1 1660-1700",
+ "parish": "Strakonice 1",
+ "records": {
+  "N": "1660–1700"
+ },
+ "points": [
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1683,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-29"
+  }
+ ]
+}
