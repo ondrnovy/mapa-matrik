@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "48f496fc-cb2b-4259-acae-936aad64af8d",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/48f496fc-cb2b-4259-acae-936aad64af8d",
+ "signature": "100-10",
+ "parish": "Sloupno",
+ "records": {
+  "Z": "1798–1829"
+ },
+ "points": [
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1828,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1802,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1807,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1822,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1827,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1813,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1827,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

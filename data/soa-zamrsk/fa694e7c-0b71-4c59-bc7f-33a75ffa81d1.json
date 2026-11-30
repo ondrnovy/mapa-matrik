@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "fa694e7c-0b71-4c59-bc7f-33a75ffa81d1",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/fa694e7c-0b71-4c59-bc7f-33a75ffa81d1",
+ "signature": "136-3897",
+ "parish": "Přepychy",
+ "records": {
+  "Z": "1839–1895"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1860,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

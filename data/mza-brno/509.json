@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "509",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/509",
+ "signature": "Matriky, kniha č. 15540",
+ "parish": "Matriky",
+ "records": {
+  "O": "1858–1928"
+ },
+ "points": [
+  {
+   "scan": 147,
+   "type": "O",
+   "year": 1862,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

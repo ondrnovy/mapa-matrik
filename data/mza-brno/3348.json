@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3348",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3348",
+ "signature": "Matriky, kniha č. 481",
+ "parish": "Matriky",
+ "records": {
+  "N": "1838–1855"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1851,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

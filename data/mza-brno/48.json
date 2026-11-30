@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "48",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/48",
+ "signature": "Matriky, kniha č. 603",
+ "parish": "Matriky",
+ "records": {
+  "Z": "1892–1915"
+ },
+ "points": [
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1899,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

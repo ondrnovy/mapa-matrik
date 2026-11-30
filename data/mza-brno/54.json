@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "54",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/54",
+ "signature": "Matriky, kniha č. 678",
+ "parish": "Matriky",
+ "records": {
+  "Z": "1881–1933"
+ },
+ "points": [
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1890,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 156,
+   "type": "Z",
+   "year": 1909,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 165,
+   "type": "Z",
+   "year": 1927,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

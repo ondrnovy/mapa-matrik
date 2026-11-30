@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "5ad680b9-a826-4d6b-b073-f521dc6f3960",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5ad680b9-a826-4d6b-b073-f521dc6f3960",
+ "signature": "90-9",
+ "parish": "Lično",
+ "records": {
+  "Z": "1809–1835"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1812,
+   "year_to": 1813,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1813,
+   "year_to": 1814,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1816,
+   "year_to": 1817,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1820,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1822,
+   "year_to": 1824,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1827,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1829,
+   "months": "I–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1833,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3494",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3494",
+ "signature": "Matriky, kniha č. 636",
+ "parish": "Matriky",
+ "records": {
+  "O": "1784–1840"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1810,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

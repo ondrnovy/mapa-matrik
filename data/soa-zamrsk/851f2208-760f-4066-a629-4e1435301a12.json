@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "851f2208-760f-4066-a629-4e1435301a12",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/851f2208-760f-4066-a629-4e1435301a12",
+ "signature": "90-6",
+ "parish": "Lično",
+ "records": {
+  "O": "1809–1838"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1816,
+   "year_to": 1817,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1818,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1820,
+   "year_to": 1823,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1825,
+   "year_to": 1827,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1831,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1835,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "834d0c0e-91dd-4eb5-a06f-073688eea281",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/834d0c0e-91dd-4eb5-a06f-073688eea281",
+ "signature": "115-1",
+ "parish": "Nový Bydžov",
+ "records": {
+  "N": "1650–1659"
+ },
+ "points": [
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1652,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

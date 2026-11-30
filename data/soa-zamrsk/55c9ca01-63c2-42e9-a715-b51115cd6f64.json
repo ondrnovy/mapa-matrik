@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "55c9ca01-63c2-42e9-a715-b51115cd6f64",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/55c9ca01-63c2-42e9-a715-b51115cd6f64",
+ "signature": "100-3541",
+ "parish": "Sloupno",
+ "records": {
+  "O": "1853–1878"
+ },
+ "points": [
+  {
+   "scan": 204,
+   "type": "O",
+   "year": 1878,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

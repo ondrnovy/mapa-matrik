@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "4d31efce-69ba-4227-9657-027f6beca955",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/4d31efce-69ba-4227-9657-027f6beca955",
+ "signature": "15-1",
+ "parish": "Častolovice",
+ "records": {
+  "N": "1638–1678"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1647,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1638,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

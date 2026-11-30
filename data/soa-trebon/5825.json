@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5825",
+ "url": "https://digi.ceskearchivy.cz/5825",
+ "signature": "N 1799–1827, O 1800–1864, Z 1799–1916 Dolní Chrášťany, kniha 30 – římskokatolická matrika fary Netolice, jen obec Dolní Chrášťany",
+ "parish": "Netolice",
+ "records": {
+  "O": "1799–1916"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1806,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

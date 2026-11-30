@@ -1,0 +1,161 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2467",
+ "url": "https://digi.ceskearchivy.cz/2467",
+ "signature": "N, O, Z Brloh 1740–1766, kniha 4 – římskokatolická matrika NAROZENÝCH, ODDANÝCH a ZEMŘELÝCH, fara Brloh; přípisky odkazují jako „kniha III“",
+ "parish": "Brloh",
+ "records": {
+  "N": "1740–1766",
+  "O": "1740–1766"
+ },
+ "points": [
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1746,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1754,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1756,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1766,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1742,
+   "months": "VII–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1744,
+   "months": "V–VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 134,
+   "type": "O",
+   "year": 1745,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 136,
+   "type": "O",
+   "year": 1747,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1747,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 143,
+   "type": "O",
+   "year": 1751,
+   "months": "II–VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 146,
+   "type": "O",
+   "year": 1753,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 147,
+   "type": "O",
+   "year": 1753,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 149,
+   "type": "O",
+   "year": 1754,
+   "months": "VIII–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 152,
+   "type": "O",
+   "year": 1755,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 158,
+   "type": "O",
+   "year": 1757,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 159,
+   "type": "O",
+   "year": 1757,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 163,
+   "type": "O",
+   "year": 1759,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 168,
+   "type": "O",
+   "year": 1761,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 170,
+   "type": "O",
+   "year": 1762,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 174,
+   "type": "O",
+   "year": 1764,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

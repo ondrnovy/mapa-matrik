@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3470",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3470",
+ "signature": "Matriky, kniha č. 601",
+ "parish": "Matriky",
+ "records": {
+  "Z": "1848–1867"
+ },
+ "points": [
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1852,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

@@ -7,7 +7,9 @@
  "signature": "15-3",
  "parish": "Častolovice",
  "records": {
-  "N": "1728–1764"
+  "N": "1728–1764",
+  "O": "1735–1762",
+  "Z": "1731–1763"
  },
  "points": [
   {
@@ -15,6 +17,132 @@
    "type": "N",
    "year": 1731,
    "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1736,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1750,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1757,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1757,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1759,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 157,
+   "type": "N",
+   "year": 1764,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1764,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 169,
+   "type": "O",
+   "year": 1735,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 196,
+   "type": "O",
+   "year": 1754,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 198,
+   "type": "O",
+   "year": 1755,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 209,
+   "type": "O",
+   "year": 1760,
+   "months": "X–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 212,
+   "type": "O",
+   "year": 1762,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 222,
+   "type": "Z",
+   "year": 1731,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 227,
+   "type": "Z",
+   "year": 1734,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 235,
+   "type": "Z",
+   "year": 1740,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 247,
+   "type": "Z",
+   "year": 1745,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 288,
+   "type": "Z",
+   "year": 1762,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 294,
+   "type": "Z",
+   "year": 1763,
+   "months": "IX",
    "by": "matriky-index"
   }
  ],

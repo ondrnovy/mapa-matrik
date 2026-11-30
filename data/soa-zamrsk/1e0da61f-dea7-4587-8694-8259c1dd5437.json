@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "1e0da61f-dea7-4587-8694-8259c1dd5437",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/1e0da61f-dea7-4587-8694-8259c1dd5437",
+ "signature": "115-3",
+ "parish": "Nový Bydžov",
+ "records": {
+  "N": "1679–1711",
+  "O": "1679–1711",
+  "Z": "1679–1711"
+ },
+ "points": [
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1687,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 234,
+   "type": "O",
+   "year": 1697,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 277,
+   "type": "Z",
+   "year": 1693,
+   "months": "XI–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 284,
+   "type": "Z",
+   "year": 1697,
+   "months": "I–II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

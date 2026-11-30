@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2464",
+ "url": "https://digi.ceskearchivy.cz/2464",
+ "signature": "N 1660–1687, O 1660–1690 Brloh, kniha 1 – římskokatolická matrika NAROZENÝCH a ODDANÝCH, fara Brloh, originál psaný česky",
+ "parish": "Brloh",
+ "records": {
+  "N": "1660–1690",
+  "O": "1660–1690"
+ },
+ "points": [
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1667,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1669,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1664,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

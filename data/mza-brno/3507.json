@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3507",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3507",
+ "signature": "Matriky, kniha č. 661",
+ "parish": "Matriky",
+ "records": {
+  "N": "1790–1829"
+ },
+ "points": [
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1804,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1815,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1820,
+   "year_to": 1821,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

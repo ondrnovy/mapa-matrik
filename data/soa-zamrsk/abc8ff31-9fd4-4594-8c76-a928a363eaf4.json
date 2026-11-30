@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "abc8ff31-9fd4-4594-8c76-a928a363eaf4",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/abc8ff31-9fd4-4594-8c76-a928a363eaf4",
+ "signature": "136-3893",
+ "parish": "Přepychy",
+ "records": {
+  "O": "1858–1895"
+ },
+ "points": [
+  {
+   "scan": 87,
+   "type": "O",
+   "year": 1891,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1863,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 172,
+   "type": "O",
+   "year": 1894,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 190,
+   "type": "O",
+   "year": 1861,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 191,
+   "type": "O",
+   "year": 1866,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 219,
+   "type": "O",
+   "year": 1861,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 234,
+   "type": "O",
+   "year": 1887,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 281,
+   "type": "O",
+   "year": 1864,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 324,
+   "type": "O",
+   "year": 1865,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

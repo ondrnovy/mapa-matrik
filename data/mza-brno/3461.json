@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3461",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3461",
+ "signature": "Matriky, kniha č. 589",
+ "parish": "Matriky",
+ "records": {
+  "O": "1820–1831"
+ },
+ "points": [
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1825,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

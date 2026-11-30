@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e291689c-f510-48b7-8e66-d2aba0dc25ab",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e291689c-f510-48b7-8e66-d2aba0dc25ab",
+ "signature": "100-1",
+ "parish": "Sloupno",
+ "records": {
+  "N": "1786–1789"
+ },
+ "points": [
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1788,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

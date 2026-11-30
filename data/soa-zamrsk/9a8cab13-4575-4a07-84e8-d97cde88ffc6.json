@@ -81,6 +81,13 @@
  "district": "Rychnov nad Kněžnou",
  "points": [
   {
+   "scan": 43,
+   "type": "N",
+   "year": 1673,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
    "scan": 115,
    "type": "N",
    "year": 1698,
@@ -97,6 +104,20 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 132,
+   "type": "O",
+   "year": 1665,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1668,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
    "scan": 161,
    "type": "O",
    "year": 1692,
@@ -104,6 +125,13 @@
    "months": "IX–II",
    "page": "62–63",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 161,
+   "type": "O",
+   "year": 1693,
+   "months": "II",
+   "by": "matriky-index"
   },
   {
    "scan": 170,
@@ -125,6 +153,10 @@
   {
    "by": "kosarlukascz",
    "date": "2026-11-28"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
   }
  ]
 }

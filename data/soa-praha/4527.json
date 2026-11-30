@@ -34,6 +34,13 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 7,
+   "type": "O",
+   "year": 1795,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
    "scan": 8,
    "type": "O",
    "place": "Bystřice",
@@ -55,19 +62,19 @@
   {
    "scan": 19,
    "type": "O",
-   "place": "Líšno",
-   "year": 1812,
+   "place": "Líštěnec",
+   "year": 1789,
+   "year_to": 1810,
    "page": "30–31",
-   "note": "společný oddíl Líšno a Obora",
    "by": "kosarlukascz"
   },
   {
    "scan": 19,
    "type": "O",
-   "place": "Líštěnec",
-   "year": 1789,
-   "year_to": 1810,
+   "place": "Líšno",
+   "year": 1812,
    "page": "30–31",
+   "note": "společný oddíl Líšno a Obora",
    "by": "kosarlukascz"
   },
   {
@@ -131,6 +138,10 @@
   {
    "by": "kosarlukascz",
    "date": "2026-11-28"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
   }
  ]
 }

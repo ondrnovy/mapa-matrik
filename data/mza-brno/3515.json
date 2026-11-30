@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3515",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3515",
+ "signature": "Matriky, kniha č. 671",
+ "parish": "Matriky",
+ "records": {
+  "O": "1845–1912"
+ },
+ "points": [
+  {
+   "scan": 151,
+   "type": "O",
+   "year": 1850,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1869,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 175,
+   "type": "O",
+   "year": 1899,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

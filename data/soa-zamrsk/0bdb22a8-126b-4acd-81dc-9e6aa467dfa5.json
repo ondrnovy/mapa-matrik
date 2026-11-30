@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "0bdb22a8-126b-4acd-81dc-9e6aa467dfa5",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0bdb22a8-126b-4acd-81dc-9e6aa467dfa5",
+ "signature": "57-8322",
+ "parish": "Chomutice",
+ "records": {
+  "N": "1760–1787"
+ },
+ "points": [
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1780,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

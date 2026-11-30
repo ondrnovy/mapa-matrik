@@ -1,0 +1,106 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "92d8e7e3-52bb-4673-be4e-1a1aec8a07d4",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/92d8e7e3-52bb-4673-be4e-1a1aec8a07d4",
+ "signature": "15-2",
+ "parish": "Častolovice",
+ "records": {
+  "N": "1679–1727",
+  "O": "1679–1727",
+  "Z": "1679–1727"
+ },
+ "points": [
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1691,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1707,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1708,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1714,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1716,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1717,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 224,
+   "type": "O",
+   "year": 1691,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 247,
+   "type": "O",
+   "year": 1713,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 249,
+   "type": "O",
+   "year": 1715,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 291,
+   "type": "Z",
+   "year": 1704,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 295,
+   "type": "Z",
+   "year": 1707,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 296,
+   "type": "Z",
+   "year": 1707,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

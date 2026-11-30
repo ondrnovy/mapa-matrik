@@ -1,0 +1,113 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "3c576707-a9f1-47a1-a330-9db701b594db",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/3c576707-a9f1-47a1-a330-9db701b594db",
+ "signature": "15-5",
+ "parish": "Častolovice",
+ "records": {
+  "N": "1771–1784",
+  "O": "1771–1784",
+  "Z": "1771–1784"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1772,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1773,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1776,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1778,
+   "months": "VII–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1779,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1781,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1781,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1783,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1774,
+   "months": "VI–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1777,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1778,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1782,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1779,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

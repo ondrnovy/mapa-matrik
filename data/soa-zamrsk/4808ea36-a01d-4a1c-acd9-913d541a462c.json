@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "4808ea36-a01d-4a1c-acd9-913d541a462c",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/4808ea36-a01d-4a1c-acd9-913d541a462c",
+ "signature": "165-8",
+ "parish": "Týniště nad",
+ "records": {
+  "Z": "1769–1785"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1769,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1769,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1771,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1772,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1775,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1777,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1781,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1784,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

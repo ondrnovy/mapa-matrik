@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3297",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3297",
+ "signature": "Matriky, kniha č. 442",
+ "parish": "Matriky",
+ "records": {
+  "N": "1784–1832"
+ },
+ "points": [
+  {
+   "scan": 308,
+   "type": "N",
+   "year": 1823,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

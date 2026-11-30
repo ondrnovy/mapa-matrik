@@ -149,6 +149,13 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 52,
+   "type": "N",
+   "year": 1733,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
    "scan": 53,
    "type": "N",
    "year": 1733,
@@ -290,6 +297,13 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 109,
+   "type": "Z",
+   "year": 1735,
+   "months": "VII–IX",
+   "by": "matriky-index"
+  },
+  {
    "scan": 110,
    "type": "Z",
    "year": 1735,
@@ -297,6 +311,13 @@
    "months": "XII–VI",
    "page": "211",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1736,
+   "months": "VI",
+   "by": "matriky-index"
   },
   {
    "scan": 128,
@@ -340,12 +361,23 @@
    "months": "XI–X",
    "page": "258–259",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 134,
+   "type": "O",
+   "year": 1729,
+   "months": "II",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "kosarlukascz",
    "date": "2026-11-28"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
   }
  ]
 }

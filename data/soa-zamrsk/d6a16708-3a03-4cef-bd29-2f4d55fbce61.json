@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "d6a16708-3a03-4cef-bd29-2f4d55fbce61",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d6a16708-3a03-4cef-bd29-2f4d55fbce61",
+ "signature": "115-6",
+ "parish": "Nový Bydžov",
+ "records": {
+  "N": "1752–1774",
+  "O": "1752–1774"
+ },
+ "points": [
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1759,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 193,
+   "type": "N",
+   "year": 1765,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 196,
+   "type": "N",
+   "year": 1765,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 199,
+   "type": "N",
+   "year": 1765,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 231,
+   "type": "N",
+   "year": 1768,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 235,
+   "type": "N",
+   "year": 1768,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 293,
+   "type": "O",
+   "year": 1758,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 309,
+   "type": "O",
+   "year": 1763,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 315,
+   "type": "O",
+   "year": 1764,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 342,
+   "type": "O",
+   "year": 1772,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "15281",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/15281",
+ "signature": "Matriky, kniha č. 275",
+ "parish": "Matriky",
+ "records": {
+  "O": "1894–1946"
+ },
+ "points": [
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1904,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

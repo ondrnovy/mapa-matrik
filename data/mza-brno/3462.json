@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3462",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3462",
+ "signature": "Matriky, kniha č. 590",
+ "parish": "Matriky",
+ "records": {
+  "O": "1832–1847"
+ },
+ "points": [
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1838,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

@@ -7,10 +7,18 @@
  "signature": "Brloh 5 1767-1800",
  "parish": "Brloh 5 1767-1800",
  "records": {
-  "N": "1768–1799",
-  "O": "1770–1785"
+  "N": "1767–1799",
+  "O": "1770–1799",
+  "Z": "1794"
  },
  "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1767,
+   "months": "VII–IX",
+   "by": "matriky-index"
+  },
   {
    "scan": 10,
    "type": "N",
@@ -61,6 +69,118 @@
    "by": "schranka"
   },
   {
+   "scan": 22,
+   "type": "N",
+   "year": 1772,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1774,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1776,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1777,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1778,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1778,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1780,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1781,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1782,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1785,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1788,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1793,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1795,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1796,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1798,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1789,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
    "scan": 111,
    "type": "N",
    "year": 1796,
@@ -92,6 +212,48 @@
    "by": "schranka"
   },
   {
+   "scan": 166,
+   "type": "O",
+   "year": 1771,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 169,
+   "type": "O",
+   "year": 1773,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 170,
+   "type": "O",
+   "year": 1774,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 171,
+   "type": "O",
+   "year": 1775,
+   "year_to": 1776,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 176,
+   "type": "O",
+   "year": 1779,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 180,
+   "type": "O",
+   "year": 1782,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
    "scan": 184,
    "type": "O",
    "year": 1784,
@@ -100,18 +262,50 @@
    "by": "schranka"
   },
   {
+   "scan": 186,
+   "type": "O",
+   "year": 1792,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 188,
+   "type": "O",
+   "year": 1798,
+   "year_to": 1799,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 189,
+   "type": "O",
+   "year": 1799,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
    "scan": 200,
    "type": "O",
    "year": 1785,
    "year_to": 1787,
    "page": "fol. 1",
    "by": "schranka"
+  },
+  {
+   "scan": 263,
+   "type": "Z",
+   "year": 1794,
+   "months": "VIII",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-11-28"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
   }
  ]
 }

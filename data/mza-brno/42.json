@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "42",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/42",
+ "signature": "Matriky, kniha č. 448",
+ "parish": "Matriky",
+ "records": {
+  "O": "1833–1907"
+ },
+ "points": [
+  {
+   "scan": 153,
+   "type": "O",
+   "year": 1843,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

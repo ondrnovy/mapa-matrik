@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "c98b2f8c-2911-4065-970e-900898d9d47f",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c98b2f8c-2911-4065-970e-900898d9d47f",
+ "signature": "136-5",
+ "parish": "Přepychy",
+ "records": {
+  "N": "1746–1795"
+ },
+ "points": [
+  {
+   "scan": 292,
+   "type": "N",
+   "year": 1779,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 322,
+   "type": "N",
+   "year": 1783,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 344,
+   "type": "N",
+   "year": 1791,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 423,
+   "type": "N",
+   "year": 1786,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 424,
+   "type": "N",
+   "year": 1791,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}

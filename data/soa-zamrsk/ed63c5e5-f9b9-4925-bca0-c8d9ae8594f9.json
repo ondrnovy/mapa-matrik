@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "ed63c5e5-f9b9-4925-bca0-c8d9ae8594f9",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ed63c5e5-f9b9-4925-bca0-c8d9ae8594f9",
+ "signature": "165-3964",
+ "parish": "Týniště nad",
+ "records": {
+  "N": "1837–1871"
+ },
+ "points": [
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1849,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-11-30"
+  }
+ ]
+}
