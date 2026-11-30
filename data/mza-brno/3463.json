@@ -1,0 +1,250 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3463",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3463",
+ "signature": "591",
+ "parish": "Lomnice",
+ "district": "Brno-venkov",
+ "places": [
+  "Lomnice",
+  "Běleč",
+  "Brumov",
+  "Brusná",
+  "Osiky",
+  "Podolí",
+  "Rašov",
+  "Řepka",
+  "Šerkovice",
+  "Synalov",
+  "Strhaře",
+  "Veselí",
+  "Ochoz u Tišnova",
+  "Zhoř",
+  "Žleby"
+ ],
+ "place_codes": {
+  "Lomnice": 86657,
+  "Běleč": 1911,
+  "Brumov": 13056,
+  "Brusná": 13331,
+  "Osiky": 113115,
+  "Rašov": 139513,
+  "Řepka": 13340,
+  "Šerkovice": 162370,
+  "Synalov": 161756,
+  "Strhaře": 156884,
+  "Veselí": 13358,
+  "Ochoz u Tišnova": 109444,
+  "Zhoř": 192911,
+  "Žleby": 156892
+ },
+ "records": {
+  "O": "1848–1867"
+ },
+ "scans": 125,
+ "language": "němčina",
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "2–35",
+   "type": "O",
+   "place": "Lomnice",
+   "years": "1848–1867"
+  },
+  {
+   "scans": "36–40",
+   "type": "O",
+   "place": "Běleč"
+  },
+  {
+   "scans": "41–50",
+   "type": "O",
+   "place": "Brumov"
+  },
+  {
+   "scans": "51–54",
+   "type": "O",
+   "place": "Brusná"
+  },
+  {
+   "scans": "54–61",
+   "type": "O",
+   "place": "Osiky"
+  },
+  {
+   "scans": "62–65",
+   "type": "O",
+   "place": "Podolí"
+  },
+  {
+   "scans": "66–77",
+   "type": "O",
+   "place": "Rašov"
+  },
+  {
+   "scans": "79–82",
+   "type": "O",
+   "place": "Řepka"
+  },
+  {
+   "scans": "83–89",
+   "type": "O",
+   "place": "Šerkovice"
+  },
+  {
+   "scans": "90–99",
+   "type": "O",
+   "place": "Synalov"
+  },
+  {
+   "scans": "100–105",
+   "type": "O",
+   "place": "Strhaře"
+  },
+  {
+   "scans": "106–110",
+   "type": "O",
+   "place": "Veselí"
+  },
+  {
+   "scans": "111–117",
+   "type": "O",
+   "place": "Ochoz u Tišnova"
+  },
+  {
+   "scans": "118–121",
+   "type": "O",
+   "place": "Zhoř"
+  },
+  {
+   "scans": "122–125",
+   "type": "O",
+   "place": "Žleby"
+  }
+ ],
+ "points": [
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1858,
+   "year_to": 1859,
+   "months": "XI–X",
+   "place": "Lomnice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1860,
+   "place": "Lomnice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1861,
+   "place": "Lomnice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1861,
+   "year_to": 1862,
+   "months": "VIII–I",
+   "page": "34–35",
+   "place": "Lomnice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1862,
+   "months": "II–V",
+   "page": "36–37",
+   "place": "Lomnice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1862,
+   "months": "VI–VIII",
+   "page": "38–39",
+   "place": "Lomnice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1862,
+   "months": "IX–X",
+   "page": "40–41",
+   "place": "Lomnice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1862,
+   "year_to": 1863,
+   "months": "X–II",
+   "page": "42–43",
+   "place": "Lomnice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1863,
+   "months": "II–V",
+   "page": "44–45",
+   "place": "Lomnice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1863,
+   "months": "V–VII",
+   "page": "46–47",
+   "place": "Lomnice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 113,
+   "type": "O",
+   "year": 1853,
+   "year_to": 1857,
+   "page": "4–5",
+   "place": "Ochoz u Tišnova",
+   "by": "theczechr"
+  },
+  {
+   "scan": 114,
+   "type": "O",
+   "year": 1858,
+   "year_to": 1861,
+   "page": "6–7",
+   "place": "Ochoz u Tišnova",
+   "note": "1858 bez sňatku",
+   "by": "theczechr"
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1863,
+   "place": "Ochoz u Tišnova",
+   "note": "1862 bez sňatku",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

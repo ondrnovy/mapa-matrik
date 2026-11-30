@@ -1,0 +1,145 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3352",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3352",
+ "signature": "489",
+ "parish": "Letovice",
+ "district": "Blansko",
+ "places": [
+  "Letovice",
+  "Lhota",
+  "Zábludov",
+  "Jasinov",
+  "Ořechov",
+  "Vranová",
+  "Lazinov",
+  "Svitavice",
+  "Kněževisko",
+  "Meziříčko",
+  "Podolí"
+ ],
+ "place_codes": {
+  "Letovice": 411566,
+  "Lhota": 80721,
+  "Zábludov": 189235,
+  "Jasinov": 57690,
+  "Vranová": 185434,
+  "Lazinov": 79278,
+  "Kněževisko": 189227,
+  "Meziříčko": 93742,
+  "Podolí": 94056
+ },
+ "records": {
+  "O": "1803–1860"
+ },
+ "scans": 312,
+ "language": "němčina",
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "2–138",
+   "type": "O",
+   "place": "Letovice"
+  },
+  {
+   "scans": "139–146",
+   "type": "O",
+   "place": "Lhota"
+  },
+  {
+   "scans": "147–155",
+   "type": "O",
+   "place": "Zábludov"
+  },
+  {
+   "scans": "156–161",
+   "type": "O",
+   "place": "Jasinov"
+  },
+  {
+   "scans": "162–168",
+   "type": "O",
+   "place": "Ořechov"
+  },
+  {
+   "scans": "169–179",
+   "type": "O",
+   "place": "Vranová"
+  },
+  {
+   "scans": "180–189",
+   "type": "O",
+   "place": "Lazinov"
+  },
+  {
+   "scans": "190–192",
+   "type": "O",
+   "place": "Svitavice"
+  },
+  {
+   "scans": "193–198",
+   "type": "O",
+   "place": "Kněževisko"
+  },
+  {
+   "scans": "199–209",
+   "type": "O",
+   "place": "Meziříčko"
+  },
+  {
+   "scans": "299–312",
+   "type": "O",
+   "place": "Podolí"
+  }
+ ],
+ "points": [
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1833,
+   "page": "98–99",
+   "place": "Letovice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1833,
+   "page": "100–101",
+   "place": "Letovice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1833,
+   "year_to": 1834,
+   "place": "Letovice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1834,
+   "page": "104–105",
+   "place": "Letovice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1840,
+   "page": "134–135",
+   "place": "Letovice",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

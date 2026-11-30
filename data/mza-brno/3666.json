@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3666",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3666",
+ "signature": "822",
+ "parish": "Svitávka",
+ "district": "Blansko",
+ "places": [
+  "Svitávka",
+  "Chrudichromy",
+  "Skalice nad Svitavou",
+  "Zboněk"
+ ],
+ "place_codes": {
+  "Svitávka": 160946,
+  "Chrudichromy": 54283,
+  "Skalice nad Svitavou": 147991,
+  "Zboněk": 80756
+ },
+ "records": {
+  "N": "1813–1874"
+ },
+ "scans": 355,
+ "language": "němčina",
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "1–199",
+   "type": "N",
+   "place": "Svitávka"
+  },
+  {
+   "scans": "200–259",
+   "type": "N",
+   "place": "Chrudichromy"
+  },
+  {
+   "scans": "260–314",
+   "type": "N",
+   "place": "Skalice nad Svitavou"
+  },
+  {
+   "scans": "315–354",
+   "type": "N",
+   "place": "Zboněk"
+  }
+ ],
+ "points": [
+  {
+   "scan": 326,
+   "type": "N",
+   "year": 1834,
+   "year_to": 1835,
+   "page": "16–17",
+   "place": "Zboněk",
+   "by": "theczechr"
+  },
+  {
+   "scan": 327,
+   "type": "N",
+   "year": 1836,
+   "year_to": 1837,
+   "page": "18",
+   "place": "Zboněk",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

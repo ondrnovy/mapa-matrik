@@ -1,0 +1,138 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3344",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3344",
+ "signature": "475",
+ "parish": "Letovice",
+ "district": "Blansko",
+ "places": [
+  "Letovice",
+  "Lhota",
+  "Zábludov",
+  "Kněževisko",
+  "Podolí"
+ ],
+ "place_codes": {
+  "Letovice": 411566,
+  "Lhota": 80721,
+  "Zábludov": 189235,
+  "Kněževisko": 189227,
+  "Podolí": 94056
+ },
+ "records": {
+  "N": "1805–1836"
+ },
+ "scans": 412,
+ "language": "němčina",
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "2–185",
+   "type": "N",
+   "place": "Letovice"
+  },
+  {
+   "scans": "186–196",
+   "type": "N",
+   "place": "Lhota"
+  },
+  {
+   "scans": "197–205",
+   "type": "N",
+   "place": "Zábludov"
+  },
+  {
+   "scans": "254–262",
+   "type": "N",
+   "place": "Kněževisko"
+  },
+  {
+   "scans": "399–412",
+   "type": "N",
+   "place": "Podolí"
+  }
+ ],
+ "points": [
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1810,
+   "months": "VIII–X",
+   "place": "Letovice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1810,
+   "months": "X–XII",
+   "place": "Letovice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1811,
+   "months": "I–III",
+   "place": "Letovice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1811,
+   "months": "III–IV",
+   "place": "Letovice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1811,
+   "months": "IV–VII",
+   "place": "Letovice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1811,
+   "months": "VII–X",
+   "place": "Letovice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1811,
+   "months": "X–XI",
+   "place": "Letovice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1811,
+   "year_to": 1812,
+   "months": "XI–II",
+   "place": "Letovice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1812,
+   "months": "VII–VIII",
+   "place": "Letovice",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}
