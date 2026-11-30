@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3140",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3140",
+ "signature": "320",
+ "parish": "Jedovnice",
+ "district": "Blansko",
+ "places": [
+  "Jedovnice",
+  "Ostrov u Macochy"
+ ],
+ "place_codes": {
+  "Jedovnice": 58157,
+  "Ostrov u Macochy": 116068
+ },
+ "records": {
+  "N": "1746–1784",
+  "O": "1746–1784",
+  "Z": "1746–1784"
+ },
+ "scans": 564,
+ "language": "latina",
+ "order": "chronological",
+ "notes": [
+  "Celá farnost včetně Ostrova u Macochy (ten měl vlastní faru až od IX/1785). Sn. 286–294 nemanželské děti."
+ ],
+ "sections": [
+  {
+   "scans": "1–285",
+   "type": "N"
+  },
+  {
+   "scans": "286–294",
+   "type": "N"
+  },
+  {
+   "scans": "295–388",
+   "type": "O"
+  },
+  {
+   "scans": "389–562",
+   "type": "Z"
+  }
+ ],
+ "points": [
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1767,
+   "months": "VII–IX",
+   "page": "286–287",
+   "by": "theczechr"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1767,
+   "months": "XI",
+   "page": "290–291",
+   "by": "theczechr"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1767,
+   "year_to": 1768,
+   "months": "XI–I",
+   "by": "theczechr"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1769,
+   "months": "VI",
+   "page": "318",
+   "by": "theczechr"
+  },
+  {
+   "scan": 284,
+   "type": "N",
+   "year": 1784,
+   "months": "III",
+   "page": "fol. 282 (str. 567)",
+   "by": "theczechr"
+  },
+  {
+   "scan": 316,
+   "type": "O",
+   "year": 1758,
+   "months": "V",
+   "note": "od 16. 5. 1758",
+   "by": "theczechr"
+  },
+  {
+   "scan": 325,
+   "type": "O",
+   "year": 1763,
+   "note": "str. 332–334 na sn. 325–326",
+   "by": "theczechr"
+  },
+  {
+   "scan": 326,
+   "type": "O",
+   "year": 1763,
+   "by": "theczechr"
+  },
+  {
+   "scan": 327,
+   "type": "O",
+   "year": 1764,
+   "months": "VII",
+   "note": "do 8. 7. 1764",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

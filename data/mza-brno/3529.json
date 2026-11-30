@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3529",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3529",
+ "signature": "690",
+ "parish": "Ostrov u Macochy",
+ "district": "Blansko",
+ "places": [
+  "Ostrov u Macochy"
+ ],
+ "place_codes": {
+  "Ostrov u Macochy": 116068
+ },
+ "records": {
+  "O": "1824–1852"
+ },
+ "scans": 49,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 1,
+   "type": "O",
+   "year": 1824,
+   "by": "theczechr"
+  },
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1824,
+   "by": "theczechr"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1825,
+   "by": "theczechr"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1825,
+   "by": "theczechr"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1835,
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

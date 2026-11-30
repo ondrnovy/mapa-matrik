@@ -1,0 +1,160 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3137",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3137",
+ "signature": "319",
+ "parish": "Jedovnice",
+ "district": "Blansko",
+ "places": [
+  "Jedovnice",
+  "Krasová"
+ ],
+ "place_codes": {
+  "Jedovnice": 58157,
+  "Krasová": 74047
+ },
+ "records": {
+  "N": "1690–1745"
+ },
+ "scans": 205,
+ "language": "latina, čeština",
+ "order": "chronological",
+ "notes": [
+  "Celá farnost společně (sn. 2–200), děti ovčáků 1698–1742 (sn. 201–205). Rok není v záhlaví, pozná se podle součtu „Summa pro elapso anno“ na konci roku; asi 3,5 snímku na rok. Na počátku 18. stol. česky, asi 1,5 snímku na rok, obec za jménem matky."
+ ],
+ "sections": [
+  {
+   "scans": "2–200",
+   "type": "N"
+  },
+  {
+   "scans": "201–205",
+   "type": "N"
+  }
+ ],
+ "points": [
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1705,
+   "note": "vpravo dole",
+   "by": "theczechr"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1706,
+   "note": "vlevo",
+   "by": "theczechr"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1707,
+   "note": "vlevo",
+   "by": "theczechr"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1708,
+   "note": "vlevo",
+   "by": "theczechr"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1709,
+   "note": "vlevo",
+   "by": "theczechr"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1710,
+   "note": "vpravo",
+   "by": "theczechr"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1713,
+   "note": "vpravo",
+   "by": "theczechr"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1729,
+   "note": "nadpis vpravo",
+   "by": "theczechr"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1729,
+   "months": "VII",
+   "by": "theczechr"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1729,
+   "year_to": 1730,
+   "months": "XII",
+   "note": "nadpis 1730 vpravo dole",
+   "by": "theczechr"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1730,
+   "months": "I–V",
+   "by": "theczechr"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1730,
+   "year_to": 1731,
+   "note": "konec 1730 a I–II/1731",
+   "by": "theczechr"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1731,
+   "months": "II–VI",
+   "by": "theczechr"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1731,
+   "months": "VII–X",
+   "by": "theczechr"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1733,
+   "note": "nadpis roku",
+   "by": "theczechr"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1734,
+   "note": "konec 1734",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

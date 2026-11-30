@@ -1,0 +1,93 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3528",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3528",
+ "signature": "689",
+ "parish": "Ostrov u Macochy",
+ "district": "Blansko",
+ "places": [
+  "Ostrov u Macochy",
+  "Vilémovice"
+ ],
+ "place_codes": {
+  "Ostrov u Macochy": 116068,
+  "Vilémovice": 182036
+ },
+ "records": {
+  "O": "1785–1823"
+ },
+ "scans": 36,
+ "notes": [
+  "Jedna farnost; obec je uvedena u čísla domu. Na sn. 34–35 jsou strany 64–66."
+ ],
+ "points": [
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1816,
+   "page": "50–51",
+   "by": "theczechr"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1817,
+   "by": "theczechr"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1817,
+   "year_to": 1818,
+   "by": "theczechr"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1818,
+   "year_to": 1819,
+   "by": "theczechr"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1820,
+   "page": "58–59",
+   "by": "theczechr"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1821,
+   "year_to": 1822,
+   "by": "theczechr"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1822,
+   "year_to": 1823,
+   "by": "theczechr"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1823,
+   "by": "theczechr"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1823,
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

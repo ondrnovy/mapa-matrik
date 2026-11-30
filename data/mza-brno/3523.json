@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3523",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3523",
+ "signature": "683",
+ "parish": "Ostrov u Macochy",
+ "district": "Blansko",
+ "places": [
+  "Ostrov u Macochy"
+ ],
+ "place_codes": {
+  "Ostrov u Macochy": 116068
+ },
+ "records": {
+  "N": "1785–1808"
+ },
+ "scans": 56,
+ "order": "chronological",
+ "notes": [
+  "Tištěný formulář „Geburtsbuch“, začíná 7. 9. 1785 (sn. 1)."
+ ],
+ "points": [
+  {
+   "scan": 1,
+   "type": "N",
+   "year": 1785,
+   "months": "IX",
+   "by": "theczechr"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1795,
+   "months": "V–XII",
+   "page": "27–28",
+   "by": "theczechr"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1797,
+   "page": "31–32",
+   "by": "theczechr"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1797,
+   "year_to": 1798,
+   "months": "XII–I",
+   "by": "theczechr"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1799,
+   "by": "theczechr"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1801,
+   "year_to": 1802,
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

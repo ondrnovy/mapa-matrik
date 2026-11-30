@@ -1,0 +1,100 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "11073",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/11073",
+ "signature": "352",
+ "parish": "Jedovnice",
+ "district": "Blansko",
+ "places": [
+  "Jedovnice",
+  "Kotvrdovice",
+  "Krasová",
+  "Rudice",
+  "Senetářov",
+  "Vilémovice"
+ ],
+ "place_codes": {
+  "Jedovnice": 58157,
+  "Kotvrdovice": 71129,
+  "Krasová": 74047,
+  "Rudice": 143235,
+  "Senetářov": 147435,
+  "Vilémovice": 182036
+ },
+ "records": {
+  "Z": "1874–1937"
+ },
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "1–172",
+   "type": "Z",
+   "place": "Jedovnice"
+  },
+  {
+   "scans": "173–267",
+   "type": "Z",
+   "place": "Kotvrdovice"
+  },
+  {
+   "scans": "268–307",
+   "type": "Z",
+   "place": "Krasová"
+  },
+  {
+   "scans": "308–387",
+   "type": "Z",
+   "place": "Rudice"
+  },
+  {
+   "scans": "387–465",
+   "type": "Z",
+   "place": "Senetářov"
+  },
+  {
+   "scans": "466–533",
+   "type": "Z",
+   "place": "Vilémovice"
+  }
+ ],
+ "points": [
+  {
+   "scan": 318,
+   "type": "Z",
+   "year": 1885,
+   "year_to": 1886,
+   "place": "Rudice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 322,
+   "type": "Z",
+   "year": 1891,
+   "year_to": 1892,
+   "place": "Rudice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 345,
+   "type": "Z",
+   "year": 1908,
+   "place": "Rudice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 347,
+   "type": "Z",
+   "year": 1908,
+   "place": "Rudice",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3549",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3549",
+ "signature": "718",
+ "parish": "Petrovice",
+ "district": "Blansko",
+ "places": [
+  "Petrovice",
+  "Žďár",
+  "Veselice",
+  "Suchdol",
+  "Karolín"
+ ],
+ "place_codes": {
+  "Petrovice": 120154,
+  "Žďár": 195197,
+  "Veselice": 177270,
+  "Suchdol": 177253,
+  "Karolín": 63754
+ },
+ "records": {
+  "O": "1815–1860"
+ },
+ "scans": 142,
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "1–30",
+   "type": "O",
+   "place": "Petrovice"
+  },
+  {
+   "scans": "30–70",
+   "type": "O",
+   "place": "Žďár"
+  },
+  {
+   "scans": "70–94",
+   "type": "O",
+   "place": "Veselice"
+  },
+  {
+   "scans": "94–119",
+   "type": "O",
+   "place": "Suchdol"
+  },
+  {
+   "scans": "119–142",
+   "type": "O",
+   "place": "Karolín"
+  }
+ ],
+ "points": [
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1832,
+   "place": "Petrovice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1837,
+   "place": "Petrovice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1838,
+   "place": "Petrovice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1839,
+   "place": "Petrovice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1839,
+   "place": "Petrovice",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

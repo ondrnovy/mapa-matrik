@@ -1,0 +1,249 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3648",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3648",
+ "signature": "788",
+ "parish": "Sloup",
+ "district": "Blansko",
+ "places": [
+  "Sloup",
+  "Šošůvka",
+  "Vavřinec",
+  "Molenburk",
+  "Housko",
+  "Němčice",
+  "Petrovice",
+  "Žďár",
+  "Karolín"
+ ],
+ "place_codes": {
+  "Sloup": 150665,
+  "Šošůvka": 162931,
+  "Vavřinec": 177261,
+  "Molenburk": 187844,
+  "Housko": 187836,
+  "Němčice": 103021,
+  "Petrovice": 120154,
+  "Žďár": 195197,
+  "Karolín": 63754
+ },
+ "records": {
+  "O": "1784–1851"
+ },
+ "scans": 245,
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "1–48",
+   "type": "O",
+   "place": "Sloup"
+  },
+  {
+   "scans": "48–91",
+   "type": "O",
+   "place": "Šošůvka"
+  },
+  {
+   "scans": "91–124",
+   "type": "O",
+   "place": "Vavřinec"
+  },
+  {
+   "scans": "125–157",
+   "type": "O",
+   "place": "Molenburk"
+  },
+  {
+   "scans": "157–176",
+   "type": "O",
+   "place": "Housko"
+  },
+  {
+   "scans": "176–226",
+   "type": "O",
+   "place": "Němčice"
+  },
+  {
+   "scans": "210",
+   "type": "O",
+   "place": "Petrovice"
+  },
+  {
+   "scans": "227",
+   "type": "O",
+   "place": "Žďár"
+  },
+  {
+   "scans": "245",
+   "type": "O",
+   "place": "Karolín"
+  }
+ ],
+ "points": [
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1814,
+   "year_to": 1818,
+   "place": "Sloup",
+   "by": "theczechr"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1818,
+   "year_to": 1819,
+   "place": "Sloup",
+   "by": "theczechr"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1820,
+   "place": "Sloup",
+   "by": "theczechr"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1820,
+   "place": "Sloup",
+   "by": "theczechr"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1821,
+   "year_to": 1822,
+   "place": "Sloup",
+   "by": "theczechr"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1822,
+   "year_to": 1823,
+   "place": "Sloup",
+   "by": "theczechr"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1823,
+   "place": "Sloup",
+   "by": "theczechr"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1825,
+   "year_to": 1826,
+   "place": "Sloup",
+   "by": "theczechr"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1826,
+   "place": "Sloup",
+   "by": "theczechr"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1827,
+   "place": "Sloup",
+   "by": "theczechr"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1828,
+   "place": "Sloup",
+   "by": "theczechr"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1829,
+   "place": "Sloup",
+   "by": "theczechr"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1830,
+   "place": "Sloup",
+   "by": "theczechr"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1831,
+   "place": "Sloup",
+   "by": "theczechr"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1832,
+   "place": "Sloup",
+   "by": "theczechr"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1832,
+   "place": "Sloup",
+   "by": "theczechr"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1833,
+   "place": "Sloup",
+   "by": "theczechr"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1799,
+   "year_to": 1802,
+   "page": "fol. 192–193",
+   "place": "Vavřinec",
+   "by": "theczechr"
+  },
+  {
+   "scan": 95,
+   "type": "O",
+   "year": 1802,
+   "year_to": 1805,
+   "place": "Vavřinec",
+   "by": "theczechr"
+  },
+  {
+   "scan": 96,
+   "type": "O",
+   "year": 1806,
+   "year_to": 1809,
+   "place": "Vavřinec",
+   "by": "theczechr"
+  },
+  {
+   "scan": 97,
+   "type": "O",
+   "year": 1810,
+   "year_to": 1814,
+   "place": "Vavřinec",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

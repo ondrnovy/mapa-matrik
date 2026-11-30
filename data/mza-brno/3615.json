@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3615",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3615",
+ "signature": "783",
+ "parish": "Sloup",
+ "district": "Blansko",
+ "places": [
+  "Sloup",
+  "Šošůvka"
+ ],
+ "place_codes": {
+  "Sloup": 150665,
+  "Šošůvka": 162931
+ },
+ "records": {
+  "N": "1869–1891"
+ },
+ "points": [
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1888,
+   "months": "X",
+   "page": "222–223",
+   "place": "Šošůvka",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

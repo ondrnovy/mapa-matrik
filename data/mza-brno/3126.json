@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3126",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3126",
+ "signature": "288",
+ "parish": "Doubravice nad Svitavou",
+ "district": "Blansko",
+ "places": [
+  "Doubravice nad Svitavou",
+  "Rájec",
+  "Holešín",
+  "Kuničky",
+  "Klemov",
+  "Jabloňany",
+  "Obora",
+  "Újezd u Boskovic"
+ ],
+ "place_codes": {
+  "Doubravice nad Svitavou": 31321,
+  "Rájec": 138908,
+  "Holešín": 40967,
+  "Kuničky": 77275,
+  "Jabloňany": 55891,
+  "Obora": 108642,
+  "Újezd u Boskovic": 173878
+ },
+ "records": {
+  "N": "1784–1803"
+ },
+ "scans": 198,
+ "order": "by_village",
+ "index": {
+  "volume": "mza-brno/3133"
+ },
+ "notes": [
+  "Na sn. 197–198 oddíl Židé."
+ ],
+ "sections": [
+  {
+   "scans": "3–46",
+   "type": "N",
+   "place": "Doubravice nad Svitavou"
+  },
+  {
+   "scans": "47–98",
+   "type": "N",
+   "place": "Rájec"
+  },
+  {
+   "scans": "99–109",
+   "type": "N",
+   "place": "Holešín"
+  },
+  {
+   "scans": "110–120",
+   "type": "N",
+   "place": "Kuničky"
+  },
+  {
+   "scans": "121–127",
+   "type": "N",
+   "place": "Klemov"
+  },
+  {
+   "scans": "128–146",
+   "type": "N",
+   "place": "Jabloňany"
+  },
+  {
+   "scans": "147–167",
+   "type": "N",
+   "place": "Obora"
+  },
+  {
+   "scans": "168–195",
+   "type": "N",
+   "place": "Újezd u Boskovic"
+  }
+ ],
+ "points": [
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1800,
+   "year_to": 1801,
+   "page": "72–73",
+   "place": "Doubravice nad Svitavou",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

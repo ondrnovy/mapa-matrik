@@ -1,0 +1,113 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3611",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3611",
+ "signature": "779",
+ "parish": "Sloup",
+ "district": "Blansko",
+ "places": [
+  "Sloup",
+  "Němčice",
+  "Karolín",
+  "Šošůvka",
+  "Žďár",
+  "Petrovice",
+  "Vavřinec"
+ ],
+ "place_codes": {
+  "Sloup": 150665,
+  "Němčice": 103021,
+  "Karolín": 63754,
+  "Šošůvka": 162931,
+  "Žďár": 195197,
+  "Petrovice": 120154,
+  "Vavřinec": 177261
+ },
+ "records": {
+  "N": "1755–1784",
+  "O": "1755–1784",
+  "Z": "1755–1784"
+ },
+ "scans": 198,
+ "language": "latina",
+ "order": "chronological",
+ "notes": [
+  "Všechny obce farnosti společně. Rok je v nadpisu jen na začátku roku. Oddaní mají vlastní stránkování (fol. 1 = sn. 99), dvě strany na snímek. Rejstříky: N 1755–1830 kn. 796 (id 3651), O 1755–1830 kn. 799 (id 3653)."
+ ],
+ "sections": [
+  {
+   "scans": "9–98",
+   "type": "N"
+  },
+  {
+   "scans": "99–132",
+   "type": "O"
+  },
+  {
+   "scans": "133–195",
+   "type": "Z"
+  },
+  {
+   "scans": "196–198",
+   "type": "N"
+  }
+ ],
+ "points": [
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1772,
+   "by": "theczechr"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1773,
+   "by": "theczechr"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1774,
+   "note": "nadpis 1774 na konci snímku",
+   "by": "theczechr"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1774,
+   "months": "VI–IX",
+   "page": "fol. 110–111",
+   "by": "theczechr"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1775,
+   "by": "theczechr"
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1772,
+   "note": "fol. 32–35 na sn. 115–116",
+   "by": "theczechr"
+  },
+  {
+   "scan": 116,
+   "type": "O",
+   "year": 1772,
+   "year_to": 1773,
+   "note": "1773 vpravo; fol. 32–35 na sn. 115–116",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

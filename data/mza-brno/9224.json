@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9224",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9224",
+ "signature": "8523",
+ "parish": "Zdounky",
+ "district": "Kroměříž",
+ "places": [
+  "Zdounky",
+  "Cvrčovice",
+  "Divoky",
+  "Milovice",
+  "Nětčice",
+  "Skržice",
+  "Soběsuky",
+  "Těšánky"
+ ],
+ "place_codes": {
+  "Zdounky": 192686,
+  "Cvrčovice": 18163,
+  "Divoky": 166642,
+  "Milovice": 151866,
+  "Nětčice": 103896,
+  "Skržice": 151874,
+  "Soběsuky": 151882,
+  "Těšánky": 166669
+ },
+ "records": {
+  "N": "1816–1833"
+ },
+ "scans": 236,
+ "order": "by_village",
+ "notes": [
+  "Portál neuvádí oddíly; obce za sebou podle titulního listu (sn. 1). Divoky od sn. 96 (str. 191) do sn. 112, pak prázdné listy. Na konci rejstřík narozených."
+ ],
+ "sections": [
+  {
+   "scans": "96–112",
+   "type": "N",
+   "place": "Divoky"
+  }
+ ],
+ "points": [
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1821,
+   "year_to": 1822,
+   "page": "238–239",
+   "place": "Milovice",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

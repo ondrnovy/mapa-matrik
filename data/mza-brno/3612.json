@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3612",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3612",
+ "signature": "780",
+ "parish": "Sloup",
+ "district": "Blansko",
+ "places": [
+  "Sloup",
+  "Šošůvka",
+  "Vavřinec",
+  "Molenburk",
+  "Housko",
+  "Němčice",
+  "Petrovice",
+  "Žďár",
+  "Karolín"
+ ],
+ "place_codes": {
+  "Sloup": 150665,
+  "Šošůvka": 162931,
+  "Vavřinec": 177261,
+  "Molenburk": 187844,
+  "Housko": 187836,
+  "Němčice": 103021,
+  "Petrovice": 120154,
+  "Žďár": 195197,
+  "Karolín": 63754
+ },
+ "records": {
+  "N": "1784–1828"
+ },
+ "scans": 267,
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "1–48",
+   "type": "N",
+   "place": "Sloup"
+  },
+  {
+   "scans": "48–95",
+   "type": "N",
+   "place": "Šošůvka"
+  },
+  {
+   "scans": "95–128",
+   "type": "N",
+   "place": "Vavřinec"
+  },
+  {
+   "scans": "128–168",
+   "type": "N",
+   "place": "Molenburk"
+  },
+  {
+   "scans": "168–200",
+   "type": "N",
+   "place": "Housko"
+  },
+  {
+   "scans": "200–266",
+   "type": "N",
+   "place": "Němčice"
+  },
+  {
+   "scans": "225–226",
+   "type": "N",
+   "place": "Petrovice"
+  },
+  {
+   "scans": "246–247",
+   "type": "N",
+   "place": "Žďár"
+  },
+  {
+   "scans": "267",
+   "type": "N",
+   "place": "Karolín"
+  }
+ ],
+ "notes": [
+  "Oddíl Petrovice jen pro roky 1784–1785."
+ ],
+ "points": [
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1812,
+   "year_to": 1813,
+   "page": "fol. 231–232",
+   "place": "Vavřinec",
+   "by": "theczechr"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1814,
+   "place": "Vavřinec",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

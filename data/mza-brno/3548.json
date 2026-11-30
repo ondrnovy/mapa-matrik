@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3548",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3548",
+ "signature": "717",
+ "parish": "Petrovice",
+ "district": "Blansko",
+ "places": [
+  "Petrovice",
+  "Žďár",
+  "Veselice",
+  "Suchdol",
+  "Karolín"
+ ],
+ "place_codes": {
+  "Petrovice": 120154,
+  "Žďár": 195197,
+  "Veselice": 177270,
+  "Suchdol": 177253,
+  "Karolín": 63754
+ },
+ "records": {
+  "O": "1785–1814"
+ },
+ "scans": 48,
+ "language": "němčina",
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "1–15",
+   "type": "O",
+   "place": "Petrovice"
+  },
+  {
+   "scans": "16–26",
+   "type": "O",
+   "place": "Žďár"
+  },
+  {
+   "scans": "27–33",
+   "type": "O",
+   "place": "Veselice"
+  },
+  {
+   "scans": "34–40",
+   "type": "O",
+   "place": "Suchdol"
+  },
+  {
+   "scans": "40–47",
+   "type": "O",
+   "place": "Karolín"
+  }
+ ],
+ "points": [
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1811,
+   "year_to": 1812,
+   "page": "18–19",
+   "place": "Žďár",
+   "by": "theczechr"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1813,
+   "year_to": 1814,
+   "page": "20–21",
+   "place": "Žďár",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

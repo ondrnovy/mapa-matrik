@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9971",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9971",
+ "signature": "380",
+ "parish": "Knínice u Boskovic",
+ "district": "Blansko",
+ "places": [
+  "Knínice u Boskovic"
+ ],
+ "records": {
+  "O": "1876–1934"
+ },
+ "points": [
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1898,
+   "by": "theczechr"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1903,
+   "by": "theczechr"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1905,
+   "by": "theczechr"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1914,
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

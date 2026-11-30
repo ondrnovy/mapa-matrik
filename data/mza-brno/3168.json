@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3168",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3168",
+ "signature": "343",
+ "parish": "Jedovnice",
+ "district": "Blansko",
+ "places": [
+  "Rudice"
+ ],
+ "place_codes": {
+  "Rudice": 143235
+ },
+ "records": {
+  "O": "1784–1841"
+ },
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "122–157",
+   "type": "O",
+   "place": "Rudice"
+  }
+ ],
+ "points": [
+  {
+   "scan": 146,
+   "type": "O",
+   "year": 1832,
+   "place": "Rudice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 147,
+   "type": "O",
+   "year": 1833,
+   "place": "Rudice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 148,
+   "type": "O",
+   "year": 1834,
+   "place": "Rudice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 149,
+   "type": "O",
+   "year": 1835,
+   "year_to": 1836,
+   "place": "Rudice",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

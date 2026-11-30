@@ -1,0 +1,90 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3128",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3128",
+ "signature": "290",
+ "parish": "Doubravice nad Svitavou",
+ "district": "Blansko",
+ "places": [
+  "Doubravice nad Svitavou",
+  "Rájec",
+  "Holešín",
+  "Kuničky",
+  "Klemov",
+  "Jabloňany",
+  "Obora",
+  "Újezd"
+ ],
+ "place_codes": {
+  "Doubravice nad Svitavou": 31321,
+  "Rájec": 138908,
+  "Holešín": 40967,
+  "Kuničky": 77275,
+  "Jabloňany": 55891,
+  "Obora": 108642,
+  "Újezd": 77453
+ },
+ "records": {
+  "N": "1828–1862"
+ },
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "2–77",
+   "type": "N",
+   "place": "Doubravice nad Svitavou"
+  },
+  {
+   "scans": "77–157",
+   "type": "N",
+   "place": "Rájec"
+  },
+  {
+   "scans": "157–179",
+   "type": "N",
+   "place": "Holešín"
+  },
+  {
+   "scans": "180–208",
+   "type": "N",
+   "place": "Kuničky"
+  },
+  {
+   "scans": "209–222",
+   "type": "N",
+   "place": "Klemov"
+  },
+  {
+   "scans": "222–250",
+   "type": "N",
+   "place": "Jabloňany"
+  },
+  {
+   "scans": "251–282",
+   "type": "N",
+   "place": "Obora"
+  },
+  {
+   "scans": "282–330",
+   "type": "N",
+   "place": "Újezd"
+  }
+ ],
+ "points": [
+  {
+   "scan": 220,
+   "type": "N",
+   "year": 1860,
+   "place": "Klemov",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

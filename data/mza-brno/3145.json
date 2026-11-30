@@ -1,0 +1,90 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3145",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3145",
+ "signature": "323",
+ "parish": "Jedovnice",
+ "district": "Blansko",
+ "places": [
+  "Rudice"
+ ],
+ "place_codes": {
+  "Rudice": 143235
+ },
+ "records": {
+  "N": "1836–1860"
+ },
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "212–259",
+   "type": "N",
+   "place": "Rudice"
+  }
+ ],
+ "notes": [
+  "Oddíl Rudice: asi 4 snímky na rok."
+ ],
+ "points": [
+  {
+   "scan": 216,
+   "type": "N",
+   "year": 1837,
+   "months": "X",
+   "place": "Rudice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 219,
+   "type": "N",
+   "year": 1839,
+   "months": "VII–XI",
+   "place": "Rudice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 220,
+   "type": "N",
+   "year": 1839,
+   "months": "XII",
+   "place": "Rudice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 222,
+   "type": "N",
+   "year": 1840,
+   "place": "Rudice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 223,
+   "type": "N",
+   "year": 1841,
+   "place": "Rudice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 224,
+   "type": "N",
+   "year": 1841,
+   "place": "Rudice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 229,
+   "type": "N",
+   "year": 1844,
+   "place": "Rudice",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

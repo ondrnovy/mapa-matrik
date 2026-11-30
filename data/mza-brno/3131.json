@@ -1,0 +1,140 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3131",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3131",
+ "signature": "309",
+ "parish": "Doubravice nad Svitavou",
+ "district": "Blansko",
+ "places": [
+  "Doubravice nad Svitavou",
+  "Rájec",
+  "Holešín",
+  "Kuničky",
+  "Klemov",
+  "Jabloňany",
+  "Obora",
+  "Újezd"
+ ],
+ "place_codes": {
+  "Doubravice nad Svitavou": 31321,
+  "Rájec": 138908,
+  "Holešín": 40967,
+  "Kuničky": 77275,
+  "Jabloňany": 55891,
+  "Obora": 108642,
+  "Újezd": 77453
+ },
+ "records": {
+  "Z": "1784–1833"
+ },
+ "scans": 277,
+ "language": "němčina",
+ "order": "by_village",
+ "notes": [
+  "Tištěný formulář (Sterbregister), asi 1 snímek na rok."
+ ],
+ "sections": [
+  {
+   "scans": "1–68",
+   "type": "Z",
+   "place": "Doubravice nad Svitavou"
+  },
+  {
+   "scans": "69–136",
+   "type": "Z",
+   "place": "Rájec"
+  },
+  {
+   "scans": "137–154",
+   "type": "Z",
+   "place": "Holešín"
+  },
+  {
+   "scans": "155–174",
+   "type": "Z",
+   "place": "Kuničky"
+  },
+  {
+   "scans": "175–187",
+   "type": "Z",
+   "place": "Klemov"
+  },
+  {
+   "scans": "188–215",
+   "type": "Z",
+   "place": "Jabloňany"
+  },
+  {
+   "scans": "216–244",
+   "type": "Z",
+   "place": "Obora"
+  },
+  {
+   "scans": "245–277",
+   "type": "Z",
+   "place": "Újezd"
+  }
+ ],
+ "points": [
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1795,
+   "place": "Doubravice nad Svitavou",
+   "by": "theczechr"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1796,
+   "year_to": 1797,
+   "place": "Doubravice nad Svitavou",
+   "by": "theczechr"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1797,
+   "place": "Doubravice nad Svitavou",
+   "by": "theczechr"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1798,
+   "place": "Doubravice nad Svitavou",
+   "by": "theczechr"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1798,
+   "place": "Doubravice nad Svitavou",
+   "by": "theczechr"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1799,
+   "year_to": 1800,
+   "place": "Doubravice nad Svitavou",
+   "by": "theczechr"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1800,
+   "year_to": 1801,
+   "place": "Doubravice nad Svitavou",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

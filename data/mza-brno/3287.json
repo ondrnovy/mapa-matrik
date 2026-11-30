@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3287",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3287",
+ "signature": "419",
+ "parish": "Křtiny",
+ "district": "Blansko",
+ "places": [
+  "Křtiny",
+  "Habrůvka"
+ ],
+ "place_codes": {
+  "Křtiny": 76732,
+  "Habrůvka": 36455
+ },
+ "records": {
+  "N": "1784–1845"
+ },
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "308–424",
+   "type": "N",
+   "place": "Habrůvka"
+  }
+ ],
+ "points": [
+  {
+   "scan": 363,
+   "type": "N",
+   "year": 1819,
+   "place": "Habrůvka",
+   "by": "theczechr"
+  },
+  {
+   "scan": 364,
+   "type": "N",
+   "year": 1820,
+   "place": "Habrůvka",
+   "by": "theczechr"
+  },
+  {
+   "scan": 366,
+   "type": "N",
+   "year": 1821,
+   "place": "Habrůvka",
+   "by": "theczechr"
+  },
+  {
+   "scan": 367,
+   "type": "N",
+   "year": 1821,
+   "place": "Habrůvka",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

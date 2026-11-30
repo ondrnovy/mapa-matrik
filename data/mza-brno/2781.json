@@ -1,0 +1,105 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2781",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2781",
+ "signature": "29",
+ "parish": "Benešov u Boskovic",
+ "district": "Blansko",
+ "places": [
+  "Benešov",
+  "Kořenec"
+ ],
+ "place_codes": {
+  "Benešov": 2364,
+  "Kořenec": 69701
+ },
+ "records": {
+  "N": "1823–1868",
+  "O": "1823–1868",
+  "Z": "1823–1868"
+ },
+ "order": "chronological",
+ "notes": [
+  "Oddaní: folio je asi snímek + 27; rejstřík oddaných sn. 50–61 (S na sn. 58, U na sn. 59).",
+  "Narození: rejstřík sn. 205–223, číslo v rejstříku je folio.",
+  "Zemřelí: rejstřík sn. 284–297 (S na sn. 293–294)."
+ ],
+ "sections": [
+  {
+   "scans": "1–49",
+   "type": "O"
+  },
+  {
+   "scans": "50–61",
+   "type": "iO"
+  },
+  {
+   "scans": "61–204",
+   "type": "N"
+  },
+  {
+   "scans": "205–223",
+   "type": "iN"
+  },
+  {
+   "scans": "223–283",
+   "type": "Z"
+  },
+  {
+   "scans": "284–297",
+   "type": "iZ"
+  }
+ ],
+ "points": [
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1830,
+   "year_to": 1831,
+   "by": "theczechr"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1834,
+   "months": "VI",
+   "by": "theczechr"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1859,
+   "months": "IX",
+   "by": "theczechr"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1833,
+   "months": "IV",
+   "by": "theczechr"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1839,
+   "months": "II",
+   "by": "theczechr"
+  },
+  {
+   "scan": 256,
+   "type": "Z",
+   "year": 1847,
+   "page": "101–102",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

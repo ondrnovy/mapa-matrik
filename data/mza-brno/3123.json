@@ -1,0 +1,177 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3123",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3123",
+ "signature": "286",
+ "parish": "Doubravice nad Svitavou",
+ "district": "Blansko",
+ "places": [
+  "Doubravice nad Svitavou"
+ ],
+ "place_codes": {
+  "Doubravice nad Svitavou": 31321
+ },
+ "records": {
+  "N": "1645–1731",
+  "O": "1645–1731",
+  "Z": "1645–1731"
+ },
+ "scans": 355,
+ "language": "čeština",
+ "notes": [
+  "Soubor obrázku má číslo o 1 vyšší než snímek. Na začátku oddíly po obcích jen z 50. let 17. století (sn. 3–56); narození chronologicky. Zápisy místy souvislým textem, obec na okraji."
+ ],
+ "sections": [
+  {
+   "scans": "57–232",
+   "type": "N"
+  },
+  {
+   "scans": "233–298",
+   "type": "O"
+  }
+ ],
+ "points": [
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1702,
+   "note": "vpravo",
+   "by": "theczechr"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1703,
+   "note": "vpravo",
+   "by": "theczechr"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1704,
+   "note": "vpravo dole",
+   "by": "theczechr"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1705,
+   "note": "vlevo",
+   "by": "theczechr"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1710,
+   "note": "vpravo",
+   "by": "theczechr"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1711,
+   "by": "theczechr"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1712,
+   "note": "vpravo dole",
+   "by": "theczechr"
+  },
+  {
+   "scan": 267,
+   "type": "O",
+   "year": 1698,
+   "year_to": 1700,
+   "note": "XI/1698 vlevo nahoře, 1699 vlevo dole, 1700 vpravo dole",
+   "by": "theczechr"
+  },
+  {
+   "scan": 268,
+   "type": "O",
+   "year": 1701,
+   "year_to": 1702,
+   "by": "theczechr"
+  },
+  {
+   "scan": 270,
+   "type": "O",
+   "year": 1704,
+   "year_to": 1705,
+   "note": "1704 vlevo dole, 1705 vpravo dole",
+   "by": "theczechr"
+  },
+  {
+   "scan": 271,
+   "type": "O",
+   "year": 1706,
+   "note": "vpravo",
+   "by": "theczechr"
+  },
+  {
+   "scan": 272,
+   "type": "O",
+   "year": 1707,
+   "note": "vpravo",
+   "by": "theczechr"
+  },
+  {
+   "scan": 289,
+   "type": "O",
+   "year": 1725,
+   "by": "theczechr"
+  },
+  {
+   "scan": 296,
+   "type": "O",
+   "year": 1731,
+   "by": "theczechr"
+  },
+  {
+   "scan": 298,
+   "type": "O",
+   "year": 1731,
+   "by": "theczechr"
+  },
+  {
+   "scan": 311,
+   "type": "Z",
+   "year": 1687,
+   "year_to": 1688,
+   "by": "theczechr"
+  },
+  {
+   "scan": 323,
+   "type": "Z",
+   "year": 1702,
+   "year_to": 1703,
+   "note": "1702 vlevo, 1703 vpravo",
+   "by": "theczechr"
+  },
+  {
+   "scan": 324,
+   "type": "Z",
+   "year": 1704,
+   "year_to": 1705,
+   "note": "1704 vlevo, 1705 vpravo",
+   "by": "theczechr"
+  },
+  {
+   "scan": 325,
+   "type": "Z",
+   "year": 1706,
+   "note": "vlevo",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9232",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9232",
+ "signature": "8546",
+ "parish": "Zdounky",
+ "district": "Kroměříž",
+ "places": [
+  "Zdounky",
+  "Cvrčovice",
+  "Divoky",
+  "Milovice",
+  "Nětčice",
+  "Skržice",
+  "Soběsuky",
+  "Těšánky"
+ ],
+ "place_codes": {
+  "Zdounky": 192686,
+  "Cvrčovice": 18163,
+  "Divoky": 166642,
+  "Milovice": 151866,
+  "Nětčice": 103896,
+  "Skržice": 151874,
+  "Soběsuky": 151882,
+  "Těšánky": 166669
+ },
+ "records": {
+  "Z": "1784–1859"
+ },
+ "scans": 367,
+ "order": "by_village",
+ "notes": [
+  "Portál neuvádí oddíly; obce za sebou, každá průběžně 1784–1859. Soběsuky končí kolem sn. 290. Na konci abecední rejstřík zemřelých s obcí a stranou (písmeno S sn. 359)."
+ ],
+ "points": [
+  {
+   "scan": 297,
+   "type": "Z",
+   "year": 1815,
+   "year_to": 1816,
+   "page": "542–543",
+   "place": "Milovice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 299,
+   "type": "Z",
+   "year": 1820,
+   "year_to": 1823,
+   "page": "546–547",
+   "place": "Milovice",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

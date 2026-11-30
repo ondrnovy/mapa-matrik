@@ -1,0 +1,145 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3165",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3165",
+ "signature": "342",
+ "parish": "Jedovnice",
+ "district": "Blansko",
+ "places": [
+  "Jedovnice"
+ ],
+ "place_codes": {
+  "Jedovnice": 58157
+ },
+ "records": {
+  "O": "1697–1746"
+ },
+ "language": "čeština",
+ "order": "chronological",
+ "index": {
+  "scans": "64–83",
+  "refers_to": "page"
+ },
+ "notes": [
+  "Dvě strany na snímek, asi rok na snímek, součet „Summa pro elapso Anno“ na konci roku. Rejstřík sn. 64–83 jen pro 1697–1720 (písmeno Z na sn. 83)."
+ ],
+ "sections": [
+  {
+   "scans": "1–63",
+   "type": "O"
+  },
+  {
+   "scans": "64–83",
+   "type": "iO"
+  }
+ ],
+ "points": [
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1728,
+   "year_to": 1729,
+   "months": "IX–XI",
+   "page": "76–77",
+   "note": "1728 vlevo, 1729 vpravo",
+   "by": "theczechr"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1731,
+   "by": "theczechr"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1731,
+   "year_to": 1732,
+   "by": "theczechr"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1732,
+   "year_to": 1733,
+   "by": "theczechr"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1733,
+   "year_to": 1734,
+   "by": "theczechr"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1734,
+   "year_to": 1735,
+   "by": "theczechr"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1736,
+   "by": "theczechr"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1739,
+   "by": "theczechr"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1740,
+   "by": "theczechr"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1740,
+   "by": "theczechr"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1741,
+   "by": "theczechr"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1742,
+   "by": "theczechr"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1745,
+   "by": "theczechr"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1745,
+   "by": "theczechr"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1746,
+   "months": "I",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

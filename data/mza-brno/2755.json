@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2755",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2755",
+ "signature": "2754",
+ "parish": "Klobouky u Brna",
+ "district": "Břeclav",
+ "places": [
+  "Klobouky u Brna"
+ ],
+ "place_codes": {
+  "Klobouky u Brna": 66401
+ },
+ "records": {
+  "O": "1848–1882"
+ },
+ "scans": 122,
+ "language": "němčina",
+ "notes": [
+  "Bez rejstříku. Německy kurentem."
+ ],
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1849,
+   "months": "XI",
+   "by": "theczechr"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1851,
+   "months": "V",
+   "by": "theczechr"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1851,
+   "months": "VI–XI",
+   "page": "fol. 26–27",
+   "by": "theczechr"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1852,
+   "by": "theczechr"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1852,
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

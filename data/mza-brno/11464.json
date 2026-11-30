@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "11464",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/11464",
+ "signature": "90",
+ "parish": "Ráječko",
+ "district": "Blansko",
+ "places": [
+  "Ráječko"
+ ],
+ "place_codes": {
+  "Ráječko": 138916
+ },
+ "records": {
+  "O": "1903–1942"
+ },
+ "scans": 81,
+ "notes": [
+  "Asi 2 snímky na rok."
+ ],
+ "points": [
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1911,
+   "by": "theczechr"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1911,
+   "by": "theczechr"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1911,
+   "months": "XI",
+   "by": "theczechr"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1913,
+   "by": "theczechr"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1914,
+   "by": "theczechr"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1920,
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

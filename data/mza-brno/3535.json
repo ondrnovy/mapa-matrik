@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3535",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3535",
+ "signature": "705",
+ "parish": "Petrovice",
+ "district": "Blansko",
+ "places": [
+  "Petrovice",
+  "Žďár",
+  "Veselice",
+  "Suchdol",
+  "Karolín"
+ ],
+ "place_codes": {
+  "Petrovice": 120154,
+  "Žďár": 195197,
+  "Veselice": 177270,
+  "Suchdol": 177253,
+  "Karolín": 63754
+ },
+ "records": {
+  "N": "1785–1814"
+ },
+ "scans": 131,
+ "language": "němčina",
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "1–39",
+   "type": "N",
+   "place": "Petrovice"
+  },
+  {
+   "scans": "40–83",
+   "type": "N",
+   "place": "Žďár"
+  },
+  {
+   "scans": "84–100",
+   "type": "N",
+   "place": "Veselice"
+  },
+  {
+   "scans": "101–115",
+   "type": "N",
+   "place": "Suchdol"
+  },
+  {
+   "scans": "115–131",
+   "type": "N",
+   "place": "Karolín"
+  }
+ ],
+ "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1791,
+   "year_to": 1792,
+   "page": "14–15",
+   "place": "Petrovice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1789,
+   "page": "8–9",
+   "place": "Žďár",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

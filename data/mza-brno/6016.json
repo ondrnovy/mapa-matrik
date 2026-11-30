@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6016",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6016",
+ "signature": "9641",
+ "parish": "Protivanov",
+ "district": "Prostějov",
+ "places": [
+  "Protivanov",
+  "Molenburk"
+ ],
+ "place_codes": {
+  "Protivanov": 133825
+ },
+ "records": {
+  "N": "1706–1747",
+  "O": "1706–1747",
+  "Z": "1706–1747"
+ },
+ "scans": 209,
+ "language": "latina, čeština",
+ "order": "chronological",
+ "notes": [
+  "Narození zhruba sn. 1–120 (latinsky, stránkováno), oddaní od asi sn. 120 (česky)."
+ ],
+ "points": [
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1739,
+   "year_to": 1740,
+   "months": "IX–I",
+   "page": "169–170",
+   "by": "theczechr"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1722,
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

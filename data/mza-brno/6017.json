@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6017",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6017",
+ "signature": "9642",
+ "parish": "Protivanov",
+ "district": "Prostějov",
+ "places": [
+  "Protivanov",
+  "Molenburk"
+ ],
+ "place_codes": {
+  "Protivanov": 133825
+ },
+ "records": {
+  "N": "1747–1767",
+  "O": "1747–1767",
+  "Z": "1747–1767"
+ },
+ "scans": 170,
+ "order": "chronological",
+ "sections": [
+  {
+   "scans": "1–104",
+   "type": "N"
+  },
+  {
+   "scans": "105–131",
+   "type": "O"
+  },
+  {
+   "scans": "132–170",
+   "type": "Z"
+  }
+ ],
+ "notes": [
+  "Oddaní latinsky, dvě strany na snímek, stránkování tužkou."
+ ],
+ "points": [
+  {
+   "scan": 119,
+   "type": "O",
+   "year": 1758,
+   "page": "30",
+   "note": "vlevo",
+   "by": "theczechr"
+  },
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1759,
+   "by": "theczechr"
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1760,
+   "note": "vpravo",
+   "by": "theczechr"
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1761,
+   "by": "theczechr"
+  },
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1762,
+   "by": "theczechr"
+  },
+  {
+   "scan": 126,
+   "type": "O",
+   "year": 1763,
+   "by": "theczechr"
+  },
+  {
+   "scan": 127,
+   "type": "O",
+   "year": 1764,
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

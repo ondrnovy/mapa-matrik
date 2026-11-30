@@ -1,0 +1,101 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3649",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3649",
+ "signature": "789",
+ "parish": "Sloup",
+ "district": "Blansko",
+ "places": [
+  "Sloup",
+  "Šošůvka",
+  "Vavřinec",
+  "Molenburk",
+  "Housko",
+  "Němčice"
+ ],
+ "place_codes": {
+  "Sloup": 150665,
+  "Šošůvka": 162931,
+  "Vavřinec": 177261,
+  "Molenburk": 187844,
+  "Housko": 187836,
+  "Němčice": 103021
+ },
+ "records": {
+  "O": "1852–1891"
+ },
+ "scans": 161,
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "1–34",
+   "type": "O",
+   "place": "Sloup"
+  },
+  {
+   "scans": "35–68",
+   "type": "O",
+   "place": "Šošůvka"
+  },
+  {
+   "scans": "69–101",
+   "type": "O",
+   "place": "Němčice"
+  },
+  {
+   "scans": "102–125",
+   "type": "O",
+   "place": "Vavřinec"
+  },
+  {
+   "scans": "126–147",
+   "type": "O",
+   "place": "Molenburk"
+  },
+  {
+   "scans": "148–160",
+   "type": "O",
+   "place": "Housko"
+  }
+ ],
+ "points": [
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1859,
+   "page": "12",
+   "place": "Sloup",
+   "by": "theczechr"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1879,
+   "year_to": 1880,
+   "place": "Sloup",
+   "by": "theczechr"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1881,
+   "place": "Sloup",
+   "by": "theczechr"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1888,
+   "place": "Sloup",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3200",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3200",
+ "signature": "379",
+ "parish": "Knínice u Boskovic",
+ "district": "Blansko",
+ "places": [
+  "Knínice u Boskovic"
+ ],
+ "records": {
+  "O": "1834–1875"
+ },
+ "language": "němčina",
+ "notes": [
+  "Německy kurentem, snímky šedé – čitelné jen při středním přiblížení."
+ ],
+ "points": [
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1870,
+   "months": "IX",
+   "page": "fol. 96",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3613",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3613",
+ "signature": "781",
+ "parish": "Sloup",
+ "district": "Blansko",
+ "places": [
+  "Sloup",
+  "Šošůvka",
+  "Vavřinec",
+  "Molenburk",
+  "Housko",
+  "Němčice"
+ ],
+ "place_codes": {
+  "Sloup": 150665,
+  "Šošůvka": 162931,
+  "Vavřinec": 177261,
+  "Molenburk": 187844,
+  "Housko": 187836,
+  "Němčice": 103021
+ },
+ "records": {
+  "N": "1826–1846"
+ },
+ "language": "němčina",
+ "order": "by_village",
+ "notes": [
+  "Německy kurentem."
+ ],
+ "sections": [
+  {
+   "scans": "1–48",
+   "type": "N",
+   "place": "Sloup"
+  },
+  {
+   "scans": "49–89",
+   "type": "N",
+   "place": "Šošůvka"
+  },
+  {
+   "scans": "90–122",
+   "type": "N",
+   "place": "Vavřinec"
+  },
+  {
+   "scans": "123–187",
+   "type": "N",
+   "place": "Molenburk"
+  },
+  {
+   "scans": "188–220",
+   "type": "N",
+   "place": "Housko"
+  },
+  {
+   "scans": "221–269",
+   "type": "N",
+   "place": "Němčice"
+  }
+ ],
+ "points": [
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1833,
+   "months": "I–VI",
+   "page": "30–31",
+   "place": "Sloup",
+   "by": "theczechr"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1836,
+   "place": "Vavřinec",
+   "by": "theczechr"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1839,
+   "months": "IX",
+   "place": "Vavřinec",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

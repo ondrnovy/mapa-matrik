@@ -1,0 +1,77 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6018",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6018",
+ "signature": "9643",
+ "parish": "Protivanov",
+ "district": "Prostějov",
+ "places": [
+  "Protivanov",
+  "Buková",
+  "Lipová",
+  "Hradisko",
+  "Repechy",
+  "Seč",
+  "Molenburk"
+ ],
+ "place_codes": {
+  "Protivanov": 133825,
+  "Buková": 15806,
+  "Lipová": 84603,
+  "Repechy": 8656,
+  "Seč": 84611
+ },
+ "records": {
+  "N": "1766–1784"
+ },
+ "scans": 103,
+ "language": "latina",
+ "order": "chronological",
+ "notes": [
+  "Všechny obce farnosti společně; dvě strany na snímek, stránkování tužkou."
+ ],
+ "points": [
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1771,
+   "year_to": 1772,
+   "months": "X–IV",
+   "page": "64–65",
+   "by": "theczechr"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1772,
+   "year_to": 1773,
+   "months": "IX–III",
+   "page": "68–69",
+   "by": "theczechr"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1773,
+   "months": "VII–IX",
+   "page": "72–73",
+   "by": "theczechr"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1774,
+   "page": "80–81",
+   "note": "rok 1774 kolem tohoto snímku",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "11847",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/11847",
+ "signature": "80",
+ "parish": "Blansko",
+ "district": "Blansko",
+ "places": [
+  "Ráječko"
+ ],
+ "place_codes": {
+  "Ráječko": 138916
+ },
+ "records": {
+  "O": "1883–1902"
+ },
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "118–123",
+   "type": "O",
+   "place": "Ráječko",
+   "years": "1883–1891"
+  }
+ ],
+ "points": [
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1887,
+   "place": "Ráječko",
+   "by": "theczechr"
+  },
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1890,
+   "place": "Ráječko",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}
