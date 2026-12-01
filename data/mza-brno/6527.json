@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6527",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6527",
+ "signature": "O Mohelno 1832–1880, kniha č. 10646",
+ "parish": "Mohelno",
+ "records": {
+  "O": "1832–1880"
+ },
+ "points": [
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1844
+  },
+  {
+   "scan": 112,
+   "type": "O",
+   "year": 1880
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

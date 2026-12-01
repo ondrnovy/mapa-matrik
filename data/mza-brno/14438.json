@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "14438",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/14438",
+ "signature": "Z Chlum 1907–1949, kniha č. 10303",
+ "parish": "Chlum",
+ "records": {
+  "Z": "1907–1949"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1911
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1923
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1909
+  }
+ ],
+ "order": "mixed",
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

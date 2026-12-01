@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2227",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2227",
+ "signature": "N/O/Z Únanov 1678–1788, kniha č. 14753",
+ "parish": "Únanov",
+ "records": {
+  "N": "1678–1788",
+  "O": "1678–1788",
+  "Z": "1678–1788"
+ },
+ "points": [
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1751
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1780
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1781
+  },
+  {
+   "scan": 158,
+   "type": "O",
+   "year": 1777
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

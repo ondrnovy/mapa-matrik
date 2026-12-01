@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6655",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6655",
+ "signature": "N/O/Z Rokytnice nad Rokytnou 1741–1790, kniha č. 10822",
+ "parish": "Rokytnice nad Rokytnou",
+ "records": {
+  "N": "1741–1790",
+  "O": "1741–1790",
+  "Z": "1741–1790"
+ },
+ "points": [
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1747
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1749
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1781
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1789
+  },
+  {
+   "scan": 87,
+   "type": "O",
+   "year": 1743
+  },
+  {
+   "scan": 99,
+   "type": "O",
+   "year": 1771
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

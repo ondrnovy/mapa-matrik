@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7254",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7254",
+ "signature": "N, O, Z Mor. Budějovice (Nové Syrovice) 1816–1864, kniha č. 10675",
+ "parish": "Mor. Budějovice",
+ "records": {
+  "N": "1816–1864",
+  "O": "1816–1864",
+  "Z": "1816–1864"
+ },
+ "points": [
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1852
+  },
+  {
+   "scan": 186,
+   "type": "Z",
+   "year": 1861
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

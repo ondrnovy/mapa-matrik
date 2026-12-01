@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6309",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6309",
+ "signature": "Z Hartvíkovice 1785–1863, kniha č. 10234",
+ "parish": "Hartvíkovice",
+ "records": {
+  "Z": "1785–1863"
+ },
+ "points": [
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1793
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1803
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

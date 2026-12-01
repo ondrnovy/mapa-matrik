@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6351",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6351",
+ "signature": "N Chlum 1824–1860, kniha č. 10295",
+ "parish": "Chlum",
+ "records": {
+  "N": "1824–1860"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1832
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1834
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1854
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1824
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1829
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1860
+  }
+ ],
+ "order": "mixed",
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

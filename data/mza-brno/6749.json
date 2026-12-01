@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6749",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6749",
+ "signature": "Z Střížov 1846–1900, kniha č. 10910",
+ "parish": "Střížov",
+ "records": {
+  "Z": "1846–1900"
+ },
+ "points": [
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1861
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1870
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1876
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

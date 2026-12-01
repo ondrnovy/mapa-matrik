@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10225",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10225",
+ "signature": "O Hostim 1864–1935, kniha č. 13791",
+ "parish": "Hostim",
+ "records": {
+  "O": "1864–1935"
+ },
+ "points": [
+  {
+   "scan": 175,
+   "type": "O",
+   "year": 1875
+  },
+  {
+   "scan": 182,
+   "type": "O",
+   "year": 1896
+  },
+  {
+   "scan": 188,
+   "type": "O",
+   "year": 1921
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

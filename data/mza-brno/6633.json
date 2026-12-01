@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6633",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6633",
+ "signature": "N Přibyslavice 1857–1901, kniha č. 10787",
+ "parish": "Přibyslavice",
+ "records": {
+  "N": "1857–1901"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1862
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1863
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1890
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1890
+  },
+  {
+   "scan": 264,
+   "type": "N",
+   "year": 1858
+  },
+  {
+   "scan": 285,
+   "type": "N",
+   "year": 1885
+  }
+ ],
+ "order": "mixed",
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

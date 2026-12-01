@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7252",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7252",
+ "signature": "N/O/Z Nové Syrovice 1785–1815, kniha č. 10674",
+ "parish": "Nové Syrovice",
+ "records": {
+  "N": "1785–1815",
+  "O": "1785–1815",
+  "Z": "1785–1815"
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1812
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1813
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

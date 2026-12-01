@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6657",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6657",
+ "signature": "N Rokytnice nad Rokytnou 1848–1891, kniha č. 10824",
+ "parish": "Rokytnice nad Rokytnou",
+ "records": {
+  "N": "1848–1891"
+ },
+ "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1854
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1866
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

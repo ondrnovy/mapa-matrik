@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "949",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/949",
+ "signature": "Z Únanov 1788–1925, kniha č. 14762",
+ "parish": "Únanov",
+ "records": {
+  "Z": "1788–1925"
+ },
+ "points": [
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1849
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1854
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1867
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

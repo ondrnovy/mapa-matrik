@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6319",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6319",
+ "signature": "N Heraltice 1871–1902, kniha č. 10246",
+ "parish": "Heraltice",
+ "records": {
+  "N": "1871–1902"
+ },
+ "points": [
+  {
+   "scan": 255,
+   "type": "N",
+   "year": 1883
+  },
+  {
+   "scan": 259,
+   "type": "N",
+   "year": 1888
+  },
+  {
+   "scan": 264,
+   "type": "N",
+   "year": 1893
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

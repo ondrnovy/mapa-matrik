@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "12285",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/12285",
+ "signature": "Z Hostim 1873–1949, kniha č. 13794",
+ "parish": "Hostim",
+ "records": {
+  "Z": "1873–1949"
+ },
+ "points": [
+  {
+   "scan": 144,
+   "type": "Z",
+   "year": 1891
+  },
+  {
+   "scan": 146,
+   "type": "Z",
+   "year": 1898
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1905
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

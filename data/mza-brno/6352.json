@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6352",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6352",
+ "signature": "N Chlum 1861–1906, kniha č. 10296",
+ "parish": "Chlum",
+ "records": {
+  "N": "1861–1906"
+ },
+ "points": [
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1884
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1896
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1862
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1891
+  }
+ ],
+ "order": "mixed",
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

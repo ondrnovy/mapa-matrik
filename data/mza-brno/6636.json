@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6636",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6636",
+ "signature": "Z Přibyslavice 1785–1833, kniha č. 10794",
+ "parish": "Přibyslavice",
+ "records": {
+  "Z": "1785–1833"
+ },
+ "points": [
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1812
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1832
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1798
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1821
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1808
+  }
+ ],
+ "order": "mixed",
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

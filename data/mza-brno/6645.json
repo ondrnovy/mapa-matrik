@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6645",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6645",
+ "signature": "O Pyšel 1788–1835, kniha č. 10807",
+ "parish": "Pyšel",
+ "records": {
+  "O": "1788–1835"
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1824
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1817
+  }
+ ],
+ "order": "mixed",
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

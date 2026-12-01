@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6357",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6357",
+ "signature": "Z Chlum 1785–1831, kniha č. 10301",
+ "parish": "Chlum",
+ "records": {
+  "Z": "1785–1831"
+ },
+ "points": [
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1819
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1820
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1831
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1814
+  }
+ ],
+ "order": "mixed",
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

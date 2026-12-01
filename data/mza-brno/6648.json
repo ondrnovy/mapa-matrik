@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6648",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6648",
+ "signature": "Z Pyšel 1817–1869, kniha č. 10812",
+ "parish": "Pyšel",
+ "records": {
+  "Z": "1817–1869"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1833
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1847
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1866
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1823
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1825
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1829
+  }
+ ],
+ "order": "mixed",
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

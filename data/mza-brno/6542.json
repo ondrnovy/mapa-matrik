@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6542",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6542",
+ "signature": "N Náměšť nad Oslavou 1736–1784, kniha č. 10718",
+ "parish": "Náměšť nad Oslavou",
+ "records": {
+  "N": "1736–1784"
+ },
+ "points": [
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1754
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1755
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1759
+  },
+  {
+   "scan": 216,
+   "type": "N",
+   "year": 1782
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

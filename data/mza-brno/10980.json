@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10980",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10980",
+ "signature": "N Třebíč-zámek (Podklášteří) 1895–1914, kniha č. 11037",
+ "parish": "Třebíč-zámek",
+ "records": {
+  "N": "1895–1914"
+ },
+ "points": [
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1895
+  },
+  {
+   "scan": 195,
+   "type": "N",
+   "year": 1903
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

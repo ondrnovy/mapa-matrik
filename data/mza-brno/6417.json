@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6417",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6417",
+ "signature": "N Jinošov 1843–1891, kniha č. 10458",
+ "parish": "Jinošov",
+ "records": {
+  "N": "1843–1891"
+ },
+ "points": [
+  {
+   "scan": 206,
+   "type": "N",
+   "year": 1881
+  },
+  {
+   "scan": 207,
+   "type": "N",
+   "year": 1882
+  },
+  {
+   "scan": 208,
+   "type": "N",
+   "year": 1883
+  },
+  {
+   "scan": 209,
+   "type": "N",
+   "year": 1885
+  },
+  {
+   "scan": 210,
+   "type": "N",
+   "year": 1886
+  },
+  {
+   "scan": 212,
+   "type": "N",
+   "year": 1890
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

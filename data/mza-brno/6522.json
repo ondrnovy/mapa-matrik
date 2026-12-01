@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6522",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6522",
+ "signature": "N Mohelno 1813–1871, kniha č. 10636",
+ "parish": "Mohelno",
+ "records": {
+  "N": "1813–1871"
+ },
+ "points": [
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1824
+  },
+  {
+   "scan": 188,
+   "type": "N",
+   "year": 1820
+  },
+  {
+   "scan": 194,
+   "type": "N",
+   "year": 1836
+  },
+  {
+   "scan": 203,
+   "type": "N",
+   "year": 1854
+  },
+  {
+   "scan": 205,
+   "type": "N",
+   "year": 1858
+  }
+ ],
+ "order": "mixed",
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

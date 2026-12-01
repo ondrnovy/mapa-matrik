@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6190",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6190",
+ "signature": "N Benetice 1785–1838, kniha č. 10031",
+ "parish": "Benetice",
+ "records": {
+  "N": "1785–1838"
+ },
+ "points": [
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1785
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1819
+  },
+  {
+   "scan": 187,
+   "type": "N",
+   "year": 1829
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

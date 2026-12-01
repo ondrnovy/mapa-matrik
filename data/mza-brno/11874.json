@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "11874",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/11874",
+ "signature": "Z Únanov (Plaveč) 1789–1947, kniha č. 14764",
+ "parish": "Únanov",
+ "records": {
+  "Z": "1789–1947"
+ },
+ "points": [
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1818
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1828
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1836
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1846
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "919",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/919",
+ "signature": "Z Mikulovice 1784–1910, kniha č. 14196",
+ "parish": "Mikulovice",
+ "records": {
+  "Z": "1784–1910"
+ },
+ "points": [
+  {
+   "scan": 159,
+   "type": "Z",
+   "year": 1804
+  },
+  {
+   "scan": 181,
+   "type": "Z",
+   "year": 1866
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1894
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6604",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6604",
+ "signature": "Z Náměšť nad Oslavou 1693–1784, kniha č. 10736",
+ "parish": "Náměšť nad Oslavou",
+ "records": {
+  "Z": "1693–1784"
+ },
+ "points": [
+  {
+   "scan": 191,
+   "type": "Z",
+   "year": 1772
+  },
+  {
+   "scan": 212,
+   "type": "Z",
+   "year": 1779
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

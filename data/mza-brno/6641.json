@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6641",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6641",
+ "signature": "N Pyšel 1788–1817, kniha č. 10801",
+ "parish": "Pyšel",
+ "records": {
+  "N": "1788–1817"
+ },
+ "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1802
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1790
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1793
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1798
+  }
+ ],
+ "order": "mixed",
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

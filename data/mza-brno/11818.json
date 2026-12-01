@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "11818",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/11818",
+ "signature": "O Heraltice 1879–1944, kniha č. 10251",
+ "parish": "Heraltice",
+ "records": {
+  "O": "1879–1944"
+ },
+ "points": [
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1891
+  },
+  {
+   "scan": 147,
+   "type": "O",
+   "year": 1918
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

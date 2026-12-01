@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "576",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/576",
+ "signature": "Z Benetice 1839–1911, kniha č. 10042",
+ "parish": "Benetice",
+ "records": {
+  "Z": "1839–1911"
+ },
+ "points": [
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1864
+  },
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1875
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6421",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6421",
+ "signature": "O Jinošov 1784–1844, kniha č. 10471",
+ "parish": "Jinošov",
+ "records": {
+  "O": "1784–1844"
+ },
+ "points": [
+  {
+   "scan": 96,
+   "type": "O",
+   "year": 1810
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1832
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

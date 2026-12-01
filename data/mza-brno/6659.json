@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6659",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6659",
+ "signature": "O Rokytnice nad Rokytnou 1784–1846, kniha č. 10831",
+ "parish": "Rokytnice nad Rokytnou",
+ "records": {
+  "O": "1784–1846"
+ },
+ "points": [
+  {
+   "scan": 1,
+   "type": "O",
+   "year": 1785
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1801
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1815
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1826
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

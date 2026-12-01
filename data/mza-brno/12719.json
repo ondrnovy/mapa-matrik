@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "12719",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/12719",
+ "signature": "Z Vladislav 1868–1948, kniha č. 11111",
+ "parish": "Vladislav",
+ "records": {
+  "Z": "1868–1948"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1875
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1892
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1917
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6898",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6898",
+ "signature": "Z Brtnice 1804–1856, kniha č. 6301",
+ "parish": "Brtnice",
+ "records": {
+  "Z": "1804–1856"
+ },
+ "points": [
+  {
+   "scan": 249,
+   "type": "Z",
+   "year": 1824
+  },
+  {
+   "scan": 256,
+   "type": "Z",
+   "year": 1842
+  },
+  {
+   "scan": 259,
+   "type": "Z",
+   "year": 1854
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

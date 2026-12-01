@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7158",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7158",
+ "signature": "N Vladislav 1844–1905, kniha č. 11102",
+ "parish": "Vladislav",
+ "records": {
+  "N": "1844–1905"
+ },
+ "points": [
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1868
+  },
+  {
+   "scan": 171,
+   "type": "N",
+   "year": 1902
+  },
+  {
+   "scan": 194,
+   "type": "N",
+   "year": 1855
+  }
+ ],
+ "order": "mixed",
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

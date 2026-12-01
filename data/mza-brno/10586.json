@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10586",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10586",
+ "signature": "Z Rokytnice nad Rokytnou 1851–1939, kniha č. 10838",
+ "parish": "Rokytnice nad Rokytnou",
+ "records": {
+  "Z": "1851–1939"
+ },
+ "points": [
+  {
+   "scan": 1,
+   "type": "Z",
+   "year": 1851
+  },
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1853
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1861
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1862
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1865
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1868
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1878
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10144",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10144",
+ "signature": "O Vladislav 1859–1934, kniha č. 11107",
+ "parish": "Vladislav",
+ "records": {
+  "O": "1859–1934"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1863
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1892
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

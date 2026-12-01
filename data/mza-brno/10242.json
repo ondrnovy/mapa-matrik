@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10242",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10242",
+ "signature": "O Únanov 1790–1935, kniha č. 14759",
+ "parish": "Únanov",
+ "records": {
+  "O": "1790–1935"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1818
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1857
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

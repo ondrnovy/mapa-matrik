@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6355",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6355",
+ "signature": "O Chlum 1785–1836, kniha č. 10298",
+ "parish": "Chlum",
+ "records": {
+  "O": "1785–1836"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1801
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1803
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1819
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1828
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

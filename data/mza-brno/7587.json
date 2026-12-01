@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7587",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7587",
+ "signature": "N Kamenice u Jihlavy 1767–1802, kniha č. 6604",
+ "parish": "Kamenice u Jihlavy",
+ "records": {
+  "N": "1767–1802"
+ },
+ "points": [
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1777
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1785
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

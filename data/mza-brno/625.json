@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "625",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/625",
+ "signature": "Z Jinošov 1784–1843, kniha č. 10479",
+ "parish": "Jinošov",
+ "records": {
+  "Z": "1784–1843"
+ },
+ "points": [
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1822
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1828
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1838
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

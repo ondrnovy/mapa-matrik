@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6275",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6275",
+ "signature": "Z Červená Lhota 1838–1884, kniha č. 10169",
+ "parish": "Červená Lhota",
+ "records": {
+  "Z": "1838–1884"
+ },
+ "points": [
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1850
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1871
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

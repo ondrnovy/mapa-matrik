@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6358",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6358",
+ "signature": "Z Chlum 1832–1906, kniha č. 10302",
+ "parish": "Chlum",
+ "records": {
+  "Z": "1832–1906"
+ },
+ "points": [
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1871
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1873
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1878
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1879
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1883
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1848
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1905
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1877
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1886
+  }
+ ],
+ "order": "mixed",
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

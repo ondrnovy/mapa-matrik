@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "631",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/631",
+ "signature": "Z Mohelno 1861–1925, kniha č. 10652",
+ "parish": "Mohelno",
+ "records": {
+  "Z": "1861–1925"
+ },
+ "points": [
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1884
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1887
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1898
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1910
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1911
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

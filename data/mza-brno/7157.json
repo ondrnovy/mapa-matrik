@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7157",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7157",
+ "signature": "N Vladislav 1784–1843, kniha č. 11101",
+ "parish": "Vladislav",
+ "records": {
+  "N": "1784–1843"
+ },
+ "points": [
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1802
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1827
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

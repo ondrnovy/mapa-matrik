@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "13052",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/13052",
+ "signature": "Z Vysoké Studnice 1812–1949, kniha č. 7176",
+ "parish": "Vysoké Studnice",
+ "records": {
+  "Z": "1812–1949"
+ },
+ "points": [
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1851
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1858
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

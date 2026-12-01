@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2228",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2228",
+ "signature": "N Únanov 1788–1869, kniha č. 14754",
+ "parish": "Únanov",
+ "records": {
+  "N": "1788–1869"
+ },
+ "points": [
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1819
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1825
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}

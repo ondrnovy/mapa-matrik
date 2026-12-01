@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6356",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6356",
+ "signature": "O Chlum 1837–1899, kniha č. 10299",
+ "parish": "Chlum",
+ "records": {
+  "O": "1837–1899"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1875
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1844
+  },
+  {
+   "scan": 108,
+   "type": "O",
+   "year": 1887
+  }
+ ],
+ "order": "mixed",
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-11-24"
+  }
+ ]
+}
