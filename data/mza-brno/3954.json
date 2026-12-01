@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3954",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3954",
+ "signature": "O Malenovice 1784–1888, kniha 4133",
+ "parish": "fara Malenovice",
+ "records": {
+  "O": "1784–1888"
+ },
+ "points": [
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1841,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-01"
+  }
+ ]
+}

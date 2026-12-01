@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4866",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4866",
+ "signature": "O Jasenná a. v. 1796–1858, kniha 5056",
+ "parish": "evangelická fara a. v. Jasenná",
+ "records": {
+  "O": "1796–1858"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1858,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1849,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-01"
+  }
+ ]
+}

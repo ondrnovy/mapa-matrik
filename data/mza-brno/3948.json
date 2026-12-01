@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3948",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3948",
+ "signature": "N Malenovice 1784–1873, kniha 4121",
+ "parish": "fara Malenovice",
+ "records": {
+  "N": "1784–1873"
+ },
+ "points": [
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1820,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-01"
+  }
+ ]
+}
