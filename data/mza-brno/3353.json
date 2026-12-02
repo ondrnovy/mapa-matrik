@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3353",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3353",
+ "signature": "492",
+ "parish": "Letovice",
+ "district": "Blansko",
+ "places": [
+  "Babolky",
+  "Borová",
+  "Jasinov",
+  "Kněževisko",
+  "Kochov",
+  "Kladoruby",
+  "Lazinov",
+  "Svitavice",
+  "Lhota",
+  "Meziříčko",
+  "Skrchov"
+ ],
+ "place_codes": {
+  "Babolky": 51578,
+  "Jasinov": 57690,
+  "Kněževisko": 189227,
+  "Kochov": 67768,
+  "Kladoruby": 65277,
+  "Lazinov": 79278,
+  "Lhota": 80721,
+  "Meziříčko": 93742,
+  "Skrchov": 148652
+ },
+ "records": {
+  "O": "1843–1872"
+ },
+ "scans": 173,
+ "language": "němčina",
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "1–9",
+   "type": "O",
+   "place": "Babolky"
+  },
+  {
+   "scans": "10–13",
+   "type": "O",
+   "place": "Borová"
+  },
+  {
+   "scans": "14–21",
+   "type": "O",
+   "place": "Jasinov"
+  },
+  {
+   "scans": "21–26",
+   "type": "O",
+   "place": "Kněževisko"
+  },
+  {
+   "scans": "27–38",
+   "type": "O",
+   "place": "Kochov"
+  },
+  {
+   "scans": "39–47",
+   "type": "O",
+   "place": "Kladoruby"
+  },
+  {
+   "scans": "48–62",
+   "type": "O",
+   "place": "Lazinov"
+  },
+  {
+   "scans": "63–69",
+   "type": "O",
+   "place": "Lhota"
+  },
+  {
+   "scans": "70–82",
+   "type": "O",
+   "place": "Meziříčko"
+  },
+  {
+   "scans": "110–117",
+   "type": "O",
+   "place": "Skrchov"
+  }
+ ],
+ "points": [
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1861,
+   "year_to": 1865,
+   "place": "Kochov",
+   "by": "theczechr"
+  },
+  {
+   "scan": 114,
+   "type": "O",
+   "year": 1857,
+   "year_to": 1858,
+   "place": "Skrchov",
+   "by": "theczechr"
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1859,
+   "year_to": 1863,
+   "place": "Skrchov",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-12-01"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3669",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3669",
+ "signature": "828",
+ "parish": "Svitávka",
+ "district": "Blansko",
+ "places": [
+  "Svitávka",
+  "Chrudichromy",
+  "Skalice nad Svitavou",
+  "Zboněk"
+ ],
+ "place_codes": {
+  "Svitávka": 160946,
+  "Chrudichromy": 54283,
+  "Skalice nad Svitavou": 147991,
+  "Zboněk": 80756
+ },
+ "records": {
+  "O": "1813–1886"
+ },
+ "scans": 182,
+ "language": "němčina",
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "1–101",
+   "type": "O",
+   "place": "Svitávka"
+  },
+  {
+   "scans": "102–132",
+   "type": "O",
+   "place": "Chrudichromy"
+  },
+  {
+   "scans": "133–157",
+   "type": "O",
+   "place": "Skalice nad Svitavou"
+  },
+  {
+   "scans": "158–182",
+   "type": "O",
+   "place": "Zboněk"
+  }
+ ],
+ "points": [
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1860,
+   "year_to": 1861,
+   "page": "106–107",
+   "place": "Svitávka",
+   "by": "theczechr"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1862,
+   "months": "I–V",
+   "page": "108–109",
+   "place": "Svitávka",
+   "by": "theczechr"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1862,
+   "months": "VI–XI",
+   "page": "110–111",
+   "place": "Svitávka",
+   "by": "theczechr"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1863,
+   "page": "112–113",
+   "place": "Svitávka",
+   "by": "theczechr"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1864,
+   "page": "116–117",
+   "place": "Svitávka",
+   "by": "theczechr"
+  },
+  {
+   "scan": 68,
+   "type": "O",
+   "year": 1865,
+   "year_to": 1866,
+   "page": "122–123",
+   "place": "Svitávka",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-11-30"
+  }
+ ]
+}
