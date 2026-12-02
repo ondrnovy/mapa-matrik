@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3193",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3193",
+ "signature": "370",
+ "parish": "Knínice u Boskovic",
+ "district": "Blansko",
+ "places": [
+  "Knínice",
+  "Šebetov",
+  "Vážany",
+  "Sudice"
+ ],
+ "place_codes": {
+  "Knínice": 67148,
+  "Šebetov": 162183,
+  "Vážany": 177288,
+  "Sudice": 158739
+ },
+ "records": {
+  "N": "1795–1833"
+ },
+ "scans": 231,
+ "language": "němčina",
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "2–96",
+   "type": "N",
+   "place": "Knínice"
+  },
+  {
+   "scans": "97–157",
+   "type": "N",
+   "place": "Šebetov"
+  },
+  {
+   "scans": "157–185",
+   "type": "N",
+   "place": "Vážany"
+  },
+  {
+   "scans": "186–229",
+   "type": "N",
+   "place": "Sudice"
+  }
+ ],
+ "points": [
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1807,
+   "place": "Knínice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1807,
+   "place": "Knínice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1809,
+   "place": "Knínice",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-12-02"
+  }
+ ]
+}

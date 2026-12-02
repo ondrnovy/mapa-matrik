@@ -1,0 +1,214 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3343",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3343",
+ "signature": "474",
+ "parish": "Letovice",
+ "district": "Blansko",
+ "places": [
+  "Letovice",
+  "Lhota",
+  "Zábludov",
+  "Jasinov",
+  "Ořechov",
+  "Vranová",
+  "Lazinov",
+  "Svitavice",
+  "Kněževísko",
+  "Meziříčko",
+  "Skrchov",
+  "Borová",
+  "Slatinka",
+  "Babolky",
+  "Novičí",
+  "Třebětín",
+  "Kochov",
+  "Trávník",
+  "Kladoruby",
+  "Míchov",
+  "Podolí"
+ ],
+ "place_codes": {
+  "Letovice": 411566,
+  "Lhota": 80721,
+  "Zábludov": 189235,
+  "Jasinov": 57690,
+  "Vranová": 185434,
+  "Lazinov": 79278,
+  "Kněževísko": 189227,
+  "Meziříčko": 93742,
+  "Skrchov": 148652,
+  "Slatinka": 80730,
+  "Babolky": 51578,
+  "Novičí": 106852,
+  "Třebětín": 80748,
+  "Kochov": 67768,
+  "Kladoruby": 65277,
+  "Míchov": 94048,
+  "Podolí": 94056
+ },
+ "records": {
+  "N": "1797–1820"
+ },
+ "language": "němčina",
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "1–45",
+   "type": "N",
+   "place": "Letovice"
+  },
+  {
+   "scans": "46–58",
+   "type": "N",
+   "place": "Lhota"
+  },
+  {
+   "scans": "59–69",
+   "type": "N",
+   "place": "Zábludov"
+  },
+  {
+   "scans": "70–78",
+   "type": "N",
+   "place": "Jasinov"
+  },
+  {
+   "scans": "79–86",
+   "type": "N",
+   "place": "Ořechov"
+  },
+  {
+   "scans": "87–99",
+   "type": "N",
+   "place": "Vranová"
+  },
+  {
+   "scans": "100–111",
+   "type": "N",
+   "place": "Lazinov"
+  },
+  {
+   "scans": "112–118",
+   "type": "N",
+   "place": "Svitavice"
+  },
+  {
+   "scans": "119–125",
+   "type": "N",
+   "place": "Kněževísko"
+  },
+  {
+   "scans": "126–148",
+   "type": "N",
+   "place": "Meziříčko"
+  },
+  {
+   "scans": "149–162",
+   "type": "N",
+   "place": "Skrchov"
+  },
+  {
+   "scans": "163–173",
+   "type": "N",
+   "place": "Slatinka"
+  },
+  {
+   "scans": "174–185",
+   "type": "N",
+   "place": "Babolky"
+  },
+  {
+   "scans": "186–198",
+   "type": "N",
+   "place": "Novičí"
+  },
+  {
+   "scans": "199–214",
+   "type": "N",
+   "place": "Třebětín"
+  },
+  {
+   "scans": "215–232",
+   "type": "N",
+   "place": "Kochov"
+  },
+  {
+   "scans": "232–249",
+   "type": "N",
+   "place": "Trávník"
+  },
+  {
+   "scans": "249–258",
+   "type": "N",
+   "place": "Kladoruby"
+  },
+  {
+   "scans": "259–273",
+   "type": "N",
+   "place": "Míchov"
+  },
+  {
+   "scans": "274–285",
+   "type": "N",
+   "place": "Podolí"
+  }
+ ],
+ "points": [
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1797,
+   "place": "Skrchov",
+   "by": "theczechr"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1797,
+   "place": "Skrchov",
+   "year_to": 1799,
+   "by": "theczechr"
+  },
+  {
+   "scan": 151,
+   "type": "N",
+   "year": 1799,
+   "place": "Skrchov",
+   "year_to": 1801,
+   "by": "theczechr"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1801,
+   "place": "Skrchov",
+   "year_to": 1802,
+   "by": "theczechr"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1804,
+   "year_to": 1805,
+   "place": "Skrchov",
+   "by": "theczechr"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1806,
+   "year_to": 1807,
+   "place": "Skrchov",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-12-02"
+  }
+ ]
+}

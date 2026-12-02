@@ -1,0 +1,168 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3345",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3345",
+ "signature": "476",
+ "parish": "Letovice",
+ "district": "Blansko",
+ "places": [
+  "Trávník",
+  "Kladoruby",
+  "Míchov",
+  "Podolí",
+  "Babolky",
+  "Třebětín",
+  "Kochov",
+  "Meziříčko",
+  "Skrchov",
+  "Borová",
+  "Novičí",
+  "Kněževísko",
+  "Vranová",
+  "Lazinov",
+  "Svitavice",
+  "Lhota",
+  "Zábludov",
+  "Jasinov",
+  "Ořechov",
+  "Letovice"
+ ],
+ "place_codes": {
+  "Kladoruby": 65277,
+  "Míchov": 94048,
+  "Podolí": 94056,
+  "Babolky": 51578,
+  "Třebětín": 80748,
+  "Kochov": 67768,
+  "Meziříčko": 93742,
+  "Skrchov": 148652,
+  "Novičí": 106852,
+  "Kněževísko": 189227,
+  "Vranová": 185434,
+  "Lazinov": 79278,
+  "Lhota": 80721,
+  "Zábludov": 189235,
+  "Jasinov": 57690,
+  "Letovice": 411566
+ },
+ "records": {
+  "N": "1837"
+ },
+ "scans": 35,
+ "language": "němčina",
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "1",
+   "type": "N",
+   "place": "Trávník"
+  },
+  {
+   "scans": "2",
+   "type": "N",
+   "place": "Kladoruby"
+  },
+  {
+   "scans": "3",
+   "type": "N",
+   "place": "Míchov"
+  },
+  {
+   "scans": "4–5",
+   "type": "N",
+   "place": "Podolí"
+  },
+  {
+   "scans": "6–7",
+   "type": "N",
+   "place": "Babolky"
+  },
+  {
+   "scans": "8–9",
+   "type": "N",
+   "place": "Třebětín"
+  },
+  {
+   "scans": "10–11",
+   "type": "N",
+   "place": "Kochov"
+  },
+  {
+   "scans": "12–13",
+   "type": "N",
+   "place": "Meziříčko"
+  },
+  {
+   "scans": "14–15",
+   "type": "N",
+   "place": "Skrchov"
+  },
+  {
+   "scans": "16–17",
+   "type": "N",
+   "place": "Novičí"
+  },
+  {
+   "scans": "18",
+   "type": "N",
+   "place": "Kněževísko"
+  },
+  {
+   "scans": "19–20",
+   "type": "N",
+   "place": "Vranová"
+  },
+  {
+   "scans": "21–22",
+   "type": "N",
+   "place": "Lazinov"
+  },
+  {
+   "scans": "23",
+   "type": "N",
+   "place": "Svitavice"
+  },
+  {
+   "scans": "24–25",
+   "type": "N",
+   "place": "Lhota"
+  },
+  {
+   "scans": "26",
+   "type": "N",
+   "place": "Zábludov"
+  },
+  {
+   "scans": "27",
+   "type": "N",
+   "place": "Jasinov"
+  },
+  {
+   "scans": "28",
+   "type": "N",
+   "place": "Ořechov"
+  },
+  {
+   "scans": "29–35",
+   "type": "N",
+   "place": "Letovice"
+  }
+ ],
+ "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1837,
+   "place": "Skrchov",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-12-02"
+  }
+ ]
+}

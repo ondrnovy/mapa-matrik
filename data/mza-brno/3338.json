@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3338",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3338",
+ "signature": "471",
+ "parish": "Letovice",
+ "district": "Blansko",
+ "places": [
+  "Letovice"
+ ],
+ "place_codes": {
+  "Letovice": 411566
+ },
+ "records": {
+  "N": "1763–1784",
+  "O": "1763–1784",
+  "Z": "1763–1784"
+ },
+ "scans": 365,
+ "language": "latina",
+ "order": "chronological",
+ "sections": [
+  {
+   "scans": "1–203",
+   "type": "N",
+   "place": "farnost"
+  },
+  {
+   "scans": "227–286",
+   "type": "O",
+   "place": "farnost"
+  },
+  {
+   "scans": "287–364",
+   "type": "Z",
+   "place": "farnost"
+  }
+ ],
+ "notes": [
+  "Sn. 204–226 dějiny fary. Narození končí IV/1784, oddaní I/1784."
+ ],
+ "points": [
+  {
+   "scan": 195,
+   "type": "N",
+   "year": 1783,
+   "months": "VIII–IX",
+   "place": "Letovice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 199,
+   "type": "N",
+   "year": 1783,
+   "months": "XII",
+   "place": "Letovice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1784,
+   "months": "I–II",
+   "place": "Letovice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 203,
+   "type": "N",
+   "year": 1784,
+   "months": "IV",
+   "place": "Letovice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 278,
+   "type": "O",
+   "year": 1781,
+   "months": "X–XII",
+   "place": "Letovice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 279,
+   "type": "O",
+   "year": 1782,
+   "months": "I–IV",
+   "place": "Letovice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 282,
+   "type": "O",
+   "year": 1783,
+   "months": "I–VI",
+   "place": "Letovice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 285,
+   "type": "O",
+   "year": 1784,
+   "months": "I",
+   "place": "Letovice",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-12-02"
+  }
+ ]
+}

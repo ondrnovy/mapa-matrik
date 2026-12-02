@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3351",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3351",
+ "signature": "488",
+ "parish": "Letovice",
+ "district": "Blansko",
+ "places": [
+  "Letovice",
+  "Skrchov"
+ ],
+ "place_codes": {
+  "Letovice": 411566,
+  "Skrchov": 148652
+ },
+ "records": {
+  "O": "1790–1802"
+ },
+ "language": "němčina",
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "1–16",
+   "type": "O",
+   "place": "Letovice"
+  },
+  {
+   "scans": "36–38",
+   "type": "O",
+   "place": "Skrchov"
+  }
+ ],
+ "points": [
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1790,
+   "place": "Skrchov",
+   "year_to": 1795,
+   "by": "theczechr"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1798,
+   "place": "Skrchov",
+   "year_to": 1801,
+   "by": "theczechr"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1802,
+   "place": "Skrchov",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-12-02"
+  }
+ ]
+}

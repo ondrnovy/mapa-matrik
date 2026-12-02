@@ -1,0 +1,272 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3341",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3341",
+ "signature": "472",
+ "parish": "Letovice",
+ "district": "Blansko",
+ "places": [
+  "Babolky",
+  "Chlum",
+  "Deštná",
+  "Dolní Smržov",
+  "Horní Smržov",
+  "Jasinov",
+  "Kladoruby",
+  "Kněževísko",
+  "Kochov",
+  "Lazinov",
+  "Letovice",
+  "Lhota",
+  "Meziříčko",
+  "Míchov",
+  "Novičí",
+  "Ořechov",
+  "Podolí",
+  "Rozhraní + Bradlné",
+  "Rumberk + Bahna",
+  "Skrchov",
+  "Slatinka",
+  "Stvolová + Skřib",
+  "Svitavice",
+  "Svárov",
+  "Trávník",
+  "Třebětín",
+  "Vanovice",
+  "Vilémov",
+  "Vlkov",
+  "Vranová",
+  "Zábludov"
+ ],
+ "place_codes": {
+  "Babolky": 51578,
+  "Chlum": 51586,
+  "Deštná": 25763,
+  "Dolní Smržov": 148644,
+  "Horní Smržov": 25771,
+  "Jasinov": 57690,
+  "Kladoruby": 65277,
+  "Kněževísko": 189227,
+  "Kochov": 67768,
+  "Lazinov": 79278,
+  "Letovice": 411566,
+  "Lhota": 80721,
+  "Meziříčko": 93742,
+  "Míchov": 94048,
+  "Novičí": 106852,
+  "Podolí": 94056,
+  "Skrchov": 148652,
+  "Slatinka": 80730,
+  "Svárov": 159905,
+  "Třebětín": 80748,
+  "Vanovice": 176834,
+  "Vlkov": 158704,
+  "Vranová": 185434,
+  "Zábludov": 189235
+ },
+ "records": {
+  "N": "1784–1789"
+ },
+ "scans": 107,
+ "language": "němčina",
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "1–9",
+   "type": "N",
+   "place": "vesnice společně"
+  },
+  {
+   "scans": "10–27",
+   "type": "N",
+   "place": "Letovice"
+  },
+  {
+   "scans": "28–30",
+   "type": "N",
+   "place": "Lhota"
+  },
+  {
+   "scans": "31–32",
+   "type": "N",
+   "place": "Zábludov"
+  },
+  {
+   "scans": "33–35",
+   "type": "N",
+   "place": "Jasinov"
+  },
+  {
+   "scans": "36–37",
+   "type": "N",
+   "place": "Ořechov"
+  },
+  {
+   "scans": "38–39",
+   "type": "N",
+   "place": "Vranová"
+  },
+  {
+   "scans": "40–42",
+   "type": "N",
+   "place": "Lazinov"
+  },
+  {
+   "scans": "43–44",
+   "type": "N",
+   "place": "Svitavice"
+  },
+  {
+   "scans": "45–46",
+   "type": "N",
+   "place": "Kněževísko"
+  },
+  {
+   "scans": "47–50",
+   "type": "N",
+   "place": "Meziříčko"
+  },
+  {
+   "scans": "51–53",
+   "type": "N",
+   "place": "Skrchov"
+  },
+  {
+   "scans": "54–55",
+   "type": "N",
+   "place": "Vlkov"
+  },
+  {
+   "scans": "56",
+   "type": "N",
+   "place": "Vilémov"
+  },
+  {
+   "scans": "57–58",
+   "type": "N",
+   "place": "Rozhraní + Bradlné"
+  },
+  {
+   "scans": "59–61",
+   "type": "N",
+   "place": "Stvolová + Skřib"
+  },
+  {
+   "scans": "62–63",
+   "type": "N",
+   "place": "Slatinka"
+  },
+  {
+   "scans": "64–67",
+   "type": "N",
+   "place": "Babolky"
+  },
+  {
+   "scans": "68–71",
+   "type": "N",
+   "place": "Chlum"
+  },
+  {
+   "scans": "72–74",
+   "type": "N",
+   "place": "Novičí"
+  },
+  {
+   "scans": "75–78",
+   "type": "N",
+   "place": "Třebětín"
+  },
+  {
+   "scans": "79–82",
+   "type": "N",
+   "place": "Kochov"
+  },
+  {
+   "scans": "83–86",
+   "type": "N",
+   "place": "Trávník"
+  },
+  {
+   "scans": "87–88",
+   "type": "N",
+   "place": "Kladoruby"
+  },
+  {
+   "scans": "89–91",
+   "type": "N",
+   "place": "Míchov"
+  },
+  {
+   "scans": "92–94",
+   "type": "N",
+   "place": "Podolí"
+  },
+  {
+   "scans": "95–97",
+   "type": "N",
+   "place": "Vanovice"
+  },
+  {
+   "scans": "98–100",
+   "type": "N",
+   "place": "Dolní Smržov"
+  },
+  {
+   "scans": "101–102",
+   "type": "N",
+   "place": "Rumberk + Bahna"
+  },
+  {
+   "scans": "103",
+   "type": "N",
+   "place": "Deštná"
+  },
+  {
+   "scans": "104–105",
+   "type": "N",
+   "place": "Horní Smržov"
+  },
+  {
+   "scans": "106–107",
+   "type": "N",
+   "place": "Svárov"
+  }
+ ],
+ "notes": [
+  "Sn. 1–9: všechny obce společně V–XII/1784, pak po obcích od 1785."
+ ],
+ "points": [
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1784,
+   "months": "V–VI",
+   "place": "Letovice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1784,
+   "months": "VI–VII",
+   "place": "Letovice",
+   "by": "theczechr"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1785,
+   "year_to": 1786,
+   "place": "Skrchov",
+   "by": "theczechr"
+  }
+ ],
+ "sources": [
+  {
+   "by": "theczechr",
+   "date": "2026-12-02"
+  }
+ ]
+}
