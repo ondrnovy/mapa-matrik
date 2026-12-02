@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "velhartice-05",
+ "url": "https://www.portafontium.eu/register/soap-pn/velhartice-05",
+ "signature": "Velhartice 05",
+ "parish": "Velhartice",
+ "district": "Klatovy",
+ "records": {
+  "N": "1692–1702",
+  "O": "1692–1714",
+  "Z": "1692–1723"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1701,
+   "months": "V",
+   "page": "fol. 58",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1697,
+   "months": "VI",
+   "page": "fol. 70",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1706,
+   "months": "V",
+   "page": "fol. 79v",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-02"
+  }
+ ]
+}

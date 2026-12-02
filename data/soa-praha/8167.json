@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8167",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8167",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/8167/{scan}",
+ "signature": "Louňovice pod Blaníkem 03",
+ "parish": "Louňovice pod Blaníkem",
+ "district": "Benešov",
+ "records": {
+  "N": "1719–1770",
+  "O": "1719–1770",
+  "Z": "1719–1770"
+ },
+ "order": "chronological",
+ "notes": [
+  "N do asi sn. 154, O od asi sn. 155, Z od asi sn. 245."
+ ],
+ "points": [
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1760,
+   "months": "XI",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 250,
+   "type": "O",
+   "year": 1756,
+   "months": "X",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-02"
+  }
+ ]
+}

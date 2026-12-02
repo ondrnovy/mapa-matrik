@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "385d3bdc-bae7-4148-959f-e4dedc5e5d4d",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/385d3bdc-bae7-4148-959f-e4dedc5e5d4d",
+ "signature": "526",
+ "parish": "Horní Roveň",
+ "district": "Pardubice",
+ "places": [
+  "Dolní Roveň",
+  "Horní Roveň",
+  "Čeradice",
+  "Litětiny"
+ ],
+ "place_codes": {
+  "Dolní Roveň": 30082,
+  "Horní Roveň": 43974,
+  "Čeradice": 19658,
+  "Litětiny": 85286
+ },
+ "records": {
+  "O": "1785–1837"
+ },
+ "order": "by_village",
+ "notes": [
+  "Oddíl Litětiny 1785–1809 asi sn. 103–110."
+ ],
+ "points": [
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1802,
+   "months": "II",
+   "page": "fol. 21",
+   "note": "oddíl Roveň",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 108,
+   "type": "O",
+   "year": 1799,
+   "months": "IX",
+   "page": "fol. 107",
+   "place": "Litětiny",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-02"
+  }
+ ]
+}

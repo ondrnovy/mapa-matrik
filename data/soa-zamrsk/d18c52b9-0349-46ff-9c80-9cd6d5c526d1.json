@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "d18c52b9-0349-46ff-9c80-9cd6d5c526d1",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d18c52b9-0349-46ff-9c80-9cd6d5c526d1",
+ "signature": "2709",
+ "parish": "Zámrsk",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Zámrsk",
+  "Dobříkov",
+  "Nová Ves",
+  "Rzy",
+  "Slatina"
+ ],
+ "place_codes": {
+  "Zámrsk": 190951,
+  "Dobříkov": 27863,
+  "Nová Ves": 190942,
+  "Rzy": 27871,
+  "Slatina": 149683
+ },
+ "records": {
+  "O": "1842–1892"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1843,
+   "months": "I",
+   "page": "130–131",
+   "place": "Dobříkov",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-02"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "85912778-4621-4152-9002-c65d671537f4",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/85912778-4621-4152-9002-c65d671537f4",
+ "signature": "135-6729",
+ "parish": "Dolní Přím",
+ "district": "Hradec Králové",
+ "places": [
+  "Dolní Přím",
+  "Nový Přím"
+ ],
+ "place_codes": {
+  "Dolní Přím": 30031,
+  "Nový Přím": 30058
+ },
+ "records": {
+  "N": "1847–1902"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1857,
+   "months": "III",
+   "page": "26",
+   "place": "Dolní Přím",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-02"
+  }
+ ]
+}

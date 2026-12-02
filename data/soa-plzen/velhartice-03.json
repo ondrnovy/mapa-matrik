@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "velhartice-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/velhartice-03",
+ "signature": "Velhartice 03",
+ "parish": "Velhartice",
+ "district": "Klatovy",
+ "records": {
+  "N": "1675–1692",
+  "O": "1675–1692",
+  "Z": "1688–1692"
+ },
+ "order": "chronological",
+ "notes": [
+  "N fol. 1–60, O fol. 64–77, Z fol. 80–87 (katalog Porta fontium)."
+ ],
+ "points": [
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1679,
+   "months": "V",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-02"
+  }
+ ]
+}
