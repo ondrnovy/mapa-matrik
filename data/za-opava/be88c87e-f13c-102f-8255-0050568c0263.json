@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be88c87e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be88c87e-f13c-102f-8255-0050568c0263",
+ "signature": "Fr III 9",
+ "parish": "Bruzovice (řkat.)",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Bruzovice",
+  "Kaňovice",
+  "Nové Dvory",
+  "Pazderna",
+  "Sedliště",
+  "Žermanice"
+ ],
+ "place_codes": {
+  "Bruzovice": 13391,
+  "Kaňovice": 63053,
+  "Pazderna": 118605,
+  "Sedliště": 146986,
+  "Žermanice": 196517
+ },
+ "records": {
+  "Z": "1823–1871"
+ },
+ "scans": 123,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1832,
+   "year_to": 1838,
+   "page": "308–309",
+   "place": "Kaňovice",
+   "by": "mboron"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1846,
+   "year_to": 1848,
+   "page": "314–315",
+   "place": "Kaňovice",
+   "by": "mboron"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1848,
+   "year_to": 1854,
+   "page": "316–317",
+   "place": "Kaňovice",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-12-03"
+  }
+ ]
+}
