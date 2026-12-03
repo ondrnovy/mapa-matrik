@@ -1,0 +1,151 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8935a2-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8935a2-f13c-102f-8255-0050568c0263",
+ "signature": "Ka V 5",
+ "parish": "Orlová, římskokat. f. ú.",
+ "places": [
+  "Doubrava",
+  "Lazy",
+  "Orlová",
+  "Poruba"
+ ],
+ "place_codes": {
+  "Doubrava": 31160,
+  "Lazy": 413461,
+  "Poruba": 413488
+ },
+ "records": {
+  "N": "1808–1844",
+  "iN": "1808–1844"
+ },
+ "order": "by_village",
+ "scans": 269,
+ "district": "Karviná",
+ "language": "de",
+ "points": [
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1840,
+   "year_to": 1841,
+   "page": "97–98",
+   "place": "Orlová",
+   "by": "mboron"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1814,
+   "year_to": 1815,
+   "page": "10–11",
+   "place": "Lazy",
+   "note": "vizitace 10. 9. 1815 na pravé straně",
+   "by": "mboron"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1816,
+   "year_to": 1817,
+   "months": "1816 – II 1817",
+   "page": "12–13",
+   "place": "Lazy",
+   "by": "mboron"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1817,
+   "year_to": 1818,
+   "page": "14–15",
+   "place": "Lazy",
+   "note": "str. 15 začíná I 1818",
+   "by": "mboron"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1818,
+   "year_to": 1819,
+   "months": "1818 – XI 1819",
+   "page": "16–17",
+   "place": "Lazy",
+   "by": "mboron"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1819,
+   "year_to": 1821,
+   "months": "XII 1819 – I 1821",
+   "page": "18–19",
+   "place": "Lazy",
+   "by": "mboron"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1822,
+   "page": "22–23",
+   "place": "Lazy",
+   "by": "mboron"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1823,
+   "year_to": 1824,
+   "months": "1823 – I 1824",
+   "page": "24–25",
+   "place": "Lazy",
+   "by": "mboron"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1844,
+   "page": "76",
+   "place": "Lazy",
+   "note": "konec oddílu Lazy",
+   "by": "mboron"
+  },
+  {
+   "scan": 228,
+   "type": "iN",
+   "page": "243",
+   "letters": "C",
+   "note": "rejstřík 1808–1844, Folium = strana oddílu obce",
+   "by": "mboron"
+  },
+  {
+   "scan": 251,
+   "type": "iN",
+   "page": "269",
+   "letters": "N",
+   "by": "mboron"
+  },
+  {
+   "scan": 257,
+   "type": "iN",
+   "letters": "R",
+   "note": "R začíná na pravé straně, pokračuje sn. 258",
+   "by": "mboron"
+  },
+  {
+   "scan": 260,
+   "type": "iN",
+   "page": "278",
+   "letters": "S",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-12-02"
+  }
+ ]
+}

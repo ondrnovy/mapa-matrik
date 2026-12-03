@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "ebadatelna",
+ "portal_id": "be892dd2-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be892dd2-f13c-102f-8255-0050568c0263",
+ "signature": "Ka III 1",
+ "parish": "Suchá (řkat. lokálie)",
+ "places": [
+  "Dolní Suchá",
+  "Horní Suchá",
+  "Prostřední Suchá"
+ ],
+ "place_codes": {
+  "Dolní Suchá": 37770,
+  "Horní Suchá": 44407,
+  "Prostřední Suchá": 37745
+ },
+ "records": {
+  "N": "1785–1809"
+ },
+ "order": "chronological",
+ "scans": 88,
+ "district": "Karviná",
+ "language": "němčina",
+ "points": [
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1800,
+   "months": "VI–X",
+   "page": "64–65",
+   "by": "mboron"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1802,
+   "page": "78–79",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-12-02"
+  }
+ ]
+}
