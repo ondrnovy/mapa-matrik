@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "0958cd99-5e22-43fb-8dd9-80ae4cd86572",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0958cd99-5e22-43fb-8dd9-80ae4cd86572",
+ "signature": "85-17",
+ "parish": "Lázně Bělohrad",
+ "records": {
+  "Z": "1829–1839"
+ },
+ "points": [
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1831,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1832,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1833,
+   "months": "X–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1831,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1832,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

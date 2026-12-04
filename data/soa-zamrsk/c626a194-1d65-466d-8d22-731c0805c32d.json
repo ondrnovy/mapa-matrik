@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "c626a194-1d65-466d-8d22-731c0805c32d",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c626a194-1d65-466d-8d22-731c0805c32d",
+ "signature": "2890",
+ "parish": "Lučice",
+ "records": {
+  "N": "1841–1882"
+ },
+ "points": [
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1855,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

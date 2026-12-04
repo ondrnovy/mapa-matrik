@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8951",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8951",
+ "signature": "Mšec 19 – index narozených 1676–1915",
+ "parish": "Mšec",
+ "records": {
+  "N": "1676–1915"
+ },
+ "points": [
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1911,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

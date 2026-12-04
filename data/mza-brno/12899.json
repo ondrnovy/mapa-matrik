@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "12899",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/12899",
+ "signature": "Z 1864 - 1949, kniha č. 5645, sv. III, původce Milotice",
+ "parish": "Milotice",
+ "records": {
+  "Z": "1864–1949"
+ },
+ "points": [
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1899,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1906,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

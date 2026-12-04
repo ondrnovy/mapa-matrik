@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "033e0026-1789-44a8-9625-b147585adf5e",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/033e0026-1789-44a8-9625-b147585adf5e",
+ "signature": "449",
+ "parish": "Holice",
+ "records": {
+  "N": "1785–1804"
+ },
+ "points": [
+  {
+   "scan": 187,
+   "type": "N",
+   "year": 1792,
+   "year_to": 1804,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a1cbbf8b-e4c7-4b7c-a69b-e31bfa68c02b",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a1cbbf8b-e4c7-4b7c-a69b-e31bfa68c02b",
+ "signature": "305",
+ "parish": "Skuteč",
+ "records": {
+  "N": "1841–1856"
+ },
+ "points": [
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1843,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

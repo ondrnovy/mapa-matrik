@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "de8fd559-3801-4ae3-a6ac-7f5317c9a38b",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/de8fd559-3801-4ae3-a6ac-7f5317c9a38b",
+ "signature": "572",
+ "parish": "Habry",
+ "records": {
+  "N": "1719–1758",
+  "O": "1719–1758"
+ },
+ "points": [
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1739,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1743,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 286,
+   "type": "N",
+   "year": 1756,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

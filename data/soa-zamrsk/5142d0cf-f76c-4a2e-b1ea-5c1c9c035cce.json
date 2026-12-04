@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "5142d0cf-f76c-4a2e-b1ea-5c1c9c035cce",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5142d0cf-f76c-4a2e-b1ea-5c1c9c035cce",
+ "signature": "1316",
+ "parish": "Litomyšl",
+ "records": {
+  "O": "1737–1760"
+ },
+ "points": [
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1743,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1743,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 147,
+   "type": "O",
+   "year": 1753,
+   "months": "VIII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

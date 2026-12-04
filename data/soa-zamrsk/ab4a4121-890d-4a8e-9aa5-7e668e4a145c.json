@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "ab4a4121-890d-4a8e-9aa5-7e668e4a145c",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ab4a4121-890d-4a8e-9aa5-7e668e4a145c",
+ "signature": "2105",
+ "parish": "Choceň",
+ "records": {
+  "O": "1785–1810"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1785,
+   "months": "V–XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

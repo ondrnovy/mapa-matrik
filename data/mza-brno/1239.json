@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1239",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1239",
+ "signature": "N fara Dědice",
+ "parish": "Dědice",
+ "records": {
+  "N": "1744–1751"
+ },
+ "points": [
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1744,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1751,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "chlistov-05",
+ "url": "https://www.portafontium.eu/register/soap-pn/chlistov-05",
+ "signature": "Chlístov 05, Matrika narozených Matrika oddaných Matrika zemřelých Index narozených Index oddaných Index zemřelých",
+ "parish": "Chlístov",
+ "records": {
+  "N": "1811–1863",
+  "O": "1811–1863",
+  "Z": "1811–1863"
+ },
+ "points": [
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1811,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1835,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 174,
+   "type": "O",
+   "year": 1834,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 183,
+   "type": "O",
+   "year": 1863,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 195,
+   "type": "Z",
+   "year": 1852,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

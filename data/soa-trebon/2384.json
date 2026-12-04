@@ -7,7 +7,7 @@
  "signature": "Borovany 11 O 1846-1898",
  "parish": "Borovany 11 O 1846-1898",
  "records": {
-  "O": "1850–1877"
+  "O": "1850–1879"
  },
  "points": [
   {
@@ -18,6 +18,13 @@
    "by": "schranka"
   },
   {
+   "scan": 6,
+   "type": "O",
+   "year": 1851,
+   "months": "I–IX",
+   "by": "pe-pan"
+  },
+  {
    "scan": 7,
    "type": "O",
    "year": 1851,
@@ -26,18 +33,43 @@
    "by": "schranka"
   },
   {
+   "scan": 7,
+   "type": "O",
+   "year": 1852,
+   "year_to": 1854,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1867,
+   "year_to": 1869,
+   "by": "pe-pan"
+  },
+  {
    "scan": 16,
    "type": "O",
    "year": 1877,
    "year_to": 1879,
    "page": "fol. 15",
    "by": "schranka"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1879,
+   "months": "II",
+   "by": "pe-pan"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-11-28"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
   }
  ]
 }

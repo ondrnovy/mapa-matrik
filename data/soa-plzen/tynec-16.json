@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "tynec-16",
+ "url": "https://www.portafontium.eu/register/soap-pn/tynec-16",
+ "signature": "Týnec 16, Matrika narozených",
+ "parish": "Týnec",
+ "records": {
+  "N": "1824"
+ },
+ "points": [
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1824,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

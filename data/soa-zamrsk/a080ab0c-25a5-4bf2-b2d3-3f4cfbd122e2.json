@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a080ab0c-25a5-4bf2-b2d3-3f4cfbd122e2",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a080ab0c-25a5-4bf2-b2d3-3f4cfbd122e2",
+ "signature": "77-15",
+ "parish": "Kostelec nad",
+ "records": {
+  "O": "1826–1851"
+ },
+ "points": [
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1832,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1833,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1844,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1848,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1828,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 148,
+   "type": "O",
+   "year": 1837,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

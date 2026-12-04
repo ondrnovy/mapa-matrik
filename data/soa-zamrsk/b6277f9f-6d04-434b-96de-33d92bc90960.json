@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "b6277f9f-6d04-434b-96de-33d92bc90960",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/b6277f9f-6d04-434b-96de-33d92bc90960",
+ "signature": "42A-18",
+ "parish": "Číbuz",
+ "records": {
+  "N": "1786–1812"
+ },
+ "points": [
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1797,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1799,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

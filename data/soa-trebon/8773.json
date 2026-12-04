@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8773",
+ "url": "https://digi.ceskearchivy.cz/8773",
+ "signature": "Zdíkovec 1 – N/O/Z 1756–1780",
+ "parish": "Zdíkovec 1 –",
+ "records": {
+  "N": "1756–1780",
+  "O": "1756–1780"
+ },
+ "points": [
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1766,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 186,
+   "type": "O",
+   "year": 1756,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

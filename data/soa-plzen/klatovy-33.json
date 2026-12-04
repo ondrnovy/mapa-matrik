@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klatovy-33",
+ "url": "https://www.portafontium.eu/register/soap-pn/klatovy-33",
+ "signature": "Klatovy 33, N, O, Z 1792–1818 pro Lomec, fara Klatovy",
+ "parish": "Klatovy",
+ "records": {
+  "N": "1792–1818",
+  "O": "1792–1818"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1794,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1796,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

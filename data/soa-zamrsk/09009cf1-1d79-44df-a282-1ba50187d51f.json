@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "09009cf1-1d79-44df-a282-1ba50187d51f",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/09009cf1-1d79-44df-a282-1ba50187d51f",
+ "signature": "118-2",
+ "parish": "Ohnišťany",
+ "records": {
+  "N": "1789–1822"
+ },
+ "points": [
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1791,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

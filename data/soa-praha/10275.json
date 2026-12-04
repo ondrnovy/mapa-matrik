@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10275",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10275",
+ "signature": "Nové Strašecí 16, N Pecínov 1841–1854 s rejstříkem",
+ "parish": "Nové Strašecí",
+ "records": {
+  "N": "1841–1854"
+ },
+ "points": [
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1854,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a20274bb-d778-4134-ae67-82b8fd216d60",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a20274bb-d778-4134-ae67-82b8fd216d60",
+ "signature": "6931",
+ "parish": "Skuteč",
+ "records": {
+  "O": "1867–1902"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1867,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

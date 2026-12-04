@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "7d0b8d06-b07a-4b52-aee7-e74e06753ebc",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7d0b8d06-b07a-4b52-aee7-e74e06753ebc",
+ "signature": "3713",
+ "parish": "Krucemburk",
+ "records": {
+  "N": "1848–1891"
+ },
+ "points": [
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1867,
+   "months": "V",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

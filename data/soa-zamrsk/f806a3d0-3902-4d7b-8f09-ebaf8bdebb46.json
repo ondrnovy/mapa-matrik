@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "f806a3d0-3902-4d7b-8f09-ebaf8bdebb46",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/f806a3d0-3902-4d7b-8f09-ebaf8bdebb46",
+ "signature": "181-3503",
+ "parish": "Vysoké Veselí",
+ "records": {
+  "O": "1851–1894"
+ },
+ "points": [
+  {
+   "scan": 187,
+   "type": "O",
+   "year": 1876,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

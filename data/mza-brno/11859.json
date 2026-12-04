@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "11859",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/11859",
+ "signature": "Opisy matrik fary Milotice NO 1688–1691",
+ "parish": "Milotice",
+ "records": {
+  "N": "1688–1691",
+  "O": "1688–1691"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1688,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1688,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1688,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1688,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1688,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1690,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1690,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "albrechtice-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/albrechtice-06",
+ "signature": "Albrechtice 06, Matrika oddaných",
+ "parish": "Albrechtice",
+ "records": {
+  "O": "1805–1806"
+ },
+ "points": [
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1806,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1805,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

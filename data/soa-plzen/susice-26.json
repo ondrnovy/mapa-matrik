@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "susice-26",
+ "url": "https://www.portafontium.eu/register/soap-pn/susice-26",
+ "signature": "Sušice 26, Matrika zemřelých Index zemřelých",
+ "parish": "Sušice",
+ "records": {
+  "Z": "1896–1901"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1896,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1901,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

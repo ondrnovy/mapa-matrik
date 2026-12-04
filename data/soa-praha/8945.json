@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8945",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8945",
+ "signature": "Mšec 13 – N 1834–1865",
+ "parish": "Mšec",
+ "records": {
+  "N": "1834–1865"
+ },
+ "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1836,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1837,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1838,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1847,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 168,
+   "type": "N",
+   "year": 1856,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 181,
+   "type": "N",
+   "year": 1858,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

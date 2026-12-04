@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klatovy-27",
+ "url": "https://www.portafontium.eu/register/soap-pn/klatovy-27",
+ "signature": "Klatovy 27",
+ "parish": "Klatovy",
+ "records": {
+  "O": "1869–1882"
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1870,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}
