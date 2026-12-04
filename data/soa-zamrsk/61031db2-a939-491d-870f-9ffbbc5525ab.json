@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "61031db2-a939-491d-870f-9ffbbc5525ab",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/61031db2-a939-491d-870f-9ffbbc5525ab",
+ "signature": "53-30",
+ "parish": "Hronov",
+ "records": {
+  "N": "1807–1834"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1809,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "albrechtice-07",
+ "url": "https://www.portafontium.eu/register/soap-pn/albrechtice-07",
+ "signature": "Albrechtice 07, Matrika zemřelých",
+ "parish": "Albrechtice",
+ "records": {
+  "Z": "1805"
+ },
+ "points": [
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1805,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

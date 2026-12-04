@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klatovy-84",
+ "url": "https://www.portafontium.eu/register/soap-pn/klatovy-84",
+ "signature": "Klatovy 84, Matrika zemřelých",
+ "parish": "Klatovy",
+ "records": {
+  "Z": "1913"
+ },
+ "points": [
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1913,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

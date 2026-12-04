@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4478",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4478",
+ "signature": "Bykáň 35 – N 1784–1883",
+ "parish": "Bykáň",
+ "records": {
+  "N": "1784–1883"
+ },
+ "points": [
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1815,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1818,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1820,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1822,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1825,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1827,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1829,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1832,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

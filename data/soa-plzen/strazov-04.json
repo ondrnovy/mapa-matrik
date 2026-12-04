@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "strazov-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/strazov-04",
+ "signature": "Strážov 04, Matrika oddaných Index oddaných",
+ "parish": "Strážov",
+ "records": {
+  "O": "1771"
+ },
+ "points": [
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1771,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

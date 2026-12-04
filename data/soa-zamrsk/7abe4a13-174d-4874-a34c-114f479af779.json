@@ -48,6 +48,13 @@
    "by": "vmachek"
   },
   {
+   "scan": 38,
+   "type": "N",
+   "year": 1679,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
    "scan": 42,
    "type": "N",
    "page": "72",
@@ -76,6 +83,13 @@
    "type": "N",
    "page": "367",
    "by": "vmachek"
+  },
+  {
+   "scan": 189,
+   "type": "N",
+   "year": 1689,
+   "months": "VI",
+   "by": "matriky-index"
   },
   {
    "scan": 280,
@@ -118,12 +132,23 @@
    "type": "N",
    "page": "778–779",
    "by": "vmachek"
+  },
+  {
+   "scan": 396,
+   "type": "N",
+   "year": 1704,
+   "months": "III",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "vmachek",
    "date": "2026-11-12"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
   }
  ]
 }

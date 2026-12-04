@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "eb9dcded-71f4-4229-9224-e4de3f14ccd6",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/eb9dcded-71f4-4229-9224-e4de3f14ccd6",
+ "signature": "49-14",
+ "parish": "Hořiněves",
+ "records": {
+  "Z": "1834–1857"
+ },
+ "points": [
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1851,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

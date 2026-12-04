@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "ad50fb72-da77-44ce-ae96-cdd06d8bb153",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ad50fb72-da77-44ce-ae96-cdd06d8bb153",
+ "signature": "800",
+ "parish": "Vilémov",
+ "records": {
+  "O": "1803–1833"
+ },
+ "points": [
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1803,
+   "months": "II",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

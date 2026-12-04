@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "450",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/450",
+ "signature": "Z 1880–1927, kniha č. 11465, původce Buchlovice",
+ "parish": "Buchlovice",
+ "records": {
+  "Z": "1880–1927"
+ },
+ "points": [
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1905,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

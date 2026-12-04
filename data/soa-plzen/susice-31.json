@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "susice-31",
+ "url": "https://www.portafontium.eu/register/soap-pn/susice-31",
+ "signature": "Sušice 31, Matrika zemřelých Index zemřelých",
+ "parish": "Sušice",
+ "records": {
+  "Z": "1940–1943"
+ },
+ "points": [
+  {
+   "scan": 220,
+   "type": "Z",
+   "year": 1940,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 265,
+   "type": "Z",
+   "year": 1943,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "susice-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/susice-12",
+ "signature": "Sušice 12, Matrika narozených Index narozených",
+ "parish": "Sušice",
+ "records": {
+  "N": "1872"
+ },
+ "points": [
+  {
+   "scan": 232,
+   "type": "N",
+   "year": 1872,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

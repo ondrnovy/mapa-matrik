@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "6e163081-54a2-4216-a6dd-963ddbadf414",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/6e163081-54a2-4216-a6dd-963ddbadf414",
+ "signature": "124-16",
+ "parish": "Pecka",
+ "records": {
+  "O": "1800–1824"
+ },
+ "points": [
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1813,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

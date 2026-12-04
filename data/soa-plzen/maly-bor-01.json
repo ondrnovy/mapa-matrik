@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "maly-bor-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/maly-bor-01",
+ "signature": "Malý Bor 01",
+ "parish": "Malý Bor",
+ "records": {
+  "N": "1644–1681",
+  "O": "1644–1681"
+ },
+ "points": [
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1677,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1678,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 226,
+   "type": "O",
+   "year": 1645,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 227,
+   "type": "N",
+   "year": 1647,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 227,
+   "type": "O",
+   "year": 1645,
+   "year_to": 1647,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 228,
+   "type": "O",
+   "year": 1647,
+   "year_to": 1648,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

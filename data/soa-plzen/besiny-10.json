@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "besiny-10",
+ "url": "https://www.portafontium.eu/register/soap-pn/besiny-10",
+ "signature": "Běšiny 10, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Běšiny",
+ "records": {
+  "N": "1828"
+ },
+ "points": [
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1828,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

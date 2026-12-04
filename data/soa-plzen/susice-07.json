@@ -1,0 +1,93 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "susice-07",
+ "url": "https://www.portafontium.eu/register/soap-pn/susice-07",
+ "signature": "Sušice 07, Matrika oddaných",
+ "parish": "Sušice",
+ "records": {
+  "O": "1788–1847"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1788,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1789,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1794,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1813,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1816,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1818,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1830,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 105,
+   "type": "O",
+   "year": 1847,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 146,
+   "type": "O",
+   "year": 1807,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 271,
+   "type": "O",
+   "year": 1831,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

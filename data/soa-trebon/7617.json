@@ -7,10 +7,17 @@
  "signature": "7617",
  "parish": "7617",
  "records": {
-  "O": "1734–1752",
+  "O": "1731–1752",
   "Z": "1744–1751"
  },
  "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1731,
+   "year_to": 1732,
+   "by": "pe-pan"
+  },
   {
    "scan": 13,
    "type": "O",
@@ -314,6 +321,10 @@
   {
    "by": "schranka",
    "date": "2026-11-28"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
   }
  ]
 }

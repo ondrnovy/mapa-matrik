@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "zbynice-10",
+ "url": "https://www.portafontium.eu/register/soap-pn/zbynice-10",
+ "signature": "Zbynice 10, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Zbynice",
+ "records": {
+  "N": "1797–1818",
+  "Z": "1797–1818"
+ },
+ "points": [
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1797,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1818,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

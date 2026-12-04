@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "8836acb0-a58c-41fe-934c-6568042bb041",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/8836acb0-a58c-41fe-934c-6568042bb041",
+ "signature": "2418",
+ "parish": "Skuhrov",
+ "records": {
+  "O": "1784–1829"
+ },
+ "points": [
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1795,
+   "year_to": 1799,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

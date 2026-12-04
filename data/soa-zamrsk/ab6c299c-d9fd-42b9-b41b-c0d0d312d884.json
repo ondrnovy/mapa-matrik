@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "ab6c299c-d9fd-42b9-b41b-c0d0d312d884",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ab6c299c-d9fd-42b9-b41b-c0d0d312d884",
+ "signature": "2399",
+ "parish": "Lučice",
+ "records": {
+  "Z": "1824–1880"
+ },
+ "points": [
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1833,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

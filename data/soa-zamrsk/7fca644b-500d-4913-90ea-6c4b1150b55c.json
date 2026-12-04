@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "7fca644b-500d-4913-90ea-6c4b1150b55c",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7fca644b-500d-4913-90ea-6c4b1150b55c",
+ "signature": "8788",
+ "parish": "Dvůr Králové nad Labem",
+ "records": {
+  "O": "1927–1939"
+ },
+ "points": [
+  {
+   "scan": 195,
+   "type": "O",
+   "year": 1930,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

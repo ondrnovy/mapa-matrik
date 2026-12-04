@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "15572",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/15572",
+ "signature": "Poděbrady 86 – Z 1941–1949",
+ "parish": "Poděbrady",
+ "records": {
+  "Z": "1941–1949"
+ },
+ "points": [
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1948,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

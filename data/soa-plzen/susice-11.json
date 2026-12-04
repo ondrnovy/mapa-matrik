@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "susice-11",
+ "url": "https://www.portafontium.eu/register/soap-pn/susice-11",
+ "signature": "Sušice 11, Matrika narozených",
+ "parish": "Sušice",
+ "records": {
+  "N": "1857"
+ },
+ "points": [
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1857,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

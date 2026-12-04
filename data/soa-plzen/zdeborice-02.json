@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "zdeborice-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/zdeborice-02",
+ "signature": "Zdebořice 02, Matrika narozených Index narozených",
+ "parish": "Zdebořice",
+ "records": {
+  "N": "1761–1784"
+ },
+ "points": [
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1761,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1784,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -7,7 +7,7 @@
  "signature": "Střížov 22 1784-1809",
  "parish": "Střížov 22 1784-1809",
  "records": {
-  "Z": "1784–1799"
+  "Z": "1784–1801"
  },
  "points": [
   {
@@ -64,12 +64,23 @@
    "year": 1797,
    "year_to": 1803,
    "by": "schranka"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1801,
+   "months": "IV",
+   "by": "pe-pan"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-11-28"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
   }
  ]
 }

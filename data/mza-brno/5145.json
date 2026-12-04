@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5145",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5145",
+ "signature": "N 1856 - 1874, kniha č. 5650, sv. IV, původce Mistřín",
+ "parish": "Mistřín",
+ "records": {
+  "N": "1856–1874"
+ },
+ "points": [
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1859,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1868,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

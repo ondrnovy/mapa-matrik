@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "3f5e524b-c8de-4b32-9c3d-ce1d1609f67f",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/3f5e524b-c8de-4b32-9c3d-ce1d1609f67f",
+ "signature": "134-8",
+ "parish": "Pouchov",
+ "records": {
+  "Z": "1834–1865"
+ },
+ "points": [
+  {
+   "scan": 169,
+   "type": "Z",
+   "year": 1864,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

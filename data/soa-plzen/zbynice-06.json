@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "zbynice-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/zbynice-06",
+ "signature": "Zbynice 06, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Zbynice",
+ "records": {
+  "O": "1792"
+ },
+ "points": [
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1792,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "5c27970d-ffb5-4d1b-87f5-4d59d56625ad",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5c27970d-ffb5-4d1b-87f5-4d59d56625ad",
+ "signature": "3059",
+ "parish": "Vilémov",
+ "records": {
+  "N": "1838–1875"
+ },
+ "points": [
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1844,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

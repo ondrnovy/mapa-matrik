@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "6b03bf33-8091-4155-a625-da38f1e179f9",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/6b03bf33-8091-4155-a625-da38f1e179f9",
+ "signature": "397",
+ "parish": "Býšť",
+ "records": {
+  "N": "1794–1811"
+ },
+ "points": [
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1799,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

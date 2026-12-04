@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "1eebcc98-f96d-42af-a3d6-a41e43fcb0e6",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/1eebcc98-f96d-42af-a3d6-a41e43fcb0e6",
+ "signature": "176-2805",
+ "parish": "Voděrady",
+ "records": {
+  "N": "1831–1877"
+ },
+ "points": [
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1838,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

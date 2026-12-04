@@ -283,10 +283,24 @@
   {
    "scan": 57,
    "type": "O",
+   "year": 1725,
+   "year_to": 1726,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 57,
+   "type": "O",
    "year": 1727,
    "year_to": 1728,
    "months": "XI–II",
    "by": "schranka"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1726,
+   "months": "IV–IX",
+   "by": "pe-pan"
   },
   {
    "scan": 58,
@@ -314,6 +328,10 @@
   {
    "by": "schranka",
    "date": "2026-11-28"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
   }
  ]
 }

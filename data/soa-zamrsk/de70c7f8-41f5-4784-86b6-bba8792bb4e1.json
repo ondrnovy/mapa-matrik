@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "de70c7f8-41f5-4784-86b6-bba8792bb4e1",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/de70c7f8-41f5-4784-86b6-bba8792bb4e1",
+ "signature": "53-7391",
+ "parish": "Hronov",
+ "records": {
+  "O": "1862–1901"
+ },
+ "points": [
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1865,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}

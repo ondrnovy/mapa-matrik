@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "susice-27",
+ "url": "https://www.portafontium.eu/register/soap-pn/susice-27",
+ "signature": "Sušice 27, Matrika zemřelých Index zemřelých",
+ "parish": "Sušice",
+ "records": {
+  "Z": "1919"
+ },
+ "points": [
+  {
+   "scan": 216,
+   "type": "Z",
+   "year": 1919,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

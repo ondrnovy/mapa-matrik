@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8956",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8956",
+ "signature": "Mšec 24 – N 1846–1885",
+ "parish": "Mšec",
+ "records": {
+  "N": "1846–1885"
+ },
+ "points": [
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1880,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-04"
+  }
+ ]
+}
