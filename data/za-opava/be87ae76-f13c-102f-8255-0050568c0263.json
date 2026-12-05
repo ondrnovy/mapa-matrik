@@ -1,0 +1,81 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be87ae76-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be87ae76-f13c-102f-8255-0050568c0263",
+ "signature": "VM VIII 4",
+ "parish": "Rožnov pod Radhoštěm",
+ "district": "Vsetín",
+ "places": [
+  "Rožnov pod Radhoštěm",
+  "Brňov",
+  "Dolní Bečva",
+  "Horní Bečva",
+  "Hutisko",
+  "Solanec pod Soláněm",
+  "Tylovice",
+  "Velké Karlovice",
+  "Vigantice"
+ ],
+ "place_codes": {
+  "Rožnov pod Radhoštěm": 414808,
+  "Dolní Bečva": 28525,
+  "Horní Bečva": 42161,
+  "Hutisko": 50016,
+  "Solanec pod Soláněm": 50067,
+  "Velké Karlovice": 179019
+ },
+ "records": {
+  "O": "1673–1746"
+ },
+ "points": [
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1730,
+   "months": "VI–X",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 138,
+   "type": "O",
+   "year": 1730,
+   "year_to": 1731,
+   "months": "X 1730 – I 1731",
+   "note": "pravá strana „Anno 1731“",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1731,
+   "months": "IX–XI",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 141,
+   "type": "O",
+   "year": 1731,
+   "year_to": 1732,
+   "months": "XII 1731 – II 1732",
+   "note": "„Anno 1732“",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 145,
+   "type": "O",
+   "year": 1733,
+   "year_to": 1734,
+   "months": "VIII 1733 – I 1734",
+   "note": "„Anno 1734“ na pravé straně dole",
+   "by": "strbackatomas"
+  }
+ ],
+ "sources": [
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-05"
+  }
+ ]
+}

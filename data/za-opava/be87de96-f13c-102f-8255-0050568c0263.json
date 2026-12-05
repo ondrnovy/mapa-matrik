@@ -709,6 +709,48 @@
    "type": "iN",
    "note": "rejstřík podle stránek, ne podle let",
    "by": "strbackatomas"
+  },
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1789,
+   "months": "I–VI",
+   "page": "fol. 4–5",
+   "place": "Halenkov",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1805,
+   "months": "VII–VIII",
+   "page": "84–85",
+   "place": "Halenkov",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 215,
+   "type": "iN",
+   "year": 1789,
+   "year_to": 1819,
+   "note": "rejstřík A (neúplný)",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 220,
+   "type": "iN",
+   "year": 1789,
+   "year_to": 1819,
+   "note": "rejstřík M (neúplný, chybí str. ~40–120)",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 221,
+   "type": "iN",
+   "year": 1789,
+   "year_to": 1819,
+   "note": "rejstřík O/P",
+   "by": "strbackatomas"
   }
  ],
  "sources": [
@@ -723,6 +765,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-24"
+  },
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-05"
   }
  ]
 }
