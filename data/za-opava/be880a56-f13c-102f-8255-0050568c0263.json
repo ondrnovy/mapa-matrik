@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be880a56-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be880a56-f13c-102f-8255-0050568c0263",
+ "signature": "Vs IX 7",
+ "parish": "Velké Karlovice",
+ "district": "Vsetín",
+ "places": [
+  "Horní Bečva",
+  "Prostřední Bečva",
+  "Solanec pod Soláněm",
+  "Velké Karlovice"
+ ],
+ "place_codes": {
+  "Horní Bečva": 42161,
+  "Prostřední Bečva": 133752,
+  "Solanec pod Soláněm": 50067,
+  "Velké Karlovice": 179019
+ },
+ "records": {
+  "Z": "1786–1884",
+  "iZ": "1786–1884"
+ },
+ "points": [
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1796,
+   "year_to": 1797,
+   "months": "X 1796 – I 1797",
+   "page": "76–77",
+   "note": "Karlovice; str. 76 = X–XII 1796, str. 77 = I 1797",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1798,
+   "page": "84–85",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1814,
+   "months": "III–V",
+   "page": "164–165",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 168,
+   "type": "Z",
+   "year": 1841,
+   "year_to": 1842,
+   "page": "324–325",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 212,
+   "type": "iZ",
+   "year": 1786,
+   "page": "1",
+   "note": "začátek rejstříku (A), rejstřík 1786–1805: K na str. 7–9",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 216,
+   "type": "iZ",
+   "year": 1786,
+   "year_to": 1806,
+   "page": "8–9",
+   "note": "rejstřík K; čísla v rejstříku = strany knihy",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 230,
+   "type": "iZ",
+   "year": 1806,
+   "year_to": 1829,
+   "page": "36–37",
+   "note": "rejstřík K 1806–1829",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 231,
+   "type": "iZ",
+   "year": 1806,
+   "year_to": 1843,
+   "page": "38",
+   "note": "rejstřík L",
+   "by": "strbackatomas"
+  }
+ ],
+ "sources": [
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-05"
+  }
+ ]
+}

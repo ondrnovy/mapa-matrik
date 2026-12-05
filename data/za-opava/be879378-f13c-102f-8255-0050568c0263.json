@@ -1,0 +1,333 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be879378-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be879378-f13c-102f-8255-0050568c0263",
+ "signature": "VM V 1",
+ "parish": "Hutisko",
+ "district": "Vsetín",
+ "places": [
+  "Hutisko",
+  "Solanec pod Soláněm"
+ ],
+ "place_codes": {
+  "Hutisko": 50016,
+  "Solanec pod Soláněm": 50067
+ },
+ "records": {
+  "N": "1744–1791"
+ },
+ "notes": [
+  "Křty od VIII 1744 (sn. 5); oddaní od sn. 428 (I 1733), zemřelí asi od sn. 700."
+ ],
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1744,
+   "months": "VIII",
+   "note": "fara Hutisko; první strana křtů (křty až od 1744)",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1744,
+   "months": "IX–X",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1744,
+   "months": "X–XI",
+   "page": "5",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1744,
+   "months": "XI–XII",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1744,
+   "year_to": 1745,
+   "months": "XII–I",
+   "page": "6",
+   "note": "„Anno 1745 Januarius“",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1745,
+   "months": "I",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1747,
+   "months": "I",
+   "page": "21",
+   "note": "„Anno 1747 Januarius“",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1747,
+   "months": "III",
+   "page": "22",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1747,
+   "months": "IV",
+   "page": "23",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1747,
+   "months": "XI–XII",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1747,
+   "year_to": 1748,
+   "months": "XII–I",
+   "page": "27",
+   "note": "„Januarius Anno 1748“",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 300,
+   "type": "N",
+   "year": 1766,
+   "months": "IX–X",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 428,
+   "type": "O",
+   "year": 1733,
+   "months": "I–II",
+   "page": "216",
+   "note": "první strana oddaných",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 429,
+   "type": "O",
+   "year": 1733,
+   "year_to": 1734,
+   "months": "IV–I",
+   "note": "„Anno 1734“ dole",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 430,
+   "type": "O",
+   "year": 1734,
+   "months": "I–II",
+   "page": "217",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 431,
+   "type": "O",
+   "year": 1734,
+   "months": "II–VIII",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 432,
+   "type": "O",
+   "year": 1734,
+   "year_to": 1735,
+   "months": "IX–I",
+   "page": "218",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 433,
+   "type": "O",
+   "year": 1735,
+   "months": "I–II",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 434,
+   "type": "O",
+   "year": 1735,
+   "months": "II–VII",
+   "page": "219",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 435,
+   "type": "O",
+   "year": 1735,
+   "months": "VII–IX",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 436,
+   "type": "O",
+   "year": 1735,
+   "year_to": 1736,
+   "months": "XI–II",
+   "page": "220",
+   "note": "„Januarius Anni 1736“",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 437,
+   "type": "O",
+   "year": 1736,
+   "months": "II–VIII",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 438,
+   "type": "O",
+   "year": 1736,
+   "months": "IX–XII",
+   "page": "221",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 439,
+   "type": "O",
+   "year": 1736,
+   "year_to": 1737,
+   "months": "XII–VI",
+   "note": "„Januarius 1737“",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 440,
+   "type": "O",
+   "year": 1737,
+   "months": "VII–X",
+   "page": "222",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 441,
+   "type": "O",
+   "year": 1737,
+   "months": "X–XI",
+   "note": "„Anno 1738“ dole",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 442,
+   "type": "O",
+   "year": 1738,
+   "months": "I–V",
+   "page": "223",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 443,
+   "type": "O",
+   "year": 1738,
+   "months": "VI–XI",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 444,
+   "type": "O",
+   "year": 1738,
+   "year_to": 1739,
+   "months": "XI–I",
+   "page": "224",
+   "note": "„Anno Domini 1739“",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 445,
+   "type": "O",
+   "year": 1739,
+   "months": "I–IX",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 446,
+   "type": "O",
+   "year": 1739,
+   "year_to": 1740,
+   "months": "X–II",
+   "page": "225",
+   "note": "„Anno Domini 1740“",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 447,
+   "type": "O",
+   "year": 1740,
+   "months": "II–VI",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 448,
+   "type": "O",
+   "year": 1740,
+   "months": "VII–IX",
+   "page": "226",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 449,
+   "type": "O",
+   "year": 1740,
+   "months": "IX–XI",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 450,
+   "type": "O",
+   "year": 1740,
+   "year_to": 1741,
+   "months": "XI–I",
+   "page": "227",
+   "note": "„Anno 1741“",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 600,
+   "type": "O",
+   "year": 1782,
+   "year_to": 1783,
+   "page": "309",
+   "note": "„Annus 1783“ uprostřed",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 880,
+   "type": "Z",
+   "year": 1771,
+   "months": "VII–VIII",
+   "note": "nový formulář od 1771",
+   "by": "strbackatomas"
+  }
+ ],
+ "sources": [
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-05"
+  }
+ ]
+}
