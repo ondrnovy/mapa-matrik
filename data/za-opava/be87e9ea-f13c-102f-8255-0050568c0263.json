@@ -38,10 +38,27 @@
    "by": "strbackatomas"
   },
   {
+   "scan": 14,
+   "type": "O",
+   "year": 1789,
+   "months": "II",
+   "page": "17–18",
+   "by": "strbackatomas"
+  },
+  {
    "scan": 21,
    "type": "O",
    "year": 1793,
    "months": "IV",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1795,
+   "months": "I–VI",
+   "page": "fol. 37–38",
+   "place": "Hovězí",
    "by": "strbackatomas"
   },
   {
@@ -129,6 +146,15 @@
    "by": "strbackatomas"
   },
   {
+   "scan": 51,
+   "type": "O",
+   "year": 1818,
+   "year_to": 1819,
+   "page": "86–87",
+   "note": "fol. 87 = 1819 (II–IX)",
+   "by": "strbackatomas"
+  },
+  {
    "scan": 53,
    "type": "O",
    "year": 1820,
@@ -141,6 +167,16 @@
    "type": "O",
    "year": 1821,
    "months": "III",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1821,
+   "year_to": 1822,
+   "months": "–II",
+   "page": "92–93",
+   "note": "vpravo dole začátek 1822",
    "by": "strbackatomas"
   },
   {
@@ -182,6 +218,15 @@
    "year_to": 1817,
    "place": "Hovězí",
    "letters": "H",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 71,
+   "type": "iO",
+   "year": 1784,
+   "year_to": 1829,
+   "page": "J",
+   "note": "rejstřík J Hovězí (vpravo)",
    "by": "strbackatomas"
   },
   {
@@ -227,42 +272,6 @@
    "type": "iO",
    "letters": "K",
    "by": "strbackatomas"
-  },
-  {
-   "scan": 71,
-   "type": "iO",
-   "year": 1784,
-   "year_to": 1829,
-   "page": "J",
-   "note": "rejstřík J Hovězí (vpravo)",
-   "by": "strbackatomas"
-  },
-  {
-   "scan": 51,
-   "type": "O",
-   "year": 1818,
-   "year_to": 1819,
-   "page": "86–87",
-   "note": "fol. 87 = 1819 (II–IX)",
-   "by": "strbackatomas"
-  },
-  {
-   "scan": 54,
-   "type": "O",
-   "year": 1821,
-   "year_to": 1822,
-   "months": "–II",
-   "page": "92–93",
-   "note": "vpravo dole začátek 1822",
-   "by": "strbackatomas"
-  },
-  {
-   "scan": 14,
-   "type": "O",
-   "year": 1789,
-   "months": "II",
-   "page": "17–18",
-   "by": "strbackatomas"
   }
  ],
  "sources": [
@@ -273,6 +282,10 @@
   {
    "by": "strbackatomas",
    "date": "2026-12-05"
+  },
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-06"
   }
  ]
 }

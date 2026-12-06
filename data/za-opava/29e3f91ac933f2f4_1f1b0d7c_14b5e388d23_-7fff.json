@@ -19,6 +19,55 @@
  },
  "points": [
   {
+   "scan": 25,
+   "type": "Z",
+   "year": 1929,
+   "months": "IX",
+   "page": "str. 48–49",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1931,
+   "months": "VIII–X",
+   "page": "str. 66–67",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1932,
+   "months": "VI–VIII",
+   "page": "str. 74–75",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1932,
+   "months": "X–XI",
+   "page": "str. 76–77",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1932,
+   "year_to": 1933,
+   "months": "XII–I",
+   "page": "str. 78–79",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1933,
+   "months": "III–IV",
+   "page": "str. 80–81",
+   "by": "strbackatomas"
+  },
+  {
    "scan": 59,
    "type": "Z",
    "year": 1938,
@@ -31,6 +80,14 @@
    "year": 1939,
    "months": "XII",
    "by": "FiikCz"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1941,
+   "months": "I–III",
+   "page": "str. 144–145",
+   "by": "strbackatomas"
   },
   {
    "scan": 92,
@@ -52,12 +109,24 @@
    "year": 1946,
    "months": "VI",
    "by": "FiikCz"
+  },
+  {
+   "scan": 122,
+   "type": "iZ",
+   "letters": "K",
+   "year": 1925,
+   "year_to": 1940,
+   "by": "strbackatomas"
   }
  ],
  "sources": [
   {
    "by": "FiikCz",
    "date": "2026-11-24"
+  },
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-06"
   }
  ]
 }

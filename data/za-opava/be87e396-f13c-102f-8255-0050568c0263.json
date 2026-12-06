@@ -201,6 +201,22 @@
    "by": "FiikCz"
   },
   {
+   "scan": 183,
+   "type": "Z",
+   "year": 1894,
+   "months": "III–VII",
+   "page": "str. 364–365",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 184,
+   "type": "Z",
+   "year": 1894,
+   "months": "VII–VIII",
+   "page": "str. 366–367",
+   "by": "strbackatomas"
+  },
+  {
    "scan": 185,
    "type": "Z",
    "year": 1894,
@@ -211,12 +227,6 @@
    "scan": 192,
    "type": "iZ",
    "letters": "G",
-   "by": "FiikCz"
-  },
-  {
-   "scan": 202,
-   "type": "iZ",
-   "letters": "Š",
    "by": "FiikCz"
   },
   {
@@ -236,6 +246,28 @@
    "page": "rejstřík H",
    "note": "rejstřík úmrtí H",
    "by": "strbackatomas"
+  },
+  {
+   "scan": 197,
+   "type": "iZ",
+   "letters": "K",
+   "year": 1856,
+   "year_to": 1894,
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 199,
+   "type": "iZ",
+   "letters": "M–N",
+   "year": 1856,
+   "year_to": 1894,
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 202,
+   "type": "iZ",
+   "letters": "Š",
+   "by": "FiikCz"
   }
  ],
  "sources": [
@@ -254,6 +286,10 @@
   {
    "by": "strbackatomas",
    "date": "2026-12-05"
+  },
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-06"
   }
  ]
 }

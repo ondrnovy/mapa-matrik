@@ -74,6 +74,49 @@
    "by": "FiikCz"
   },
   {
+   "scan": 13,
+   "type": "O",
+   "year": 1805,
+   "year_to": 1806,
+   "page": "str. 22–23",
+   "place": "Halenkov",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1806,
+   "page": "str. 24–25",
+   "place": "Halenkov",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1806,
+   "year_to": 1807,
+   "page": "str. 26–27",
+   "place": "Halenkov",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1807,
+   "year_to": 1808,
+   "page": "str. 28–29",
+   "place": "Halenkov",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1809,
+   "page": "str. 30–31",
+   "place": "Halenkov",
+   "by": "strbackatomas"
+  },
+  {
    "scan": 18,
    "type": "O",
    "year": 1810,
@@ -155,12 +198,55 @@
    "by": "strbackatomas"
   },
   {
+   "scan": 31,
+   "type": "O",
+   "year": 1824,
+   "year_to": 1826,
+   "months": "XI 1824 – XI 1826",
+   "page": "fol. 58–59",
+   "note": "Halenkov, konec oddílu",
+   "by": "strbackatomas"
+  },
+  {
    "scan": 34,
    "type": "O",
    "year": 1789,
    "year_to": 1790,
    "place": "Hovězí",
    "by": "FiikCz"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1804,
+   "year_to": 1805,
+   "place": "Hovězí",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1806,
+   "page": "str. 82–83",
+   "place": "Hovězí",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1807,
+   "page": "str. 84–85",
+   "place": "Hovězí",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1808,
+   "year_to": 1809,
+   "page": "str. 86–87",
+   "place": "Hovězí",
+   "by": "strbackatomas"
   },
   {
    "scan": 53,
@@ -205,17 +291,17 @@
   },
   {
    "scan": 58,
-   "type": "O",
-   "year": 1798,
+   "type": "iO",
    "place": "Hovězí",
-   "note": "začátek oddílu Hovězí",
+   "note": "rejstřík oddílu Hovězí od 1798",
    "by": "strbackatomas"
   },
   {
    "scan": 58,
-   "type": "iO",
+   "type": "O",
+   "year": 1798,
    "place": "Hovězí",
-   "note": "rejstřík oddílu Hovězí od 1798",
+   "note": "začátek oddílu Hovězí",
    "by": "strbackatomas"
   },
   {
@@ -227,17 +313,17 @@
   },
   {
    "scan": 60,
-   "type": "O",
-   "year": 1789,
-   "place": "Nový Hrozenkov",
-   "note": "začátek oddílu Nový Hrozenkov (pravá strana)",
+   "type": "iO",
+   "place": "Hovězí",
+   "note": "rejstřík oddílu Hovězí od 1798 (levá strana)",
    "by": "strbackatomas"
   },
   {
    "scan": 60,
-   "type": "iO",
-   "place": "Hovězí",
-   "note": "rejstřík oddílu Hovězí od 1798 (levá strana)",
+   "type": "O",
+   "year": 1789,
+   "place": "Nový Hrozenkov",
+   "note": "začátek oddílu Nový Hrozenkov (pravá strana)",
    "by": "strbackatomas"
   },
   {
@@ -282,16 +368,6 @@
    "letters": "S",
    "place": "Halenkov",
    "by": "FiikCz"
-  },
-  {
-   "scan": 31,
-   "type": "O",
-   "year": 1824,
-   "year_to": 1826,
-   "months": "XI 1824 – XI 1826",
-   "page": "fol. 58–59",
-   "note": "Halenkov, konec oddílu",
-   "by": "strbackatomas"
   }
  ],
  "sources": [
@@ -310,6 +386,10 @@
   {
    "by": "strbackatomas",
    "date": "2026-12-05"
+  },
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-06"
   }
  ]
 }
