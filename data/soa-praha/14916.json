@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14916",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14916",
+ "signature": "Dobrovice 56, Z 1928–1949",
+ "parish": "Dobrovice",
+ "records": {
+  "Z": "1928–1949"
+ },
+ "points": [
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1937,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14908",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14908",
+ "signature": "Dobrovice 54, O 1921–1949",
+ "parish": "Dobrovice",
+ "records": {
+  "O": "1921–1949"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1925,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ]
+}

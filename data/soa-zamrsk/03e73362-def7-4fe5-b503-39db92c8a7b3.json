@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "03e73362-def7-4fe5-b503-39db92c8a7b3",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/03e73362-def7-4fe5-b503-39db92c8a7b3",
+ "signature": "1653",
+ "parish": "Polička",
+ "records": {
+  "N": "1764–1784"
+ },
+ "points": [
+  {
+   "scan": 231,
+   "type": "N",
+   "year": 1775,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ]
+}

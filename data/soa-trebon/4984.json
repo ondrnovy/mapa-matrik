@@ -7,7 +7,7 @@
  "signature": "Křemže 6 N 1802-1841",
  "parish": "Křemže 6 N 1802-1841",
  "records": {
-  "N": "1803–1819"
+  "N": "1803–1820"
  },
  "points": [
   {
@@ -88,6 +88,13 @@
    "by": "schranka"
   },
   {
+   "scan": 118,
+   "type": "N",
+   "year": 1814,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
    "scan": 119,
    "type": "N",
    "year": 1817,
@@ -100,12 +107,23 @@
    "year": 1819,
    "year_to": 1822,
    "by": "schranka"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1820,
+   "months": "II",
+   "by": "pe-pan"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-11-28"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
   }
  ]
 }

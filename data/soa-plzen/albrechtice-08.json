@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "albrechtice-08",
+ "url": "https://www.portafontium.eu/register/soap-pn/albrechtice-08",
+ "signature": "Albrechtice 08, Matrika narozených",
+ "parish": "Albrechtice",
+ "records": {
+  "N": "1810–1822"
+ },
+ "points": [
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1810,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1822,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1814,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

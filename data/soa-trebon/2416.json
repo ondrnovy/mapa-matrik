@@ -6,7 +6,9 @@
  "url": "https://digi.ceskearchivy.cz/2416",
  "signature": "Boršov nad Vltavou 25 1701-1949",
  "parish": "Boršov nad Vltavou 25 1701-1949",
- "records": {},
+ "records": {
+  "N": "1822–1868"
+ },
  "points": [
   {
    "scan": 20,
@@ -56,6 +58,13 @@
   },
   {
    "scan": 73,
+   "type": "N",
+   "year": 1822,
+   "year_to": 1868,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 73,
    "type": "iN",
    "year": 1817,
    "year_to": 1883,
@@ -75,6 +84,10 @@
   {
    "by": "schranka",
    "date": "2026-11-28"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
   }
  ]
 }

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "12241719-4193-43ca-9006-6faa1f4f0494",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/12241719-4193-43ca-9006-6faa1f4f0494",
+ "signature": "577",
+ "parish": "Habry",
+ "records": {
+  "N": "1819–1827"
+ },
+ "points": [
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1826,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ]
+}

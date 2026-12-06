@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "zihobce-08",
+ "url": "https://www.portafontium.eu/register/soap-pn/zihobce-08",
+ "signature": "Žihobce 08, Matrika zemřelých",
+ "parish": "Žihobce",
+ "records": {
+  "Z": "1839"
+ },
+ "points": [
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1839,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

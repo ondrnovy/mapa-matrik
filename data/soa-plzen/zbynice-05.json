@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "zbynice-05",
+ "url": "https://www.portafontium.eu/register/soap-pn/zbynice-05",
+ "signature": "Zbynice 05, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Zbynice",
+ "records": {
+  "N": "1770–1772",
+  "O": "1770–1772"
+ },
+ "points": [
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1772,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 138,
+   "type": "O",
+   "year": 1770,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

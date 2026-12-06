@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "bd32c3f6-8ffe-424d-b95f-f31e6707d373",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/bd32c3f6-8ffe-424d-b95f-f31e6707d373",
+ "signature": "96-3",
+ "parish": "Machov",
+ "records": {
+  "N": "1784–1846",
+  "O": "1784–1846",
+  "Z": "1784–1846"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1792,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1806,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1831,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1831,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 182,
+   "type": "Z",
+   "year": 1837,
+   "months": "II",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "c84739a2-dd1b-4686-bd71-426c9c326629",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c84739a2-dd1b-4686-bd71-426c9c326629",
+ "signature": "190-9",
+ "parish": "Žlunice",
+ "records": {
+  "O": "1785–1828"
+ },
+ "points": [
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1817,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ]
+}

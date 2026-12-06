@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "tynec-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/tynec-02",
+ "signature": "Týnec 02, Matrika narozených",
+ "parish": "Týnec",
+ "records": {
+  "N": "1708–1730"
+ },
+ "points": [
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1708,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1719,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1730,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

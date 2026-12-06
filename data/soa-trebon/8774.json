@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8774",
+ "url": "https://digi.ceskearchivy.cz/8774",
+ "signature": "Zdíkovec 2 1781-1802",
+ "parish": "Zdíkovec 2",
+ "records": {
+  "N": "1781–1802"
+ },
+ "points": [
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1789,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1796,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1799,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "41836205-caee-43cc-ab27-e2188c924ab5",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/41836205-caee-43cc-ab27-e2188c924ab5",
+ "signature": "6571",
+ "parish": "Vápno",
+ "records": {
+  "O": "1876–1910"
+ },
+ "points": [
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1884,
+   "months": "VIII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ]
+}

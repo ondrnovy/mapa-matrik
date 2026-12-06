@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "566097a9-6053-48dc-9abc-ebc33b43dfd1",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/566097a9-6053-48dc-9abc-ebc33b43dfd1",
+ "signature": "5886",
+ "parish": "Česká Bělá",
+ "records": {
+  "O": "1785–1907"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1809,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1826,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1856,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1879,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ]
+}

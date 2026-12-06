@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "susice-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/susice-01",
+ "signature": "Sušice 01, Matrika narozených",
+ "parish": "Sušice",
+ "records": {
+  "N": "1702–1711"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1702,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1707,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1711,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klatovy-29",
+ "url": "https://www.portafontium.eu/register/soap-pn/klatovy-29",
+ "signature": "Klatovy 29, Matrika zemřelých",
+ "parish": "Klatovy",
+ "records": {
+  "Z": "1850–1871"
+ },
+ "points": [
+  {
+   "scan": 171,
+   "type": "Z",
+   "year": 1867,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ]
+}

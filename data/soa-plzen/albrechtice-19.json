@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "albrechtice-19",
+ "url": "https://www.portafontium.eu/register/soap-pn/albrechtice-19",
+ "signature": "Albrechtice 19, Matrika narozených",
+ "parish": "Albrechtice",
+ "records": {
+  "N": "1909–1914"
+ },
+ "points": [
+  {
+   "scan": 284,
+   "type": "N",
+   "year": 1909,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 367,
+   "type": "N",
+   "year": 1914,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

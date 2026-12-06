@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "chlistov-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/chlistov-03",
+ "signature": "Chlístov 03, Matrika narozených, oddaných a zemřelých s indexy 1784–1835",
+ "parish": "Chlístov",
+ "records": {
+  "O": "1784–1835"
+ },
+ "points": [
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1801,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ]
+}

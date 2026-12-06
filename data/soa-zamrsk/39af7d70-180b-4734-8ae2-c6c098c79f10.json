@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "39af7d70-180b-4734-8ae2-c6c098c79f10",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/39af7d70-180b-4734-8ae2-c6c098c79f10",
+ "signature": "6554",
+ "parish": "Zdechovice",
+ "records": {
+  "N": "1890–1901"
+ },
+ "points": [
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1893,
+   "months": "VII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ]
+}

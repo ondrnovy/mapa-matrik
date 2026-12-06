@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4504",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4504",
+ "signature": "Bykáň 61 – Z 1784–1898",
+ "parish": "Bykáň",
+ "records": {
+  "Z": "1784–1898"
+ },
+ "points": [
+  {
+   "scan": 129,
+   "type": "Z",
+   "year": 1877,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 152,
+   "type": "Z",
+   "year": 1890,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 156,
+   "type": "Z",
+   "year": 1892,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 157,
+   "type": "Z",
+   "year": 1892,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 158,
+   "type": "Z",
+   "year": 1893,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14844",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14844",
+ "signature": "Mladá Boleslav okresní úřad 12, O 1940–1948",
+ "parish": "Mladá Boleslav okresní úřad",
+ "records": {
+  "O": "1940–1948"
+ },
+ "points": [
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1941,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ]
+}

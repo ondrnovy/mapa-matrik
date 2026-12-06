@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8797",
+ "url": "https://digi.ceskearchivy.cz/8797",
+ "signature": "Zdíkovec 26 – Z 1780–1818",
+ "parish": "Zdíkovec 26 –",
+ "records": {
+  "Z": "1780–1818"
+ },
+ "points": [
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1796,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1803,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ]
+}

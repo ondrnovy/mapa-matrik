@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klatovy-51",
+ "url": "https://www.portafontium.eu/register/soap-pn/klatovy-51",
+ "signature": "Klatovy 51, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Klatovy",
+ "records": {
+  "N": "1819"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1819,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

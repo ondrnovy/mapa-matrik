@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "fdbcf250-e756-4b60-a6e7-0a5c15a4c50e",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/fdbcf250-e756-4b60-a6e7-0a5c15a4c50e",
+ "signature": "53-1",
+ "parish": "Hronov",
+ "records": {
+  "N": "1751–1784",
+  "O": "1751–1784",
+  "Z": "1751–1784"
+ },
+ "points": [
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1765,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1766,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1752,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 104,
+   "type": "O",
+   "year": 1770,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 116,
+   "type": "O",
+   "year": 1781,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 217,
+   "type": "Z",
+   "year": 1783,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ]
+}

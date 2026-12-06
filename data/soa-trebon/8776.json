@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8776",
+ "url": "https://digi.ceskearchivy.cz/8776",
+ "signature": "Zdíkovec 4, matrika narozených 1823–1829",
+ "parish": "Zdíkovec",
+ "records": {
+  "N": "1823–1829"
+ },
+ "points": [
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1824,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ]
+}

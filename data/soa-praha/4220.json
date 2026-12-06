@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4220",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4220",
+ "signature": "Březina 04, N 1821–1879",
+ "parish": "Březina",
+ "records": {
+  "N": "1821–1879"
+ },
+ "points": [
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1832,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ]
+}

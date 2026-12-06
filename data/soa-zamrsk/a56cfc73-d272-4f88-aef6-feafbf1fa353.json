@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a56cfc73-d272-4f88-aef6-feafbf1fa353",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a56cfc73-d272-4f88-aef6-feafbf1fa353",
+ "signature": "171-9",
+ "parish": "Velký Uhřínov",
+ "records": {
+  "Z": "1784–1847"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1790,
+   "months": "II",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ]
+}

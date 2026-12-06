@@ -7,7 +7,7 @@
  "signature": "Střížov 21 O 1852-1925",
  "parish": "Střížov 21 O 1852-1925",
  "records": {
-  "O": "1887–1888"
+  "O": "1887–1893"
  },
  "points": [
   {
@@ -42,12 +42,23 @@
    "year": 1888,
    "months": "I",
    "by": "schranka"
+  },
+  {
+   "scan": 234,
+   "type": "O",
+   "year": 1893,
+   "months": "IX–XI",
+   "by": "pe-pan"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-11-28"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
   }
  ]
 }

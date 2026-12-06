@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "chlistov-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/chlistov-01",
+ "signature": "Chlístov 01, Matrika narozených Matrika oddaných Matrika zemřelých Index narozených Index oddaných Index zemřelých",
+ "parish": "Chlístov",
+ "records": {
+  "N": "1789–1799",
+  "O": "1789–1799",
+  "Z": "1789–1799"
+ },
+ "points": [
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1796,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1789,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1792,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1799,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

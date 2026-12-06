@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5082",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5082",
+ "signature": "O 1762 - 1830, kniha č. 5519, sv. II, původce Kyjov",
+ "parish": "Kyjov",
+ "records": {
+  "O": "1762–1830"
+ },
+ "points": [
+  {
+   "scan": 163,
+   "type": "O",
+   "year": 1796,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 190,
+   "type": "O",
+   "year": 1810,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 211,
+   "type": "O",
+   "year": 1794,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ]
+}
