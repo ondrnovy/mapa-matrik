@@ -7,7 +7,7 @@
  "signature": "7616",
  "parish": "7616",
  "records": {
-  "O": "1662–1728"
+  "O": "1662–1731"
  },
  "points": [
   {
@@ -277,12 +277,72 @@
    "year": 1728,
    "months": "I–VI",
    "by": "schranka"
+  },
+  {
+   "scan": 68,
+   "type": "O",
+   "year": 1728,
+   "months": "VIII–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1728,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1729,
+   "months": "I–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1729,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1729,
+   "year_to": 1730,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1730,
+   "months": "II–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 75,
+   "type": "O",
+   "year": 1730,
+   "year_to": 1731,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 76,
+   "type": "O",
+   "year": 1731,
+   "months": "IV–VI",
+   "by": "pe-pan"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-11-28"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
   }
  ]
 }

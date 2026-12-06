@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klatovy-20",
+ "url": "https://www.portafontium.eu/register/soap-pn/klatovy-20",
+ "signature": "Klatovy 20, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Klatovy",
+ "records": {
+  "N": "1839"
+ },
+ "points": [
+  {
+   "scan": 208,
+   "type": "N",
+   "year": 1839,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

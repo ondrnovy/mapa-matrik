@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4224",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4224",
+ "signature": "Březina 08, N 1860–1880",
+ "parish": "Březina",
+ "records": {
+  "N": "1860–1880"
+ },
+ "points": [
+  {
+   "scan": 151,
+   "type": "N",
+   "year": 1874,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "tynec-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/tynec-03",
+ "signature": "Týnec 03, Matrika oddaných Matrika zemřelých",
+ "parish": "Týnec",
+ "records": {
+  "O": "1754–1756"
+ },
+ "points": [
+  {
+   "scan": 151,
+   "type": "O",
+   "year": 1754,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 153,
+   "type": "O",
+   "year": 1756,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

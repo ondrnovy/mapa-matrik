@@ -38,6 +38,13 @@
  "language": "němčina",
  "points": [
   {
+   "scan": 52,
+   "type": "O",
+   "year": 1841,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
    "scan": 70,
    "type": "O",
    "year": 1831,
@@ -45,6 +52,13 @@
    "page": "str. 175–176",
    "place": "Budětice",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 76,
+   "type": "O",
+   "year": 1849,
+   "months": "II",
+   "by": "matriky-index"
   },
   {
    "scan": 85,
@@ -80,6 +94,10 @@
   {
    "by": "ondrnovy",
    "date": "2026-11-26"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
   }
  ]
 }

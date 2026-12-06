@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "15c96967-be09-4a35-ba5c-2c265d389e50",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/15c96967-be09-4a35-ba5c-2c265d389e50",
+ "signature": "M-11",
+ "parish": "Moravská Třebová",
+ "records": {
+  "N": "1668–1823"
+ },
+ "points": [
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1812,
+   "months": "II",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ]
+}

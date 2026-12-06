@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "cf69a077-f46f-4f42-ac3b-4b84d5e2502a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/cf69a077-f46f-4f42-ac3b-4b84d5e2502a",
+ "signature": "7935",
+ "parish": "Vysoké Chvojno",
+ "records": {
+  "Z": "1860–1924"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1861,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1884,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1899,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ]
+}

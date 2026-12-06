@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5020",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5020",
+ "signature": "N fara Ježov",
+ "parish": "Ježov",
+ "records": {
+  "N": "1759"
+ },
+ "points": [
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1759,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

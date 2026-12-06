@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "15552",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/15552",
+ "signature": "Poděbrady 77, O 1891–1949",
+ "parish": "Poděbrady",
+ "records": {
+  "O": "1891–1949"
+ },
+ "points": [
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1902,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ]
+}

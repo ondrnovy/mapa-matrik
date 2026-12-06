@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "319c1781-404b-409a-bd28-deb034dbab7d",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/319c1781-404b-409a-bd28-deb034dbab7d",
+ "signature": "91-1",
+ "parish": "Lískovice",
+ "records": {
+  "N": "1787–1814"
+ },
+ "points": [
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1812,
+   "months": "IV",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ]
+}

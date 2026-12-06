@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klatovy-74",
+ "url": "https://www.portafontium.eu/register/soap-pn/klatovy-74",
+ "signature": "Klatovy 74, Matrika narozených",
+ "parish": "Klatovy",
+ "records": {
+  "N": "1897–1900"
+ },
+ "points": [
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1897,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1898,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 227,
+   "type": "N",
+   "year": 1900,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

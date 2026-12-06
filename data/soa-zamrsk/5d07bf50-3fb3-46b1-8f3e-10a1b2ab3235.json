@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "5d07bf50-3fb3-46b1-8f3e-10a1b2ab3235",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5d07bf50-3fb3-46b1-8f3e-10a1b2ab3235",
+ "signature": "56-3468",
+ "parish": "Chodovice",
+ "records": {
+  "N": "1835–1896"
+ },
+ "points": [
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1851,
+   "months": "I",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ]
+}

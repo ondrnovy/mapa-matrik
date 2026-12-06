@@ -1,0 +1,77 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be880790-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be880790-f13c-102f-8255-0050568c0263",
+ "signature": "Vs IX 1",
+ "parish": "Velké Karlovice",
+ "records": {
+  "N": "1753–1794",
+  "O": "1753–1794"
+ },
+ "points": [
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1763,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1764,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1767,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1770,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1773,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1775,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1780,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 194,
+   "type": "O",
+   "year": 1761,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ]
+}

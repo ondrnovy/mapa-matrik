@@ -1,0 +1,158 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "zdeborice-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/zdeborice-01",
+ "signature": "Zdebořice 01, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Zdebořice",
+ "records": {
+  "N": "1723–1777",
+  "O": "1723–1777",
+  "Z": "1723–1777"
+ },
+ "points": [
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1724,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1732,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1754,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1755,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1756,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1758,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 183,
+   "type": "O",
+   "year": 1723,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 217,
+   "type": "O",
+   "year": 1746,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 230,
+   "type": "O",
+   "year": 1755,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 256,
+   "type": "O",
+   "year": 1773,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 287,
+   "type": "Z",
+   "year": 1732,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 333,
+   "type": "Z",
+   "year": 1752,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 337,
+   "type": "Z",
+   "year": 1754,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 357,
+   "type": "Z",
+   "year": 1762,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 362,
+   "type": "Z",
+   "year": 1764,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 375,
+   "type": "Z",
+   "year": 1770,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 382,
+   "type": "Z",
+   "year": 1772,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 399,
+   "type": "Z",
+   "year": 1776,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 401,
+   "type": "Z",
+   "year": 1777,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

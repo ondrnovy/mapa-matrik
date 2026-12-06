@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "dd3d980f-92bd-4559-9a93-29508a568945",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/dd3d980f-92bd-4559-9a93-29508a568945",
+ "signature": "104-3472",
+ "parish": "Mlázovice",
+ "records": {
+  "Z": "1829–1900"
+ },
+ "points": [
+  {
+   "scan": 215,
+   "type": "Z",
+   "year": 1852,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "ef38f988-f2c2-4854-8315-6d0250448f55",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ef38f988-f2c2-4854-8315-6d0250448f55",
+ "signature": "2415",
+ "parish": "Skuhrov",
+ "records": {
+  "N": "1753–1784",
+  "O": "1753–1784",
+  "Z": "1753–1784"
+ },
+ "points": [
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1763,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1764,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1770,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1770,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1773,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1774,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1775,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 199,
+   "type": "O",
+   "year": 1769,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 228,
+   "type": "Z",
+   "year": 1765,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ]
+}

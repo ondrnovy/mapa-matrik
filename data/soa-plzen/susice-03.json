@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "susice-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/susice-03",
+ "signature": "Sušice 03, Matrika zemřelých",
+ "parish": "Sušice",
+ "records": {
+  "Z": "1712–1726"
+ },
+ "points": [
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1712,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1716,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1726,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

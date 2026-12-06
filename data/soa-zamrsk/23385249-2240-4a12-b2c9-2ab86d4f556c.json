@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "23385249-2240-4a12-b2c9-2ab86d4f556c",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/23385249-2240-4a12-b2c9-2ab86d4f556c",
+ "signature": "57-5368",
+ "parish": "Chomutice",
+ "records": {
+  "O": "1829–1846"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1830,
+   "months": "II",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ]
+}

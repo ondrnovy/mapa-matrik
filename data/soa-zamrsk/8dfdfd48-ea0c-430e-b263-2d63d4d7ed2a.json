@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "8dfdfd48-ea0c-430e-b263-2d63d4d7ed2a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/8dfdfd48-ea0c-430e-b263-2d63d4d7ed2a",
+ "signature": "129",
+ "parish": "Ronov nad Doubravou",
+ "records": {
+  "N": "1784–1815"
+ },
+ "points": [
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1792,
+   "months": "V",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ]
+}

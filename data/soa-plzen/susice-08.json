@@ -1,0 +1,93 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "susice-08",
+ "url": "https://www.portafontium.eu/register/soap-pn/susice-08",
+ "signature": "Sušice 08, Matrika zemřelých",
+ "parish": "Sušice",
+ "records": {
+  "Z": "1794–1853"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1794,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1795,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1802,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1811,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1853,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 264,
+   "type": "Z",
+   "year": 1811,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 270,
+   "type": "Z",
+   "year": 1815,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 281,
+   "type": "Z",
+   "year": 1823,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 294,
+   "type": "Z",
+   "year": 1830,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 296,
+   "type": "Z",
+   "year": 1831,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-06"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

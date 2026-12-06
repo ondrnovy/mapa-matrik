@@ -9,9 +9,16 @@
  "records": {
   "N": "1767–1799",
   "O": "1770–1799",
-  "Z": "1794"
+  "Z": "1786–1794"
  },
  "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1767,
+   "months": "IV–VII",
+   "by": "pe-pan"
+  },
   {
    "scan": 6,
    "type": "N",
@@ -20,11 +27,32 @@
    "by": "matriky-index"
   },
   {
+   "scan": 7,
+   "type": "N",
+   "year": 1767,
+   "months": "X–XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1768,
+   "months": "I–IV",
+   "by": "pe-pan"
+  },
+  {
    "scan": 10,
    "type": "N",
    "year": 1768,
    "months": "VII–XI",
    "by": "schranka"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1768,
+   "year_to": 1769,
+   "by": "pe-pan"
   },
   {
    "scan": 12,
@@ -46,6 +74,13 @@
    "year": 1769,
    "months": "IX–XII",
    "by": "schranka"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1769,
+   "year_to": 1770,
+   "by": "pe-pan"
   },
   {
    "scan": 16,
@@ -181,6 +216,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 102,
+   "type": "N",
+   "year": 1784,
+   "year_to": 1785,
+   "by": "pe-pan"
+  },
+  {
    "scan": 111,
    "type": "N",
    "year": 1796,
@@ -262,6 +304,13 @@
    "by": "schranka"
   },
   {
+   "scan": 185,
+   "type": "O",
+   "year": 1788,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
    "scan": 186,
    "type": "O",
    "year": 1792,
@@ -291,11 +340,25 @@
    "by": "schranka"
   },
   {
+   "scan": 201,
+   "type": "O",
+   "year": 1788,
+   "year_to": 1793,
+   "by": "pe-pan"
+  },
+  {
    "scan": 263,
    "type": "Z",
    "year": 1794,
    "months": "VIII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 289,
+   "type": "Z",
+   "year": 1786,
+   "months": "XI",
+   "by": "pe-pan"
   }
  ],
  "sources": [
