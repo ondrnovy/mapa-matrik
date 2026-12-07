@@ -56,15 +56,6 @@
    "by": "FiikCz"
   },
   {
-   "scan": 5,
-   "type": "O",
-   "year": 1798,
-   "year_to": 1799,
-   "page": "str. 7–8",
-   "place": "Halenkov",
-   "by": "strbackatomas"
-  },
-  {
    "scan": 7,
    "type": "O",
    "year": 1801,
@@ -208,24 +199,6 @@
    "by": "strbackatomas"
   },
   {
-   "scan": 28,
-   "type": "O",
-   "year": 1819,
-   "year_to": 1820,
-   "page": "fol. 52–53",
-   "place": "Halenkov",
-   "by": "strbackatomas"
-  },
-  {
-   "scan": 29,
-   "type": "O",
-   "year": 1820,
-   "year_to": 1822,
-   "page": "fol. 54–55",
-   "place": "Halenkov",
-   "by": "strbackatomas"
-  },
-  {
    "scan": 30,
    "type": "O",
    "year": 1823,
@@ -328,10 +301,31 @@
   },
   {
    "scan": 58,
+   "type": "iO",
+   "place": "Hovězí",
+   "note": "rejstřík oddílu Hovězí od 1798",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 58,
    "type": "O",
    "year": 1798,
    "place": "Hovězí",
    "note": "začátek oddílu Hovězí",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 59,
+   "type": "iO",
+   "place": "Hovězí",
+   "note": "rejstřík oddílu Hovězí od 1798",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 60,
+   "type": "iO",
+   "place": "Hovězí",
+   "note": "rejstřík oddílu Hovězí od 1798 (levá strana)",
    "by": "strbackatomas"
   },
   {
@@ -348,27 +342,6 @@
    "year": 1802,
    "year_to": 1803,
    "place": "Nový Hrozenkov",
-   "by": "strbackatomas"
-  },
-  {
-   "scan": 58,
-   "type": "iO",
-   "place": "Hovězí",
-   "note": "rejstřík oddílu Hovězí od 1798",
-   "by": "strbackatomas"
-  },
-  {
-   "scan": 59,
-   "type": "iO",
-   "place": "Hovězí",
-   "note": "rejstřík oddílu Hovězí od 1798",
-   "by": "strbackatomas"
-  },
-  {
-   "scan": 60,
-   "type": "iO",
-   "place": "Hovězí",
-   "note": "rejstřík oddílu Hovězí od 1798 (levá strana)",
    "by": "strbackatomas"
   },
   {
@@ -405,6 +378,33 @@
    "letters": "S",
    "place": "Halenkov",
    "by": "FiikCz"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1798,
+   "year_to": 1799,
+   "page": "str. 7–8",
+   "place": "Halenkov",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1819,
+   "year_to": 1820,
+   "page": "fol. 52–53",
+   "place": "Halenkov",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1820,
+   "year_to": 1822,
+   "page": "fol. 54–55",
+   "place": "Halenkov",
+   "by": "strbackatomas"
   }
  ],
  "sources": [
