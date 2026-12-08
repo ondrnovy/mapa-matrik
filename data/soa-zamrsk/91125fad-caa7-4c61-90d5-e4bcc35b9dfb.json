@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "91125fad-caa7-4c61-90d5-e4bcc35b9dfb",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/91125fad-caa7-4c61-90d5-e4bcc35b9dfb",
+ "signature": "53-70",
+ "parish": "Velký Dřevíč",
+ "records": {
+  "Z": "1784–1812",
+  "iZ": "1784–1812"
+ },
+ "scans": 25,
+ "points": [
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1785,
+   "by": "vmachek"
+  },
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1785,
+   "year_to": 1788,
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-11-30"
+  }
+ ]
+}

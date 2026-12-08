@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "c473908a-7af4-4094-be83-76bee5009a47",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c473908a-7af4-4094-be83-76bee5009a47",
+ "signature": "53-75",
+ "parish": "Hronov",
+ "records": {
+  "Z": "1833–1846",
+  "iZ": "1833–1846"
+ },
+ "scans": 51,
+ "points": [
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1833,
+   "by": "vmachek"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1833,
+   "year_to": 1834,
+   "by": "vmachek"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1835,
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-11-30"
+  }
+ ]
+}
