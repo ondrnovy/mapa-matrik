@@ -54,6 +54,13 @@
  "district": "Náchod",
  "points": [
   {
+   "scan": 72,
+   "type": "N",
+   "year": 1676,
+   "months": "II",
+   "by": "petriczech"
+  },
+  {
    "scan": 94,
    "type": "N",
    "year": 1681,
@@ -412,6 +419,12 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 147,
+   "type": "N",
+   "year": 1692,
+   "by": "petriczech"
+  },
+  {
    "scan": 148,
    "type": "N",
    "year": 1692,
@@ -642,6 +655,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-29"
+  },
+  {
+   "by": "petriczech",
+   "date": "2026-12-08"
   }
  ]
 }

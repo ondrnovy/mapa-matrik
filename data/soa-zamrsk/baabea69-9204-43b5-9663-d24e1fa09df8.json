@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/baabea69-9204-43b5-9663-d24e1fa09df8",
+ "portal_id": "baabea69-9204-43b5-9663-d24e1fa09df8",
+ "signature": "170-15",
+ "parish": "Velká Jesenice",
+ "district": "Náchod",
+ "records": {
+  "Z": "1784–1806"
+ },
+ "scans": 60,
+ "places": [
+  "Velká Jesenice",
+  "Městec",
+  "Nový Dvůr",
+  "Roztoky",
+  "Rychnovek",
+  "Šestajovice",
+  "Veselice",
+  "Vinice",
+  "Volovka",
+  "Zvole"
+ ],
+ "place_codes": {
+  "Velká Jesenice": 178411,
+  "Městec": 101222,
+  "Nový Dvůr": 45314,
+  "Roztoky": 162396,
+  "Rychnovek": 144380,
+  "Šestajovice": 162400,
+  "Veselice": 178420,
+  "Volovka": 178446,
+  "Zvole": 144398
+ },
+ "points": [
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1792,
+   "months": "IV",
+   "by": "petriczech"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1806,
+   "months": "XI",
+   "by": "petriczech"
+  }
+ ],
+ "sources": [
+  {
+   "by": "petriczech",
+   "date": "2026-12-08"
+  }
+ ]
+}
