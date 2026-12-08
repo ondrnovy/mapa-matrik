@@ -1,0 +1,127 @@
+{
+ "schema": 1,
+ "archive": "biblioteka-i-archiwum-im-b-r-tschammera-w-cieszynie",
+ "portal": "sbc",
+ "portal_id": "154215",
+ "url": "https://sbc.org.pl/dlibra/publication/154215/edition/144915",
+ "signature": "1067 (Księga ślubów T. 1)",
+ "parish": "Těšín (Cieszyn), ev. a. v. (Ježíšův kostel)",
+ "records": {
+  "O": "1709–1798"
+ },
+ "order": "chronological",
+ "language": "polština",
+ "places": [
+  "Těšín",
+  "Oldřichovice",
+  "Tyra",
+  "Komorní Lhotka",
+  "Smilovice",
+  "Bystřice",
+  "Vendryně",
+  "Goleszów",
+  "Kozakowice",
+  "Godziszów",
+  "Cisownica",
+  "Ustroń",
+  "Wisła"
+ ],
+ "place_codes": {
+  "Těšín": 151696,
+  "Oldřichovice": 110035,
+  "Tyra": 172448,
+  "Komorní Lhotka": 68811,
+  "Smilovice": 151041,
+  "Bystřice": 16926,
+  "Vendryně": 180017
+ },
+ "points": [
+  {
+   "scan": 230,
+   "type": "O",
+   "year": 1736,
+   "months": "I",
+   "page": "222",
+   "by": "mboron"
+  },
+  {
+   "scan": 380,
+   "type": "O",
+   "year": 1749,
+   "months": "I",
+   "page": "370",
+   "by": "mboron"
+  },
+  {
+   "scan": 420,
+   "type": "O",
+   "year": 1752,
+   "months": "I",
+   "page": "410",
+   "by": "mboron"
+  },
+  {
+   "scan": 498,
+   "type": "O",
+   "year": 1756,
+   "months": "I",
+   "page": "488",
+   "by": "mboron"
+  },
+  {
+   "scan": 560,
+   "type": "O",
+   "year": 1760,
+   "months": "I",
+   "page": "548",
+   "by": "mboron"
+  },
+  {
+   "scan": 650,
+   "type": "O",
+   "year": 1764,
+   "months": "XI",
+   "page": "635",
+   "by": "mboron"
+  },
+  {
+   "scan": 750,
+   "type": "O",
+   "year": 1770,
+   "months": "XI",
+   "page": "733",
+   "by": "mboron"
+  },
+  {
+   "scan": 831,
+   "type": "O",
+   "year": 1776,
+   "months": "VI–VII",
+   "page": "812",
+   "note": "snímek = strana PDF; strana knihy = PDF − 19",
+   "by": "mboron"
+  },
+  {
+   "scan": 858,
+   "type": "O",
+   "year": 1778,
+   "months": "I",
+   "page": "839",
+   "by": "mboron"
+  },
+  {
+   "scan": 872,
+   "type": "O",
+   "year": 1779,
+   "months": "I",
+   "page": "853",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-12-04"
+  }
+ ]
+}

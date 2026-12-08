@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be88c626-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be88c626-f13c-102f-8255-0050568c0263",
+ "signature": "Fr III 5",
+ "parish": "Bruzovice (římskokatolická)",
+ "records": {
+  "N": "1863–1908"
+ },
+ "scans": 216,
+ "language": "němčina",
+ "district": "Frýdek-Místek",
+ "order": "by_village",
+ "places": [
+  "Bruzovice",
+  "Kaňovice",
+  "Nové Dvory",
+  "Pazderna",
+  "Sedliště",
+  "Žermanice"
+ ],
+ "place_codes": {
+  "Bruzovice": 13391,
+  "Kaňovice": 63053,
+  "Pazderna": 118605,
+  "Sedliště": 146986,
+  "Žermanice": 196517
+ },
+ "points": [
+  {
+   "scan": 1,
+   "type": "N",
+   "year": 1863,
+   "place": "Bruzovice",
+   "note": "začátek oddílu Bruzovice",
+   "by": "mboron"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1903,
+   "months": "V–XII",
+   "page": "156–157",
+   "place": "Bruzovice",
+   "by": "mboron"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1906,
+   "months": "VIII–XII",
+   "page": "168–169",
+   "place": "Bruzovice",
+   "by": "mboron"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1907,
+   "months": "VIII–XII",
+   "page": "172–173",
+   "place": "Bruzovice",
+   "note": "vpravo listopad–prosinec 1907",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-12-07"
+  }
+ ]
+}

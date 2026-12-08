@@ -1,0 +1,105 @@
+{
+ "schema": 1,
+ "archive": "biblioteka-i-archiwum-im-b-r-tschammera-w-cieszynie",
+ "portal": "sbc",
+ "portal_id": "153584",
+ "url": "https://sbc.org.pl/dlibra/publication/153584/edition/144427",
+ "signature": "1049 (Księga chrztów T. 2)",
+ "parish": "Těšín (Cieszyn), ev. a. v. (Ježíšův kostel)",
+ "records": {
+  "N": "1752–1781"
+ },
+ "order": "chronological",
+ "language": "polština",
+ "scans": 828,
+ "places": [
+  "Těšín",
+  "Oldřichovice",
+  "Tyra",
+  "Komorní Lhotka",
+  "Smilovice",
+  "Bystřice",
+  "Vendryně",
+  "Goleszów",
+  "Kozakowice",
+  "Godziszów",
+  "Cisownica",
+  "Ustroń",
+  "Wisła"
+ ],
+ "place_codes": {
+  "Těšín": 151696,
+  "Oldřichovice": 110035,
+  "Tyra": 172448,
+  "Komorní Lhotka": 68811,
+  "Smilovice": 151041,
+  "Bystřice": 16926,
+  "Vendryně": 180017
+ },
+ "points": [
+  {
+   "scan": 232,
+   "type": "N",
+   "year": 1761,
+   "months": "I",
+   "page": "230",
+   "note": "snímek = obrázek v PDF; strana knihy = obrázek − 2",
+   "by": "mboron"
+  },
+  {
+   "scan": 289,
+   "type": "N",
+   "year": 1763,
+   "months": "I",
+   "page": "287",
+   "by": "mboron"
+  },
+  {
+   "scan": 380,
+   "type": "N",
+   "year": 1766,
+   "months": "I",
+   "page": "378",
+   "by": "mboron"
+  },
+  {
+   "scan": 497,
+   "type": "N",
+   "year": 1770,
+   "months": "I",
+   "page": "495",
+   "by": "mboron"
+  },
+  {
+   "scan": 525,
+   "type": "N",
+   "year": 1771,
+   "months": "I",
+   "page": "523",
+   "by": "mboron"
+  },
+  {
+   "scan": 738,
+   "type": "N",
+   "year": 1779,
+   "months": "I",
+   "page": "736",
+   "by": "mboron"
+  },
+  {
+   "scan": 828,
+   "type": "N",
+   "year": 1781,
+   "months": "X",
+   "page": "826",
+   "note": "konec knihy",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-12-04"
+  }
+ ]
+}
