@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5045",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5045",
+ "signature": "N fara Kostelec u Kyjova",
+ "parish": "Kostelec u Kyjova",
+ "records": {
+  "N": "1722–1756"
+ },
+ "points": [
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1722,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1725,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1726,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 272,
+   "type": "N",
+   "year": 1753,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 281,
+   "type": "N",
+   "year": 1756,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

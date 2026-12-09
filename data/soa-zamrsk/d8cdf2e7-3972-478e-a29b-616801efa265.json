@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "d8cdf2e7-3972-478e-a29b-616801efa265",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d8cdf2e7-3972-478e-a29b-616801efa265",
+ "signature": "517",
+ "parish": "Horní Roveň",
+ "records": {
+  "N": "1706–1780",
+  "O": "1706–1780"
+ },
+ "points": [
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1725,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1755,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1772,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 261,
+   "type": "N",
+   "year": 1735,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 390,
+   "type": "N",
+   "year": 1764,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 452,
+   "type": "N",
+   "year": 1771,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 462,
+   "type": "N",
+   "year": 1773,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

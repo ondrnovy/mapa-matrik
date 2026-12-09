@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "c52d1e45-f426-4fbd-b88a-d018248aa442",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c52d1e45-f426-4fbd-b88a-d018248aa442",
+ "signature": "149-4",
+ "parish": "Sobčice",
+ "records": {
+  "N": "1789–1831",
+  "O": "1789–1831"
+ },
+ "points": [
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1819,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1795,
+   "months": "X",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

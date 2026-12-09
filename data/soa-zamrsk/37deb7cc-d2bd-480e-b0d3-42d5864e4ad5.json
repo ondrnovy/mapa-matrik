@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "37deb7cc-d2bd-480e-b0d3-42d5864e4ad5",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/37deb7cc-d2bd-480e-b0d3-42d5864e4ad5",
+ "signature": "59-5343",
+ "parish": "Choteč",
+ "records": {
+  "Z": "1787–1878"
+ },
+ "points": [
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1813,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1822,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

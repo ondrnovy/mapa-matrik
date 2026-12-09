@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "1f963157-380d-42fc-b317-d72e439bdd16",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/1f963157-380d-42fc-b317-d72e439bdd16",
+ "signature": "162-6",
+ "parish": "Teplice nad Metují",
+ "records": {
+  "N": "1812–1872",
+  "Z": "1812–1872"
+ },
+ "points": [
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1821,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 389,
+   "type": "Z",
+   "year": 1852,
+   "months": "VII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

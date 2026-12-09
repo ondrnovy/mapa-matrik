@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be880a56-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be880a56-f13c-102f-8255-0050568c0263",
+ "signature": "Vs IX 7",
+ "parish": "Velké Karlovice",
+ "records": {
+  "Z": "1786–1884"
+ },
+ "points": [
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1796,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1814,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a9b6bc9c-3bdb-4a21-be7d-38581a911240",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a9b6bc9c-3bdb-4a21-be7d-38581a911240",
+ "signature": "2342",
+ "parish": "Krásná Hora",
+ "records": {
+  "N": "1791–1819"
+ },
+ "points": [
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1814,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

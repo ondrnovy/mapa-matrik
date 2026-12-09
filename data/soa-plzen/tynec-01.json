@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "tynec-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/tynec-01",
+ "signature": "Týnec 01, Matrika narozených, oddaných a zemřelých 1665–1735",
+ "parish": "Týnec",
+ "records": {
+  "O": "1665–1735",
+  "Z": "1665–1735"
+ },
+ "points": [
+  {
+   "scan": 112,
+   "type": "O",
+   "year": 1712,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1722,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 189,
+   "type": "Z",
+   "year": 1720,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

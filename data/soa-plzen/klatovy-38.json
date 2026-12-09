@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klatovy-38",
+ "url": "https://www.portafontium.eu/register/soap-pn/klatovy-38",
+ "signature": "Klatovy 38, N, O, Z 1792–1818 pro Chaloupky",
+ "parish": "Klatovy",
+ "records": {
+  "O": "1792–1818"
+ },
+ "points": [
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1810,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

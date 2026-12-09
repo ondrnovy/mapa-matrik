@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "eb7a0614-7222-475d-985d-438d13bd7ea5",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/eb7a0614-7222-475d-985d-438d13bd7ea5",
+ "signature": "7821",
+ "parish": "Lipoltice",
+ "records": {
+  "O": "1877–1923"
+ },
+ "points": [
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1882,
+   "months": "II",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "zbynice-18",
+ "url": "https://www.portafontium.eu/register/soap-pn/zbynice-18",
+ "signature": "Zbynice 18, Matrika narozených",
+ "parish": "Zbynice",
+ "records": {
+  "N": "1833"
+ },
+ "points": [
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1833,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

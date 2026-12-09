@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13707",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13707",
+ "signature": "Veleliby 07, N 1845–1883",
+ "parish": "Veleliby",
+ "records": {
+  "N": "1845–1883"
+ },
+ "points": [
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1857,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "dcaf96b1-c2c5-4e03-91f9-e34915908a95",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/dcaf96b1-c2c5-4e03-91f9-e34915908a95",
+ "signature": "522",
+ "parish": "Horní Roveň",
+ "records": {
+  "N": "1821–1839"
+ },
+ "points": [
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1833,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8938",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8938",
+ "signature": "Mšec 06 – O 1778–1787",
+ "parish": "Mšec",
+ "records": {
+  "O": "1778–1787"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1778,
+   "months": "I–II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1778,
+   "months": "V–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1778,
+   "year_to": 1779,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1779,
+   "months": "II–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1779,
+   "months": "X–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1779,
+   "year_to": 1780,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1780,
+   "year_to": 1781,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1781,
+   "year_to": 1782,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1782,
+   "months": "IX–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1783,
+   "months": "V–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1783,
+   "year_to": 1784,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1784,
+   "months": "II–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1784,
+   "year_to": 1785,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1785,
+   "months": "IV–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1785,
+   "year_to": 1786,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1786,
+   "months": "I–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1786,
+   "year_to": 1787,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

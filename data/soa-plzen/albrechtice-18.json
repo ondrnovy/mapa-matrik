@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "albrechtice-18",
+ "url": "https://www.portafontium.eu/register/soap-pn/albrechtice-18",
+ "signature": "Albrechtice 18, Matrika zemřelých Index zemřelých",
+ "parish": "Albrechtice",
+ "records": {
+  "Z": "1872–1906"
+ },
+ "points": [
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1872,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1874,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 141,
+   "type": "Z",
+   "year": 1891,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1892,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 213,
+   "type": "Z",
+   "year": 1899,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 242,
+   "type": "Z",
+   "year": 1906,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "75d3ebae-ab1a-4492-a37b-4f2f6f0df94e",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/75d3ebae-ab1a-4492-a37b-4f2f6f0df94e",
+ "signature": "101-3337",
+ "parish": "Miletín",
+ "records": {
+  "N": "1821–1882"
+ },
+ "points": [
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1849,
+   "months": "I",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

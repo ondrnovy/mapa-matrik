@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klatovy-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/klatovy-12",
+ "signature": "Klatovy 12, Matrika narozených",
+ "parish": "Klatovy",
+ "records": {
+  "N": "1791"
+ },
+ "points": [
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1791,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1791,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

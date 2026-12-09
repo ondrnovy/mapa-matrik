@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5684",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5684",
+ "signature": "Horní Bory, kn. 15644, Z 1813–1883",
+ "parish": "Horní Bory",
+ "records": {
+  "Z": "1813–1883"
+ },
+ "points": [
+  {
+   "scan": 1,
+   "type": "Z",
+   "year": 1813,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1836,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1855,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

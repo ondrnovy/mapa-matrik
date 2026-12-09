@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "14346",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/14346",
+ "signature": "Z 1924 - 1949, kniha č. 5666, sv. IV, původce Mistřín",
+ "parish": "Mistřín",
+ "records": {
+  "Z": "1924–1949"
+ },
+ "points": [
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1931,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1932,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1942,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1946,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

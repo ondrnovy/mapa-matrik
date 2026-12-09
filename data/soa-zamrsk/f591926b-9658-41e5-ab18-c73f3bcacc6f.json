@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "f591926b-9658-41e5-ab18-c73f3bcacc6f",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/f591926b-9658-41e5-ab18-c73f3bcacc6f",
+ "signature": "450",
+ "parish": "Holice",
+ "records": {
+  "N": "1805–1819"
+ },
+ "points": [
+  {
+   "scan": 172,
+   "type": "N",
+   "year": 1806,
+   "year_to": 1807,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

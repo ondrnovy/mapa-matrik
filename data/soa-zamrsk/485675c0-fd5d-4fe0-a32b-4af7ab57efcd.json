@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "485675c0-fd5d-4fe0-a32b-4af7ab57efcd",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/485675c0-fd5d-4fe0-a32b-4af7ab57efcd",
+ "signature": "4504",
+ "parish": "Vápno",
+ "records": {
+  "N": "1862–1875"
+ },
+ "points": [
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1865,
+   "months": "V",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

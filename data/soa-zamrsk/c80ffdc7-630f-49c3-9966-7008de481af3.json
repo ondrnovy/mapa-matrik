@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "c80ffdc7-630f-49c3-9966-7008de481af3",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c80ffdc7-630f-49c3-9966-7008de481af3",
+ "signature": "85-14",
+ "parish": "Lázně Bělohrad",
+ "records": {
+  "O": "1842–1870"
+ },
+ "points": [
+  {
+   "scan": 134,
+   "type": "O",
+   "year": 1867,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

@@ -7,7 +7,7 @@
  "signature": "Ledenice 11 1848-1870",
  "parish": "Ledenice 11 1848-1870",
  "records": {
-  "O": "1849"
+  "O": "1849–1851"
  },
  "points": [
   {
@@ -17,12 +17,23 @@
    "year_to": 1851,
    "page": "fol. 48",
    "by": "schranka"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1851,
+   "months": "II",
+   "by": "pe-pan"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-11-28"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
   }
  ]
 }

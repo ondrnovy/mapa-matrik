@@ -1,0 +1,87 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "albrechtice-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/albrechtice-04",
+ "signature": "Albrechtice 04, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Albrechtice",
+ "records": {
+  "N": "1772–1784",
+  "O": "1772–1784"
+ },
+ "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1773,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1773,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1781,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1783,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1784,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1772,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 79,
+   "type": "O",
+   "year": 1774,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1778,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1779,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

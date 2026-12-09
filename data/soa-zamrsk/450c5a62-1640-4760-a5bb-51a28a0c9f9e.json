@@ -1,0 +1,129 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "450c5a62-1640-4760-a5bb-51a28a0c9f9e",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/450c5a62-1640-4760-a5bb-51a28a0c9f9e",
+ "signature": "164-1",
+ "parish": "Třebechovice pod",
+ "records": {
+  "N": "1685–1716",
+  "O": "1685–1716"
+ },
+ "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1686,
+   "year_to": 1687,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1689,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1690,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1695,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1695,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1697,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1697,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1698,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1700,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1700,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1700,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1700,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 177,
+   "type": "N",
+   "year": 1716,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 219,
+   "type": "O",
+   "year": 1708,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 229,
+   "type": "N",
+   "year": 1700,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 230,
+   "type": "N",
+   "year": 1706,
+   "year_to": 1707,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

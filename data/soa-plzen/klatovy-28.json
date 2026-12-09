@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klatovy-28",
+ "url": "https://www.portafontium.eu/register/soap-pn/klatovy-28",
+ "signature": "Klatovy 28, Matrika oddaných",
+ "parish": "Klatovy",
+ "records": {
+  "O": "1868"
+ },
+ "points": [
+  {
+   "scan": 196,
+   "type": "O",
+   "year": 1868,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

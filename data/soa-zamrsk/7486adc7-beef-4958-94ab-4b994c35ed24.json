@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "7486adc7-beef-4958-94ab-4b994c35ed24",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7486adc7-beef-4958-94ab-4b994c35ed24",
+ "signature": "179-12",
+ "parish": "Všestary",
+ "records": {
+  "Z": "1792–1842"
+ },
+ "points": [
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1807,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1814,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

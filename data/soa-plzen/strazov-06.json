@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "strazov-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/strazov-06",
+ "signature": "Strážov 06, Matrika narozených Index narozených",
+ "parish": "Strážov",
+ "records": {
+  "N": "1777"
+ },
+ "points": [
+  {
+   "scan": 175,
+   "type": "N",
+   "year": 1777,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

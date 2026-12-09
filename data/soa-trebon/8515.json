@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8515",
+ "url": "https://digi.ceskearchivy.cz/8515",
+ "signature": "Volenice 17 1795-1826",
+ "parish": "Volenice 17",
+ "records": {
+  "O": "1795–1826"
+ },
+ "points": [
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1824,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

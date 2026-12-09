@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "1b3c14da-5282-43d7-a48e-7268450f1224",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/1b3c14da-5282-43d7-a48e-7268450f1224",
+ "signature": "182-3",
+ "parish": "Zdoňov",
+ "records": {
+  "N": "1752–1839",
+  "O": "1752–1839",
+  "Z": "1752–1839"
+ },
+ "points": [
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1756,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 208,
+   "type": "N",
+   "year": 1785,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 294,
+   "type": "O",
+   "year": 1779,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 335,
+   "type": "O",
+   "year": 1809,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 435,
+   "type": "Z",
+   "year": 1773,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 438,
+   "type": "Z",
+   "year": 1774,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 506,
+   "type": "Z",
+   "year": 1806,
+   "months": "IV",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

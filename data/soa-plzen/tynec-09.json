@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "tynec-09",
+ "url": "https://www.portafontium.eu/register/soap-pn/tynec-09",
+ "signature": "Týnec 09, N, O, Z 1784–1820 pro Malou Vísku",
+ "parish": "Týnec",
+ "records": {
+  "N": "1784–1820",
+  "Z": "1784–1820"
+ },
+ "points": [
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1811,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1809,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

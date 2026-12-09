@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4975",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4975",
+ "signature": "Dobrovice 30, NOZi 1814–1876",
+ "parish": "Dobrovice",
+ "records": {
+  "N": "1814–1876",
+  "Z": "1814–1876"
+ },
+ "points": [
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1856,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1858,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1859,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1861,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1826,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1850,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1859,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

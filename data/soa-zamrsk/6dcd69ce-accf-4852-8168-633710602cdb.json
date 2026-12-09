@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "6dcd69ce-accf-4852-8168-633710602cdb",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/6dcd69ce-accf-4852-8168-633710602cdb",
+ "signature": "25-7693",
+ "parish": "Dobré",
+ "records": {
+  "Z": "1839–1928"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1839,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1842,
+   "year_to": 1844,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

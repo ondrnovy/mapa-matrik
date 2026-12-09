@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "susice-15",
+ "url": "https://www.portafontium.eu/register/soap-pn/susice-15",
+ "signature": "Sušice 15, Matrika zemřelých Index zemřelých",
+ "parish": "Sušice",
+ "records": {
+  "Z": "1883–1886"
+ },
+ "points": [
+  {
+   "scan": 166,
+   "type": "Z",
+   "year": 1883,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 220,
+   "type": "Z",
+   "year": 1886,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

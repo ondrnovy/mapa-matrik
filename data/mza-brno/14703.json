@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "14703",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/14703",
+ "signature": "N 1875 - 1924, kniha č. 5653, sv. V, původce Mistřín",
+ "parish": "Mistřín",
+ "records": {
+  "N": "1875–1924"
+ },
+ "points": [
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1879,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1883,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1893,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1894,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 463,
+   "type": "N",
+   "year": 1924,
+   "months": "V–VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

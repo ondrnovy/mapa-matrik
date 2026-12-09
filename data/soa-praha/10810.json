@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10810",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10810",
+ "signature": "Ovčáry 23 – Z 1852–1922",
+ "parish": "Ovčáry",
+ "records": {
+  "Z": "1852–1922"
+ },
+ "points": [
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1888,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1892,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1912,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1916,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1916,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

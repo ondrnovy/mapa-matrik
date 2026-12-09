@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "3425c49f-51b1-427f-a73c-d149f3a4b111",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/3425c49f-51b1-427f-a73c-d149f3a4b111",
+ "signature": "5979",
+ "parish": "Chotěboř",
+ "records": {
+  "N": "1891–1913"
+ },
+ "points": [
+  {
+   "scan": 468,
+   "type": "N",
+   "year": 1909,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11835",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11835",
+ "signature": "Poděbrady 05",
+ "parish": "Poděbrady",
+ "records": {
+  "N": "1724–1730",
+  "O": "1724–1730"
+ },
+ "points": [
+  {
+   "scan": 228,
+   "type": "N",
+   "year": 1730,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 406,
+   "type": "O",
+   "year": 1724,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

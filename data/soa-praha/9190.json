@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9190",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9190",
+ "signature": "Mukařov-PH 08 – O 1815–1851",
+ "parish": "Mukařov",
+ "records": {
+  "O": "1815–1851"
+ },
+ "points": [
+  {
+   "scan": 95,
+   "type": "O",
+   "year": 1837,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

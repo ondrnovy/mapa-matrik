@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "2d59862d-2cf9-4e43-ab8c-66dafb62a9d8",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/2d59862d-2cf9-4e43-ab8c-66dafb62a9d8",
+ "signature": "R",
+ "parish": "evangelická fara Klášter nad Dědinou",
+ "records": {
+  "N": "1799–1833"
+ },
+ "points": [
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1804,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

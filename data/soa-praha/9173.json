@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9173",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9173",
+ "signature": "Kovanec-ev 01, N 1784–1807, O 1785–1849, Z 1784–1835, evangelický farní úřad Kovanec",
+ "parish": "Kovanec-ev",
+ "records": {
+  "N": "1784–1849",
+  "O": "1784–1849"
+ },
+ "points": [
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1802,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1828,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

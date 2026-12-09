@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10174",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10174",
+ "signature": "Plazy 19, N 1880–1908",
+ "parish": "Plazy",
+ "records": {
+  "N": "1880–1908"
+ },
+ "points": [
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1899,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

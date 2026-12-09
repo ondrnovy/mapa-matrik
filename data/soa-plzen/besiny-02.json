@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "besiny-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/besiny-02",
+ "signature": "Běšiny 02, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Běšiny",
+ "records": {
+  "N": "1752–1783",
+  "O": "1752–1783"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1757,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 95,
+   "type": "O",
+   "year": 1752,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1783,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

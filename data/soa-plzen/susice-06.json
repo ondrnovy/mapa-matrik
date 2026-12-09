@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "susice-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/susice-06",
+ "signature": "Sušice 06, Matrika narozených",
+ "parish": "Sušice",
+ "records": {
+  "N": "1789–1831"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1789,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1796,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1798,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1798,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1800,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1802,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1810,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 205,
+   "type": "N",
+   "year": 1823,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 214,
+   "type": "N",
+   "year": 1824,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 376,
+   "type": "N",
+   "year": 1807,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 380,
+   "type": "N",
+   "year": 1808,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 642,
+   "type": "N",
+   "year": 1831,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

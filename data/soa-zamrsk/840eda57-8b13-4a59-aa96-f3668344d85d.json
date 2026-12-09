@@ -30,6 +30,13 @@
    "by": "vmachek"
   },
   {
+   "scan": 119,
+   "type": "N",
+   "year": 1748,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
    "scan": 120,
    "type": "N",
    "page": "232",
@@ -42,12 +49,23 @@
    "months": "VI",
    "page": "292–293",
    "by": "vmachek"
+  },
+  {
+   "scan": 231,
+   "type": "N",
+   "year": 1754,
+   "months": "XI",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "vmachek",
    "date": "2026-11-11"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
   }
  ]
 }

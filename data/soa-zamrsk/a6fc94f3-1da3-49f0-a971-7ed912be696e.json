@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a6fc94f3-1da3-49f0-a971-7ed912be696e",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a6fc94f3-1da3-49f0-a971-7ed912be696e",
+ "signature": "8172",
+ "parish": "Náchod",
+ "records": {
+  "O": "1927–1934"
+ },
+ "points": [
+  {
+   "scan": 112,
+   "type": "O",
+   "year": 1929,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

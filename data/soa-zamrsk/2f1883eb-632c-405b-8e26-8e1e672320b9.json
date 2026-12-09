@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "2f1883eb-632c-405b-8e26-8e1e672320b9",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/2f1883eb-632c-405b-8e26-8e1e672320b9",
+ "signature": "R",
+ "parish": "evangelická fara Proseč",
+ "records": {
+  "O": "1790–1832"
+ },
+ "points": [
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1808,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

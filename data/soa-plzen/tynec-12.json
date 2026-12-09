@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "tynec-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/tynec-12",
+ "signature": "Týnec 12, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Týnec",
+ "records": {
+  "N": "1797–1802",
+  "Z": "1797–1802"
+ },
+ "points": [
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1801,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1797,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1802,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4133",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4133",
+ "signature": "Boseň 06, N 1824–1840",
+ "parish": "Boseň",
+ "records": {
+  "N": "1824–1840"
+ },
+ "points": [
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1833,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

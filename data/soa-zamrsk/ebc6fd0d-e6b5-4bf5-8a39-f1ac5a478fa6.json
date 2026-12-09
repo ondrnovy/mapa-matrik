@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "ebc6fd0d-e6b5-4bf5-8a39-f1ac5a478fa6",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ebc6fd0d-e6b5-4bf5-8a39-f1ac5a478fa6",
+ "signature": "42-13",
+ "parish": "Holohlavy",
+ "records": {
+  "N": "1836–1860"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1837,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

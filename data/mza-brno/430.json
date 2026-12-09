@@ -1,0 +1,90 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "430",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/430",
+ "signature": "Z 1868 - 1923, kniha č. 5665, sv. III, původce Mistřín",
+ "parish": "Mistřín",
+ "records": {
+  "Z": "1868–1923"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1870,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1871,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1871,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1873,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1879,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1901,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 168,
+   "type": "Z",
+   "year": 1918,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 171,
+   "type": "Z",
+   "year": 1918,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 183,
+   "type": "Z",
+   "year": 1921,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 185,
+   "type": "Z",
+   "year": 1921,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

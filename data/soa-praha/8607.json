@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8607",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8607",
+ "signature": "Hořátev-ev 06 – O 1800–1868",
+ "parish": "Hořátev",
+ "records": {
+  "O": "1800–1868"
+ },
+ "points": [
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1852,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1854,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1863,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

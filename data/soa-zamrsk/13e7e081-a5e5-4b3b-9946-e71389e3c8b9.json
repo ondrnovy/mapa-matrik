@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "13e7e081-a5e5-4b3b-9946-e71389e3c8b9",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/13e7e081-a5e5-4b3b-9946-e71389e3c8b9",
+ "signature": "47-5",
+ "parish": "Hořice",
+ "records": {
+  "N": "1784–1794"
+ },
+ "points": [
+  {
+   "scan": 173,
+   "type": "N",
+   "year": 1791,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 175,
+   "type": "N",
+   "year": 1792,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 185,
+   "type": "N",
+   "year": 1790,
+   "months": "VIII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

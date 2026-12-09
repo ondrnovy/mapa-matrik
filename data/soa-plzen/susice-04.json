@@ -1,0 +1,88 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "susice-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/susice-04",
+ "signature": "Sušice 04, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Sušice",
+ "records": {
+  "N": "1731–1754",
+  "O": "1731–1754",
+  "Z": "1731–1754"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1731,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1732,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1737,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 241,
+   "type": "O",
+   "year": 1737,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 260,
+   "type": "O",
+   "year": 1741,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 292,
+   "type": "O",
+   "year": 1751,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 299,
+   "type": "O",
+   "year": 1753,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 301,
+   "type": "O",
+   "year": 1754,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 382,
+   "type": "Z",
+   "year": 1751,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

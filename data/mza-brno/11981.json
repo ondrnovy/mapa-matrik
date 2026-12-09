@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "11981",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/11981",
+ "signature": "O 1902 - 1946, kniha č. 5659, sv. III, původce Mistřín",
+ "parish": "Mistřín",
+ "records": {
+  "O": "1902–1946"
+ },
+ "points": [
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1906,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1921,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

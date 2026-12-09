@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "15478",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/15478",
+ "signature": "Mšec 34 – O 1880–1949",
+ "parish": "Mšec",
+ "records": {
+  "O": "1880–1949"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1880,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

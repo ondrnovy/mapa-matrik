@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "albrechtice-20",
+ "url": "https://www.portafontium.eu/register/soap-pn/albrechtice-20",
+ "signature": "Albrechtice 20, Matrika oddaných Index oddaných",
+ "parish": "Albrechtice",
+ "records": {
+  "O": "1872–1908"
+ },
+ "points": [
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1872,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 225,
+   "type": "O",
+   "year": 1908,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4225",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4225",
+ "signature": "Březina 9, O 1848–1899",
+ "parish": "Březina",
+ "records": {
+  "O": "1848–1899"
+ },
+ "points": [
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1866,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

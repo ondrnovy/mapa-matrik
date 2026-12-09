@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13539",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13539",
+ "signature": "Veleliby 01, N 1798–1864",
+ "parish": "Veleliby",
+ "records": {
+  "N": "1798–1864"
+ },
+ "points": [
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1815,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 212,
+   "type": "N",
+   "year": 1838,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}

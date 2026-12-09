@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5047",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5047",
+ "signature": "N 1781 - 1856, kniha č. 5441, sv. IV, původce Kostelec u Kyjova",
+ "parish": "Kostelec u Kyjova",
+ "records": {
+  "N": "1781–1856"
+ },
+ "points": [
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1784,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1790,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-09"
+  }
+ ]
+}
