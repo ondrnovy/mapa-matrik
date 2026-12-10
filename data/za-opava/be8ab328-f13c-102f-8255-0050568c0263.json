@@ -1,0 +1,104 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8ab328-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8ab328-f13c-102f-8255-0050568c0263",
+ "signature": "NAD Sbírka Severomoravského I Ratiboř ČV IX",
+ "parish": "NAD Sbírka Severomoravského I Ratiboř ČV IX",
+ "records": {
+  "Z": "1782–1870"
+ },
+ "points": [
+  {
+   "scan": 1,
+   "type": "Z",
+   "year": 1782,
+   "year_to": 1783,
+   "page": "1",
+   "by": "schranka"
+  },
+  {
+   "scan": 2,
+   "type": "Z",
+   "year": 1783,
+   "page": "2",
+   "by": "schranka"
+  },
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1783,
+   "year_to": 1784,
+   "page": "3",
+   "by": "schranka"
+  },
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1785,
+   "page": "4",
+   "by": "schranka"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1785,
+   "by": "schranka"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1785,
+   "page": "6",
+   "by": "schranka"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1785,
+   "year_to": 1786,
+   "page": "7",
+   "by": "schranka"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1787,
+   "by": "schranka"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1787,
+   "by": "schranka"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1788,
+   "by": "schranka"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1788,
+   "year_to": 1789,
+   "page": "11",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-10"
+  }
+ ],
+ "places": [
+  "Ratiboř"
+ ],
+ "place_codes": {
+  "Ratiboř": 139840
+ }
+}
