@@ -18,7 +18,7 @@ const ARCHIVY_MAPY = {
   "soa-litomerice": { portal: "digi-soalitomerice", web: /^https:\/\/digi\.soalitomerice\.cz\// },
   "za-opava": { portal: "digi-archives", web: /^https:\/\/digi\.archives\.cz\// },
   "mza-brno": { portal: "actapublica", web: /^https:\/\/www\.mza\.cz\/actapublica\// },
-  "ahmp": { portal: "pragapublica", web: /^https:\/\/katalog\.ahmp\.cz\// },
+  "ahmp": { portal: "pragapublica", web: /^https:\/\/(?:digi|katalog)\.ahmp\.cz\// },
 };
 // Složky archivů v indexu matrik (knihy/<archiv>/<kniha>); kniha je u vca a zaopava prvních 8 znaků uuid z adresy,
 // u mza, soapraha a soatrebon číslo z adresy, u portafontium název knihy z adresy.
@@ -91,6 +91,8 @@ export function overBod(b, letos) {
   p.year = cislo(b.year, "year", 1500, letos);
   p.year_to = cislo(b.year_to, "year_to", 1500, letos);
   for (const k of ["months", "page", "place", "letters"]) p[k] = text(b[k], k, 60);
+  p.house = text(b.house, "house", 20);
+  p.topic = text(b.topic, "topic", 80);
   p.note = text(b.note, "note", 300);
   for (const k of Object.keys(p)) if (p[k] === undefined) delete p[k];
   const kniha = {
@@ -134,7 +136,8 @@ export function overZapis(z, letos) {
   if (!ID.test(kniha)) throw new Chyba(400, "kniha: malá písmena, číslice, pomlčky");
   if (!["N", "O", "Z"].includes(z.typ)) throw new Chyba(400, "typ zápisu N, O nebo Z");
   const datum = text(z.datum, "datum", 20);
-  const rok = Number((datum || "").match(/\d{4}/)?.[0]);
+  const roky = [...(datum || "").matchAll(/(?<!\d)(1\d{3}|20\d{2})(?!\d)/g)].map(m => Number(m[1]));
+  const rok = roky.length ? Math.max(...roky) : 0;
   if (!rok || rok < 1500) throw new Chyba(400, "datum zápisu s rokem (1817-03-12, 1817-03, ~1817)");
   if (rok > letos - LHUTA[z.typ]) throw new Chyba(400, `zápis ${z.typ} z roku ${rok} je mladší než ${LHUTA[z.typ]} let – do veřejného indexu nepatří`);
   const radek = {
