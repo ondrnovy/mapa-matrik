@@ -14,84 +14,131 @@ from mapa import report, report_sources
 
 STR = {"type": "string"}
 INT = {"type": "integer"}
+OBEC = {**STR, "description": "obec nebo ves, např. Krakov; funguje i německý název (Koschlan) nebo kód části obce "
+                              "RÚIAN, např. 72061"}
+OKRES = {**STR, "description": "okres, např. Rakovník – zadej u obcí, kterých je v ČR víc se stejným názvem"}
+ARCHIV = {**STR, "description": "archiv v mapě, jak ho vrací najdi_svazek, např. soa-praha, soa-plzen, mza-brno, "
+                                "za-opava"}
+ID_KNIHY = {**STR, "description": "ID knihy na portálu archivu, jak ho vrací najdi_svazek, např. 4889 nebo chric-12"}
+CTENI = {"readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": True}
+ZAPIS = {"readOnlyHint": False, "destructiveHint": False, "idempotentHint": False, "openWorldHint": False}
 
 TOOLS = [
     {
         "name": "najdi_svazek",
-        "description": "Kterou matriční knihu a který snímek otevřít pro obec, rok a druh zápisu. Vrací knihy, "
-                       "nejbližší orientační body a odhad snímku s odkazem. Volej před otevřením knihy v archivu.",
+        "description": "Najde matriční knihu a snímek, který otevřít pro obec, rok a druh zápisu. Volej před otevřením "
+                       "knihy v archivu, ať nelistuješ od začátku. Vrací text: knihy, které obec a rok pokrývají "
+                       "(signatura, archiv, odkaz), nejbližší orientační body a odhad snímku. Odhad mezi dvěma body je "
+                       "lineární, ověř ho na snímku. Jen čte; když obec v mapě není, řekne to. Pro sčítání, kroniky "
+                       "a pozemkové knihy použij najdi_pramen.",
         "inputSchema": {"type": "object", "required": ["obec", "rok"], "properties": {
-            "obec": {**STR, "description": "obec, např. Krakov, nebo kód části obce RÚIAN"},
-            "okres": {**STR, "description": "okres, např. Rakovník – u obcí, kterých je v ČR víc se stejným názvem"},
-            "rok": INT,
-            "druh": {**STR, "enum": ["N", "O", "Z"], "description": "N narození, O oddaní, Z zemřelí"}}},
+            "obec": OBEC,
+            "okres": OKRES,
+            "rok": {**INT, "description": "rok zápisu, který hledáš, např. 1787"},
+            "druh": {**STR, "enum": ["N", "O", "Z"],
+                     "description": "N narození, O oddaní, Z zemřelí; bez něj všechny druhy"}}},
+        "annotations": {"title": "Najdi matriku a snímek", **CTENI},
     },
     {
         "name": "najdi_pramen",
-        "description": "Další knihy obce mimo matriky: sčítání lidu a pozemkové knihy (který snímek je které číslo "
-                       "domu), kroniky obcí a škol (který snímek je který rok, témata jako seznam domů nebo válka). "
-                       "Vrací knihy, orientační body a odhad snímku. Pro dům zadej cp, pro kroniku rok.",
+        "description": "Najde další knihy obce mimo matriky: sčítání lidu a pozemkové knihy (který snímek je které "
+                       "číslo domu) a kroniky obcí a škol (který snímek je který rok, témata jako seznam domů nebo "
+                       "válka). Pro dům zadej cp, pro kroniku rok. Vrací text: knihy s odkazem, orientační body "
+                       "a odhad snímku. Jen čte. Pro matriky (narození, oddaní, zemřelí) použij najdi_svazek.",
         "inputSchema": {"type": "object", "required": ["obec"], "properties": {
-            "obec": {**STR, "description": "obec, např. Kožlany, nebo kód části obce RÚIAN"},
-            "okres": {**STR, "description": "okres – u obcí, kterých je v ČR víc se stejným názvem"},
+            "obec": OBEC,
+            "okres": OKRES,
             "druh": {**STR, "enum": ["census", "chronicle", "land_book"],
                      "description": "census sčítání lidu, chronicle kronika, land_book pozemková kniha; bez něj vše"},
-            "cp": {**INT, "description": "číslo popisné domu"},
+            "cp": {**INT, "description": "číslo popisné domu, např. 74"},
             "rok": {**INT, "description": "rok (u kroniky rok událostí, u sčítání rok sčítání)"}}},
+        "annotations": {"title": "Najdi sčítání, kroniku, pozemkovou knihu", **CTENI},
     },
     {
         "name": "svazek",
-        "description": "Celá mapa jedné knihy (JSON): uspořádání, rejstřík, oddíly, všechny orientační body.",
+        "description": "Vrátí celou mapu jedné knihy jako JSON: uspořádání (po letech nebo po vsích), rejstřík, oddíly "
+                       "a všechny orientační body (snímek, druh, rok, ves, strana). Použij, když najdi_svazek nestačí "
+                       "a chceš listovat od nejbližšího bodu sám. Jen čte; když kniha v mapě není, vrátí "
+                       "„Kniha v mapě není.“",
         "inputSchema": {"type": "object", "required": ["archive", "portal_id"], "properties": {
-            "archive": {**STR, "description": "např. soa-praha, soa-plzen"},
-            "portal_id": {**STR, "description": "ID knihy na portálu, např. 4889 nebo chric-12"}}},
+            "archive": ARCHIV, "portal_id": ID_KNIHY}},
+        "annotations": {"title": "Mapa knihy", **CTENI},
     },
     {
         "name": "pridej_bod",
-        "description": "Zapíše orientační bod, který jsi právě viděl na snímku (jen lokálně; do mapy ho odešle "
-                       "uživatel příkazem body.py odeslat). Jen to, co je na snímku vidět, žádné odhady ani jména. "
-                       "Přepis přečteného zápisu (jména, data) patří do indexu https://github.com/pe-pan/matriky-index.",
+        "description": "Zapíše orientační bod, který jsi právě viděl na snímku: snímek a co na něm začíná (rok, ves, "
+                       "strana, písmena rejstříku). Jen to, co je na snímku vidět, žádné odhady ani jména osob. Zápis "
+                       "jde jen do místní fronty (~/.local/share/mapa-matrik/body.jsonl), na web ani do archivu nic "
+                       "neposílá; do mapy ho odešle uživatel příkazem `python3 tools/body.py odeslat` (pull request). "
+                       "Duplicitní bod se při odeslání přeskočí. Kniha musí být v mapě, jinak nejdřív pridej_svazek. "
+                       "Vrací uložený bod. Přepis zápisu (jména, data) patří do https://github.com/pe-pan/matriky-index.",
         "inputSchema": {"type": "object", "required": ["archive", "portal_id", "scan"], "properties": {
-            "archive": STR, "portal_id": STR,
-            "scan": {**INT, "description": "pořadové číslo snímku na portálu"},
+            "archive": ARCHIV, "portal_id": ID_KNIHY,
+            "scan": {**INT, "minimum": 1, "description": "pořadové číslo snímku na portálu archivu"},
             "type": {**STR, "enum": ["N", "O", "Z", "iN", "iO", "iZ", "title", "blank"],
-                     "description": "u matrik povinné; u sčítání, kroniky a pozemkové knihy jen title nebo blank"},
-            "year": INT, "year_to": INT,
-            "months": {**STR, "description": "např. I–IV"},
-            "page": {**STR, "description": "strana nebo folio, jak je v knize"},
+                     "description": "N/O/Z začátek narozených/oddaných/zemřelých, iN/iO/iZ rejstřík, title titulní "
+                                    "list, blank prázdný list; u matrik povinné, u sčítání, kroniky a pozemkové "
+                                    "knihy jen title nebo blank"},
+            "year": {**INT, "description": "rok prvního zápisu na snímku"},
+            "year_to": {**INT, "description": "poslední rok, když snímek pokrývá víc let"},
+            "months": {**STR, "description": "měsíce na snímku římsky, např. I–IV"},
+            "page": {**STR, "description": "strana nebo folio, jak je v knize, např. 86 nebo 12v"},
             "place": {**STR, "description": "ves, je-li kniha po vsích"},
             "letters": {**STR, "description": "u rejstříku písmena, např. L–M"},
             "house": {**STR, "description": "číslo popisné (sčítání, pozemková kniha), např. 74 nebo 70–79"},
             "topic": {**STR, "description": "u kroniky krátké téma, např. seznam domů, válka 1914–1918, požár"},
-            "note": {**STR, "description": "krátce, bez jmen osob"}}},
+            "note": {**STR, "description": "krátká poznámka, bez jmen osob"}}},
+        "annotations": {"title": "Zapiš orientační bod (lokálně)", **ZAPIS},
     },
     {
         "name": "pridej_svazek",
-        "description": "Údaje o knize, která v mapě ještě není (aby k ní šlo přidat body): matrika, sčítání lidu, "
-                       "kronika nebo pozemková kniha. Jen lokálně.",
+        "description": "Zapíše údaje o knize, která v mapě ještě není (najdi_svazek ani svazek ji nenajdou), aby k ní "
+                       "šlo přidat body přes pridej_bod: matrika, sčítání lidu, kronika nebo pozemková kniha. Údaje "
+                       "opiš z popisu knihy na portálu archivu. Zápis jde jen do místní fronty, nic neposílá; do mapy "
+                       "se kniha dostane s prvním bodem po `python3 tools/body.py odeslat`. Vrací uložené údaje, "
+                       "při chybějícím povinném poli chybu s jeho názvem.",
         "inputSchema": {"type": "object",
                         "required": ["archive", "portal", "portal_id", "url", "signature", "parish"],
                         "properties": {
                             "kind": {**STR, "enum": ["register", "census", "chronicle", "land_book"],
-                                     "description": "druh knihy; bez něj matrika"},
-                            "archive": STR, "portal": {**STR, "description": "ebadatelna, portafontium, aron, …"},
-                            "portal_id": STR, "url": STR,
+                                     "description": "druh knihy; bez něj matrika (register)"},
+                            "archive": ARCHIV,
+                            "portal": {**STR, "description": "portál archivu: ebadatelna, portafontium, aron, "
+                                                             "actapublica, …"},
+                            "portal_id": {**STR, "description": "ID knihy na portálu (z její adresy)"},
+                            "url": {**STR, "description": "adresa knihy na portálu archivu"},
                             "scan_url": {**STR, "description": "šablona adresy snímku s {scan}"},
-                            "signature": STR, "parish": STR, "district": STR,
-                            "places": {"type": "array", "items": STR},
+                            "signature": {**STR, "description": "signatura nebo název knihy, např. Čistá 06"},
+                            "parish": {**STR, "description": "fara, matriční úřad nebo původce knihy"},
+                            "district": {**STR, "description": "okres"},
+                            "places": {"type": "array", "items": STR, "description": "obce, které kniha pokrývá"},
                             "place_codes": {"type": "object", "description": "kódy částí obcí RÚIAN {obec: kód}, "
                                             "např. {\"Kožlany\": 72061}; najde je tools/ruian.py hledej"},
-                            "records": {"type": "object", "description": "u matrik povinné, např. {\"N\": \"1778–1817\"}"},
-                            "years": {**STR, "description": "u jiných knih povinné: roky knihy, např. 1921 nebo 1877–1970"},
-                            "scans": INT, "language": STR,
-                            "order": {**STR, "enum": ["chronological", "by_village", "by_village_bride", "mixed"]}}},
+                            "records": {"type": "object", "description": "u matrik povinné: roky podle druhu, např. "
+                                        "{\"N\": \"1778–1817\", \"iN\": \"1778–1817\"}"},
+                            "years": {**STR, "description": "u jiných knih povinné: roky knihy, např. 1921 nebo "
+                                                            "1877–1970"},
+                            "scans": {**INT, "description": "počet snímků knihy na portálu"},
+                            "language": {**STR, "description": "jazyk zápisů, např. latina, němčina, čeština"},
+                            "order": {**STR, "enum": ["chronological", "by_village", "by_village_bride", "mixed"],
+                                      "description": "uspořádání: po letech, po vsích, po vsích nevěsty, smíšené"}}},
+        "annotations": {"title": "Zapiš novou knihu (lokálně)", **ZAPIS},
     },
     {
         "name": "moje_body",
-        "description": "Body a svazky zapsané lokálně, které ještě nebyly odeslány do mapy.",
+        "description": "Vypíše body a knihy zapsané přes pridej_bod a pridej_svazek, které ještě nebyly odeslány do "
+                       "mapy – jeden JSON na řádek, nebo „Nic nečeká na odeslání.“ Použij před odesláním na kontrolu "
+                       "nebo když nevíš, co už je zapsané. Jen čte místní frontu, nic nemění.",
         "inputSchema": {"type": "object", "properties": {}},
+        "annotations": {"title": "Neodeslané body", "readOnlyHint": True, "destructiveHint": False,
+                        "idempotentHint": True, "openWorldHint": False},
     },
 ]
+
+INSTRUKCE = ("Mapa matrik říká, KDE v naskenované knize českého archivu začíná rok, ves, rejstřík nebo číslo domu "
+             "(snímek → rok, strana, ves), ne co v zápisu stojí. Před otevřením knihy zavolej najdi_svazek (matriky) "
+             "nebo najdi_pramen (sčítání, kroniky, pozemkové knihy) a otevři rovnou doporučený snímek; odhad ověř na "
+             "snímku. Co na snímku uvidíš, zapiš přes pridej_bod – jen lokálně, do mapy to pošle uživatel.")
 
 
 def call(name, args, src):
@@ -120,7 +167,8 @@ def handle(msg, state):
     if method == "initialize":
         result = {"protocolVersion": params.get("protocolVersion", "2025-06-18"),
                   "capabilities": {"tools": {}},
-                  "serverInfo": {"name": "mapa-matrik", "version": "0.1.0"}}
+                  "serverInfo": {"name": "mapa-matrik", "title": "Mapa matrik", "version": "0.1.0"},
+                  "instructions": INSTRUKCE}
     elif method == "ping":
         result = {}
     elif method == "tools/list":
