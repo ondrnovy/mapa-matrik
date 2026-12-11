@@ -27,6 +27,10 @@ code{background:#f2f2f2;padding:0 .2em}@media (prefers-color-scheme: dark){body{
 <li><code>v1/obce/&lt;obec&gt;.json</code> – knihy pro obec (malá písmena bez diakritiky, mezery jako pomlčky, např. <code>v1/obce/krakov.json</code>)</li>
 <li><code>v1/svazky/&lt;archiv&gt;/&lt;id&gt;.json</code> – orientační body knihy (dvojtečka v <code>id</code> je v názvu „_“)</li>
 </ul>
+<h2>Pro AI asistenty (MCP)</h2>
+<p>Server MCP jen pro čtení: <code>https://mapa-matrik-mcp.schranka.workers.dev/mcp</code>. V Claude Code: <code>claude mcp add --transport http mapa-matrik https://mapa-matrik-mcp.schranka.workers.dev/mcp</code>. Je v <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.ondrnovy/mapa-matrik">MCP Registry</a> a na <a href="https://glama.ai/mcp/connectors/io.github.ondrnovy/mapa-matrik">Glama</a>, kde jde vyzkoušet bez instalace.</p>
+<p><a href="https://glama.ai/mcp/connectors/io.github.ondrnovy/mapa-matrik"><img src="https://glama.ai/mcp/connectors/io.github.ondrnovy/mapa-matrik/badges/score.svg" alt="Mapa matrik MCP connector"></a></p>
+<p>Zdroj a přispívání: <a href="https://github.com/ondrnovy/mapa-matrik">github.com/ondrnovy/mapa-matrik</a>.</p>
 <p>Svazků: VOLUMES, orientačních bodů: POINTS. Sestaveno BUILT. Licence dat CC0.</p>
 </body></html>
 """
