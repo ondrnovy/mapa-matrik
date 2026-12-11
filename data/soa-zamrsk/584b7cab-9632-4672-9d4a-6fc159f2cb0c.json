@@ -46,6 +46,13 @@
  "district": "Náchod",
  "points": [
   {
+   "scan": 134,
+   "type": "N",
+   "year": 1772,
+   "months": "II",
+   "by": "petriczech"
+  },
+  {
    "scan": 180,
    "type": "O",
    "year": 1764,
@@ -96,6 +103,10 @@
   {
    "by": "schranka",
    "date": "2026-12-01"
+  },
+  {
+   "by": "petriczech",
+   "date": "2026-12-08"
   }
  ]
 }
