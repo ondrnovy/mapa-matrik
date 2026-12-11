@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ondrnovy/mapa-matrik",
+  "title": "Mapa matrik",
+  "description": "Where a year or village starts in scanned Czech parish registers: scan numbers for AI agents",
+  "repository": { "url": "https://github.com/ondrnovy/mapa-matrik", "source": "github", "subfolder": "mcp" },
+  "websiteUrl": "https://ondrnovy.github.io/mapa-matrik/",
+  "version": "0.1.0",
+  "remotes": [{ "type": "streamable-http", "url": "https://mapa-matrik-mcp.schranka.workers.dev/mcp" }]
+}

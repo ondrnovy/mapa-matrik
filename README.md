@@ -64,6 +64,14 @@ Odhad snímku mezi dvěma body je lineární interpolace (viz `estimate` v [tool
 
 ### Pro agenty: server MCP
 
+Bez instalace (vzdálený server, jen čtení – [mcp/](mcp/)):
+
+```bash
+claude mcp add --transport http mapa-matrik https://mapa-matrik-mcp.schranka.workers.dev/mcp
+```
+
+Lokálně (umí i zapisovat body):
+
 ```bash
 git clone https://github.com/ondrnovy/mapa-matrik
 claude mcp add mapa-matrik -- python3 "$PWD/mapa-matrik/tools/mcp_server.py"
