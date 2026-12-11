@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "1f58f24e-4a67-4e07-8e16-e9b63d4c9ed5",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/1f58f24e-4a67-4e07-8e16-e9b63d4c9ed5",
+ "signature": "180-1",
+ "parish": "Vysoký Újezd",
+ "records": {
+  "N": "1787–1819"
+ },
+ "points": [
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1800,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

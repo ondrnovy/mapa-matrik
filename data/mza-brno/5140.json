@@ -1,0 +1,2652 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5140",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5140",
+ "signature": "Matriky, Z 1760 - 1863, kniha č. 5642, sv. II, původce Milotice",
+ "parish": "Milotice",
+ "records": {
+  "Z": "1760–1863"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1760,
+   "months": "I–II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1760,
+   "months": "II–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1760,
+   "year_to": 1761,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1761,
+   "months": "II–IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1761,
+   "months": "IV–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1761,
+   "year_to": 1762,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1762,
+   "months": "III–V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1762,
+   "year_to": 1763,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1763,
+   "months": "I–IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1763,
+   "months": "IV–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1763,
+   "months": "IX–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1763,
+   "year_to": 1764,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1764,
+   "months": "VI–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1764,
+   "year_to": 1765,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1765,
+   "months": "IV–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1765,
+   "year_to": 1766,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1766,
+   "months": "III–VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1766,
+   "year_to": 1767,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1767,
+   "months": "II–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1767,
+   "year_to": 1768,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1768,
+   "months": "I–III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1768,
+   "months": "III–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1768,
+   "months": "VIII–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1768,
+   "year_to": 1769,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1769,
+   "months": "II–IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1769,
+   "months": "V–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1769,
+   "year_to": 1770,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1770,
+   "months": "VI–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1770,
+   "year_to": 1771,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1771,
+   "months": "II–IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1771,
+   "months": "III–IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1771,
+   "months": "IV–VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1771,
+   "months": "VII–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1771,
+   "months": "X–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1772,
+   "months": "I–IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1772,
+   "months": "IV–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1772,
+   "months": "VIII–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1772,
+   "year_to": 1773,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1773,
+   "months": "IV–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1773,
+   "months": "X–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1774,
+   "months": "I–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1774,
+   "year_to": 1775,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1775,
+   "months": "IV–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1775,
+   "year_to": 1776,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1776,
+   "months": "IV–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1776,
+   "year_to": 1777,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1777,
+   "months": "III–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1777,
+   "year_to": 1778,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1778,
+   "months": "V–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1778,
+   "months": "X–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1778,
+   "year_to": 1779,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1779,
+   "year_to": 1780,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1780,
+   "months": "II–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1780,
+   "year_to": 1781,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1781,
+   "year_to": 1782,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1782,
+   "months": "V–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1783,
+   "months": "I–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1783,
+   "year_to": 1784,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1784,
+   "months": "V–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1785,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1786,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1785,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1785,
+   "year_to": 1786,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1786,
+   "year_to": 1787,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1787,
+   "year_to": 1788,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1788,
+   "year_to": 1790,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1790,
+   "months": "I–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1791,
+   "months": "I–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1791,
+   "year_to": 1792,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1792,
+   "year_to": 1793,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1794,
+   "months": "I–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1795,
+   "year_to": 1796,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1796,
+   "year_to": 1797,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1797,
+   "year_to": 1798,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1798,
+   "year_to": 1799,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1799,
+   "year_to": 1800,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1800,
+   "year_to": 1801,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1801,
+   "months": "III–VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1801,
+   "months": "VI–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1802,
+   "months": "I–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1802,
+   "year_to": 1803,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1803,
+   "year_to": 1804,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1804,
+   "year_to": 1805,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1805,
+   "months": "IV–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1806,
+   "months": "I–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1806,
+   "year_to": 1807,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1807,
+   "year_to": 1808,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1808,
+   "months": "III–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1809,
+   "months": "I–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1810,
+   "months": "I–VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1810,
+   "year_to": 1811,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1811,
+   "months": "VI–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1811,
+   "year_to": 1812,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1813,
+   "months": "II–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1814,
+   "months": "I–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1815,
+   "year_to": 1816,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1816,
+   "months": "IV–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1817,
+   "months": "I–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1817,
+   "year_to": 1818,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1818,
+   "year_to": 1819,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1819,
+   "year_to": 1820,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1820,
+   "months": "V–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1820,
+   "year_to": 1821,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1821,
+   "months": "VII–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1822,
+   "months": "I–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1823,
+   "months": "I–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1823,
+   "months": "VIII–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1824,
+   "months": "II–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1824,
+   "year_to": 1825,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1825,
+   "months": "IV–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1826,
+   "months": "I–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1826,
+   "months": "X–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1827,
+   "months": "I–V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1827,
+   "months": "V–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1827,
+   "months": "X–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1828,
+   "months": "I–VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1828,
+   "months": "VI–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 124,
+   "type": "Z",
+   "year": 1828,
+   "year_to": 1829,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1829,
+   "months": "III–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1830,
+   "months": "I–VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1830,
+   "months": "VI–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 128,
+   "type": "Z",
+   "year": 1831,
+   "months": "I–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 129,
+   "type": "Z",
+   "year": 1831,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1831,
+   "year_to": 1832,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 131,
+   "type": "Z",
+   "year": 1832,
+   "months": "III–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1833,
+   "months": "I–VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 133,
+   "type": "Z",
+   "year": 1833,
+   "months": "VII–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1834,
+   "months": "I–VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1834,
+   "months": "VI–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1834,
+   "year_to": 1835,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1835,
+   "months": "III–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1835,
+   "year_to": 1836,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 139,
+   "type": "Z",
+   "year": 1836,
+   "months": "III–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1836,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 141,
+   "type": "Z",
+   "year": 1836,
+   "year_to": 1837,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 142,
+   "type": "Z",
+   "year": 1837,
+   "months": "II–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 143,
+   "type": "Z",
+   "year": 1837,
+   "year_to": 1838,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 144,
+   "type": "Z",
+   "year": 1838,
+   "months": "IV–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 145,
+   "type": "Z",
+   "year": 1839,
+   "months": "I–V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 146,
+   "type": "Z",
+   "year": 1839,
+   "year_to": 1840,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1840,
+   "months": "II–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1840,
+   "year_to": 1841,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 149,
+   "type": "Z",
+   "year": 1841,
+   "months": "III–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1841,
+   "year_to": 1842,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 151,
+   "type": "Z",
+   "year": 1842,
+   "year_to": 1843,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 152,
+   "type": "Z",
+   "year": 1843,
+   "months": "II–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 153,
+   "type": "Z",
+   "year": 1844,
+   "months": "I–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 154,
+   "type": "Z",
+   "year": 1844,
+   "year_to": 1845,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1845,
+   "year_to": 1846,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 156,
+   "type": "Z",
+   "year": 1846,
+   "months": "II–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 157,
+   "type": "Z",
+   "year": 1846,
+   "year_to": 1847,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 158,
+   "type": "Z",
+   "year": 1847,
+   "months": "V–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 159,
+   "type": "Z",
+   "year": 1848,
+   "months": "I–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1848,
+   "months": "IX–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 161,
+   "type": "Z",
+   "year": 1849,
+   "months": "III–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 162,
+   "type": "Z",
+   "year": 1849,
+   "months": "IX–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 163,
+   "type": "Z",
+   "year": 1850,
+   "months": "I–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 164,
+   "type": "Z",
+   "year": 1850,
+   "year_to": 1851,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 165,
+   "type": "Z",
+   "year": 1851,
+   "months": "IV–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 166,
+   "type": "Z",
+   "year": 1851,
+   "year_to": 1852,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 167,
+   "type": "Z",
+   "year": 1852,
+   "months": "III–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 168,
+   "type": "Z",
+   "year": 1853,
+   "months": "I–VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 169,
+   "type": "Z",
+   "year": 1848,
+   "year_to": 1853,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1848,
+   "year_to": 1850,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 171,
+   "type": "Z",
+   "year": 1849,
+   "year_to": 1850,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 172,
+   "type": "Z",
+   "year": 1851,
+   "months": "I–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 173,
+   "type": "Z",
+   "year": 1852,
+   "months": "IV–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 174,
+   "type": "Z",
+   "year": 1852,
+   "year_to": 1855,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 175,
+   "type": "Z",
+   "year": 1853,
+   "year_to": 1856,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 176,
+   "type": "Z",
+   "year": 1853,
+   "months": "VII–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 177,
+   "type": "Z",
+   "year": 1853,
+   "year_to": 1854,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 178,
+   "type": "Z",
+   "year": 1854,
+   "months": "VII–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1855,
+   "months": "I–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1855,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 181,
+   "type": "Z",
+   "year": 1855,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 182,
+   "type": "Z",
+   "year": 1855,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 183,
+   "type": "Z",
+   "year": 1855,
+   "year_to": 1856,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 184,
+   "type": "Z",
+   "year": 1856,
+   "months": "VI–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 185,
+   "type": "Z",
+   "year": 1857,
+   "months": "I–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 186,
+   "type": "Z",
+   "year": 1857,
+   "year_to": 1858,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 187,
+   "type": "Z",
+   "year": 1858,
+   "months": "IV–VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 188,
+   "type": "Z",
+   "year": 1858,
+   "months": "VIII–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 189,
+   "type": "Z",
+   "year": 1858,
+   "year_to": 1859,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1859,
+   "months": "IV–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 191,
+   "type": "Z",
+   "year": 1859,
+   "months": "IX–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1859,
+   "year_to": 1860,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 193,
+   "type": "Z",
+   "year": 1860,
+   "months": "I–III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1860,
+   "months": "IV–VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 195,
+   "type": "Z",
+   "year": 1860,
+   "months": "VI–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1861,
+   "months": "I–II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 197,
+   "type": "Z",
+   "year": 1861,
+   "months": "II–VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1861,
+   "months": "VI–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 199,
+   "type": "Z",
+   "year": 1861,
+   "months": "VIII–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1861,
+   "months": "IX–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 201,
+   "type": "Z",
+   "year": 1861,
+   "months": "X–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 202,
+   "type": "Z",
+   "year": 1862,
+   "months": "I–V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 203,
+   "type": "Z",
+   "year": 1862,
+   "months": "V–VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 204,
+   "type": "Z",
+   "year": 1862,
+   "months": "VII–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 205,
+   "type": "Z",
+   "year": 1862,
+   "months": "X–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 206,
+   "type": "Z",
+   "year": 1863,
+   "months": "I–II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 207,
+   "type": "Z",
+   "year": 1863,
+   "months": "II–VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 208,
+   "type": "Z",
+   "year": 1863,
+   "months": "VII–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 209,
+   "type": "Z",
+   "year": 1863,
+   "months": "X–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 211,
+   "type": "Z",
+   "year": 1786,
+   "year_to": 1787,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 212,
+   "type": "Z",
+   "year": 1787,
+   "year_to": 1789,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 213,
+   "type": "Z",
+   "year": 1789,
+   "year_to": 1790,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 214,
+   "type": "Z",
+   "year": 1791,
+   "months": "I–VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 215,
+   "type": "Z",
+   "year": 1791,
+   "year_to": 1793,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 216,
+   "type": "Z",
+   "year": 1793,
+   "year_to": 1795,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 217,
+   "type": "Z",
+   "year": 1795,
+   "year_to": 1796,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 218,
+   "type": "Z",
+   "year": 1796,
+   "year_to": 1798,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 219,
+   "type": "Z",
+   "year": 1798,
+   "year_to": 1799,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 220,
+   "type": "Z",
+   "year": 1799,
+   "year_to": 1800,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 221,
+   "type": "Z",
+   "year": 1801,
+   "months": "I–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 222,
+   "type": "Z",
+   "year": 1801,
+   "year_to": 1802,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 223,
+   "type": "Z",
+   "year": 1802,
+   "year_to": 1803,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 224,
+   "type": "Z",
+   "year": 1803,
+   "year_to": 1804,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 225,
+   "type": "Z",
+   "year": 1804,
+   "year_to": 1805,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 226,
+   "type": "Z",
+   "year": 1805,
+   "year_to": 1806,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 227,
+   "type": "Z",
+   "year": 1806,
+   "months": "II–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 228,
+   "type": "Z",
+   "year": 1806,
+   "year_to": 1807,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 229,
+   "type": "Z",
+   "year": 1808,
+   "year_to": 1809,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 230,
+   "type": "Z",
+   "year": 1809,
+   "year_to": 1810,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 231,
+   "type": "Z",
+   "year": 1810,
+   "months": "IV–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 232,
+   "type": "Z",
+   "year": 1811,
+   "months": "I–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 233,
+   "type": "Z",
+   "year": 1812,
+   "year_to": 1813,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 234,
+   "type": "Z",
+   "year": 1813,
+   "year_to": 1814,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 235,
+   "type": "Z",
+   "year": 1814,
+   "year_to": 1816,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 236,
+   "type": "Z",
+   "year": 1816,
+   "months": "V–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 237,
+   "type": "Z",
+   "year": 1817,
+   "year_to": 1818,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 238,
+   "type": "Z",
+   "year": 1817,
+   "year_to": 1818,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 239,
+   "type": "Z",
+   "year": 1818,
+   "year_to": 1819,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 240,
+   "type": "Z",
+   "year": 1820,
+   "months": "I–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 241,
+   "type": "Z",
+   "year": 1821,
+   "months": "I–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 242,
+   "type": "Z",
+   "year": 1822,
+   "months": "I–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 243,
+   "type": "Z",
+   "year": 1823,
+   "months": "I–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 244,
+   "type": "Z",
+   "year": 1824,
+   "months": "III–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 245,
+   "type": "Z",
+   "year": 1825,
+   "months": "I–III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 246,
+   "type": "Z",
+   "year": 1825,
+   "months": "III–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 247,
+   "type": "Z",
+   "year": 1826,
+   "months": "I–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 248,
+   "type": "Z",
+   "year": 1826,
+   "year_to": 1827,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 249,
+   "type": "Z",
+   "year": 1827,
+   "months": "IV–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 250,
+   "type": "Z",
+   "year": 1827,
+   "year_to": 1828,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 251,
+   "type": "Z",
+   "year": 1828,
+   "months": "II–VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 252,
+   "type": "Z",
+   "year": 1828,
+   "months": "VII–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 253,
+   "type": "Z",
+   "year": 1829,
+   "months": "I–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 254,
+   "type": "Z",
+   "year": 1830,
+   "months": "I–VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 255,
+   "type": "Z",
+   "year": 1830,
+   "months": "VIII–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 256,
+   "type": "Z",
+   "year": 1831,
+   "months": "I–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 257,
+   "type": "Z",
+   "year": 1831,
+   "months": "XI–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 258,
+   "type": "Z",
+   "year": 1832,
+   "months": "I–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 259,
+   "type": "Z",
+   "year": 1832,
+   "year_to": 1833,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 260,
+   "type": "Z",
+   "year": 1833,
+   "months": "VII–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 261,
+   "type": "Z",
+   "year": 1834,
+   "months": "I–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 262,
+   "type": "Z",
+   "year": 1834,
+   "year_to": 1835,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 263,
+   "type": "Z",
+   "year": 1835,
+   "year_to": 1836,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 264,
+   "type": "Z",
+   "year": 1836,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 265,
+   "type": "Z",
+   "year": 1836,
+   "year_to": 1837,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 266,
+   "type": "Z",
+   "year": 1837,
+   "year_to": 1838,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 267,
+   "type": "Z",
+   "year": 1838,
+   "months": "V–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 268,
+   "type": "Z",
+   "year": 1839,
+   "months": "II–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 269,
+   "type": "Z",
+   "year": 1840,
+   "months": "I–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 270,
+   "type": "Z",
+   "year": 1840,
+   "year_to": 1841,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 271,
+   "type": "Z",
+   "year": 1841,
+   "months": "IV–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 272,
+   "type": "Z",
+   "year": 1842,
+   "months": "I–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 273,
+   "type": "Z",
+   "year": 1842,
+   "year_to": 1843,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 274,
+   "type": "Z",
+   "year": 1843,
+   "months": "IV–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 275,
+   "type": "Z",
+   "year": 1844,
+   "months": "I–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 276,
+   "type": "Z",
+   "year": 1845,
+   "months": "II–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 277,
+   "type": "Z",
+   "year": 1846,
+   "months": "I–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 278,
+   "type": "Z",
+   "year": 1846,
+   "year_to": 1847,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 279,
+   "type": "Z",
+   "year": 1847,
+   "months": "III–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 280,
+   "type": "Z",
+   "year": 1848,
+   "months": "I–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 281,
+   "type": "Z",
+   "year": 1848,
+   "months": "VIII–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 282,
+   "type": "Z",
+   "year": 1849,
+   "months": "II–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 283,
+   "type": "Z",
+   "year": 1849,
+   "months": "VIII–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 284,
+   "type": "Z",
+   "year": 1849,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 285,
+   "type": "Z",
+   "year": 1849,
+   "months": "IX–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 286,
+   "type": "Z",
+   "year": 1850,
+   "months": "I–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 287,
+   "type": "Z",
+   "year": 1850,
+   "year_to": 1851,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 288,
+   "type": "Z",
+   "year": 1851,
+   "months": "IV–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 289,
+   "type": "Z",
+   "year": 1852,
+   "months": "I–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 290,
+   "type": "Z",
+   "year": 1852,
+   "year_to": 1853,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 291,
+   "type": "Z",
+   "year": 1853,
+   "months": "IV–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 292,
+   "type": "Z",
+   "year": 1854,
+   "months": "I–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 293,
+   "type": "Z",
+   "year": 1854,
+   "year_to": 1855,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 294,
+   "type": "Z",
+   "year": 1855,
+   "months": "III–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 295,
+   "type": "Z",
+   "year": 1855,
+   "months": "VIII–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 296,
+   "type": "Z",
+   "year": 1856,
+   "months": "I–VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 297,
+   "type": "Z",
+   "year": 1856,
+   "months": "VII–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 298,
+   "type": "Z",
+   "year": 1857,
+   "months": "I–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 299,
+   "type": "Z",
+   "year": 1857,
+   "year_to": 1858,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 300,
+   "type": "Z",
+   "year": 1858,
+   "months": "II–V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 301,
+   "type": "Z",
+   "year": 1858,
+   "months": "VI–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 302,
+   "type": "Z",
+   "year": 1858,
+   "year_to": 1859,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 303,
+   "type": "Z",
+   "year": 1859,
+   "months": "II–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 304,
+   "type": "Z",
+   "year": 1859,
+   "months": "VIII–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 305,
+   "type": "Z",
+   "year": 1859,
+   "year_to": 1860,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 306,
+   "type": "Z",
+   "year": 1860,
+   "months": "II–IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 307,
+   "type": "Z",
+   "year": 1860,
+   "months": "IV–VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 308,
+   "type": "Z",
+   "year": 1860,
+   "months": "VII–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 309,
+   "type": "Z",
+   "year": 1861,
+   "months": "I–III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 310,
+   "type": "Z",
+   "year": 1861,
+   "months": "III–VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 311,
+   "type": "Z",
+   "year": 1861,
+   "months": "VI–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 312,
+   "type": "Z",
+   "year": 1861,
+   "months": "XI–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 313,
+   "type": "Z",
+   "year": 1862,
+   "months": "I–III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 314,
+   "type": "Z",
+   "year": 1862,
+   "months": "III–VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 315,
+   "type": "Z",
+   "year": 1862,
+   "months": "VIII–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 316,
+   "type": "Z",
+   "year": 1862,
+   "months": "X–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 317,
+   "type": "Z",
+   "year": 1863,
+   "months": "I–IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 318,
+   "type": "Z",
+   "year": 1863,
+   "months": "VI–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 319,
+   "type": "Z",
+   "year": 1863,
+   "months": "XI–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 320,
+   "type": "Z",
+   "year": 1863,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 321,
+   "type": "Z",
+   "year": 1786,
+   "year_to": 1787,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 322,
+   "type": "Z",
+   "year": 1788,
+   "year_to": 1789,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 323,
+   "type": "Z",
+   "year": 1790,
+   "year_to": 1791,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 324,
+   "type": "Z",
+   "year": 1791,
+   "year_to": 1793,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 325,
+   "type": "Z",
+   "year": 1794,
+   "year_to": 1796,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 326,
+   "type": "Z",
+   "year": 1796,
+   "year_to": 1798,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 327,
+   "type": "Z",
+   "year": 1798,
+   "year_to": 1800,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 328,
+   "type": "Z",
+   "year": 1800,
+   "year_to": 1801,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 329,
+   "type": "Z",
+   "year": 1801,
+   "year_to": 1802,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 330,
+   "type": "Z",
+   "year": 1803,
+   "months": "I–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 331,
+   "type": "Z",
+   "year": 1804,
+   "year_to": 1805,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 332,
+   "type": "Z",
+   "year": 1805,
+   "year_to": 1806,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 333,
+   "type": "Z",
+   "year": 1806,
+   "year_to": 1807,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 334,
+   "type": "Z",
+   "year": 1808,
+   "year_to": 1809,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 335,
+   "type": "Z",
+   "year": 1809,
+   "year_to": 1810,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 336,
+   "type": "Z",
+   "year": 1810,
+   "year_to": 1811,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 337,
+   "type": "Z",
+   "year": 1812,
+   "year_to": 1814,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 338,
+   "type": "Z",
+   "year": 1814,
+   "year_to": 1816,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 339,
+   "type": "Z",
+   "year": 1816,
+   "year_to": 1817,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 340,
+   "type": "Z",
+   "year": 1818,
+   "year_to": 1819,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 341,
+   "type": "Z",
+   "year": 1820,
+   "months": "II–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 342,
+   "type": "Z",
+   "year": 1821,
+   "year_to": 1822,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 343,
+   "type": "Z",
+   "year": 1823,
+   "year_to": 1824,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 344,
+   "type": "Z",
+   "year": 1824,
+   "year_to": 1825,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 345,
+   "type": "Z",
+   "year": 1826,
+   "months": "I–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 346,
+   "type": "Z",
+   "year": 1827,
+   "months": "I–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 347,
+   "type": "Z",
+   "year": 1827,
+   "year_to": 1828,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 348,
+   "type": "Z",
+   "year": 1829,
+   "year_to": 1830,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 349,
+   "type": "Z",
+   "year": 1830,
+   "year_to": 1831,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 350,
+   "type": "Z",
+   "year": 1831,
+   "year_to": 1832,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 351,
+   "type": "Z",
+   "year": 1833,
+   "months": "I–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 352,
+   "type": "Z",
+   "year": 1834,
+   "months": "I–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 353,
+   "type": "Z",
+   "year": 1834,
+   "year_to": 1836,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 354,
+   "type": "Z",
+   "year": 1836,
+   "months": "VII–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 355,
+   "type": "Z",
+   "year": 1837,
+   "year_to": 1839,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 356,
+   "type": "Z",
+   "year": 1839,
+   "months": "II–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 357,
+   "type": "Z",
+   "year": 1839,
+   "year_to": 1840,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 358,
+   "type": "Z",
+   "year": 1841,
+   "year_to": 1842,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 359,
+   "type": "Z",
+   "year": 1842,
+   "year_to": 1843,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 360,
+   "type": "Z",
+   "year": 1844,
+   "months": "I–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 361,
+   "type": "Z",
+   "year": 1845,
+   "months": "II–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 362,
+   "type": "Z",
+   "year": 1846,
+   "year_to": 1847,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 363,
+   "type": "Z",
+   "year": 1848,
+   "months": "I–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 364,
+   "type": "Z",
+   "year": 1849,
+   "months": "I–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 365,
+   "type": "Z",
+   "year": 1850,
+   "year_to": 1851,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 366,
+   "type": "Z",
+   "year": 1851,
+   "year_to": 1852,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 367,
+   "type": "Z",
+   "year": 1853,
+   "months": "I–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 368,
+   "type": "Z",
+   "year": 1854,
+   "months": "I–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 369,
+   "type": "Z",
+   "year": 1855,
+   "months": "I–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 370,
+   "type": "Z",
+   "year": 1856,
+   "months": "I–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 371,
+   "type": "Z",
+   "year": 1857,
+   "months": "II–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 372,
+   "type": "Z",
+   "year": 1857,
+   "year_to": 1858,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 373,
+   "type": "Z",
+   "year": 1858,
+   "year_to": 1859,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 374,
+   "type": "Z",
+   "year": 1859,
+   "months": "II–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 375,
+   "type": "Z",
+   "year": 1860,
+   "months": "III–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 376,
+   "type": "Z",
+   "year": 1860,
+   "months": "IX–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 377,
+   "type": "Z",
+   "year": 1860,
+   "year_to": 1861,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 378,
+   "type": "Z",
+   "year": 1861,
+   "months": "V–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 379,
+   "type": "Z",
+   "year": 1862,
+   "months": "I–III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 380,
+   "type": "Z",
+   "year": 1862,
+   "months": "III–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 381,
+   "type": "Z",
+   "year": 1863,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 382,
+   "type": "Z",
+   "year": 1863,
+   "months": "III–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 383,
+   "type": "Z",
+   "year": 1863,
+   "months": "X–XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

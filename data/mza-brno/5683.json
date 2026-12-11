@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5683",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5683",
+ "signature": "Horní Bory, kn. 15643, Z 1784–1812",
+ "parish": "Horní Bory",
+ "records": {
+  "Z": "1784–1812"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1794,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

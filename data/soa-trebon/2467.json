@@ -8,7 +8,8 @@
  "parish": "Brloh",
  "records": {
   "N": "1740–1766",
-  "O": "1740–1766"
+  "O": "1740–1766",
+  "Z": "1753"
  },
  "points": [
   {
@@ -16,6 +17,13 @@
    "type": "N",
    "year": 1746,
    "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1753,
+   "months": "XII",
    "by": "matriky-index"
   },
   {
@@ -124,6 +132,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 160,
+   "type": "O",
+   "year": 1758,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
    "scan": 163,
    "type": "O",
    "year": 1759,
@@ -149,6 +164,13 @@
    "type": "O",
    "year": 1764,
    "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 210,
+   "type": "Z",
+   "year": 1753,
+   "months": "IV",
    "by": "matriky-index"
   }
  ],

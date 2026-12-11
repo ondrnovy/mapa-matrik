@@ -1,0 +1,129 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "susice-05",
+ "url": "https://www.portafontium.eu/register/soap-pn/susice-05",
+ "signature": "Sušice 05, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Sušice",
+ "records": {
+  "N": "1758–1783",
+  "O": "1758–1783",
+  "Z": "1758–1783"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1758,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1759,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1760,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1761,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1764,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1766,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1769,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1771,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1777,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1783,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 134,
+   "type": "O",
+   "year": 1758,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 142,
+   "type": "O",
+   "year": 1762,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 161,
+   "type": "O",
+   "year": 1777,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 163,
+   "type": "O",
+   "year": 1783,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 234,
+   "type": "Z",
+   "year": 1776,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

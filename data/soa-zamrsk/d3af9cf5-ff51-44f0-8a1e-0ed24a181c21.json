@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "d3af9cf5-ff51-44f0-8a1e-0ed24a181c21",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d3af9cf5-ff51-44f0-8a1e-0ed24a181c21",
+ "signature": "148-6648",
+ "parish": "Smidary",
+ "records": {
+  "Z": "1884–1916"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1895,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

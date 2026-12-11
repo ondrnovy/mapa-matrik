@@ -9,7 +9,8 @@
  "records": {
   "iN": "1663–1770",
   "iZ": "1663–1770",
-  "iO": "1663–1770"
+  "iO": "1663–1770",
+  "N": "1762–1768"
  },
  "scans": 240,
  "places": [
@@ -492,6 +493,13 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 172,
+   "type": "N",
+   "year": 1762,
+   "year_to": 1768,
+   "by": "pe-pan"
+  },
+  {
    "scan": 174,
    "type": "iN",
    "letters": "K",
@@ -714,6 +722,10 @@
   {
    "by": "kosarlukascz",
    "date": "2026-11-28"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
   }
  ]
 }

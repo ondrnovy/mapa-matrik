@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "24656d28-2c9e-414c-bd71-7af36445aaa8",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/24656d28-2c9e-414c-bd71-7af36445aaa8",
+ "signature": "56-3339",
+ "parish": "Chodovice",
+ "records": {
+  "O": "1805–1876"
+ },
+ "points": [
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1814,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1824,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1826,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 75,
+   "type": "O",
+   "year": 1851,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 79,
+   "type": "O",
+   "year": 1814,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1827,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1842,
+   "months": "II",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

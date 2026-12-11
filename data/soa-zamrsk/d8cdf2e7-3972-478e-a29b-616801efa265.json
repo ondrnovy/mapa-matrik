@@ -37,6 +37,13 @@
    "by": "xrojar-byte"
   },
   {
+   "scan": 62,
+   "type": "O",
+   "year": 1751,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
    "scan": 73,
    "type": "O",
    "year": 1755,
@@ -55,6 +62,13 @@
    "by": "xrojar-byte"
   },
   {
+   "scan": 128,
+   "type": "O",
+   "year": 1776,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
    "scan": 261,
    "type": "N",
    "year": 1735,
@@ -62,6 +76,27 @@
    "page": "fol. 257v",
    "place": "Čeradice",
    "by": "xrojar-byte"
+  },
+  {
+   "scan": 267,
+   "type": "N",
+   "year": 1738,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 299,
+   "type": "N",
+   "year": 1748,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 322,
+   "type": "N",
+   "year": 1753,
+   "months": "VII",
+   "by": "matriky-index"
   },
   {
    "scan": 390,
@@ -86,12 +121,23 @@
    "page": "fol. 459",
    "place": "Litětiny",
    "by": "xrojar-byte"
+  },
+  {
+   "scan": 498,
+   "type": "N",
+   "year": 1779,
+   "months": "VII",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "xrojar-byte",
    "date": "2026-12-08"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
   }
  ]
 }

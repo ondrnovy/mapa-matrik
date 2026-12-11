@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "susice-23",
+ "url": "https://www.portafontium.eu/register/soap-pn/susice-23",
+ "signature": "Sušice 23, Matrika narozených Index narozených",
+ "parish": "Sušice",
+ "records": {
+  "N": "1903"
+ },
+ "points": [
+  {
+   "scan": 280,
+   "type": "N",
+   "year": 1903,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

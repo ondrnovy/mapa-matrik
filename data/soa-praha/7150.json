@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7150",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7150",
+ "signature": "Kovanice 10 – N 1847–1879",
+ "parish": "Kovanice",
+ "records": {
+  "N": "1847–1879"
+ },
+ "points": [
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1848,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

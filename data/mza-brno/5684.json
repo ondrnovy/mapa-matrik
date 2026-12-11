@@ -12,6 +12,13 @@
  "scans": 172,
  "points": [
   {
+   "scan": 1,
+   "type": "Z",
+   "year": 1813,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 9,
    "type": "Z",
    "year": 1837,
@@ -44,18 +51,36 @@
    "by": "vmachek"
   },
   {
+   "scan": 50,
+   "type": "Z",
+   "year": 1836,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
    "scan": 59,
    "type": "Z",
    "year": 1854,
    "page": "40",
    "place": "Dolní Bory",
    "by": "vmachek"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1855,
+   "months": "IV",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "vmachek",
    "date": "2026-12-05"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
   }
  ]
 }

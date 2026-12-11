@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8140",
+ "url": "https://digi.ceskearchivy.cz/8140",
+ "signature": "Vacov 4 – N/O/Z 1727–1761",
+ "parish": "Vacov 4 –",
+ "records": {
+  "N": "1727–1761",
+  "O": "1727–1761"
+ },
+ "points": [
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1732,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 366,
+   "type": "O",
+   "year": 1755,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

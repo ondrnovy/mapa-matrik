@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "0db3b2da-e61e-4b3a-8fe8-3b7a8542655e",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0db3b2da-e61e-4b3a-8fe8-3b7a8542655e",
+ "signature": "130-7424",
+ "parish": "Police nad Metují",
+ "records": {
+  "Z": "1873–1907"
+ },
+ "points": [
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1882,
+   "months": "X",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

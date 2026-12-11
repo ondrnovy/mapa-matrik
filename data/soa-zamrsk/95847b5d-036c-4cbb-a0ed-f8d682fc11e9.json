@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "95847b5d-036c-4cbb-a0ed-f8d682fc11e9",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/95847b5d-036c-4cbb-a0ed-f8d682fc11e9",
+ "signature": "148-3630",
+ "parish": "Smidary",
+ "records": {
+  "Z": "1860–1893"
+ },
+ "points": [
+  {
+   "scan": 193,
+   "type": "Z",
+   "year": 1876,
+   "months": "III–IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

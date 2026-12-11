@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "susice-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/susice-02",
+ "signature": "Sušice 02, Matrika oddaných",
+ "parish": "Sušice",
+ "records": {
+  "O": "1708–1730"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1708,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1713,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1714,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1730,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

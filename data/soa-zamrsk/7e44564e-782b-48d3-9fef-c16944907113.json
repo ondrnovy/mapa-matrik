@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "7e44564e-782b-48d3-9fef-c16944907113",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7e44564e-782b-48d3-9fef-c16944907113",
+ "signature": "2554",
+ "parish": "Světlá nad Sázavou",
+ "records": {
+  "N": "1743–1765"
+ },
+ "points": [
+  {
+   "scan": 201,
+   "type": "N",
+   "year": 1761,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

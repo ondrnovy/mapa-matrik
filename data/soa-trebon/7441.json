@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7441",
+ "url": "https://digi.ceskearchivy.cz/7441",
+ "signature": "Strakonice 24 1784-1797",
+ "parish": "Strakonice 24",
+ "records": {
+  "O": "1784–1797"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1786,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

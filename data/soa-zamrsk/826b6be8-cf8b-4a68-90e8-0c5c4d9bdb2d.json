@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "826b6be8-cf8b-4a68-90e8-0c5c4d9bdb2d",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/826b6be8-cf8b-4a68-90e8-0c5c4d9bdb2d",
+ "signature": "58-1",
+ "parish": "Chotěborky",
+ "records": {
+  "N": "1725–1766"
+ },
+ "points": [
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1739,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1741,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

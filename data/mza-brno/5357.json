@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5357",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5357",
+ "signature": "N 1759 - 1829, O 1759 - 1829, Z 1759 - 1829, kniha č. 5961, sv. I, původce Vlkoš u Kyjova",
+ "parish": "Vlkoš u Kyjova",
+ "records": {
+  "N": "1759–1829",
+  "O": "1759–1829"
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1774,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1781,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1784,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1786,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1804,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 200,
+   "type": "O",
+   "year": 1811,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

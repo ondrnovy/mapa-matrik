@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "albrechtice-09",
+ "url": "https://www.portafontium.eu/register/soap-pn/albrechtice-09",
+ "signature": "Albrechtice 09, Matrika narozených Index narozených",
+ "parish": "Albrechtice",
+ "records": {
+  "N": "1838–1852"
+ },
+ "points": [
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1838,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1843,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1846,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1850,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1852,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

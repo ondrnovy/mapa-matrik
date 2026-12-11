@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13791",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13791",
+ "signature": "Poděbrady okresní úřad 05, O 1925–1929",
+ "parish": "Poděbrady okresní úřad",
+ "records": {
+  "O": "1925–1929"
+ },
+ "points": [
+  {
+   "scan": 119,
+   "type": "O",
+   "year": 1927,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

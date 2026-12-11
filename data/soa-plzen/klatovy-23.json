@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klatovy-23",
+ "url": "https://www.portafontium.eu/register/soap-pn/klatovy-23",
+ "signature": "Klatovy 23, Matrika narozených",
+ "parish": "Klatovy",
+ "records": {
+  "N": "1864–1866"
+ },
+ "points": [
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1864,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1866,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

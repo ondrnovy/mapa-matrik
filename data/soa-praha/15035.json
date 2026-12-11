@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "15035",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/15035",
+ "signature": "Ovčáry 31 – O 1900–1949",
+ "parish": "Ovčáry",
+ "records": {
+  "O": "1900–1949"
+ },
+ "points": [
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1910,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

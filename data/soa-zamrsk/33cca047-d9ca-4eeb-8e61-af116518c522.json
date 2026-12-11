@@ -8,9 +8,59 @@
  "parish": "Bělá",
  "records": {
   "N": "1724–1752",
-  "O": "1724–1752"
+  "O": "1724–1752",
+  "Z": "1729–1750"
  },
  "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1724,
+   "months": "VI–VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1726,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1726,
+   "months": "XI–XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1729,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1732,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1741,
+   "months": "III–IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1741,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
   {
    "scan": 30,
    "type": "N",
@@ -22,7 +72,7 @@
    "scan": 31,
    "type": "N",
    "year": 1742,
-   "months": "XI",
+   "year_to": 1743,
    "by": "pe-pan"
   },
   {
@@ -33,10 +83,143 @@
    "by": "pe-pan"
   },
   {
+   "scan": 34,
+   "type": "N",
+   "year": 1745,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1747,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1748,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1751,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1752,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1728,
+   "months": "I–II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1733,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
    "scan": 53,
    "type": "O",
    "year": 1724,
    "year_to": 1752,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1740,
+   "months": "I–III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1748,
+   "year_to": 1749,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1749,
+   "year_to": 1750,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1750,
+   "year_to": 1752,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1752,
+   "months": "VIII–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1729,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1731,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1732,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1736,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1738,
+   "months": "IV–V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1746,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1750,
+   "months": "IV",
    "by": "pe-pan"
   }
  ],

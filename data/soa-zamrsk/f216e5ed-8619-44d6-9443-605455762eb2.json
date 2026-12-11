@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "f216e5ed-8619-44d6-9443-605455762eb2",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/f216e5ed-8619-44d6-9443-605455762eb2",
+ "signature": "2104",
+ "parish": "Choceň",
+ "records": {
+  "O": "1725–1785"
+ },
+ "points": [
+  {
+   "scan": 237,
+   "type": "O",
+   "year": 1777,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 239,
+   "type": "O",
+   "year": 1778,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 240,
+   "type": "O",
+   "year": 1778,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 241,
+   "type": "O",
+   "year": 1779,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 242,
+   "type": "O",
+   "year": 1779,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 244,
+   "type": "O",
+   "year": 1780,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 245,
+   "type": "O",
+   "year": 1781,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 247,
+   "type": "O",
+   "year": 1781,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 248,
+   "type": "O",
+   "year": 1782,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 251,
+   "type": "O",
+   "year": 1782,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 252,
+   "type": "O",
+   "year": 1783,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 253,
+   "type": "O",
+   "year": 1784,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 265,
+   "type": "O",
+   "year": 1784,
+   "year_to": 1785,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

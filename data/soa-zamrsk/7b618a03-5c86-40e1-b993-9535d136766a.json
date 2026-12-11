@@ -1,0 +1,162 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "7b618a03-5c86-40e1-b993-9535d136766a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7b618a03-5c86-40e1-b993-9535d136766a",
+ "signature": "538",
+ "parish": "Vysoké Chvojno",
+ "records": {
+  "N": "1765–1784",
+  "O": "1765–1784",
+  "Z": "1765–1784"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1765,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1766,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1767,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1767,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1768,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1769,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1770,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1773,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1774,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1775,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1776,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1778,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1780,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 136,
+   "type": "O",
+   "year": 1781,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 164,
+   "type": "Z",
+   "year": 1768,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 165,
+   "type": "Z",
+   "year": 1769,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 188,
+   "type": "Z",
+   "year": 1777,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 193,
+   "type": "Z",
+   "year": 1780,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 195,
+   "type": "Z",
+   "year": 1781,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1782,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

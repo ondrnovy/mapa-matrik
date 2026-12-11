@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "susice-25",
+ "url": "https://www.portafontium.eu/register/soap-pn/susice-25",
+ "signature": "Sušice 25, Matrika oddaných Index oddaných",
+ "parish": "Sušice",
+ "records": {
+  "O": "1900"
+ },
+ "points": [
+  {
+   "scan": 180,
+   "type": "O",
+   "year": 1900,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

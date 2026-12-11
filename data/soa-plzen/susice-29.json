@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "susice-29",
+ "url": "https://www.portafontium.eu/register/soap-pn/susice-29",
+ "signature": "Sušice 29, Matrika oddaných",
+ "parish": "Sušice",
+ "records": {
+  "O": "1926"
+ },
+ "points": [
+  {
+   "scan": 119,
+   "type": "O",
+   "year": 1926,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

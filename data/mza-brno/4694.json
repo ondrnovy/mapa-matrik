@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4694",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4694",
+ "signature": "N/O/Z Spytihněv 1790–1864",
+ "parish": "Spytihněv",
+ "records": {
+  "N": "1790–1864",
+  "O": "1790–1864"
+ },
+ "points": [
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1857,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1825,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

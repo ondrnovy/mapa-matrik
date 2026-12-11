@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "bbbaac55-8877-4a69-947b-f1ed354cc7e1",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/bbbaac55-8877-4a69-947b-f1ed354cc7e1",
+ "signature": "164-10",
+ "parish": "Třebechovice pod",
+ "records": {
+  "O": "1716–1757",
+  "Z": "1716–1757"
+ },
+ "points": [
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1730,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1733,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 181,
+   "type": "Z",
+   "year": 1748,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

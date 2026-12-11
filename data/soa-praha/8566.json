@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8566",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8566",
+ "signature": "Bošín ev.",
+ "parish": "Bošín ev.",
+ "records": {
+  "N": "1873–1903"
+ },
+ "points": [
+  {
+   "scan": 171,
+   "type": "N",
+   "year": 1887,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}
