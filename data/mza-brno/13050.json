@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "parish": "Mysločovice",
+ "places": [
+  "Míškovice"
+ ],
+ "portal": "actapublica",
+ "portal_id": "13050",
+ "records": {
+  "Z": "1889–1949"
+ },
+ "scans": 109,
+ "signature": "4421",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/13050",
+ "points": [
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1923,
+   "months": "III",
+   "page": "105",
+   "place": "Míškovice",
+   "by": "zajdliklukas"
+  }
+ ],
+ "sources": [
+  {
+   "by": "zajdliklukas",
+   "date": "2026-12-01"
+  }
+ ]
+}
