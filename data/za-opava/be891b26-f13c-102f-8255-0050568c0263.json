@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be891b26-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be891b26-f13c-102f-8255-0050568c0263",
+ "signature": "Ka I 2",
+ "parish": "Dolní Bludovice (řkat.)",
+ "records": {
+  "O": "1739–1783"
+ },
+ "places": [
+  "Dolní Bludovice",
+  "Dolní Datyně",
+  "Horní Bludovice",
+  "Horní Suchá",
+  "Prostřední Bludovice",
+  "Šumbark",
+  "Šplůchov",
+  "Životice"
+ ],
+ "place_codes": {
+  "Dolní Datyně": 28908,
+  "Horní Bludovice": 42404,
+  "Horní Suchá": 44407,
+  "Prostřední Bludovice": 42412,
+  "Šumbark": 37737,
+  "Životice": 37681
+ },
+ "order": "chronological",
+ "scans": 84,
+ "language": "latina",
+ "district": "Karviná",
+ "points": [
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1752,
+   "year_to": 1753,
+   "months": "XI 1752 – VII 1753",
+   "page": "56–57",
+   "by": "mboron"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1754,
+   "year_to": 1755,
+   "months": "XI 1754 – VII 1755",
+   "page": "64–65",
+   "by": "mboron"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1756,
+   "months": "V–XI",
+   "page": "70–71",
+   "by": "mboron"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1757,
+   "months": "I–X",
+   "page": "74–75",
+   "by": "mboron"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1758,
+   "year_to": 1759,
+   "months": "VII 1758 – II 1759",
+   "page": "78–79",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-12-08"
+  }
+ ]
+}
