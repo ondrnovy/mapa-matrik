@@ -1,0 +1,203 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be890906-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be890906-f13c-102f-8255-0050568c0263",
+ "signature": "Ja VI 8",
+ "parish": "Střítež (řkat.)",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Oldřichovice",
+  "Tyra"
+ ],
+ "place_codes": {
+  "Oldřichovice": 110035,
+  "Tyra": 172448
+ },
+ "records": {
+  "N": "1785–1894",
+  "iN": "1785–1894",
+  "Z": "1785–1894",
+  "O": "1785–1894"
+ },
+ "scans": 489,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 250,
+   "type": "N",
+   "year": 1853,
+   "year_to": 1859,
+   "place": "Tyra",
+   "note": "kniha Ja VI 8 po vsích (Oldřichovice, Tyra), 489 sn.",
+   "by": "mboron"
+  },
+  {
+   "scan": 330,
+   "type": "O",
+   "year": 1869,
+   "year_to": 1876,
+   "page": "fol. 128–129",
+   "note": "Oldřichovice a Tyra dohromady (?)",
+   "by": "mboron"
+  },
+  {
+   "scan": 360,
+   "type": "Z",
+   "year": 1789,
+   "months": "VIII–XII",
+   "note": "Oldřichovice a Tyra dohromady, evangelíci (A.C.) zapsáni; vizitace X 1789",
+   "by": "mboron"
+  },
+  {
+   "scan": 366,
+   "type": "Z",
+   "year": 1791,
+   "year_to": 1792,
+   "months": "XI–VI",
+   "page": "24–25",
+   "by": "mboron"
+  },
+  {
+   "scan": 373,
+   "type": "Z",
+   "year": 1795,
+   "months": "II–VIII",
+   "page": "fol. 38–39",
+   "by": "mboron"
+  },
+  {
+   "scan": 381,
+   "type": "Z",
+   "year": 1799,
+   "year_to": 1800,
+   "months": "IV–II",
+   "page": "fol. 54–55",
+   "by": "mboron"
+  },
+  {
+   "scan": 393,
+   "type": "Z",
+   "year": 1805,
+   "year_to": 1806,
+   "months": "I–IV",
+   "page": "fol. 78–79",
+   "by": "mboron"
+  },
+  {
+   "scan": 403,
+   "type": "Z",
+   "year": 1811,
+   "year_to": 1812,
+   "months": "VIII–III",
+   "page": "fol. 98–99",
+   "by": "mboron"
+  },
+  {
+   "scan": 409,
+   "type": "Z",
+   "year": 1816,
+   "year_to": 1822,
+   "page": "fol. 109 + 125",
+   "note": "vlevo VII 1816 – V 1817, vpravo XII 1821 – II 1822; listy fol. 110–124 (V 1817 – XI 1821) vevázané za fol. 136 = sn. 415–424",
+   "by": "mboron"
+  },
+  {
+   "scan": 415,
+   "type": "Z",
+   "year": 1817,
+   "year_to": 1826,
+   "page": "fol. 136 + 110",
+   "note": "vlevo XII 1825 – III 1826 (fol. 136), vpravo V–VIII 1817 (fol. 110) – začátek vevázaných listů 1817–1821 (do sn. 424)",
+   "by": "mboron"
+  },
+  {
+   "scan": 420,
+   "type": "Z",
+   "year": 1819,
+   "year_to": 1820,
+   "months": "VIII–II",
+   "page": "fol. 118–119",
+   "by": "mboron"
+  },
+  {
+   "scan": 424,
+   "type": "Z",
+   "year": 1821,
+   "year_to": 1826,
+   "page": "fol. 124v + 137",
+   "note": "vlevo X–XII 1821 (konec vevázaných listů), vpravo IV–VIII 1826 (navazuje na sn. 415 vlevo)",
+   "by": "mboron"
+  },
+  {
+   "scan": 431,
+   "type": "Z",
+   "year": 1828,
+   "year_to": 1829,
+   "months": "XI–IV",
+   "page": "fol. 150–151",
+   "by": "mboron"
+  },
+  {
+   "scan": 439,
+   "type": "Z",
+   "year": 1833,
+   "months": "II–VIII",
+   "page": "fol. 166–167",
+   "by": "mboron"
+  },
+  {
+   "scan": 442,
+   "type": "Z",
+   "year": 1834,
+   "year_to": 1835,
+   "months": "IX–II",
+   "page": "fol. 172–173",
+   "by": "mboron"
+  },
+  {
+   "scan": 447,
+   "type": "Z",
+   "year": 1836,
+   "year_to": 1837,
+   "months": "IX–I",
+   "page": "fol. 182–183",
+   "by": "mboron"
+  },
+  {
+   "scan": 453,
+   "type": "Z",
+   "year": 1839,
+   "year_to": 1840,
+   "months": "VI–II",
+   "page": "fol. 194–195",
+   "note": "od VI 1839 nová ruka, datum úmrtí/pohřbu",
+   "by": "mboron"
+  },
+  {
+   "scan": 457,
+   "type": "Z",
+   "year": 1841,
+   "year_to": 1842,
+   "months": "X–V",
+   "page": "fol. 202–203",
+   "by": "mboron"
+  },
+  {
+   "scan": 462,
+   "type": "Z",
+   "year": 1843,
+   "year_to": 1844,
+   "months": "X–II",
+   "page": "fol. 212–213",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-12-03"
+  }
+ ]
+}
