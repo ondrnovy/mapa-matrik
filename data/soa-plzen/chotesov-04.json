@@ -1,0 +1,90 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "chotesov-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/chotesov-04",
+ "signature": "Chotěšov 04",
+ "parish": "Chotěšov",
+ "records": {
+  "N": "1701–1754"
+ },
+ "points": [
+  {
+   "scan": 228,
+   "type": "N",
+   "year": 1749,
+   "year_to": 1750,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 229,
+   "type": "N",
+   "year": 1750,
+   "months": "III–V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 230,
+   "type": "N",
+   "year": 1750,
+   "months": "V–IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 231,
+   "type": "N",
+   "year": 1750,
+   "year_to": 1751,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 232,
+   "type": "N",
+   "year": 1751,
+   "months": "I–III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 233,
+   "type": "N",
+   "year": 1751,
+   "months": "III–VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 234,
+   "type": "N",
+   "year": 1751,
+   "months": "VI–VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 235,
+   "type": "N",
+   "year": 1751,
+   "months": "VIII–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 236,
+   "type": "N",
+   "year": 1751,
+   "year_to": 1752,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 237,
+   "type": "N",
+   "year": 1752,
+   "months": "I–III",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

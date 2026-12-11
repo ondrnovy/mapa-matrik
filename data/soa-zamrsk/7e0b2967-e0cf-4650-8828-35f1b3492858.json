@@ -11,6 +11,13 @@
  },
  "points": [
   {
+   "scan": 119,
+   "type": "O",
+   "year": 1654,
+   "months": "XI–XII",
+   "by": "pe-pan"
+  },
+  {
    "scan": 120,
    "type": "O",
    "year": 1655,
@@ -418,12 +425,14 @@
    "scan": 181,
    "type": "O",
    "year": 1678,
+   "year_to": 1679,
    "by": "pe-pan"
   },
   {
    "scan": 182,
    "type": "O",
    "year": 1678,
+   "year_to": 1679,
    "by": "pe-pan"
   },
   {
@@ -449,6 +458,7 @@
    "scan": 186,
    "type": "O",
    "year": 1679,
+   "year_to": 1680,
    "by": "pe-pan"
   },
   {
@@ -480,7 +490,8 @@
   {
    "scan": 191,
    "type": "O",
-   "year": 1681,
+   "year": 1680,
+   "year_to": 1681,
    "by": "pe-pan"
   },
   {

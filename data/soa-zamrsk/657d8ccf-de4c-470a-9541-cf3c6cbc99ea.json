@@ -72,6 +72,20 @@
  "district": "Náchod",
  "points": [
   {
+   "scan": 57,
+   "type": "N",
+   "year": 1650,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1654,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
    "scan": 85,
    "type": "N",
    "year": 1654,
@@ -116,6 +130,26 @@
    "months": "III–IV",
    "page": "225–226",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 146,
+   "type": "O",
+   "year": 1649,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1662,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 151,
+   "type": "O",
+   "year": 1653,
+   "months": "I",
+   "by": "pe-pan"
   }
  ],
  "sources": [
