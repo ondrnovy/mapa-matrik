@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be89463c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be89463c-f13c-102f-8255-0050568c0263",
+ "signature": "Ka VII 18",
+ "parish": "Těrlicko (řkat.)",
+ "district": "Karviná",
+ "places": [
+  "Těrlicko",
+  "Hradiště",
+  "Chotěbuz",
+  "Koňákov",
+  "Mistřovice",
+  "Stanislavice"
+ ],
+ "place_codes": {
+  "Hradiště": 47481,
+  "Chotěbuz": 52957,
+  "Koňákov": 96113,
+  "Mistřovice": 96121,
+  "Stanislavice": 153524
+ },
+ "records": {
+  "iZ": "1851–1949"
+ },
+ "scans": 70,
+ "points": [
+  {
+   "scan": 16,
+   "type": "iZ",
+   "year": 1851,
+   "year_to": 1856,
+   "letters": "G",
+   "by": "mboron"
+  },
+  {
+   "scan": 20,
+   "type": "iZ",
+   "year": 1851,
+   "year_to": 1868,
+   "letters": "H",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-12-03"
+  }
+ ]
+}

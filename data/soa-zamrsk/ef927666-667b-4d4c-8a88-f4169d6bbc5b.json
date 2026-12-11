@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "ef927666-667b-4d4c-8a88-f4169d6bbc5b",
+ "signature": "2310",
+ "parish": "Zámrsk",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Zámrsk",
+  "Dobříkov",
+  "Rzy",
+  "Nová Ves",
+  "Slatina"
+ ],
+ "place_codes": {
+  "Zámrsk": 190951,
+  "Dobříkov": 27863,
+  "Rzy": 27871,
+  "Nová Ves": 190942,
+  "Slatina": 149683
+ },
+ "records": {
+  "N": "1783–1810"
+ },
+ "notes": [
+  "Narození po vsích; Dobříkov 1793 fol. 20 = sn. 56, 1796 fol. 28 = sn. 60; rejstřík v sign. 2317."
+ ],
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ef927666-667b-4d4c-8a88-f4169d6bbc5b",
+ "points": [
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1793,
+   "months": "IX",
+   "page": "fol. 20",
+   "place": "Dobříkov",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1796,
+   "months": "XI",
+   "page": "fol. 28",
+   "place": "Dobříkov",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-10"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8ae9c4-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8ae9c4-f13c-102f-8255-0050568c0263",
+ "signature": "ET II 12",
+ "parish": "Bystřice (ev. a. v.)",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Bystřice",
+  "Oldřichovice",
+  "Tyra",
+  "Lyžbice",
+  "Nýdek",
+  "Vendryně",
+  "Karpentná"
+ ],
+ "place_codes": {
+  "Bystřice": 16926,
+  "Oldřichovice": 110035,
+  "Tyra": 172448,
+  "Lyžbice": 413267,
+  "Nýdek": 108189,
+  "Vendryně": 180017,
+  "Karpentná": 63819
+ },
+ "records": {
+  "Z": "1859–1874"
+ },
+ "scans": 255,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1860,
+   "months": "XI–XII",
+   "page": "25",
+   "note": "chronologicky celá farnost, č. 150–164",
+   "by": "mboron"
+  },
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1861,
+   "months": "IV–V",
+   "page": "31",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-12-03"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "fdbcf250-e756-4b60-a6e7-0a5c15a4c50e",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/fdbcf250-e756-4b60-a6e7-0a5c15a4c50e",
+ "signature": "53-1",
+ "parish": "Hronov",
+ "records": {
+  "N": "1751–1784",
+  "Z": "1751–1784",
+  "O": "1751–1784",
+  "iN": "1751–1784",
+  "iZ": "1751–1784",
+  "iO": "1751–1784"
+ },
+ "scans": 284,
+ "points": [
+  {
+   "scan": 217,
+   "type": "Z",
+   "year": 1783,
+   "by": "vmachek"
+  },
+  {
+   "scan": 232,
+   "type": "iZ",
+   "year": 1751,
+   "year_to": 1784,
+   "letters": "N-O",
+   "by": "vmachek"
+  },
+  {
+   "scan": 233,
+   "type": "iZ",
+   "year": 1751,
+   "year_to": 1772,
+   "letters": "P",
+   "by": "vmachek"
+  },
+  {
+   "scan": 234,
+   "type": "iZ",
+   "year": 1772,
+   "year_to": 1784,
+   "letters": "P",
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-11-30"
+  }
+ ]
+}

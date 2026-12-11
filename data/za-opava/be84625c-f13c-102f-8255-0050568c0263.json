@@ -1,0 +1,104 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be84625c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be84625c-f13c-102f-8255-0050568c0263",
+ "signature": "N Březová, Gručovice, Jančí, Jelenice, Leskovec, Lesní Albrechtice, Větřkovice 1865–1903, inv. č. 642, sign. Hr II 12",
+ "parish": "Březová",
+ "places": [
+  "Březová",
+  "Gručovice",
+  "Jančí",
+  "Jelenice",
+  "Leskovec",
+  "Lesní Albrechtice",
+  "Větřkovice"
+ ],
+ "records": {
+  "N": "1865–1903"
+ },
+ "points": [
+  {
+   "scan": 224,
+   "year": 1875,
+   "by": "KarelBerka"
+  },
+  {
+   "scan": 330,
+   "year": 1895,
+   "by": "KarelBerka"
+  },
+  {
+   "scan": 384,
+   "type": "N",
+   "year": 1869,
+   "page": "Tom. IV, fol. 14",
+   "place": "Lesní Albrechtice",
+   "by": "KarelBerka"
+  },
+  {
+   "scan": 389,
+   "type": "N",
+   "year": 1873,
+   "page": "Tom. IV, fol. 25",
+   "place": "Lesní Albrechtice",
+   "by": "KarelBerka"
+  },
+  {
+   "scan": 391,
+   "year": 1874,
+   "by": "KarelBerka"
+  },
+  {
+   "scan": 400,
+   "type": "N",
+   "year": 1878,
+   "page": "Tom. IV, fol. 43",
+   "place": "Lesní Albrechtice",
+   "by": "KarelBerka"
+  },
+  {
+   "scan": 400,
+   "note": "Křty Josefa Gebauera (* 1901), Josefa (* 1873), Marie Scholasterové (* 1878): oddíl Lesní Albrechtice; sn. 389, 391, 399–401, 405, 420, 433, 441–444 (orientace i sn. 2, 110, 224, 330)",
+   "by": "KarelBerka"
+  },
+  {
+   "scan": 405,
+   "year": 1881,
+   "by": "KarelBerka"
+  },
+  {
+   "scan": 420,
+   "year": 1888,
+   "by": "KarelBerka"
+  },
+  {
+   "scan": 441,
+   "type": "N",
+   "year": 1901,
+   "page": "kn. IV, str. 122",
+   "place": "Lesní Albrechtice",
+   "by": "KarelBerka"
+  },
+  {
+   "scan": 442,
+   "year": 1901,
+   "by": "KarelBerka"
+  },
+  {
+   "scan": 443,
+   "type": "N",
+   "year": 1901,
+   "page": "Kn. IV, str. 125",
+   "place": "Lesní Albrechtice",
+   "by": "KarelBerka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "KarelBerka",
+   "date": "2026-12-09"
+  }
+ ]
+}

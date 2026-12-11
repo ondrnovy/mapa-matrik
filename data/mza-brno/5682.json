@@ -13,17 +13,17 @@
   {
    "scan": 92,
    "type": "O",
-   "year": 1827,
-   "year_to": 1828,
-   "place": "Sklené nad Oslavou",
-   "by": "vmachek"
+   "year": 1828,
+   "months": "I",
+   "by": "matriky-index"
   },
   {
    "scan": 92,
    "type": "O",
-   "year": 1828,
-   "months": "I",
-   "by": "matriky-index"
+   "year": 1827,
+   "year_to": 1828,
+   "place": "Sklené nad Oslavou",
+   "by": "vmachek"
   },
   {
    "scan": 93,
@@ -40,6 +40,30 @@
    "year_to": 1829,
    "place": "Sklené nad Oslavou",
    "by": "vmachek"
+  },
+  {
+   "scan": 98,
+   "type": "O",
+   "year": 1835,
+   "page": "20",
+   "place": "Sklené",
+   "by": "vmachek"
+  },
+  {
+   "scan": 99,
+   "type": "O",
+   "year": 1837,
+   "page": "22",
+   "place": "Sklené",
+   "by": "vmachek"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1839,
+   "page": "24",
+   "place": "Sklené",
+   "by": "vmachek"
   }
  ],
  "sources": [
@@ -50,6 +74,10 @@
   {
    "by": "vmachek",
    "date": "2026-11-03"
+  },
+  {
+   "by": "vmachek",
+   "date": "2026-11-30"
   }
  ]
 }

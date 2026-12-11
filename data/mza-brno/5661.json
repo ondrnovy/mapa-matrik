@@ -1,0 +1,112 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5661",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5661",
+ "signature": "Klenovice na Hané, kn. 9022, N 1720–1764, O 1720–1763, Z 1721–1764",
+ "parish": "Klenovice na Hané",
+ "district": "Prostějov",
+ "places": [
+  "Klenovice na Hané",
+  "Čehovice",
+  "Čelčice",
+  "Obědkovice",
+  "Polkovice",
+  "Lobodice",
+  "Tvorovice"
+ ],
+ "place_codes": {
+  "Klenovice na Hané": 66125,
+  "Čehovice": 18821,
+  "Čelčice": 19313,
+  "Obědkovice": 108570,
+  "Tvorovice": 171999
+ },
+ "records": {
+  "N": "1720–1764",
+  "O": "1720–1763",
+  "Z": "1721–1764"
+ },
+ "scans": 292,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1723,
+   "months": "V",
+   "by": "petriczech"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1752,
+   "months": "XI",
+   "by": "petriczech"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1755,
+   "months": "IV",
+   "by": "petriczech"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1755,
+   "months": "XI",
+   "by": "petriczech"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1757,
+   "months": "VIII",
+   "by": "petriczech"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1762,
+   "months": "I",
+   "by": "petriczech"
+  },
+  {
+   "scan": 172,
+   "type": "O",
+   "year": 1742,
+   "months": "I",
+   "by": "petriczech"
+  },
+  {
+   "scan": 183,
+   "type": "O",
+   "year": 1750,
+   "months": "IV",
+   "by": "petriczech"
+  },
+  {
+   "scan": 225,
+   "type": "Z",
+   "year": 1735,
+   "months": "XI",
+   "by": "petriczech"
+  },
+  {
+   "scan": 271,
+   "type": "Z",
+   "year": 1758,
+   "months": "I",
+   "by": "petriczech"
+  }
+ ],
+ "sources": [
+  {
+   "by": "petriczech",
+   "date": "2026-12-08"
+  }
+ ]
+}

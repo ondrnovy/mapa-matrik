@@ -1,0 +1,97 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "d8cdf2e7-3972-478e-a29b-616801efa265",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d8cdf2e7-3972-478e-a29b-616801efa265",
+ "signature": "517",
+ "parish": "Horní Roveň",
+ "district": "Pardubice",
+ "places": [
+  "Dolní Roveň",
+  "Horní Roveň",
+  "Litětiny",
+  "Čeradice"
+ ],
+ "place_codes": {
+  "Dolní Roveň": 30082,
+  "Horní Roveň": 43974,
+  "Litětiny": 85286,
+  "Čeradice": 19658
+ },
+ "records": {
+  "N": "1706–1780",
+  "O": "1706–1780",
+  "Z": "1706–1780"
+ },
+ "notes": [
+  "Oddaní fol. 1–~135 na sn. ~4–140 (fol. N ≈ sn. N+4), za nimi křtění; rejstříky v sign. 529A (N) a 529C (O)."
+ ],
+ "points": [
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1725,
+   "months": "II",
+   "page": "fol. 27",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1755,
+   "months": "IX",
+   "page": "fol. 69",
+   "place": "Litětiny",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1772,
+   "months": "VI",
+   "page": "fol. 118",
+   "place": "Litětiny",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 261,
+   "type": "N",
+   "year": 1735,
+   "months": "VI",
+   "page": "fol. 257v",
+   "place": "Čeradice",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 390,
+   "type": "N",
+   "year": 1764,
+   "months": "II",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 452,
+   "type": "N",
+   "year": 1771,
+   "months": "XII",
+   "page": "fol. 449",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 462,
+   "type": "N",
+   "year": 1773,
+   "months": "XI",
+   "page": "fol. 459",
+   "place": "Litětiny",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-08"
+  }
+ ]
+}
