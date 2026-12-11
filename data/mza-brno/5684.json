@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5684",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5684",
+ "signature": "Horní Bory, kn. 15644, Z 1813–1883",
+ "parish": "Horní Bory",
+ "records": {
+  "Z": "1813–1883"
+ },
+ "scans": 172,
+ "points": [
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1837,
+   "page": "17",
+   "place": "Horní Bory",
+   "by": "vmachek"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1828,
+   "page": "14",
+   "place": "Dolní Bory",
+   "by": "vmachek"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1830,
+   "page": "16",
+   "place": "Dolní Bory",
+   "by": "vmachek"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1835,
+   "page": "22",
+   "place": "Dolní Bory",
+   "by": "vmachek"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1854,
+   "page": "40",
+   "place": "Dolní Bory",
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-12-05"
+  }
+ ]
+}

@@ -11,6 +11,14 @@
  },
  "points": [
   {
+   "scan": 2,
+   "type": "N",
+   "year": 1814,
+   "page": "2",
+   "place": "Horní Bory",
+   "by": "vmachek"
+  },
+  {
    "scan": 30,
    "type": "N",
    "year": 1844,
@@ -33,12 +41,11 @@
    "by": "vmachek"
   },
   {
-   "scan": 97,
+   "scan": 83,
    "type": "N",
-   "year": 1829,
-   "year_to": 1830,
-   "months": "–VII",
-   "place": "Sklené nad Oslavou",
+   "year": 1814,
+   "page": "2",
+   "place": "Sklené",
    "by": "vmachek"
   },
   {
@@ -47,6 +54,15 @@
    "year": 1830,
    "months": "VII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1829,
+   "year_to": 1830,
+   "months": "–VII",
+   "place": "Sklené nad Oslavou",
+   "by": "vmachek"
   },
   {
    "scan": 98,
@@ -73,6 +89,10 @@
   {
    "by": "vmachek",
    "date": "2026-11-03"
+  },
+  {
+   "by": "vmachek",
+   "date": "2026-12-01"
   }
  ]
 }
