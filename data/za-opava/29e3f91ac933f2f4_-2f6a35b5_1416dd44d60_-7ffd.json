@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:-2f6a35b5:1416dd44d60:-7ffd",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:-2f6a35b5:1416dd44d60:-7ffd",
+ "signature": "Hr V 23",
+ "parish": "Pustá Polom",
+ "district": "Opava",
+ "places": [
+  "Pustá Polom"
+ ],
+ "place_codes": {
+  "Pustá Polom": 136832
+ },
+ "records": {
+  "O": "1928–1949",
+  "iO": "1928–1949"
+ },
+ "language": "čeština",
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1930,
+   "months": "VI",
+   "by": "paveltizek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "paveltizek",
+   "date": "2026-12-11"
+  }
+ ]
+}

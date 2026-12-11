@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:-5526fd0b:142b88f077c:-7cc8",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:-5526fd0b:142b88f077c:-7cc8",
+ "signature": "Bi VIII 18",
+ "parish": "Olbramice",
+ "district": "Ostrava-město",
+ "places": [
+  "Zbyslavice"
+ ],
+ "place_codes": {
+  "Zbyslavice": 192007
+ },
+ "records": {
+  "O": "1925–1949",
+  "iO": "1925–1949"
+ },
+ "scans": 113,
+ "language": "čeština",
+ "notes": [
+  "Číslo listu = číslo snímku; za války německé názvy míst."
+ ],
+ "points": [
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1944,
+   "months": "VIII",
+   "by": "paveltizek"
+  },
+  {
+   "scan": 109,
+   "type": "iO",
+   "letters": "T",
+   "by": "paveltizek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "paveltizek",
+   "date": "2026-12-11"
+  }
+ ]
+}

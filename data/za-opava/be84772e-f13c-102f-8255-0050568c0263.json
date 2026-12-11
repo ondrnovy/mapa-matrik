@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be84772e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be84772e-f13c-102f-8255-0050568c0263",
+ "signature": "Hr V 5",
+ "parish": "Pustá Polom",
+ "district": "Opava",
+ "places": [
+  "Kyjovice",
+  "Pustá Polom"
+ ],
+ "place_codes": {
+  "Kyjovice": 78565,
+  "Pustá Polom": 136832
+ },
+ "records": {
+  "N": "1806–1873",
+  "iN": "1806–1873"
+ },
+ "scans": 202,
+ "language": "němčina",
+ "index": {
+  "scans": "120–122"
+ },
+ "notes": [
+  "Rok začíná nadpisem „Sectio I, Jahr …“ s názvem vsi (sn. 79: Wüstpohlom 1853).",
+  "Rejstřík na sn. 120–122 (G–Z) uvádí strany jen asi do 106 – nejspíš jen první část knihy."
+ ],
+ "points": [
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1847,
+   "months": "III–VI",
+   "page": "134–135",
+   "by": "paveltizek"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1847,
+   "year_to": 1848,
+   "months": "VII–I",
+   "page": "136–137",
+   "by": "paveltizek"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1852,
+   "year_to": 1853,
+   "months": "VIII–XII",
+   "page": "154–155",
+   "place": "Pustá Polom",
+   "note": "vpravo začátek roku 1853",
+   "by": "paveltizek"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1853,
+   "page": "156–157",
+   "by": "paveltizek"
+  },
+  {
+   "scan": 121,
+   "type": "iN",
+   "letters": "T",
+   "note": "T vpravo",
+   "by": "paveltizek"
+  },
+  {
+   "scan": 123,
+   "type": "blank",
+   "by": "paveltizek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "paveltizek",
+   "date": "2026-12-11"
+  }
+ ]
+}

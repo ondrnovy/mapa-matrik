@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8ea79e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8ea79e-f13c-102f-8255-0050568c0263",
+ "signature": "Hr V 14",
+ "parish": "Pustá Polom",
+ "district": "Opava",
+ "places": [
+  "Budišovice",
+  "Hlubočec",
+  "Kyjovice",
+  "Podvihov",
+  "Pustá Polom"
+ ],
+ "place_codes": {
+  "Budišovice": 15555,
+  "Hlubočec": 39501,
+  "Kyjovice": 78565,
+  "Podvihov": 124630,
+  "Pustá Polom": 136832
+ },
+ "records": {
+  "O": "1900–1927",
+  "iO": "1900–1927"
+ },
+ "scans": 344,
+ "language": "čeština",
+ "order": "by_village",
+ "notes": [
+  "Oddíl Pustá Polom je na začátku knihy; číslo strany = číslo snímku."
+ ],
+ "points": [
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1902,
+   "months": "VII",
+   "place": "Pustá Polom",
+   "by": "paveltizek"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1902,
+   "months": "VIII–IX",
+   "place": "Pustá Polom",
+   "by": "paveltizek"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1902,
+   "months": "IX",
+   "page": "9",
+   "place": "Pustá Polom",
+   "by": "paveltizek"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1903,
+   "months": "XII",
+   "page": "15",
+   "place": "Pustá Polom",
+   "by": "paveltizek"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1904,
+   "months": "XI–XII",
+   "page": "18",
+   "place": "Pustá Polom",
+   "by": "paveltizek"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1909,
+   "months": "XII",
+   "page": "30",
+   "place": "Pustá Polom",
+   "by": "paveltizek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "paveltizek",
+   "date": "2026-12-11"
+  }
+ ]
+}

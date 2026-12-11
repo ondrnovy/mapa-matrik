@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8ea636-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8ea636-f13c-102f-8255-0050568c0263",
+ "signature": "Hr V 11",
+ "parish": "Pustá Polom",
+ "district": "Opava",
+ "places": [
+  "Kyjovice",
+  "Pustá Polom"
+ ],
+ "place_codes": {
+  "Kyjovice": 78565,
+  "Pustá Polom": 136832
+ },
+ "records": {
+  "N": "1874–1907",
+  "iN": "1874–1907"
+ },
+ "scans": 228,
+ "language": "čeština",
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1874,
+   "by": "paveltizek"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1874,
+   "months": "VIII–XI",
+   "by": "paveltizek"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1876,
+   "months": "XII",
+   "by": "paveltizek"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1878,
+   "months": "II–IV",
+   "by": "paveltizek"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1882,
+   "months": "V–IX",
+   "by": "paveltizek"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1885,
+   "months": "VII–VIII",
+   "by": "paveltizek"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1904,
+   "months": "IX",
+   "by": "paveltizek"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1905,
+   "months": "XI–XII",
+   "page": "228–229",
+   "by": "paveltizek"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1906,
+   "months": "I",
+   "by": "paveltizek"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1906,
+   "months": "IV–V",
+   "by": "paveltizek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "paveltizek",
+   "date": "2026-12-11"
+  }
+ ]
+}
