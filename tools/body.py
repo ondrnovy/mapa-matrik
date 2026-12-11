@@ -83,7 +83,6 @@ def apply(repo, by):
     """Zapíše čekající body do data/ v klonu. Vrátí (počet bodů, seznam varování)."""
     entries = pending()
     volumes = {(e["volume"]["archive"], e["volume"]["portal_id"]): e["volume"] for e in entries if "volume" in e}
-    volume_dates = {(e["volume"]["archive"], e["volume"]["portal_id"]): e["date"] for e in entries if "volume" in e}
     added, warnings, touched = 0, [], {}
     for e in entries:
         if "point" not in e:
@@ -108,14 +107,6 @@ def apply(repo, by):
         source = {"by": by, "date": e["date"]}
         if source not in vol["sources"]:
             vol["sources"].append(source)
-    for (arch, pid), v in volumes.items():
-        path = pathlib.Path(repo) / "data" / arch / f"{file_id(pid)}.json"
-        if path not in touched and not path.exists():
-            vol = touched[path] = {"schema": 1, **v, "points": [], "sources": []}
-            source = {"by": by, "date": volume_dates[(arch, pid)]}
-            if source not in vol["sources"]:
-                vol["sources"].append(source)
-            added += 1
     for path, vol in touched.items():
         codes, _ = ruian.suggest(vol)
         if codes != (vol.get("place_codes") or {}):
