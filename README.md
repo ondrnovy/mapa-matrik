@@ -82,6 +82,10 @@ knihy), `svazek(archive, portal_id)`, `pridej_bod(…)`, `pridej_svazek(…)`,
 `moje_body()`. Jen standardní knihovna Pythonu 3.9+, nic dalšího se neinstaluje. Body se ukládají lokálně;
 do mapy je odešle uživatel (viz Jak přispět).
 
+Server je v [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.ondrnovy/mapa-matrik) (`io.github.ondrnovy/mapa-matrik`) a na Glama, kde jde prohlédnout nástroje, ověřit kvalitu a vyzkoušet ho v [MCP Inspectoru](https://glama.ai/mcp/inspector) bez instalace:
+
+[![Mapa matrik MCP server](https://glama.ai/mcp/servers/ondrnovy/mapa-matrik/badges/card.svg)](https://glama.ai/mcp/servers/ondrnovy/mapa-matrik)
+
 ### Příkazová řádka
 
 ```bash
