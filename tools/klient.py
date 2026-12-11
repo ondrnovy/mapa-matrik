@@ -18,9 +18,29 @@ TTL = 24 * 3600
 class Local:
     name = "místní data"
 
+    @staticmethod
+    def _with_pending():
+        import body
+        vols = {}
+        for path, vol in load():
+            vols[(path.parent.name, path.stem)] = mark_verified(vol)
+        if body.STORE.exists():
+            entries = body.pending()
+            for e in entries:
+                if "volume" in e:
+                    v = e["volume"]
+                    key = (v["archive"], file_id(v["portal_id"]))
+                    vols.setdefault(key, {"schema": 1, **v, "points": [], "sources": []})
+            for e in entries:
+                if "point" in e:
+                    key = (e["archive"], file_id(e["portal_id"]))
+                    if key in vols:
+                        vols[key].setdefault("points", []).append(dict(e["point"]))
+        return list(vols.values())
+
     def volumes(self, place, okres=None):
         """Knihy obce (název, jiný název, nebo kód části obce RÚIAN), volitelně jen v okrese."""
-        vols = [mark_verified(v) for _, v in load()]
+        vols = self._with_pending()
         if str(place or "").isdigit():
             vols = [v for v in vols if int(place) in (v.get("place_codes") or {}).values()]
         elif place:
@@ -28,10 +48,27 @@ class Local:
         return [v for v in vols if in_district(v, place, okres)]
 
     def volume(self, archive, portal_id):
+        import body
+        fid = file_id(portal_id)
+        found = None
         for path, vol in load():
-            if path.parent.name == archive and path.stem == file_id(portal_id):
-                return mark_verified(vol)
-        return None
+            if path.parent.name == archive and path.stem == fid:
+                found = mark_verified(vol)
+                break
+        if body.STORE.exists():
+            entries = body.pending()
+            if found is None:
+                for e in entries:
+                    if "volume" in e:
+                        v = e["volume"]
+                        if v["archive"] == archive and file_id(v["portal_id"]) == fid:
+                            found = {"schema": 1, **v, "points": [], "sources": []}
+                            break
+            if found is not None:
+                for e in entries:
+                    if "point" in e and e["archive"] == archive and file_id(e["portal_id"]) == fid:
+                        found.setdefault("points", []).append(dict(e["point"]))
+        return found
 
 
 class Web:

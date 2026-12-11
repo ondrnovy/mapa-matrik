@@ -98,8 +98,9 @@ def call(name, args, src):
     if name == "najdi_svazek":
         return report(src.volumes(args["obec"], args.get("okres")), args["obec"], int(args["rok"]), args.get("druh"))
     if name == "najdi_pramen":
-        return report_sources(src.volumes(args["obec"], args.get("okres")), args["obec"], args.get("rok"),
-                              args.get("cp"), args.get("druh"))
+        cp = int(args["cp"]) if args.get("cp") is not None else None
+        rok = int(args["rok"]) if args.get("rok") is not None else None
+        return report_sources(src.volumes(args["obec"], args.get("okres")), args["obec"], rok, cp, args.get("druh"))
     if name == "svazek":
         vol = src.volume(args["archive"], str(args["portal_id"]))
         return json.dumps(vol, ensure_ascii=False, indent=1) if vol else "Kniha v mapě není."

@@ -2,6 +2,7 @@
 import json
 import pathlib
 import re
+import unicodedata
 
 DATA = pathlib.Path(__file__).resolve().parent.parent / "data"
 TYPES = {"N", "O", "Z", "iN", "iO", "iZ", "title", "blank"}
@@ -12,6 +13,13 @@ VOLUME_KEYS = {"schema", "kind", "archive", "portal", "portal_id", "url", "scan_
                "sections", "notes", "sources"}
 # názvy archivu z jiných projektů (rodokmen, matriky-index podle portálu) → zkratka mapy
 ARCHIVE_ALIASES = {"soapraha": "soa-praha", "ebadatelna": "soa-praha", "portafontium": "soa-plzen", "soaplzen": "soa-plzen"}
+ARCHIVE_ALIASES.update({
+    "mza": "mza-brno",
+    "vca": "soa-zamrsk",
+    "soatrebon": "soa-trebon",
+    "zaopava": "za-opava",
+    "soalitomerice": "soa-litomerice",
+})
 
 
 def archive_key(name):
@@ -45,8 +53,9 @@ def years(text):
 
 
 def norm(text):
-    table = str.maketrans("áčďéěíňóřšťúůýž", "acdeeinorstuuyz")
-    return (text or "").lower().translate(table)
+    s = (text or "").lower().replace("ß", "ss").replace("ł", "l")
+    s = unicodedata.normalize("NFKD", s)
+    return "".join(c for c in s if not unicodedata.combining(c))
 
 
 def slug(text):

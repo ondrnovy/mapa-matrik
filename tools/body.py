@@ -121,12 +121,13 @@ def send(repo):
     by = login()
     remotes = run("git", "remote", cwd=repo).split()
     upstream = "upstream" if "upstream" in remotes else "origin"
-    branch = f"body-{by}-{datetime.datetime.now().strftime('%Y%m%d-%H%M')}"
+    branch = f"body-{by}-{datetime.datetime.now().strftime('%Y%m%d-%H%M%S')}"
     if run("git", "status", "--porcelain", cwd=repo):
         raise RuntimeError(f"{repo} má neuložené změny, nic se neodeslalo")
     previous = run("git", "branch", "--show-current", cwd=repo)
     run("git", "fetch", upstream, cwd=repo)
     run("git", "switch", "-c", branch, f"{upstream}/main", cwd=repo)
+    pushed = False
     try:
         added, warnings = apply(repo, by)
         if not added:
@@ -137,12 +138,18 @@ def send(repo):
         run("git", "add", "data", cwd=repo)
         run("git", "commit", "-m", f"Body od {by}: {added}", cwd=repo)
         run("git", "push", "-u", "origin", branch, cwd=repo)
+        pushed = True
         url = run("gh", "pr", "create", "--repo", UPSTREAM, "--head", f"{by}:{branch}", "--base", "main",
                   "--title", f"Body od {by}: {added}", "--body", "Orientační body z práce agenta (tools/body.py).",
                   cwd=repo)
     finally:
         run("git", "checkout", "--", ".", cwd=repo)
-        run("git", "switch", previous or "main", cwd=repo)
+        if not pushed:
+            run("git", "clean", "-fd", "data", cwd=repo)
+        if run("git", "branch", "--show-current", cwd=repo) != (previous or "main"):
+            run("git", "switch", previous or "main", cwd=repo)
+        if not pushed:
+            run("git", "branch", "-D", branch, cwd=repo)
     STORE.rename(STORE.with_name(f"body.odeslane-{datetime.datetime.now().strftime('%Y%m%d-%H%M%S')}.jsonl"))
     return added, warnings, url
 
