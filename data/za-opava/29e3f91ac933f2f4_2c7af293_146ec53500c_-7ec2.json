@@ -1,0 +1,108 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:2c7af293:146ec53500c:-7ec2",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:2c7af293:146ec53500c:-7ec2",
+ "signature": "Vs II 17",
+ "parish": "Halenkov",
+ "district": "Vsetín",
+ "places": [
+  "Nový Hrozenkov"
+ ],
+ "place_codes": {
+  "Nový Hrozenkov": 107387
+ },
+ "records": {
+  "Z": "1912–1949",
+  "iZ": "1912–1949"
+ },
+ "notes": [
+  "Část Nového Hrozenkova patřící k faře Halenkov."
+ ],
+ "points": [
+  {
+   "scan": 2,
+   "type": "Z",
+   "year": 1913,
+   "page": "str. 2–3",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1922,
+   "page": "str. 24–25",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1924,
+   "page": "str. 28–29",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1927,
+   "year_to": 1928,
+   "page": "str. 34–35",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1932,
+   "year_to": 1933,
+   "page": "str. 42–43",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1933,
+   "year_to": 1934,
+   "page": "str. 44–45",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1935,
+   "year_to": 1936,
+   "page": "str. 46–47",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1942,
+   "year_to": 1943,
+   "page": "str. 54–55",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 37,
+   "type": "iZ",
+   "letters": "L–N",
+   "year": 1912,
+   "year_to": 1949,
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 38,
+   "type": "iZ",
+   "letters": "P–T",
+   "year": 1912,
+   "year_to": 1949,
+   "by": "strbackatomas"
+  }
+ ],
+ "sources": [
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-06"
+  }
+ ]
+}

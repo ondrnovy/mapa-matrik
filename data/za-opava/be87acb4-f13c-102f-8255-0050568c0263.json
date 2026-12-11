@@ -1,0 +1,168 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be87acb4-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be87acb4-f13c-102f-8255-0050568c0263",
+ "signature": "VM VIII 1",
+ "parish": "Rožnov pod Radhoštěm",
+ "district": "Vsetín",
+ "places": [
+  "Rožnov pod Radhoštěm",
+  "Brňov",
+  "Bystřička",
+  "Dolní Bečva",
+  "Hážovice",
+  "Horní Bečva",
+  "Hutisko",
+  "Solanec pod Soláněm",
+  "Tylovice",
+  "Velké Karlovice",
+  "Vigantice"
+ ],
+ "place_codes": {
+  "Rožnov pod Radhoštěm": 414808,
+  "Bystřička": 17141,
+  "Dolní Bečva": 28525,
+  "Horní Bečva": 42161,
+  "Hutisko": 50016,
+  "Solanec pod Soláněm": 50067,
+  "Velké Karlovice": 179019
+ },
+ "records": {
+  "N": "1688–1734"
+ },
+ "points": [
+  {
+   "scan": 689,
+   "type": "N",
+   "year": 1731,
+   "months": "VII–VIII",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 692,
+   "type": "N",
+   "year": 1731,
+   "months": "IX–X",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 695,
+   "type": "N",
+   "year": 1731,
+   "months": "XI–XII",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 697,
+   "type": "N",
+   "year": 1731,
+   "year_to": 1732,
+   "months": "XII 1731 – I 1732",
+   "note": "„Anno 1732“ uprostřed",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 699,
+   "type": "N",
+   "year": 1732,
+   "months": "II",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 701,
+   "type": "N",
+   "year": 1732,
+   "months": "II–III",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 703,
+   "type": "N",
+   "year": 1732,
+   "months": "IV",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 705,
+   "type": "N",
+   "year": 1732,
+   "months": "V–VI",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 708,
+   "type": "N",
+   "year": 1732,
+   "months": "VIII",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 711,
+   "type": "N",
+   "year": 1732,
+   "months": "IX–X",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 714,
+   "type": "N",
+   "year": 1732,
+   "months": "XI–XII",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 716,
+   "type": "N",
+   "year": 1732,
+   "year_to": 1733,
+   "months": "XII 1732 – I 1733",
+   "note": "„Anno 1733“ uprostřed",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 720,
+   "type": "N",
+   "year": 1733,
+   "months": "II–III",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 724,
+   "type": "N",
+   "year": 1733,
+   "months": "V–VI",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 728,
+   "type": "N",
+   "year": 1733,
+   "months": "VIII–IX",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 734,
+   "type": "N",
+   "year": 1733,
+   "year_to": 1734,
+   "months": "XII 1733 – I 1734",
+   "note": "„Januarius Anno 1734“",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 740,
+   "type": "N",
+   "year": 1734,
+   "months": "III–IV",
+   "by": "strbackatomas"
+  }
+ ],
+ "sources": [
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-05"
+  }
+ ]
+}

@@ -19,11 +19,59 @@
  },
  "points": [
   {
+   "scan": 6,
+   "type": "Z",
+   "year": 1932,
+   "months": "V–VI",
+   "page": "str. 8–9",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1932,
+   "months": "VI–VIII",
+   "page": "str. 10–11",
+   "by": "strbackatomas"
+  },
+  {
    "scan": 15,
    "type": "Z",
    "year": 1933,
    "months": "IX",
    "by": "FiikCz"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1935,
+   "months": "III–V",
+   "page": "str. 44–45",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1935,
+   "months": "V–VIII",
+   "page": "str. 46–47",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1935,
+   "months": "VIII",
+   "page": "str. 48–49",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1937,
+   "months": "III–IV",
+   "page": "str. 72–73",
+   "by": "strbackatomas"
   },
   {
    "scan": 100,
@@ -37,6 +85,14 @@
    "year": 1944,
    "months": "VIII",
    "by": "FiikCz"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1944,
+   "months": "X–XI",
+   "page": "str. 202–203",
+   "by": "strbackatomas"
   },
   {
    "scan": 105,
@@ -106,6 +162,10 @@
   {
    "by": "FiikCz",
    "date": "2026-11-24"
+  },
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-06"
   }
  ]
 }

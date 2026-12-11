@@ -207,6 +207,32 @@
    "by": "mboron"
   },
   {
+   "scan": 38,
+   "type": "Z",
+   "year": 1770,
+   "months": "X–XII",
+   "page": "37",
+   "note": "od X 1770 latinská tabulka s číslem domu a obcí; pravá strana téměř prázdná",
+   "by": "mboron"
+  },
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1771,
+   "months": "I–IV",
+   "page": "38",
+   "note": "začátek roku 1771; tabulka: číslo domu, den, pohřbil, zaopatřil, zemřelý, náboženství, hřbitov, obec, věk",
+   "by": "mboron"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1771,
+   "months": "V–XI",
+   "page": "39",
+   "by": "mboron"
+  },
+  {
    "scan": 49,
    "type": "Z",
    "year": 1775,
@@ -251,6 +277,44 @@
    "year": 1782,
    "months": "V–XII",
    "by": "mboron"
+  },
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1799,
+   "year_to": 1800,
+   "page": "80–81",
+   "place": "Sedliště",
+   "by": "mboron"
+  },
+  {
+   "scan": 129,
+   "type": "Z",
+   "year": 1814,
+   "year_to": 1816,
+   "place": "Sedliště",
+   "by": "mboron"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1786,
+   "year_to": 1789,
+   "months": "X 1786 – XII 1789",
+   "page": "116–117",
+   "place": "Kaňovice",
+   "note": "od 1784 po vsích; strany = původní čísla v rozích (užívá rejstřík Fr III 10)",
+   "by": "mboron"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1789,
+   "year_to": 1792,
+   "months": "XII 1789 – IV 1792",
+   "page": "118–119",
+   "place": "Kaňovice",
+   "by": "mboron"
   }
  ],
  "sources": [
@@ -261,6 +325,10 @@
   {
    "by": "mboron",
    "date": "2026-12-03"
+  },
+  {
+   "by": "mboron",
+   "date": "2026-12-04"
   }
  ]
 }

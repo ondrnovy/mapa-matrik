@@ -400,18 +400,18 @@
   {
    "scan": 84,
    "type": "Z",
-   "year": 1846,
-   "year_to": 1847,
-   "months": "VIII–II",
-   "page": "112–113",
-   "place": "Hovězí",
+   "year": 1847,
+   "months": "II",
    "by": "strbackatomas"
   },
   {
    "scan": 84,
    "type": "Z",
-   "year": 1847,
-   "months": "II",
+   "year": 1846,
+   "year_to": 1847,
+   "months": "VIII–II",
+   "page": "112–113",
+   "place": "Hovězí",
    "by": "strbackatomas"
   },
   {
@@ -482,6 +482,15 @@
    "months": "IV–V",
    "place": "Hovězí",
    "by": "strbackatomas"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1852,
+   "year_to": 1853,
+   "page": "str. 121–122",
+   "place": "Hovězí",
+   "by": "strbackatomas"
   }
  ],
  "sources": [
@@ -496,6 +505,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-24"
+  },
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-06"
   }
  ]
 }

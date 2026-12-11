@@ -1,0 +1,202 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be87ec60-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be87ec60-f13c-102f-8255-0050568c0263",
+ "signature": "Vs IV 10",
+ "parish": "Hovězí",
+ "district": "Vsetín",
+ "places": [
+  "Hovězí"
+ ],
+ "place_codes": {
+  "Hovězí": 46345
+ },
+ "records": {
+  "N": "1856–1887",
+  "iN": "1856–1887"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1860,
+   "year_to": 1861,
+   "months": "XI–II",
+   "page": "29–30",
+   "note": "pag. 29 = XI–XII 1860, pag. 30 = I–II 1861",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1862,
+   "months": "IV–VIII",
+   "page": "37–38",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1863,
+   "months": "I–V",
+   "page": "43–44",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1863,
+   "months": "V–IX",
+   "page": "45–46",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1886,
+   "months": "VIII–IX",
+   "page": "241–242",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1886,
+   "months": "X–XII",
+   "page": "243–244",
+   "note": "konec knihy, uzávěrka 31. 12. 1886",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 130,
+   "type": "iN",
+   "year": 1856,
+   "year_to": 1887,
+   "note": "rejstřík B/C",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 136,
+   "type": "iN",
+   "year": 1856,
+   "year_to": 1887,
+   "note": "rejstřík L, M",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 140,
+   "type": "iN",
+   "year": 1856,
+   "year_to": 1887,
+   "note": "rejstřík S/Š",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 1,
+   "type": "N",
+   "year": 1856,
+   "months": "II–IV",
+   "page": "1",
+   "note": "začátek knihy „Pfarr Howiezy 1856“",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1856,
+   "months": "IV–VII",
+   "page": "2–3",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1858,
+   "months": "V–VIII",
+   "page": "16–17",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1876,
+   "months": "III–V",
+   "page": "125–126",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1878,
+   "months": "V–VIII",
+   "page": "153–154",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1881,
+   "months": "IV–VI",
+   "page": "183–184",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 142,
+   "type": "iN",
+   "year": 1856,
+   "year_to": 1887,
+   "note": "rejstřík U–W, X–Z",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 141,
+   "type": "iN",
+   "year": 1856,
+   "year_to": 1887,
+   "page": "T",
+   "note": "rejstřík S/T",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1867,
+   "months": "IV–VIII",
+   "page": "65",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1867,
+   "months": "VIII–XII",
+   "page": "67",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1867,
+   "year_to": 1868,
+   "months": "XII–III",
+   "page": "69",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1868,
+   "months": "III–VIII",
+   "page": "71",
+   "by": "strbackatomas"
+  }
+ ],
+ "sources": [
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-05"
+  }
+ ]
+}
