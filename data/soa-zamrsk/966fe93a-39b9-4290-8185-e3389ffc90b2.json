@@ -7,7 +7,8 @@
  "signature": "171-2796",
  "parish": "Velký Uhřínov",
  "records": {
-  "N": "1665–1717"
+  "N": "1665–1717",
+  "O": "1692–1715"
  },
  "points": [
   {
@@ -49,7 +50,7 @@
    "scan": 21,
    "type": "N",
    "year": 1678,
-   "year_to": 1679,
+   "year_to": 1680,
    "by": "pe-pan"
   },
   {
@@ -165,10 +166,101 @@
    "by": "pe-pan"
   },
   {
+   "scan": 43,
+   "type": "N",
+   "year": 1708,
+   "months": "I–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1708,
+   "year_to": 1709,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1709,
+   "year_to": 1710,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1710,
+   "year_to": 1711,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1711,
+   "year_to": 1712,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1712,
+   "year_to": 1713,
+   "by": "pe-pan"
+  },
+  {
    "scan": 49,
    "type": "N",
    "year": 1713,
-   "months": "VIII",
+   "year_to": 1714,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1714,
+   "months": "V–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1715,
+   "year_to": 1716,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1692,
+   "year_to": 1701,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1702,
+   "year_to": 1703,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1704,
+   "year_to": 1706,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1706,
+   "year_to": 1708,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1709,
+   "year_to": 1715,
    "by": "pe-pan"
   }
  ],

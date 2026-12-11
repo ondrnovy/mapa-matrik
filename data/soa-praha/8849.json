@@ -7,15 +7,29 @@
  "signature": "Zbečno 04, narození 1754",
  "parish": "Zbečno",
  "records": {
-  "N": "1749–1780",
+  "N": "1746–1780",
   "O": "1751–1782"
  },
  "points": [
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1746,
+   "year_to": 1758,
+   "by": "pe-pan"
+  },
   {
    "scan": 80,
    "type": "N",
    "year": 1749,
    "year_to": 1750,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1752,
+   "months": "IV",
    "by": "pe-pan"
   },
   {

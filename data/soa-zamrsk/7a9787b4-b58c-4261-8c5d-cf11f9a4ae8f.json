@@ -54,11 +54,39 @@
  "district": "Náchod",
  "points": [
   {
+   "scan": 66,
+   "type": "N",
+   "year": 1674,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
    "scan": 72,
    "type": "N",
    "year": 1676,
    "months": "II",
    "by": "petriczech"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1676,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1677,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1678,
+   "months": "III",
+   "by": "pe-pan"
   },
   {
    "scan": 94,
@@ -73,6 +101,13 @@
    "type": "N",
    "year": 1681,
    "months": "XI–XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1682,
+   "months": "V",
    "by": "pe-pan"
   },
   {
@@ -107,6 +142,13 @@
    "months": "I–III",
    "page": "202–203",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1683,
+   "months": "III–VI",
+   "by": "pe-pan"
   },
   {
    "scan": 109,
@@ -163,6 +205,13 @@
    "months": "X–XII",
    "page": "216–217",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1685,
+   "year_to": 1686,
+   "by": "pe-pan"
   },
   {
    "scan": 116,
@@ -587,6 +636,34 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 172,
+   "type": "O",
+   "year": 1664,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 173,
+   "type": "O",
+   "year": 1666,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 176,
+   "type": "O",
+   "year": 1668,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 189,
+   "type": "O",
+   "year": 1674,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
    "scan": 203,
    "type": "O",
    "year": 1681,
@@ -659,6 +736,27 @@
    "months": "II–IX",
    "page": "106–107",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 236,
+   "type": "Z",
+   "year": 1680,
+   "months": "I–II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 238,
+   "type": "Z",
+   "year": 1681,
+   "year_to": 1682,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 250,
+   "type": "Z",
+   "year": 1691,
+   "months": "IV",
+   "by": "pe-pan"
   }
  ],
  "sources": [
