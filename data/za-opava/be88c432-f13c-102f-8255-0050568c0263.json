@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be88c432-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be88c432-f13c-102f-8255-0050568c0263",
+ "signature": "Fr III 1",
+ "parish": "Bruzovice (řkat.)",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Bruzovice",
+  "Kaňovice",
+  "Pazderna",
+  "Sedliště",
+  "Žermanice"
+ ],
+ "place_codes": {
+  "Bruzovice": 13391,
+  "Kaňovice": 63053,
+  "Pazderna": 118605,
+  "Sedliště": 146986,
+  "Žermanice": 196517
+ },
+ "records": {
+  "N": "1610–1665"
+ },
+ "order": "chronological",
+ "language": "latina",
+ "points": [
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1648,
+   "year_to": 1649,
+   "page": "f. 227–228",
+   "by": "mboron"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1658,
+   "months": "I–III",
+   "page": "f. 229–230",
+   "note": "mezera: křty II 1649 – XII 1657 v knize chybějí (sn. 115 končí I 1649)",
+   "by": "mboron"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1661,
+   "year_to": 1662,
+   "page": "f. 251–252",
+   "by": "mboron"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1665,
+   "months": "IV–VII",
+   "page": "f. 265",
+   "note": "konec knihy",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-12-03"
+  }
+ ]
+}

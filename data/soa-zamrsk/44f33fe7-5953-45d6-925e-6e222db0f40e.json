@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "44f33fe7-5953-45d6-925e-6e222db0f40e",
+ "signature": "2316",
+ "parish": "Zámrsk",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Zámrsk",
+  "Dobříkov",
+  "Rzy",
+  "Nová Ves",
+  "Slatina"
+ ],
+ "place_codes": {
+  "Zámrsk": 190951,
+  "Dobříkov": 27863,
+  "Rzy": 27871,
+  "Nová Ves": 190942,
+  "Slatina": 149683
+ },
+ "records": {
+  "Z": "1811–1841"
+ },
+ "notes": [
+  "Zemřelí po vsích; Dobříkov 1815 str. 66 = sn. 30; rejstřík v sign. 2317."
+ ],
+ "url": "https://aron.vychodoceskearchivy.cz/apu/44f33fe7-5953-45d6-925e-6e222db0f40e",
+ "points": [
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1815,
+   "months": "IV",
+   "page": "str. 66",
+   "place": "Dobříkov",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-10"
+  }
+ ]
+}

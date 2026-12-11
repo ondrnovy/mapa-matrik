@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be949c80-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be949c80-f13c-102f-8255-0050568c0263",
+ "signature": "N Spálov 1851–1883, Sv. IV",
+ "parish": "Spálov",
+ "places": [
+  "Spálov"
+ ],
+ "records": {
+  "N": "1851–1883"
+ },
+ "points": [
+  {
+   "scan": 1,
+   "place": "Spálov",
+   "by": "KarelBerka"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1852,
+   "page": "Sv. IV, pag. 380 (list 39–40)",
+   "place": "Spálov",
+   "by": "KarelBerka"
+  },
+  {
+   "scan": 167,
+   "year": 1868,
+   "by": "KarelBerka"
+  },
+  {
+   "scan": 168,
+   "type": "N",
+   "year": 1868,
+   "page": "Sv. IV, str. 616 (list 332)",
+   "place": "Spálov",
+   "by": "KarelBerka"
+  },
+  {
+   "scan": 203,
+   "type": "N",
+   "year": 1873,
+   "page": "Sv. IV, str. 683 (list 399)",
+   "place": "Spálov",
+   "by": "KarelBerka"
+  },
+  {
+   "scan": 218,
+   "type": "N",
+   "year": 1876,
+   "page": "Sv. IV, str. 714 (list 430)",
+   "place": "Spálov",
+   "by": "KarelBerka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "KarelBerka",
+   "date": "2026-12-09"
+  }
+ ]
+}

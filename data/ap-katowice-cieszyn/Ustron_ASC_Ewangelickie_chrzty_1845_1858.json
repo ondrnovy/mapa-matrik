@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "archive": "ap-katowice-cieszyn",
+ "portal": "siliusradicum",
+ "portal_id": "Ustron_ASC_Ewangelickie_chrzty_1845_1858",
+ "url": "https://www.dropbox.com/scl/fo/k173pxqugzdn67q2hznp3/AHRvXnB6n3cYvkIeTpWrRHI/Ustron_ASC_Ewangelickie_chrzty_1845_1858?rlkey=jzwyfp0kubbk2sc7mjs8iyivx",
+ "signature": "ASC Ustroń ev. chrzty 1845–1858 (duplikát)",
+ "parish": "Ustroń (ev. a. v.)",
+ "records": {
+  "N": "1845–1858"
+ },
+ "scans": 242,
+ "order": "chronological",
+ "language": "němčina",
+ "places": [
+  "Ustroń"
+ ],
+ "district": "powiat cieszyński (PL)",
+ "points": [
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1855,
+   "months": "VII",
+   "page": "fol. 169",
+   "by": "mboron"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1856,
+   "months": "IX",
+   "by": "mboron"
+  },
+  {
+   "scan": 186,
+   "type": "N",
+   "year": 1857,
+   "months": "I",
+   "page": "fol. 185",
+   "by": "mboron"
+  },
+  {
+   "scan": 214,
+   "type": "N",
+   "year": 1858,
+   "months": "I",
+   "by": "mboron"
+  },
+  {
+   "scan": 240,
+   "type": "N",
+   "year": 1858,
+   "months": "XII",
+   "note": "konec knihy; sn. 241 desky; od VI 1858 i prarodiče",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-11-29"
+  }
+ ]
+}

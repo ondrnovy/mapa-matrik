@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5681",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5681",
+ "signature": "Horní Bory, kn. 15639, O 1784–1813",
+ "parish": "Horní Bory",
+ "records": {
+  "O": "1784–1813"
+ },
+ "scans": 37,
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1792,
+   "page": "4",
+   "place": "Horní Bory",
+   "by": "vmachek"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1811,
+   "page": "10",
+   "place": "Horní Bory",
+   "by": "vmachek"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1784,
+   "page": "1",
+   "place": "Dolní Bory",
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-12-01"
+  }
+ ]
+}

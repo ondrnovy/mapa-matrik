@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/b618bacc-88a7-4a18-bc6d-fc77a023dd47",
+ "portal_id": "b618bacc-88a7-4a18-bc6d-fc77a023dd47",
+ "signature": "394",
+ "parish": "Vrbatův Kostelec",
+ "district": "Chrudim",
+ "records": {
+  "Z": "1787–1815"
+ },
+ "order": "by_village",
+ "places": [
+  "Vrbatův Kostelec",
+  "Louka",
+  "Hlína"
+ ],
+ "place_codes": {
+  "Vrbatův Kostelec": 185868,
+  "Louka": 185850,
+  "Hlína": 41971
+ },
+ "points": [
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1792,
+   "months": "III",
+   "place": "Louka",
+   "by": "petriczech"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1807,
+   "months": "II",
+   "place": "Hlína",
+   "by": "petriczech"
+  }
+ ],
+ "sources": [
+  {
+   "by": "petriczech",
+   "date": "2026-12-08"
+  }
+ ]
+}

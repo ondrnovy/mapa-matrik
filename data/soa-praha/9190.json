@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9190",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9190",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/9190/{scan}",
+ "signature": "Mukařov 08",
+ "parish": "Mukařov",
+ "district": "Praha-východ",
+ "records": {
+  "O": "1815–1851"
+ },
+ "points": [
+  {
+   "scan": 95,
+   "type": "O",
+   "year": 1837,
+   "months": "IV",
+   "place": "Srbín",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-08"
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8ae4f6-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8ae4f6-f13c-102f-8255-0050568c0263",
+ "signature": "ET II 3",
+ "parish": "Bystřice (ev. a. v.)",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Bystřice",
+  "Oldřichovice",
+  "Tyra",
+  "Lyžbice",
+  "Nýdek",
+  "Vendryně",
+  "Karpentná"
+ ],
+ "place_codes": {
+  "Bystřice": 16926,
+  "Oldřichovice": 110035,
+  "Tyra": 172448,
+  "Lyžbice": 413267,
+  "Nýdek": 108189,
+  "Vendryně": 180017,
+  "Karpentná": 63819
+ },
+ "records": {
+  "iO": "1784–1843"
+ },
+ "scans": 12,
+ "points": [
+  {
+   "scan": 1,
+   "type": "iO",
+   "year": 1784,
+   "year_to": 1787,
+   "page": "8–17",
+   "by": "mboron"
+  },
+  {
+   "scan": 2,
+   "type": "iO",
+   "year": 1787,
+   "year_to": 1791,
+   "page": "14–32",
+   "note": "pag. odkazuje do ET II 2",
+   "by": "mboron"
+  },
+  {
+   "scan": 3,
+   "type": "iO",
+   "year": 1791,
+   "year_to": 1798,
+   "page": "29–52",
+   "by": "mboron"
+  },
+  {
+   "scan": 4,
+   "type": "iO",
+   "year": 1798,
+   "year_to": 1804,
+   "page": "49–69",
+   "by": "mboron"
+  },
+  {
+   "scan": 7,
+   "type": "iO",
+   "year": 1817,
+   "year_to": 1822,
+   "note": "rejstřík po letech, v roce podle ženicha",
+   "by": "mboron"
+  },
+  {
+   "scan": 8,
+   "type": "iO",
+   "year": 1823,
+   "year_to": 1828,
+   "note": "po letech, abecedně podle ženicha; odkazy na pag. 125–153 svazku O",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-12-03"
+  }
+ ]
+}

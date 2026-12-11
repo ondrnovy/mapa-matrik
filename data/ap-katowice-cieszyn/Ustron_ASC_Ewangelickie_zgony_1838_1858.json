@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "ap-katowice-cieszyn",
+ "portal": "siliusradicum",
+ "portal_id": "Ustron_ASC_Ewangelickie_zgony_1838_1858",
+ "url": "https://www.dropbox.com/scl/fo/k173pxqugzdn67q2hznp3/ALIWCa1dXUF7GUQhDiG2RU4/Ustron_ASC_Ewangelickie_zgony_1838_1858?rlkey=jzwyfp0kubbk2sc7mjs8iyivx",
+ "signature": "ASC Ustroń ev. zgony 1836–1858 (duplikát)",
+ "parish": "Ustroń (ev. a. v.)",
+ "records": {
+  "Z": "1836–1858"
+ },
+ "scans": 92,
+ "order": "chronological",
+ "language": "němčina",
+ "places": [
+  "Ustroń"
+ ],
+ "district": "powiat cieszyński (PL)",
+ "points": [
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1836,
+   "months": "VIII",
+   "note": "začátek knihy (10. 8. 1836); sn. 79 = konec 1858; sn. 80–89 jiná kniha (1939–1945)",
+   "by": "mboron"
+  },
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1847,
+   "months": "XI–XII",
+   "page": "54–55",
+   "by": "mboron"
+  },
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1848,
+   "months": "VII–X",
+   "page": "68–69",
+   "by": "mboron"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1849,
+   "months": "IX–XII",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-11-29"
+  }
+ ]
+}

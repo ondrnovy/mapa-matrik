@@ -1,0 +1,87 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be894524-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be894524-f13c-102f-8255-0050568c0263",
+ "signature": "Ka VII 16",
+ "parish": "Těrlicko (řkat.)",
+ "district": "Karviná",
+ "places": [
+  "Těrlicko",
+  "Hradiště",
+  "Chotěbuz",
+  "Koňákov",
+  "Koty",
+  "Mistřovice",
+  "Stanislavice"
+ ],
+ "place_codes": {
+  "Hradiště": 47481,
+  "Chotěbuz": 52957,
+  "Koňákov": 96113,
+  "Mistřovice": 96121,
+  "Stanislavice": 153524
+ },
+ "records": {
+  "Z": "1805–1851"
+ },
+ "scans": 178,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1836,
+   "year_to": 1837,
+   "months": "X 1836 – I 1837",
+   "page": "47v–48",
+   "place": "Těrlicko",
+   "by": "mboron"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1839,
+   "year_to": 1840,
+   "months": "X 1839 – X 1840",
+   "page": "168v–169",
+   "place": "Těrlicko",
+   "by": "mboron"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1847,
+   "months": "I–IX",
+   "page": "175v–176",
+   "place": "Těrlicko",
+   "by": "mboron"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1847,
+   "year_to": 1848,
+   "months": "IX 1847 – I 1848",
+   "page": "176v–177 (přečíslováno 178)",
+   "place": "Těrlicko",
+   "by": "mboron"
+  },
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1848,
+   "months": "I–X",
+   "page": "178v–179 (přečíslováno 180)",
+   "place": "Těrlicko",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-12-03"
+  }
+ ]
+}

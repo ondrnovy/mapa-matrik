@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/8b526cc9-bd64-49d5-acce-1024d74b1ea9",
+ "portal_id": "8b526cc9-bd64-49d5-acce-1024d74b1ea9",
+ "signature": "377",
+ "parish": "Včelákov",
+ "district": "Chrudim",
+ "records": {
+  "N": "1737–1783",
+  "O": "1737–1783",
+  "Z": "1737–1783"
+ },
+ "scans": 216,
+ "places": [
+  "Včelákov",
+  "Bystřice",
+  "Čekov",
+  "Dachov",
+  "Dolní Babákov",
+  "Dřeveš",
+  "Hůrka",
+  "Miřetice",
+  "Paseky",
+  "Příkrakov",
+  "Řestoky",
+  "Strkov",
+  "Střítež",
+  "Švihov",
+  "Tisovec",
+  "Vrbětice",
+  "Vyhnánov"
+ ],
+ "place_codes": {
+  "Včelákov": 177377,
+  "Bystřice": 177342,
+  "Čekov": 95869,
+  "Dachov": 95877,
+  "Dolní Babákov": 177351,
+  "Dřeveš": 167282,
+  "Hůrka": 410110,
+  "Miřetice": 95923,
+  "Paseky": 118176,
+  "Příkrakov": 177369,
+  "Řestoky": 145327,
+  "Strkov": 17981,
+  "Střítež": 410128,
+  "Švihov": 164682,
+  "Tisovec": 167312,
+  "Vrbětice": 167321,
+  "Vyhnánov": 410136
+ },
+ "points": [
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1750,
+   "months": "I",
+   "by": "petriczech"
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1743,
+   "months": "V",
+   "by": "petriczech"
+  }
+ ],
+ "sources": [
+  {
+   "by": "petriczech",
+   "date": "2026-12-08"
+  }
+ ]
+}

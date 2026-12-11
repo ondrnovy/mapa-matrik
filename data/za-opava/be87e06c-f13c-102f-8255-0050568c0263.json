@@ -40,16 +40,16 @@
   {
    "scan": 4,
    "type": "O",
-   "year": 1795,
-   "year_to": 1796,
-   "place": "Halenkov",
+   "year": 1796,
+   "months": "IV",
    "by": "FiikCz"
   },
   {
    "scan": 4,
    "type": "O",
-   "year": 1796,
-   "months": "IV",
+   "year": 1795,
+   "year_to": 1796,
+   "place": "Halenkov",
    "by": "FiikCz"
   },
   {
@@ -81,6 +81,18 @@
    "by": "FiikCz"
   },
   {
+   "scan": 11,
+   "type": "O",
+   "year": 1804,
+   "by": "FiikCz"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1805,
+   "by": "FiikCz"
+  },
+  {
    "scan": 13,
    "type": "O",
    "year": 1805,
@@ -91,16 +103,16 @@
    "scan": 18,
    "type": "O",
    "year": 1810,
-   "months": "II–IX",
-   "page": "32–33",
-   "place": "Halenkov",
-   "by": "strbackatomas"
+   "by": "FiikCz"
   },
   {
    "scan": 18,
    "type": "O",
    "year": 1810,
-   "by": "FiikCz"
+   "months": "II–IX",
+   "page": "32–33",
+   "place": "Halenkov",
+   "by": "strbackatomas"
   },
   {
    "scan": 19,
@@ -127,17 +139,23 @@
    "type": "O",
    "year": 1813,
    "year_to": 1814,
-   "months": "II–V",
-   "page": "38–39",
-   "place": "Halenkov",
-   "by": "strbackatomas"
+   "months": "II–II",
+   "by": "FiikCz"
   },
   {
    "scan": 21,
    "type": "O",
    "year": 1813,
    "year_to": 1814,
-   "months": "II–II",
+   "months": "II–V",
+   "page": "38–39",
+   "place": "Halenkov",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1814,
    "by": "FiikCz"
   },
   {
@@ -148,12 +166,6 @@
    "page": "40–41",
    "place": "Halenkov",
    "by": "strbackatomas"
-  },
-  {
-   "scan": 22,
-   "type": "O",
-   "year": 1814,
-   "by": "FiikCz"
   },
   {
    "scan": 23,
@@ -192,17 +204,17 @@
    "type": "O",
    "year": 1823,
    "year_to": 1824,
-   "page": "fol. 56–57",
-   "place": "Halenkov",
-   "by": "strbackatomas"
+   "months": "I–II",
+   "by": "FiikCz"
   },
   {
    "scan": 30,
    "type": "O",
    "year": 1823,
    "year_to": 1824,
-   "months": "I–II",
-   "by": "FiikCz"
+   "page": "fol. 56–57",
+   "place": "Halenkov",
+   "by": "strbackatomas"
   },
   {
    "scan": 34,
@@ -277,17 +289,17 @@
   },
   {
    "scan": 60,
-   "type": "O",
-   "year": 1789,
-   "place": "Nový Hrozenkov",
-   "note": "začátek oddílu Nový Hrozenkov (pravá strana)",
+   "type": "iO",
+   "place": "Hovězí",
+   "note": "rejstřík oddílu Hovězí od 1798 (levá strana)",
    "by": "strbackatomas"
   },
   {
    "scan": 60,
-   "type": "iO",
-   "place": "Hovězí",
-   "note": "rejstřík oddílu Hovězí od 1798 (levá strana)",
+   "type": "O",
+   "year": 1789,
+   "place": "Nový Hrozenkov",
+   "note": "začátek oddílu Nový Hrozenkov (pravá strana)",
    "by": "strbackatomas"
   },
   {

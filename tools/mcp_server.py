@@ -142,6 +142,8 @@ def handle(msg, state):
 
 def main(argv):
     state = {"mode": "local" if "--lokalne" in argv else "auto"}
+    sys.stdin.reconfigure(encoding="utf-8")
+    sys.stdout.reconfigure(encoding="utf-8")
     for line in sys.stdin:
         if not line.strip():
             continue

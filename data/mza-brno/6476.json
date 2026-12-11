@@ -43,6 +43,26 @@
    "year": 1776,
    "months": "IX",
    "by": "matriky-index"
+  },
+  {
+   "scan": 198,
+   "type": "N",
+   "year": 1782,
+   "by": "vmachek"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1783,
+   "months": "II–VI",
+   "by": "vmachek"
+  },
+  {
+   "scan": 203,
+   "type": "N",
+   "year": 1783,
+   "months": "XI–II",
+   "by": "vmachek"
   }
  ],
  "sources": [
@@ -53,6 +73,10 @@
   {
    "by": "vmachek",
    "date": "2026-11-14"
+  },
+  {
+   "by": "vmachek",
+   "date": "2026-12-01"
   }
  ],
  "scans": 216
