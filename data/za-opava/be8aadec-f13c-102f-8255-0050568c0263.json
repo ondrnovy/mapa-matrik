@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8aadec-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8aadec-f13c-102f-8255-0050568c0263",
+ "signature": "NAD Sbírka Severomoravského I ČV VIII",
+ "parish": "NAD Sbírka Severomoravského I ČV VIII",
+ "records": {
+  "Z": "1782–1866"
+ },
+ "points": [
+  {
+   "scan": 1,
+   "type": "Z",
+   "year": 1782,
+   "page": "1",
+   "by": "schranka"
+  },
+  {
+   "scan": 2,
+   "type": "Z",
+   "year": 1782,
+   "year_to": 1783,
+   "page": "2",
+   "by": "schranka"
+  },
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1783,
+   "year_to": 1785,
+   "page": "3",
+   "place": "Pržno",
+   "by": "schranka"
+  },
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1785,
+   "page": "4",
+   "place": "Pržno",
+   "by": "schranka"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1785,
+   "year_to": 1789,
+   "page": "5",
+   "place": "Pržno",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-10"
+  }
+ ]
+}

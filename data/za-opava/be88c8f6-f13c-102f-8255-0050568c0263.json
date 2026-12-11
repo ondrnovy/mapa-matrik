@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be88c8f6-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be88c8f6-f13c-102f-8255-0050568c0263",
+ "signature": "Fr III 10",
+ "parish": "Bruzovice (řkat.)",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Bruzovice",
+  "Kaňovice",
+  "Nové Dvory",
+  "Pazderna",
+  "Sedliště",
+  "Žermanice"
+ ],
+ "place_codes": {
+  "Bruzovice": 13391,
+  "Kaňovice": 63053,
+  "Pazderna": 118605,
+  "Sedliště": 146986,
+  "Žermanice": 196517
+ },
+ "records": {
+  "iZ": "1784–1885"
+ },
+ "scans": 73,
+ "points": [
+  {
+   "scan": 67,
+   "type": "iZ",
+   "year": 1784,
+   "year_to": 1839,
+   "letters": "W",
+   "note": "Tom. I (1784–1822) podle folia, pak Tom. II po letech; sn. 68 = W 1840–1862",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-12-03"
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "ebadatelna",
+ "portal_id": "be8938ea-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8938ea-f13c-102f-8255-0050568c0263",
+ "signature": "Ka V 12",
+ "parish": "Orlová (řkat.)",
+ "places": [
+  "Orlová",
+  "Lazy",
+  "Doubrava",
+  "Poruba"
+ ],
+ "place_codes": {
+  "Lazy": 413461,
+  "Doubrava": 31160,
+  "Poruba": 413488
+ },
+ "records": {
+  "Z": "1824–1869",
+  "iZ": "1824–1869"
+ },
+ "order": "by_village",
+ "scans": 177,
+ "district": "Karviná",
+ "language": "němčina",
+ "points": [
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1824,
+   "year_to": 1825,
+   "page": "1",
+   "place": "Lazy",
+   "note": "začátek oddílu Lazy (pravá strana)",
+   "by": "mboron"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1832,
+   "year_to": 1833,
+   "page": "12–13",
+   "place": "Lazy",
+   "by": "mboron"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1839,
+   "year_to": 1842,
+   "page": "18–19",
+   "place": "Lazy",
+   "by": "mboron"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1848,
+   "year_to": 1849,
+   "page": "26–27",
+   "place": "Lazy",
+   "note": "str. 27 dole začíná rok 1849",
+   "by": "mboron"
+  },
+  {
+   "scan": 134,
+   "type": "iZ",
+   "letters": "C",
+   "by": "mboron"
+  },
+  {
+   "scan": 156,
+   "type": "iZ",
+   "letters": "R",
+   "note": "rejstřík neúplný",
+   "by": "mboron"
+  },
+  {
+   "scan": 160,
+   "type": "iZ",
+   "letters": "T",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-12-02"
+  }
+ ]
+}

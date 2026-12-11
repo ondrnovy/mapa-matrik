@@ -7,9 +7,20 @@
  "signature": "2150",
  "parish": "Chroustovice + filiální obvody Radhošť a Uhersko",
  "records": {
-  "O": "1712–1742"
+  "N": "1712–1741",
+  "O": "1712–1741",
+  "Z": "1712–1742"
  },
  "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1712,
+   "months": "I",
+   "page": "fol. 4",
+   "place": "Opočno",
+   "by": "xrojar-byte"
+  },
   {
    "scan": 305,
    "type": "O",
@@ -29,6 +40,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-21"
+  },
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-10"
   }
  ]
 }

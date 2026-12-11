@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "56bb33a5-4205-4c5b-b95e-4b3958e6cf59",
+ "signature": "528",
+ "parish": "Horní Roveň",
+ "district": "Pardubice",
+ "places": [
+  "Dolní Roveň",
+  "Horní Roveň",
+  "Litětiny",
+  "Čeradice"
+ ],
+ "place_codes": {
+  "Dolní Roveň": 30082,
+  "Horní Roveň": 43974,
+  "Litětiny": 85286,
+  "Čeradice": 19658
+ },
+ "records": {
+  "Z": "1821–1875"
+ },
+ "notes": [
+  "Zemřelí po vsích; Litětiny 1827 fol. 140 = sn. 143; rejstřík v sign. 529B."
+ ],
+ "url": "https://aron.vychodoceskearchivy.cz/apu/56bb33a5-4205-4c5b-b95e-4b3958e6cf59",
+ "points": [
+  {
+   "scan": 143,
+   "type": "Z",
+   "year": 1827,
+   "months": "VII",
+   "page": "fol. 140",
+   "place": "Litětiny",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-10"
+  }
+ ]
+}

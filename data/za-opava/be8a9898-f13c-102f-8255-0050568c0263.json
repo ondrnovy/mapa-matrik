@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8a9898-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8a9898-f13c-102f-8255-0050568c0263",
+ "signature": "NAD Sbírka Severomoravského I Hošťálková ČV II",
+ "parish": "NAD Sbírka Severomoravského I Hošťálková ČV II",
+ "records": {
+  "Z": "1782–1830"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1783,
+   "year_to": 1785,
+   "by": "schranka"
+  },
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1785,
+   "by": "schranka"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1785,
+   "year_to": 1786,
+   "by": "schranka"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1786,
+   "year_to": 1787,
+   "page": "pag. 10",
+   "by": "schranka"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1787,
+   "year_to": 1788,
+   "page": "pag. 12",
+   "by": "schranka"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1788,
+   "year_to": 1789,
+   "page": "pag. 14",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-10"
+  }
+ ]
+}

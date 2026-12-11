@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "parish": "Mysločovice",
+ "places": [
+  "Míškovice"
+ ],
+ "portal": "actapublica",
+ "portal_id": "14712",
+ "records": {
+  "O": "1889–1949"
+ },
+ "scans": 131,
+ "signature": "4404",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/14712",
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1894,
+   "months": "X",
+   "page": "7",
+   "place": "Míškovice",
+   "by": "zajdliklukas"
+  }
+ ],
+ "sources": [
+  {
+   "by": "zajdliklukas",
+   "date": "2026-12-01"
+  }
+ ]
+}

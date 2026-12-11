@@ -1,0 +1,73 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be949a32-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be949a32-f13c-102f-8255-0050568c0263",
+ "signature": "O, I-O Heltínov, Luboměř, Spálov 1845–1890, Tom. IV",
+ "parish": "Spálov",
+ "places": [
+  "Heltínov",
+  "Luboměř",
+  "Spálov"
+ ],
+ "records": {
+  "O": "1845–1890",
+  "iO": "1845–1890"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "year": 1851,
+   "by": "KarelBerka"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1863,
+   "page": "Tom. IV, pag. 169",
+   "place": "Spálov",
+   "by": "KarelBerka"
+  },
+  {
+   "scan": 53,
+   "year": 1866,
+   "by": "KarelBerka"
+  },
+  {
+   "scan": 54,
+   "year": 1867,
+   "by": "KarelBerka"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1867,
+   "page": "Tom. IV, fol. 179",
+   "place": "Spálov",
+   "by": "KarelBerka"
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1876,
+   "page": "Tom. IV, str. 208",
+   "place": "Spálov",
+   "by": "KarelBerka"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1876,
+   "page": "Tom. IV, str. 209",
+   "place": "Spálov",
+   "by": "KarelBerka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "KarelBerka",
+   "date": "2026-12-09"
+  }
+ ]
+}

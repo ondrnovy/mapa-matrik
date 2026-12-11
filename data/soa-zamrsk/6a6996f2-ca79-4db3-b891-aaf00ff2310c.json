@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/6a6996f2-ca79-4db3-b891-aaf00ff2310c",
+ "portal_id": "6a6996f2-ca79-4db3-b891-aaf00ff2310c",
+ "signature": "294",
+ "parish": "Skuteč",
+ "district": "Chrudim",
+ "records": {
+  "N": "1712–1752"
+ },
+ "scans": 383,
+ "language": "latina",
+ "places": [
+  "Skuteč"
+ ],
+ "place_codes": {
+  "Skuteč": 149161
+ },
+ "points": [
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1716,
+   "months": "II",
+   "by": "petriczech"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1724,
+   "months": "I",
+   "by": "petriczech"
+  }
+ ],
+ "sources": [
+  {
+   "by": "petriczech",
+   "date": "2026-12-08"
+  }
+ ]
+}
