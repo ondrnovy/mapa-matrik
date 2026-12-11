@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6567",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6567",
+ "signature": "Kněževes 02, narození 1735–1809",
+ "parish": "Kněževes",
+ "records": {
+  "N": "1735–1809"
+ },
+ "points": [
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1742,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}
