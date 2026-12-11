@@ -29,6 +29,16 @@
  "order": "by_village",
  "points": [
   {
+   "scan": 24,
+   "type": "N",
+   "year": 1802,
+   "months": "II–V",
+   "page": "20",
+   "place": "Těrlicko",
+   "note": "začátek roku 1802 (nadpis roku nahoře)",
+   "by": "mboron"
+  },
+  {
    "scan": 28,
    "type": "N",
    "year": 1803,
@@ -113,6 +123,15 @@
    "by": "mboron"
   },
   {
+   "scan": 72,
+   "type": "N",
+   "year": 1819,
+   "months": "VI–XII",
+   "page": "69",
+   "place": "Těrlicko",
+   "by": "mboron"
+  },
+  {
    "scan": 207,
    "type": "N",
    "year": 1805,
@@ -138,6 +157,10 @@
   {
    "by": "mboron",
    "date": "2026-12-02"
+  },
+  {
+   "by": "mboron",
+   "date": "2026-12-04"
   }
  ]
 }
