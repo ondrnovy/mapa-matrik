@@ -19,6 +19,42 @@
  },
  "points": [
   {
+   "scan": 2,
+   "type": "N",
+   "year": 1784,
+   "months": "X",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1784,
+   "year_to": 1785,
+   "months": "X–II",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1785,
+   "months": "II",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1785,
+   "months": "XII",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1786,
+   "months": "III",
+   "by": "FiikCz"
+  },
+  {
    "scan": 12,
    "type": "N",
    "year": 1786,
@@ -66,6 +102,34 @@
    "type": "N",
    "year": 1787,
    "months": "III–V",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1787,
+   "months": "V",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1787,
+   "months": "XII",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1788,
+   "months": "III–IV",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1788,
+   "months": "V–VII",
    "by": "FiikCz"
   },
   {
@@ -175,6 +239,13 @@
    "by": "FiikCz"
   },
   {
+   "scan": 72,
+   "type": "N",
+   "year": 1794,
+   "months": "X",
+   "by": "FiikCz"
+  },
+  {
    "scan": 83,
    "type": "N",
    "year": 1796,
@@ -200,6 +271,13 @@
    "type": "N",
    "year": 1798,
    "months": "IX–XI",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1799,
+   "months": "X",
    "by": "FiikCz"
   },
   {
@@ -301,6 +379,20 @@
    "by": "FiikCz"
   },
   {
+   "scan": 124,
+   "type": "N",
+   "year": 1805,
+   "months": "III–VI",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1805,
+   "months": "VI–IX",
+   "by": "FiikCz"
+  },
+  {
    "scan": 126,
    "type": "N",
    "year": 1805,
@@ -320,6 +412,13 @@
    "year": 1807,
    "months": "VII–X",
    "by": "strbackatomas"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1808,
+   "months": "I",
+   "by": "FiikCz"
   },
   {
    "scan": 135,
@@ -374,9 +473,31 @@
    "by": "strbackatomas"
   },
   {
+   "scan": 156,
+   "type": "N",
+   "year": 1814,
+   "months": "I",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 157,
+   "type": "N",
+   "year": 1814,
+   "months": "II",
+   "by": "FiikCz"
+  },
+  {
    "scan": 160,
    "type": "N",
    "year": 1815,
+   "by": "FiikCz"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1815,
+   "year_to": 1816,
+   "months": "XII–II",
    "by": "FiikCz"
   },
   {
@@ -386,9 +507,27 @@
    "by": "FiikCz"
   },
   {
+   "scan": 178,
+   "type": "iN",
+   "letters": "E–G",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 179,
+   "type": "iN",
+   "letters": "H–L",
+   "by": "FiikCz"
+  },
+  {
    "scan": 180,
    "type": "iN",
    "letters": "O",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 182,
+   "type": "iN",
+   "letters": "W",
    "by": "FiikCz"
   }
  ],
