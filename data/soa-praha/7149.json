@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7149",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7149",
+ "signature": "Kovanice 09 – Z 1801–1879",
+ "parish": "Kovanice",
+ "records": {
+  "Z": "1801–1879"
+ },
+ "points": [
+  {
+   "scan": 156,
+   "type": "Z",
+   "year": 1828,
+   "year_to": 1829,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 171,
+   "type": "Z",
+   "year": 1850,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 176,
+   "type": "Z",
+   "year": 1861,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

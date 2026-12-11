@@ -50,16 +50,16 @@
   {
    "scan": 4,
    "type": "O",
-   "year": 1796,
-   "months": "IV",
+   "year": 1795,
+   "year_to": 1796,
+   "place": "Halenkov",
    "by": "FiikCz"
   },
   {
    "scan": 4,
    "type": "O",
-   "year": 1795,
-   "year_to": 1796,
-   "place": "Halenkov",
+   "year": 1796,
+   "months": "IV",
    "by": "FiikCz"
   },
   {
@@ -280,6 +280,13 @@
    "by": "strbackatomas"
   },
   {
+   "scan": 29,
+   "type": "O",
+   "year": 1822,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
    "scan": 30,
    "type": "O",
    "year": 1823,
@@ -412,17 +419,17 @@
   },
   {
    "scan": 60,
-   "type": "iO",
-   "place": "Hovězí",
-   "note": "rejstřík oddílu Hovězí od 1798 (levá strana)",
-   "by": "strbackatomas"
-  },
-  {
-   "scan": 60,
    "type": "O",
    "year": 1789,
    "place": "Nový Hrozenkov",
    "note": "začátek oddílu Nový Hrozenkov (pravá strana)",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 60,
+   "type": "iO",
+   "place": "Hovězí",
+   "note": "rejstřík oddílu Hovězí od 1798 (levá strana)",
    "by": "strbackatomas"
   },
   {

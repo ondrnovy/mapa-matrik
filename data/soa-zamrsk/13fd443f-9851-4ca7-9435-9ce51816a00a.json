@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "13fd443f-9851-4ca7-9435-9ce51816a00a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/13fd443f-9851-4ca7-9435-9ce51816a00a",
+ "signature": "1920",
+ "parish": "Zdechovice",
+ "records": {
+  "O": "1832–1855"
+ },
+ "points": [
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1832,
+   "months": "III",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "0ba006cf-9da4-4518-9b21-bfa3cc9596ac",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0ba006cf-9da4-4518-9b21-bfa3cc9596ac",
+ "signature": "115-27",
+ "parish": "Nový Bydžov",
+ "records": {
+  "Z": "1832–1851"
+ },
+ "points": [
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1834,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1836,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1839,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 201,
+   "type": "Z",
+   "year": 1836,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 203,
+   "type": "Z",
+   "year": 1842,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 210,
+   "type": "Z",
+   "year": 1850,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 211,
+   "type": "Z",
+   "year": 1851,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "albrechtice-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/albrechtice-03",
+ "signature": "Albrechtice 03, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Albrechtice",
+ "records": {
+  "N": "1748–1756",
+  "O": "1748–1756"
+ },
+ "points": [
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1752,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1756,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 126,
+   "type": "O",
+   "year": 1748,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

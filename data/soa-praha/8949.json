@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8949",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8949",
+ "signature": "Mšec 17 – Z 1824–1850",
+ "parish": "Mšec",
+ "records": {
+  "Z": "1824–1850"
+ },
+ "points": [
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1838,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1844,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1850,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

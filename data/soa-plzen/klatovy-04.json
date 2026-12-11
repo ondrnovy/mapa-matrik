@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klatovy-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/klatovy-04",
+ "signature": "Klatovy 04, O 1706–1778, fara Klatovy",
+ "parish": "Klatovy",
+ "records": {
+  "O": "1706–1778"
+ },
+ "points": [
+  {
+   "scan": 422,
+   "type": "O",
+   "year": 1775,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

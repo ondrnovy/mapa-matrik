@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "484b0f84-e5a4-458d-8b41-3283906e8810",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/484b0f84-e5a4-458d-8b41-3283906e8810",
+ "signature": "135-6",
+ "parish": "Probluz",
+ "records": {
+  "O": "1789–1871"
+ },
+ "points": [
+  {
+   "scan": 132,
+   "type": "O",
+   "year": 1843,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

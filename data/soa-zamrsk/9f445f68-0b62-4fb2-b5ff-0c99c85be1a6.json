@@ -1,0 +1,118 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "9f445f68-0b62-4fb2-b5ff-0c99c85be1a6",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/9f445f68-0b62-4fb2-b5ff-0c99c85be1a6",
+ "signature": "164-14",
+ "parish": "Třebechovice pod",
+ "records": {
+  "Z": "1785–1819"
+ },
+ "points": [
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1789,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1802,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1805,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1807,
+   "months": "IV–VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1818,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1812,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1817,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1802,
+   "year_to": 1805,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1794,
+   "months": "I–VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 139,
+   "type": "Z",
+   "year": 1803,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1806,
+   "months": "III–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 142,
+   "type": "Z",
+   "year": 1815,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 143,
+   "type": "Z",
+   "year": 1819,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 168,
+   "type": "Z",
+   "year": 1812,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

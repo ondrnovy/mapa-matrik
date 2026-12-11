@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a2be571a-f540-49fb-af60-4ad276df292a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a2be571a-f540-49fb-af60-4ad276df292a",
+ "signature": "164-7",
+ "parish": "Třebechovice pod",
+ "records": {
+  "N": "1803–1868"
+ },
+ "points": [
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1806,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1808,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1810,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1836,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1838,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "bac5985d-d3bf-4670-bbc7-a929ee4c0ee4",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/bac5985d-d3bf-4670-bbc7-a929ee4c0ee4",
+ "signature": "42-6",
+ "parish": "Holohlavy",
+ "records": {
+  "N": "1758–1784"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1760,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1767,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1769,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1772,
+   "year_to": 1773,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1776,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

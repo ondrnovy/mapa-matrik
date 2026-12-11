@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4218",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4218",
+ "signature": "Březina 02, NOZ 1797–1805",
+ "parish": "Březina",
+ "records": {
+  "N": "1797–1805",
+  "Z": "1797–1805"
+ },
+ "points": [
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1803,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1800,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

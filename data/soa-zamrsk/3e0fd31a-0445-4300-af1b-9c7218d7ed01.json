@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "3e0fd31a-0445-4300-af1b-9c7218d7ed01",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/3e0fd31a-0445-4300-af1b-9c7218d7ed01",
+ "signature": "115-26",
+ "parish": "Nový Bydžov",
+ "records": {
+  "Z": "1824–1831"
+ },
+ "points": [
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1828,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 203,
+   "type": "Z",
+   "year": 1830,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 204,
+   "type": "Z",
+   "year": 1831,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 205,
+   "type": "Z",
+   "year": 1831,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

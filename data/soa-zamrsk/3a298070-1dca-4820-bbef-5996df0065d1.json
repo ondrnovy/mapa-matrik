@@ -52,6 +52,12 @@
  "district": "Náchod",
  "points": [
   {
+   "scan": 25,
+   "type": "N",
+   "year": 1728,
+   "by": "pe-pan"
+  },
+  {
    "scan": 33,
    "type": "N",
    "year": 1729,
@@ -83,6 +89,13 @@
    "months": "I–III",
    "page": "76–77",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1730,
+   "months": "V",
+   "by": "pe-pan"
   },
   {
    "scan": 66,
@@ -212,6 +225,13 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 344,
+   "type": "O",
+   "year": 1735,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
    "scan": 354,
    "type": "O",
    "year": 1738,
@@ -244,6 +264,20 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 415,
+   "type": "Z",
+   "year": 1732,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 420,
+   "type": "Z",
+   "year": 1733,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
    "scan": 424,
    "type": "Z",
    "year": 1733,
@@ -260,10 +294,24 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 441,
+   "type": "Z",
+   "year": 1737,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
    "scan": 450,
    "type": "Z",
    "page": "102–103",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 452,
+   "type": "Z",
+   "year": 1740,
+   "months": "VIII",
+   "by": "pe-pan"
   },
   {
    "scan": 456,
@@ -272,6 +320,13 @@
    "months": "VIII–XII",
    "page": "114–115",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 459,
+   "type": "Z",
+   "year": 1742,
+   "months": "III",
+   "by": "pe-pan"
   }
  ],
  "sources": [

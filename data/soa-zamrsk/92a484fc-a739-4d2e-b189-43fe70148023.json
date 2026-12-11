@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "92a484fc-a739-4d2e-b189-43fe70148023",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/92a484fc-a739-4d2e-b189-43fe70148023",
+ "signature": "42-20",
+ "parish": "Holohlavy",
+ "records": {
+  "O": "1784–1812"
+ },
+ "points": [
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1793,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1790,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

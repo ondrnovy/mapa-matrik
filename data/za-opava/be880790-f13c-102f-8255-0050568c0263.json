@@ -354,6 +354,25 @@
    "by": "strbackatomas"
   },
   {
+   "scan": 133,
+   "note": "seznam duchovních; rejstřík ke křtům v knize nenalezen",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 169,
+   "type": "Z",
+   "year": 1774,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 194,
+   "type": "O",
+   "year": 1761,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
    "scan": 195,
    "type": "O",
    "year": 1761,
@@ -422,17 +441,16 @@
    "year": 1772,
    "months": "XI",
    "by": "strbackatomas"
-  },
-  {
-   "scan": 133,
-   "note": "seznam duchovních; rejstřík ke křtům v knize nenalezen",
-   "by": "strbackatomas"
   }
  ],
  "sources": [
   {
    "by": "strbackatomas",
    "date": "2026-12-04"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
   }
  ],
  "scans": 221

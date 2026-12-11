@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8959",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8959",
+ "signature": "Mšec 27 – Z 1878–1914",
+ "parish": "Mšec",
+ "records": {
+  "Z": "1878–1914"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1883,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1888,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1895,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1895,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

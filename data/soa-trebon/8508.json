@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8508",
+ "url": "https://digi.ceskearchivy.cz/8508",
+ "signature": "Volenice 10 1832-1852",
+ "parish": "Volenice 10",
+ "records": {
+  "N": "1832–1852"
+ },
+ "points": [
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1842,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

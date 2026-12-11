@@ -94,13 +94,13 @@
   {
    "scan": 48,
    "type": "N",
-   "year": 1667,
+   "year": 1666,
    "by": "vmachek"
   },
   {
    "scan": 48,
    "type": "N",
-   "year": 1666,
+   "year": 1667,
    "by": "vmachek"
   },
   {
@@ -112,14 +112,14 @@
   },
   {
    "scan": 50,
-   "type": "O",
-   "year": 1668,
+   "type": "N",
+   "year": 1669,
    "by": "vmachek"
   },
   {
    "scan": 50,
-   "type": "N",
-   "year": 1669,
+   "type": "O",
+   "year": 1668,
    "by": "vmachek"
   },
   {
@@ -159,6 +159,13 @@
    "by": "vmachek"
   },
   {
+   "scan": 56,
+   "type": "N",
+   "year": 1672,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
    "scan": 57,
    "type": "N",
    "year": 1673,
@@ -179,6 +186,13 @@
    "year": 1676,
    "note": "promíchané roky",
    "by": "vmachek"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1677,
+   "months": "XII",
+   "by": "matriky-index"
   },
   {
    "scan": 62,
@@ -277,6 +291,10 @@
   {
    "by": "vmachek",
    "date": "2026-11-27"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
   }
  ]
 }

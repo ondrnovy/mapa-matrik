@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11837",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11837",
+ "signature": "Poděbrady 07",
+ "parish": "Poděbrady",
+ "records": {
+  "O": "1752"
+ },
+ "points": [
+  {
+   "scan": 338,
+   "type": "O",
+   "year": 1752,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

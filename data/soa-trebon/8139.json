@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8139",
+ "url": "https://digi.ceskearchivy.cz/8139",
+ "signature": "Vacov 3 – N/O/Z 1702–1726",
+ "parish": "Vacov 3 –",
+ "records": {
+  "O": "1702–1726"
+ },
+ "points": [
+  {
+   "scan": 164,
+   "type": "O",
+   "year": 1724,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

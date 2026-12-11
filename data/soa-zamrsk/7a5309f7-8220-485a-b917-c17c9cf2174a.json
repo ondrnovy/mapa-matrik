@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "7a5309f7-8220-485a-b917-c17c9cf2174a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7a5309f7-8220-485a-b917-c17c9cf2174a",
+ "signature": "5943",
+ "parish": "Skuhrov",
+ "records": {
+  "N": "1885–1921"
+ },
+ "points": [
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1896,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13541",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13541",
+ "signature": "Veleliby 03, O 1799–1860",
+ "parish": "Veleliby",
+ "records": {
+  "O": "1799–1860"
+ },
+ "points": [
+  {
+   "scan": 114,
+   "type": "O",
+   "year": 1837,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

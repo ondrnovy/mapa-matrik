@@ -7,14 +7,113 @@
  "signature": "42-19",
  "parish": "Holohlavy",
  "records": {
-  "O": "1758–1784"
+  "O": "1758–1784",
+  "Z": "1758–1783"
  },
  "points": [
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1760,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1761,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1771,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1777,
+   "months": "I",
+   "by": "matriky-index"
+  },
   {
    "scan": 93,
    "type": "O",
    "year": 1779,
    "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1758,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1758,
+   "months": "V–VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1759,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1759,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1760,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1763,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 124,
+   "type": "Z",
+   "year": 1764,
+   "months": "VIII–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 157,
+   "type": "Z",
+   "year": 1776,
+   "months": "V–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 178,
+   "type": "Z",
+   "year": 1771,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 181,
+   "type": "Z",
+   "year": 1783,
+   "months": "IV",
    "by": "matriky-index"
   }
  ],

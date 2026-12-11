@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6225",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6225",
+ "signature": "Kácov 16, Z 1784–1816",
+ "parish": "Kácov",
+ "records": {
+  "Z": "1784–1816"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1789,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

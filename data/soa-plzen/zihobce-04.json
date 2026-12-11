@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "zihobce-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/zihobce-04",
+ "signature": "Žihobce 04, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Žihobce",
+ "records": {
+  "N": "1817"
+ },
+ "points": [
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1817,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "strazov-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/strazov-03",
+ "signature": "Strážov 03, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Strážov",
+ "records": {
+  "N": "1744"
+ },
+ "points": [
+  {
+   "scan": 257,
+   "type": "N",
+   "year": 1744,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

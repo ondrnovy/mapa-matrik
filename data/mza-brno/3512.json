@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3512",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3512",
+ "signature": "Matriky, kniha č. 669",
+ "parish": "Olešnice",
+ "records": {
+  "O": "1744–1789"
+ },
+ "points": [
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1785,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

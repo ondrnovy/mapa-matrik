@@ -7,7 +7,7 @@
  "signature": "Borovany 3 NO 1724-1784",
  "parish": "Borovany 3 NO 1724-1784",
  "records": {
-  "O": "1724–1781",
+  "O": "1724–1784",
   "N": "1741–1781"
  },
  "points": [
@@ -61,6 +61,13 @@
    "type": "N",
    "year": 1773,
    "by": "schranka"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1774,
+   "year_to": 1775,
+   "by": "pe-pan"
   },
   {
    "scan": 161,
@@ -198,12 +205,23 @@
    "year": 1781,
    "year_to": 1782,
    "by": "schranka"
+  },
+  {
+   "scan": 236,
+   "type": "O",
+   "year": 1782,
+   "year_to": 1784,
+   "by": "pe-pan"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-11-28"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
   }
  ]
 }

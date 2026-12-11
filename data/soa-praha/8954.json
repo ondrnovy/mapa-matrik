@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8954",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8954",
+ "signature": "Mšec 22 – N 1866–1890",
+ "parish": "Mšec",
+ "records": {
+  "N": "1866–1890"
+ },
+ "points": [
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1878,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1882,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1885,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}

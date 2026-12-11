@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4759",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4759",
+ "signature": "Červené Janovice 13, O 1784–1819",
+ "parish": "Červené Janovice",
+ "records": {
+  "O": "1784–1819"
+ },
+ "points": [
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1788,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-11"
+  }
+ ]
+}
