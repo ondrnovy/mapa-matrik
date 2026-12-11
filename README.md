@@ -115,4 +115,4 @@ knihu, ubírá body nebo přidává body za cizí účet (štítek `ke-kontrole`
 
 ## Licence
 
-Data: CC0 1.0 (volné dílo). Kód: MIT.
+Data (složka `data/`): CC0 1.0, volné dílo – viz [data/LICENSE](data/LICENSE). Kód: MIT – viz [LICENSE](LICENSE).
