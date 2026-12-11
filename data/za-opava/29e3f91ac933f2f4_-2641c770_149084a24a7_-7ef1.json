@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:-2641c770:149084a24a7:-7ef1",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:-2641c770:149084a24a7:-7ef1",
+ "signature": "Vs X 11",
+ "parish": "Zděchov",
+ "district": "Vsetín",
+ "places": [
+  "Zděchov"
+ ],
+ "place_codes": {
+  "Zděchov": 192228
+ },
+ "records": {
+  "Z": "1896–1949",
+  "iZ": "1896–1949"
+ },
+ "points": [
+  {
+   "scan": 140,
+   "type": "iZ",
+   "year": 1896,
+   "year_to": 1949,
+   "page": "rejstřík S",
+   "note": "rejstřík úmrtí S",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 141,
+   "type": "iZ",
+   "year": 1896,
+   "year_to": 1949,
+   "page": "rejstřík Š",
+   "note": "rejstřík úmrtí Š",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1924,
+   "months": "IV–IX",
+   "page": "157–158",
+   "by": "strbackatomas"
+  }
+ ],
+ "sources": [
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-05"
+  }
+ ]
+}

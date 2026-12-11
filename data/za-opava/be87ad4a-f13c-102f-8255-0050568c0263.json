@@ -136,6 +136,23 @@
    "months": "I",
    "note": "konec knihy",
    "by": "strbackatomas"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1736,
+   "months": "I–II",
+   "page": "20",
+   "note": "Rožnov a vsi fary; Karlovice ani Hutisko nejsou",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1736,
+   "months": "II–III",
+   "note": "Rožnov a vsi fary",
+   "by": "strbackatomas"
   }
  ],
  "sources": [
@@ -146,6 +163,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-24"
+  },
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-05"
   }
  ]
 }

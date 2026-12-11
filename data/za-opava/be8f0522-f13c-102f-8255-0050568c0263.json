@@ -1,0 +1,244 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8f0522-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8f0522-f13c-102f-8255-0050568c0263",
+ "signature": "Vs IV 18",
+ "parish": "Hovězí",
+ "district": "Vsetín",
+ "places": [
+  "Hovězí"
+ ],
+ "place_codes": {
+  "Hovězí": 46345
+ },
+ "records": {
+  "Z": "1856–1917",
+  "iZ": "1856–1917"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "Z",
+   "year": 1856,
+   "months": "I–VII",
+   "page": "str. 1",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1856,
+   "year_to": 1857,
+   "page": "str. 2–3",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1870,
+   "year_to": 1871,
+   "page": "str. 38–39",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1871,
+   "year_to": 1872,
+   "page": "str. 40–41",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1873,
+   "months": "I–VII",
+   "page": "str. 42–43",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1877,
+   "months": "X–XII",
+   "page": "str. 73–74",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1879,
+   "months": "I–II",
+   "page": "85–86",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1879,
+   "page": "87–88",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1880,
+   "months": "III–V",
+   "page": "str. 93–94",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1882,
+   "months": "III–VII",
+   "page": "str. 105–106",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1887,
+   "months": "II–V",
+   "page": "str. 133–134",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1894,
+   "months": "XI–XII",
+   "page": "str. 165–166",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1895,
+   "page": "str. 169–170",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1900,
+   "year_to": 1901,
+   "months": "XII–I",
+   "page": "193–194",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1901,
+   "months": "I–VIII",
+   "page": "195–196",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1901,
+   "months": "IX–XI",
+   "page": "197–198",
+   "note": "konec roku 1901",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1906,
+   "year_to": 1907,
+   "page": "str. 225–226",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1913,
+   "months": "VI–VII",
+   "page": "258–259",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 133,
+   "type": "Z",
+   "year": 1914,
+   "page": "V–X",
+   "note": "264–265",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 146,
+   "type": "iZ",
+   "year": 1856,
+   "year_to": 1917,
+   "page": "rejstřík H",
+   "note": "rejstřík úmrtí H",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 147,
+   "type": "iZ",
+   "year": 1856,
+   "year_to": 1917,
+   "page": "rejstřík H/J",
+   "note": "rejstřík úmrtí J",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 148,
+   "type": "iZ",
+   "year": 1856,
+   "year_to": 1917,
+   "page": "rejstřík I/K",
+   "note": "rejstřík úmrtí K",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 150,
+   "type": "iZ",
+   "year": 1856,
+   "year_to": 1917,
+   "note": "rejstřík M",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 154,
+   "type": "iZ",
+   "year": 1856,
+   "year_to": 1917,
+   "page": "rejstřík S",
+   "note": "rejstřík úmrtí S",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 155,
+   "type": "iZ",
+   "year": 1856,
+   "year_to": 1917,
+   "note": "rejstřík T–U, W–Z",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 156,
+   "type": "iZ",
+   "year": 1856,
+   "year_to": 1917,
+   "note": "rejstřík W (dodatky od 1897)",
+   "by": "strbackatomas"
+  }
+ ],
+ "sources": [
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-05"
+  },
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-06"
+  }
+ ]
+}

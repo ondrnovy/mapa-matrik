@@ -19,10 +19,67 @@
  },
  "points": [
   {
+   "scan": 8,
+   "type": "Z",
+   "year": 1896,
+   "months": "II–III",
+   "page": "str. 14–15",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1897,
+   "months": "I–II",
+   "page": "str. 24–25",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1898,
+   "months": "V–VIII",
+   "page": "str. 46–47",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1899,
+   "months": "III–V",
+   "page": "str. 52–53",
+   "by": "strbackatomas"
+  },
+  {
    "scan": 37,
    "type": "Z",
    "year": 1900,
    "by": "FiikCz"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1902,
+   "year_to": 1903,
+   "months": "XII–I",
+   "page": "str. 108–109",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1906,
+   "months": "III–V",
+   "page": "str. 154–155",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 128,
+   "type": "Z",
+   "year": 1911,
+   "months": "X–XII",
+   "page": "254–255",
+   "by": "strbackatomas"
   },
   {
    "scan": 167,
@@ -63,15 +120,74 @@
    "by": "strbackatomas"
   },
   {
+   "scan": 183,
+   "type": "Z",
+   "year": 1920,
+   "months": "VII–IX",
+   "page": "str. 364–365",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 207,
+   "type": "iZ",
+   "year": 1895,
+   "year_to": 1924,
+   "page": "rejstřík A",
+   "note": "začátek rejstříku úmrtí",
+   "by": "strbackatomas"
+  },
+  {
    "scan": 211,
    "type": "iZ",
    "letters": "G",
    "by": "FiikCz"
   },
   {
+   "scan": 212,
+   "type": "iZ",
+   "year": 1895,
+   "year_to": 1924,
+   "page": "rejstřík H",
+   "note": "rejstřík úmrtí H",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 213,
+   "type": "iZ",
+   "year": 1895,
+   "year_to": 1924,
+   "page": "rejstřík H",
+   "note": "rejstřík úmrtí H pokr. 1914–1924",
+   "by": "strbackatomas"
+  },
+  {
    "scan": 214,
    "type": "iZ",
    "letters": "J",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 215,
+   "type": "iZ",
+   "letters": "K",
+   "year": 1895,
+   "year_to": 1909,
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 216,
+   "type": "iZ",
+   "letters": "K",
+   "year": 1909,
+   "year_to": 1924,
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 218,
+   "type": "iZ",
+   "letters": "M",
+   "year": 1895,
+   "year_to": 1924,
    "by": "strbackatomas"
   },
   {
@@ -93,6 +209,14 @@
   {
    "by": "matriky-index",
    "date": "2026-11-24"
+  },
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-05"
+  },
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-06"
   }
  ]
 }

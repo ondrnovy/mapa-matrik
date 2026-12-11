@@ -916,6 +916,40 @@
    "place": "Hovězí",
    "note": "začátek úmrtní matriky obce Hovězí od IX 1784",
    "by": "strbackatomas"
+  },
+  {
+   "scan": 202,
+   "type": "iN",
+   "year": 1762,
+   "year_to": 1784,
+   "page": "I/J (vpravo)",
+   "note": "rejstřík křtů",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 203,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1795,
+   "page": "I/J (vlevo), K (vpravo)",
+   "note": "rejstřík křtů",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 182,
+   "type": "N",
+   "year": 1795,
+   "months": "I",
+   "page": "180",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1792,
+   "months": "VIII–IX",
+   "page": "152",
+   "by": "strbackatomas"
   }
  ],
  "sources": [
@@ -930,6 +964,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-24"
+  },
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-05"
   }
  ]
 }
