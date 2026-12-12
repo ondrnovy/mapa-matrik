@@ -273,6 +273,64 @@
    "type": "N",
    "year": 1803,
    "by": "mboron"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1805,
+   "months": "VII–IX",
+   "page": "302–303",
+   "place": "Orlová",
+   "by": "mboron"
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1790,
+   "year_to": 1791,
+   "page": "284–285",
+   "place": "Lazy",
+   "note": "oddíl Lazy má vlastní foliaci",
+   "by": "mboron"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1794,
+   "year_to": 1795,
+   "page": "288–289",
+   "place": "Lazy",
+   "note": "vpravo vizitace 31. 8. 1795",
+   "by": "mboron"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1799,
+   "year_to": 1800,
+   "page": "296–297",
+   "place": "Lazy",
+   "note": "vlevo vizitace IX 1799",
+   "by": "mboron"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1802,
+   "page": "302–303",
+   "place": "Lazy",
+   "note": "oddíl Lazy má vlastní stránkování",
+   "by": "mboron"
+  },
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1807,
+   "year_to": 1808,
+   "page": "312–313",
+   "place": "Lazy",
+   "note": "konec oddílu Lazy",
+   "by": "mboron"
   }
  ],
  "sources": [
@@ -283,6 +341,10 @@
   {
    "by": "mboron",
    "date": "2026-12-04"
+  },
+  {
+   "by": "mboron",
+   "date": "2026-12-09"
   }
  ]
 }

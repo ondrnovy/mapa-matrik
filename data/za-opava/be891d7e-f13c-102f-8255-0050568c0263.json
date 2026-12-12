@@ -24,6 +24,33 @@
  "language": "latina",
  "points": [
   {
+   "scan": 1,
+   "type": "O",
+   "year": 1784,
+   "page": "1",
+   "place": "Dolní Bludovice",
+   "note": "začátek oddílu Bludovice",
+   "by": "mboron"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1789,
+   "year_to": 1790,
+   "months": "XI 1789 – X 1790",
+   "place": "Dolní Bludovice",
+   "by": "mboron"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1790,
+   "year_to": 1791,
+   "months": "XI 1790 – XI 1791",
+   "place": "Dolní Bludovice",
+   "by": "mboron"
+  },
+  {
    "scan": 27,
    "type": "O",
    "year": 1806,
@@ -74,6 +101,16 @@
    "by": "mboron"
   },
   {
+   "scan": 65,
+   "type": "O",
+   "year": 1784,
+   "year_to": 1788,
+   "page": "1–2",
+   "place": "Šumbark",
+   "note": "začátek oddílu Šumbark",
+   "by": "mboron"
+  },
+  {
    "scan": 74,
    "type": "O",
    "year": 1826,
@@ -81,12 +118,50 @@
    "place": "Šumbark",
    "note": "oddíl Šumbark (?)",
    "by": "mboron"
+  },
+  {
+   "scan": 76,
+   "type": "O",
+   "year": 1785,
+   "year_to": 1788,
+   "page": "1–2",
+   "place": "Dolní Datyně",
+   "note": "začátek oddílu Datyně",
+   "by": "mboron"
+  },
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1784,
+   "year_to": 1789,
+   "page": "1–2",
+   "place": "Životice",
+   "note": "začátek oddílu Životice",
+   "by": "mboron"
+  },
+  {
+   "scan": 98,
+   "type": "O",
+   "year": 1786,
+   "year_to": 1798,
+   "page": "1–2",
+   "place": "Špluchov",
+   "note": "začátek oddílu Špluchov",
+   "by": "mboron"
   }
  ],
  "sources": [
   {
    "by": "mboron",
    "date": "2026-11-26"
+  },
+  {
+   "by": "mboron",
+   "date": "2026-12-09"
+  },
+  {
+   "by": "mboron",
+   "date": "2026-12-10"
   }
  ]
 }
