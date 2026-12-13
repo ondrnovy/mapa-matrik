@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "d9225db2-ffae-42ed-8081-51f9c70490fc",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d9225db2-ffae-42ed-8081-51f9c70490fc",
+ "signature": "2359",
+ "parish": "Lipnice nad Sázavou",
+ "records": {
+  "N": "1744–1779"
+ },
+ "points": [
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1757,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1758,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1762,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1764,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1767,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-13"
+  }
+ ]
+}

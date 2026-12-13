@@ -8,9 +8,24 @@
  "parish": "Kaplice 4",
  "records": {
   "O": "1724–1760",
-  "Z": "1724–1760"
+  "Z": "1724–1760",
+  "N": "1742–1757"
  },
  "points": [
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1742,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 266,
+   "type": "N",
+   "year": 1757,
+   "months": "V",
+   "by": "matriky-index"
+  },
   {
    "scan": 327,
    "type": "O",
@@ -33,10 +48,24 @@
    "by": "matriky-index"
   },
   {
+   "scan": 448,
+   "type": "Z",
+   "year": 1725,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
    "scan": 449,
    "type": "Z",
    "year": 1725,
    "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 470,
+   "type": "Z",
+   "year": 1729,
+   "months": "XII",
    "by": "matriky-index"
   },
   {
@@ -51,6 +80,13 @@
    "type": "Z",
    "year": 1744,
    "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 544,
+   "type": "Z",
+   "year": 1744,
+   "months": "X",
    "by": "matriky-index"
   },
   {

@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5386",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5386",
+ "signature": "Žarošice N 1657–1701, O 1661–1701, Z 1663–1701, kniha č. 6017",
+ "parish": "Žarošice",
+ "records": {
+  "N": "1657–1701",
+  "O": "1657–1701"
+ },
+ "points": [
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1699,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1699,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-13"
+  }
+ ]
+}

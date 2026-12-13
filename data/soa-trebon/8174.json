@@ -7,14 +7,78 @@
  "signature": "Velešín 2 – narození, oddaní, zemřelí",
  "parish": "Velešín",
  "records": {
-  "N": "1718"
+  "N": "1689–1742",
+  "O": "1689–1737"
  },
  "points": [
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1689,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1698,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1700,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1705,
+   "months": "I",
+   "by": "matriky-index"
+  },
   {
    "scan": 159,
    "type": "N",
    "year": 1718,
    "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 296,
+   "type": "N",
+   "year": 1738,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 323,
+   "type": "N",
+   "year": 1740,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 355,
+   "type": "N",
+   "year": 1742,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 387,
+   "type": "O",
+   "year": 1689,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 493,
+   "type": "O",
+   "year": 1737,
+   "months": "II",
    "by": "matriky-index"
   }
  ],

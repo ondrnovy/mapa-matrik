@@ -7,14 +7,190 @@
  "signature": "Zlatá Koruna, matrika narozených, oddaných, zemřelých",
  "parish": "Zlatá Koruna",
  "records": {
-  "N": "1736–1766"
+  "N": "1683–1766",
+  "O": "1695–1765"
  },
  "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1683,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1685,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1687,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1690,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1691,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1693,
+   "months": "III–VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1694,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1698,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1700,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1700,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1702,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1705,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1706,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1707,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1709,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1718,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1721,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1726,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 185,
+   "type": "N",
+   "year": 1751,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 191,
+   "type": "N",
+   "year": 1753,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 197,
+   "type": "N",
+   "year": 1755,
+   "months": "II",
+   "by": "matriky-index"
+  },
   {
    "scan": 226,
    "type": "N",
    "year": 1762,
    "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 280,
+   "type": "O",
+   "year": 1695,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 300,
+   "type": "O",
+   "year": 1717,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 338,
+   "type": "O",
+   "year": 1748,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 363,
+   "type": "O",
+   "year": 1765,
+   "months": "V",
    "by": "matriky-index"
   }
  ],

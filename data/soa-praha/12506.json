@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12506",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12506",
+ "signature": "Starý Rožmitál 04, N 1736–1770",
+ "parish": "Starý Rožmitál",
+ "records": {
+  "N": "1736–1770"
+ },
+ "points": [
+  {
+   "scan": 169,
+   "type": "N",
+   "year": 1752,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 187,
+   "type": "N",
+   "year": 1754,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 199,
+   "type": "N",
+   "year": 1755,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-13"
+  }
+ ]
+}

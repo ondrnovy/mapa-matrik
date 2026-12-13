@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5387",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5387",
+ "signature": "Žarošice N, O, Z 1702–1745, kniha č. 6018",
+ "parish": "Žarošice",
+ "records": {
+  "N": "1702–1745",
+  "O": "1702–1745"
+ },
+ "points": [
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1711,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 202,
+   "type": "O",
+   "year": 1732,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-13"
+  }
+ ]
+}

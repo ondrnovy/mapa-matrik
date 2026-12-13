@@ -8,9 +8,24 @@
  "parish": "Soběslav",
  "records": {
   "N": "1639–1700",
-  "O": "1639–1700"
+  "O": "1639–1700",
+  "Z": "1666–1694"
  },
  "points": [
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1660,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1661,
+   "months": "XI",
+   "by": "matriky-index"
+  },
   {
    "scan": 105,
    "type": "N",
@@ -40,10 +55,38 @@
    "by": "matriky-index"
   },
   {
+   "scan": 172,
+   "type": "N",
+   "year": 1679,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
    "scan": 274,
    "type": "O",
    "year": 1696,
    "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 280,
+   "type": "Z",
+   "year": 1666,
+   "months": "I–II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 283,
+   "type": "Z",
+   "year": 1669,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 306,
+   "type": "Z",
+   "year": 1694,
+   "months": "V",
    "by": "matriky-index"
   },
   {

@@ -7,10 +7,25 @@
  "signature": "N/O/Z Zálší 1718–1740",
  "parish": "N/O/Z Zálší 1718–1740",
  "records": {
-  "N": "1725–1735",
-  "O": "1721–1730"
+  "N": "1721–1735",
+  "O": "1721–1730",
+  "Z": "1720–1737"
  },
  "points": [
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1721,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1723,
+   "months": "V",
+   "by": "matriky-index"
+  },
   {
    "scan": 28,
    "type": "N",
@@ -69,6 +84,55 @@
    "type": "O",
    "year": 1730,
    "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1720,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 154,
+   "type": "Z",
+   "year": 1724,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 161,
+   "type": "Z",
+   "year": 1727,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1733,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 176,
+   "type": "Z",
+   "year": 1735,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 178,
+   "type": "Z",
+   "year": 1737,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1737,
+   "months": "XII",
    "by": "matriky-index"
   }
  ],

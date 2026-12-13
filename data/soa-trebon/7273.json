@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7273",
+ "url": "https://digi.ceskearchivy.cz/7273",
+ "signature": "Soběslav 2 – narození, oddaní, zemřelí 1701–1738",
+ "parish": "Soběslav",
+ "records": {
+  "O": "1701–1738",
+  "Z": "1701–1738"
+ },
+ "points": [
+  {
+   "scan": 277,
+   "type": "O",
+   "year": 1702,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 367,
+   "type": "Z",
+   "year": 1703,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 378,
+   "type": "Z",
+   "year": 1712,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 394,
+   "type": "Z",
+   "year": 1725,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 402,
+   "type": "Z",
+   "year": 1729,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-13"
+  }
+ ]
+}

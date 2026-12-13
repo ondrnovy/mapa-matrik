@@ -7,11 +7,18 @@
  "signature": "N/O/Z Zálší (Horní Bukovsko) 1740–1763",
  "parish": "N/O/Z Zálší (Horní Bukovsko) 1740–1763",
  "records": {
-  "N": "1755–1763",
-  "Z": "1749–1763",
+  "N": "1750–1763",
+  "Z": "1743–1763",
   "O": "1749–1763"
  },
  "points": [
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1750,
+   "months": "X",
+   "by": "matriky-index"
+  },
   {
    "scan": 50,
    "type": "N",
@@ -53,6 +60,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 100,
+   "type": "O",
+   "year": 1751,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
    "scan": 102,
    "type": "O",
    "year": 1755,
@@ -85,6 +99,27 @@
    "by": "schranka"
   },
   {
+   "scan": 125,
+   "type": "Z",
+   "year": 1743,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 128,
+   "type": "Z",
+   "year": 1745,
+   "year_to": 1746,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1747,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
    "scan": 132,
    "type": "Z",
    "year": 1749,
@@ -96,6 +131,13 @@
    "type": "Z",
    "year": 1751,
    "by": "schranka"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1755,
+   "months": "VII",
+   "by": "matriky-index"
   },
   {
    "scan": 141,

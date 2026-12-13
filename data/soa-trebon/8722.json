@@ -7,16 +7,37 @@
  "signature": "N/O/Z Zálší 1669–1717",
  "parish": "N/O/Z Zálší 1669–1717",
  "records": {
-  "N": "1695–1707",
-  "O": "1697–1701",
-  "Z": "1700"
+  "N": "1686–1717",
+  "O": "1697–1706",
+  "Z": "1700–1715"
  },
  "points": [
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1686,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1687,
+   "months": "IX",
+   "by": "matriky-index"
+  },
   {
    "scan": 50,
    "type": "N",
    "year": 1695,
    "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1696,
+   "months": "IV",
    "by": "matriky-index"
   },
   {
@@ -67,6 +88,55 @@
    "by": "matriky-index"
   },
   {
+   "scan": 75,
+   "type": "N",
+   "year": 1707,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1709,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1710,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1712,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1713,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1715,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1717,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
    "scan": 120,
    "type": "O",
    "year": 1697,
@@ -77,7 +147,14 @@
    "scan": 124,
    "type": "O",
    "year": 1701,
-   "months": "V",
+   "year_to": 1702,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 127,
+   "type": "O",
+   "year": 1706,
+   "months": "X",
    "by": "matriky-index"
   },
   {
@@ -85,6 +162,20 @@
    "type": "Z",
    "year": 1700,
    "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1712,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 161,
+   "type": "Z",
+   "year": 1715,
+   "months": "X",
    "by": "matriky-index"
   }
  ],

@@ -8,9 +8,17 @@
  "parish": "Velešín 4",
  "records": {
   "N": "1784–1815",
-  "O": "1784–1815"
+  "O": "1784–1815",
+  "Z": "1785–1798"
  },
  "points": [
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1795,
+   "months": "I",
+   "by": "matriky-index"
+  },
   {
    "scan": 10,
    "type": "O",
@@ -36,7 +44,14 @@
    "scan": 111,
    "type": "N",
    "year": 1793,
-   "months": "VII",
+   "months": "VII–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1796,
+   "year_to": 1797,
    "by": "matriky-index"
   },
   {
@@ -50,6 +65,20 @@
    "type": "N",
    "year": 1805,
    "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 317,
+   "type": "Z",
+   "year": 1785,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 335,
+   "type": "Z",
+   "year": 1798,
+   "months": "IX",
    "by": "matriky-index"
   }
  ],

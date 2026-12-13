@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2952",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2952",
+ "signature": "Moravská Nová Ves",
+ "parish": "Moravská Nová Ves",
+ "records": {
+  "N": "1784–1834"
+ },
+ "points": [
+  {
+   "scan": 337,
+   "type": "N",
+   "year": 1795,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 396,
+   "type": "N",
+   "year": 1826,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 398,
+   "type": "N",
+   "year": 1827,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-13"
+  }
+ ]
+}

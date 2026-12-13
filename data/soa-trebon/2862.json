@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2862",
+ "url": "https://digi.ceskearchivy.cz/2862",
+ "signature": "Český Krumlov 1",
+ "parish": "Český Krumlov",
+ "records": {
+  "N": "1591–1601",
+  "O": "1591–1601",
+  "Z": "1591–1601"
+ },
+ "points": [
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1594,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1595,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1596,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1597,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-13"
+  }
+ ]
+}

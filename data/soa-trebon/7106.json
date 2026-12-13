@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7106",
+ "url": "https://digi.ceskearchivy.cz/7106",
+ "signature": "Římov 3 – narození 1851–1884",
+ "parish": "Římov",
+ "records": {
+  "N": "1851–1884"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1851,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1854,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1856,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1861,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-13"
+  }
+ ]
+}
