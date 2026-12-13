@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "9e255f7e-2d38-470f-80fe-ca03ffba5f54",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/9e255f7e-2d38-470f-80fe-ca03ffba5f54",
+ "signature": "1968",
+ "parish": "Česká Třebová",
+ "records": {
+  "O": "1633–1714"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1670,
+   "year_to": 1672,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1672,
+   "year_to": 1674,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1674,
+   "year_to": 1677,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1677,
+   "year_to": 1680,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1680,
+   "year_to": 1683,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1683,
+   "year_to": 1684,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-13"
+  }
+ ]
+}
