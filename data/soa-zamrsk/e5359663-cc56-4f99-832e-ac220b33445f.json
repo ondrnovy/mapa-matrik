@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e5359663-cc56-4f99-832e-ac220b33445f",
+ "signature": "533",
+ "parish": "Uhersko",
+ "district": "Pardubice",
+ "places": [
+  "Uhersko",
+  "Trusnov",
+  "Opočno",
+  "Franclina"
+ ],
+ "place_codes": {
+  "Uhersko": 172979,
+  "Trusnov": 169005,
+  "Opočno": 168998,
+  "Franclina": 168980
+ },
+ "records": {
+  "Z": "1782–1853"
+ },
+ "notes": [
+  "Zemřelí po vsích; Trusnov 1822 fol. 134v = sn. 90, 1843 fol. 146v = sn. 102; rejstřík v sign. 536."
+ ],
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e5359663-cc56-4f99-832e-ac220b33445f",
+ "points": [
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1822,
+   "months": "X",
+   "page": "fol. 134",
+   "place": "Trusnov",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1843,
+   "months": "VII",
+   "page": "fol. 146",
+   "place": "Trusnov",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-13"
+  }
+ ]
+}

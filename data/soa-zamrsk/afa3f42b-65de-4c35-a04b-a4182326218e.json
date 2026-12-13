@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "afa3f42b-65de-4c35-a04b-a4182326218e",
+ "signature": "2290",
+ "parish": "Vysoké Mýto",
+ "district": "Ústí nad Orlicí",
+ "records": {
+  "O": "1737–1784"
+ },
+ "order": "chronological",
+ "notes": [
+  "Rejstřík oddaných v sign. 2304."
+ ],
+ "url": "https://aron.vychodoceskearchivy.cz/apu/afa3f42b-65de-4c35-a04b-a4182326218e",
+ "points": [
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1743,
+   "months": "XI",
+   "page": "str. 38",
+   "place": "Brteč",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1775,
+   "months": "XI",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-13"
+  }
+ ]
+}

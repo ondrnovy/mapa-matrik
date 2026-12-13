@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "strasin-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/strasin-02",
+ "signature": "Strašín 02",
+ "parish": "Strašín",
+ "district": "Klatovy",
+ "records": {
+  "N": "1699–1725",
+  "O": "1699–1725",
+  "Z": "1699–1725"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1710,
+   "months": "XII",
+   "page": "str. 52",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-13"
+  }
+ ]
+}

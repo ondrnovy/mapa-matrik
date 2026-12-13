@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "003860bb-43a1-4ab5-aa09-ee5c636b79e5",
+ "signature": "2278",
+ "parish": "Vysoké Mýto",
+ "district": "Ústí nad Orlicí",
+ "records": {
+  "N": "1718–1736",
+  "O": "1718–1736",
+  "Z": "1718–1736"
+ },
+ "url": "https://aron.vychodoceskearchivy.cz/apu/003860bb-43a1-4ab5-aa09-ee5c636b79e5",
+ "points": [
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1722,
+   "months": "II",
+   "page": "fol. 31",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-13"
+  }
+ ]
+}

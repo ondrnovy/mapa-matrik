@@ -44,6 +44,15 @@
    "by": "matriky-index"
   },
   {
+   "scan": 62,
+   "type": "O",
+   "year": 1751,
+   "months": "II",
+   "page": "fol. 58",
+   "place": "Čeradice",
+   "by": "xrojar-byte"
+  },
+  {
    "scan": 73,
    "type": "O",
    "year": 1755,
@@ -69,6 +78,14 @@
    "by": "matriky-index"
   },
   {
+   "scan": 128,
+   "type": "O",
+   "year": 1776,
+   "months": "II",
+   "page": "fol. 124",
+   "by": "xrojar-byte"
+  },
+  {
    "scan": 261,
    "type": "N",
    "year": 1735,
@@ -85,6 +102,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 267,
+   "type": "N",
+   "year": 1738,
+   "months": "III",
+   "by": "xrojar-byte"
+  },
+  {
    "scan": 299,
    "type": "N",
    "year": 1748,
@@ -92,11 +116,27 @@
    "by": "matriky-index"
   },
   {
+   "scan": 299,
+   "type": "N",
+   "year": 1748,
+   "months": "VIII",
+   "by": "xrojar-byte"
+  },
+  {
    "scan": 322,
    "type": "N",
    "year": 1753,
    "months": "VII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 322,
+   "type": "N",
+   "year": 1753,
+   "months": "VII",
+   "page": "fol. 319",
+   "place": "Čeradice",
+   "by": "xrojar-byte"
   },
   {
    "scan": 390,
@@ -128,6 +168,14 @@
    "year": 1779,
    "months": "VII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 498,
+   "type": "N",
+   "year": 1779,
+   "months": "VII",
+   "place": "Horní Roveň",
+   "by": "xrojar-byte"
   }
  ],
  "sources": [
@@ -138,6 +186,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-10"
   }
  ]
 }

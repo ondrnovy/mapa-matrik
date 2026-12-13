@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "64ab9ccc-55a1-4fa4-b200-5fb20d24939d",
+ "signature": "2296",
+ "parish": "Vysoké Mýto",
+ "district": "Ústí nad Orlicí",
+ "records": {
+  "Z": "1737–1784"
+ },
+ "order": "chronological",
+ "notes": [
+  "Rejstřík zemřelých v sign. 2307."
+ ],
+ "url": "https://aron.vychodoceskearchivy.cz/apu/64ab9ccc-55a1-4fa4-b200-5fb20d24939d",
+ "points": [
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1752,
+   "months": "III",
+   "page": "str. 87",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1774,
+   "months": "I",
+   "page": "str. 188",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-13"
+  }
+ ]
+}
