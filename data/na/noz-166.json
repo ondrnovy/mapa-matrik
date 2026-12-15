@@ -7,7 +7,8 @@
  "signature": "inv. č. 166",
  "parish": "inv. č.",
  "records": {
-  "N": "1848"
+  "N": "1848",
+  "Z": "1787–1834"
  },
  "points": [
   {
@@ -15,6 +16,34 @@
    "type": "N",
    "year": 1848,
    "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1787,
+   "year_to": 1805,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1820,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1832,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1834,
+   "months": "X",
    "by": "pe-pan"
   }
  ],
