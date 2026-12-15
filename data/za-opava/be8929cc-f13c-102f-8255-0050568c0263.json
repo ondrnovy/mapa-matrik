@@ -1,0 +1,101 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8929cc-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8929cc-f13c-102f-8255-0050568c0263",
+ "signature": "Ka II 20",
+ "parish": "Karviná",
+ "district": "Karviná",
+ "places": [
+  "Albrechtice",
+  "Karviná",
+  "Solca",
+  "Stonava"
+ ],
+ "place_codes": {
+  "Albrechtice": 124,
+  "Stonava": 155632
+ },
+ "records": {
+  "O": "1853–1877"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1866,
+   "page": "23",
+   "place": "Stonava",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1853,
+   "page": "1",
+   "place": "Stonava",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1860,
+   "page": "6–7",
+   "place": "Albrechtice",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1863,
+   "year_to": 1865,
+   "page": "12–13",
+   "place": "Albrechtice",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1865,
+   "year_to": 1866,
+   "page": "14–15",
+   "place": "Albrechtice",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1866,
+   "year_to": 1868,
+   "page": "16–17",
+   "place": "Albrechtice",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 91,
+   "type": "O",
+   "year": 1868,
+   "year_to": 1870,
+   "page": "18–19",
+   "place": "Albrechtice",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 92,
+   "type": "O",
+   "year": 1870,
+   "year_to": 1871,
+   "page": "20–21",
+   "place": "Albrechtice",
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-15"
+  }
+ ]
+}

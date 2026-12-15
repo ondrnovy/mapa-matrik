@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8928f0-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8928f0-f13c-102f-8255-0050568c0263",
+ "parish": "Karviná",
+ "district": "Karviná",
+ "signature": "Ka II 18",
+ "records": {
+  "iN": "1784–1892"
+ },
+ "places": [
+  "Albrechtice",
+  "Dolní Suchá",
+  "Horní Suchá",
+  "Karviná",
+  "Solca",
+  "Stonava"
+ ],
+ "place_codes": {
+  "Albrechtice": 124,
+  "Dolní Suchá": 37770,
+  "Horní Suchá": 44407,
+  "Stonava": 155632
+ },
+ "points": [
+  {
+   "scan": 26,
+   "type": "iN",
+   "letters": "M",
+   "note": "abecední rejstřík",
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-15"
+  }
+ ]
+}

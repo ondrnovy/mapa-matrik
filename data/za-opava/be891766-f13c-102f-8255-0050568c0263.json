@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be891766-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be891766-f13c-102f-8255-0050568c0263",
+ "signature": "Ja IX 24",
+ "parish": "Bystřice",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Vendryně"
+ ],
+ "place_codes": {
+  "Vendryně": 180017
+ },
+ "records": {
+  "N": "1817–1890"
+ },
+ "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1822,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1846,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1872,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1874,
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-15"
+  }
+ ]
+}

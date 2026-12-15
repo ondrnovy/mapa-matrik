@@ -48,6 +48,30 @@
  "district": "Frýdek-Místek",
  "points": [
   {
+   "scan": 2,
+   "type": "O",
+   "year": 1844,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1848,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1850,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1852,
+   "by": "jkasztur"
+  },
+  {
    "scan": 42,
    "type": "O",
    "year": 1855,
@@ -86,6 +110,10 @@
   {
    "by": "mboron",
    "date": "2026-11-29"
+  },
+  {
+   "by": "jkasztur",
+   "date": "2026-12-15"
   }
  ]
 }

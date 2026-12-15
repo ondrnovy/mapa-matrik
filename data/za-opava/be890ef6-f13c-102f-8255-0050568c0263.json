@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be890ef6-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be890ef6-f13c-102f-8255-0050568c0263",
+ "signature": "Ja IX 6",
+ "parish": "Bystřice",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Lyžbice"
+ ],
+ "place_codes": {
+  "Lyžbice": 413267
+ },
+ "records": {
+  "N": "1824–1890"
+ },
+ "points": [
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1840,
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-15"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be892abc-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be892abc-f13c-102f-8255-0050568c0263",
+ "parish": "Karviná",
+ "district": "Karviná",
+ "signature": "Ka II 22",
+ "records": {
+  "iZ": "1784–1891"
+ },
+ "places": [
+  "Albrechtice",
+  "Karviná",
+  "Solca",
+  "Stonava",
+  "Suchá"
+ ],
+ "place_codes": {
+  "Albrechtice": 124,
+  "Stonava": 155632
+ },
+ "points": [
+  {
+   "scan": 24,
+   "type": "iZ",
+   "letters": "G",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 30,
+   "type": "iZ",
+   "letters": "H",
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-15"
+  }
+ ]
+}

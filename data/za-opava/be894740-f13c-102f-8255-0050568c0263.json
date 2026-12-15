@@ -71,6 +71,12 @@
    "by": "mboron"
   },
   {
+   "scan": 75,
+   "type": "O",
+   "place": "Stanislavice",
+   "by": "jkasztur"
+  },
+  {
    "scan": 76,
    "type": "O",
    "year": 1876,
@@ -88,12 +94,44 @@
    "by": "mboron"
   },
   {
+   "scan": 94,
+   "type": "O",
+   "year": 1828,
+   "place": "Mistřovice",
+   "note": "začátek oddílu",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1890,
+   "year_to": 1896,
+   "place": "Mistřovice",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1837,
+   "year_to": 1841,
+   "place": "Koňákov",
+   "by": "jkasztur"
+  },
+  {
    "scan": 130,
    "type": "O",
    "year": 1885,
    "page": "228",
    "place": "Hradiště",
    "by": "mboron"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1887,
+   "year_to": 1891,
+   "page": "235",
+   "by": "jkasztur"
   }
  ],
  "sources": [
@@ -104,6 +142,10 @@
   {
    "by": "mboron",
    "date": "2026-12-08"
+  },
+  {
+   "by": "jkasztur",
+   "date": "2026-12-15"
   }
  ]
 }

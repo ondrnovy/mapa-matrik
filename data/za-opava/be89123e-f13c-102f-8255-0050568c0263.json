@@ -1,0 +1,138 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be89123e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be89123e-f13c-102f-8255-0050568c0263",
+ "signature": "Ja IX 13",
+ "parish": "Bystřice",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Bystřice",
+  "Karpentná",
+  "Lyžbice",
+  "Nýdek",
+  "Vendryně"
+ ],
+ "place_codes": {
+  "Bystřice": 16926,
+  "Karpentná": 63819,
+  "Lyžbice": 413267,
+  "Nýdek": 108189,
+  "Vendryně": 180017
+ },
+ "records": {
+  "Z": "1707–1748",
+  "O": "1707–1748"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1709,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1711,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1715,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1717,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1718,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1721,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1723,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1730,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1730,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1732,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1733,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1740,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1743,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1747,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1747,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1747,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1748,
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-15"
+  }
+ ]
+}

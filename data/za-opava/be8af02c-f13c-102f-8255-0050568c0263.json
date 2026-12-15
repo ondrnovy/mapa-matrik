@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8af02c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8af02c-f13c-102f-8255-0050568c0263",
+ "signature": "ET II 24",
+ "parish": "Bystřice (ev. a. v.)",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Bystřice",
+  "Těšín",
+  "Hrádek",
+  "Karpentná",
+  "Košařiska",
+  "Lyžbice",
+  "Nýdek",
+  "Oldřichovice",
+  "Třinec",
+  "Tyra",
+  "Vendryně",
+  "Visla"
+ ],
+ "place_codes": {
+  "Bystřice": 16926,
+  "Hrádek": 47350,
+  "Karpentná": 63819,
+  "Košařiska": 70700,
+  "Lyžbice": 413267,
+  "Nýdek": 108189,
+  "Oldřichovice": 110035,
+  "Tyra": 172448,
+  "Vendryně": 180017
+ },
+ "records": {
+  "Z": "1875–1889"
+ },
+ "points": [
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1878,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 151,
+   "type": "Z",
+   "year": 1883,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 174,
+   "type": "Z",
+   "year": 1884,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 278,
+   "type": "Z",
+   "year": 1889,
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-15"
+  }
+ ]
+}

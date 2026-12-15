@@ -1,0 +1,135 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8912c0-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8912c0-f13c-102f-8255-0050568c0263",
+ "signature": "Ja IX 14",
+ "parish": "Bystřice",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Bystřice"
+ ],
+ "place_codes": {
+  "Bystřice": 16926
+ },
+ "records": {
+  "O": "1748–1796"
+ },
+ "points": [
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1753,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1756,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1757,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1759,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1765,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1765,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1766,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1768,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1769,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 87,
+   "type": "O",
+   "year": 1770,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1770,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1773,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 114,
+   "type": "O",
+   "year": 1775,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 134,
+   "type": "O",
+   "year": 1780,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 138,
+   "type": "O",
+   "year": 1781,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1781,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 146,
+   "type": "O",
+   "year": 1783,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 148,
+   "type": "O",
+   "year": 1784,
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-15"
+  }
+ ]
+}

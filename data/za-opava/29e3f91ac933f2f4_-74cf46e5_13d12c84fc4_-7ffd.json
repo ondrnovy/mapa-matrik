@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:-74cf46e5:13d12c84fc4:-7ffd",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:-74cf46e5:13d12c84fc4:-7ffd",
+ "signature": "ET II 28",
+ "parish": "Bystřice (ev. a. v.)",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Bystřice",
+  "Karpentná",
+  "Lyžbice",
+  "Nýdek",
+  "Oldřichovice",
+  "Tyra",
+  "Vendryně"
+ ],
+ "place_codes": {
+  "Bystřice": 16926,
+  "Karpentná": 63819,
+  "Lyžbice": 413267,
+  "Nýdek": 108189,
+  "Oldřichovice": 110035,
+  "Tyra": 172448,
+  "Vendryně": 180017
+ },
+ "records": {
+  "N": "1901–1909"
+ },
+ "points": [
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1901,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1904,
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-15"
+  }
+ ]
+}

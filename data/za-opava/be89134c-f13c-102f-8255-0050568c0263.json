@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be89134c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be89134c-f13c-102f-8255-0050568c0263",
+ "signature": "Ja IX 15",
+ "parish": "Bystřice",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Lyžbice",
+  "Vendryně"
+ ],
+ "place_codes": {
+  "Lyžbice": 413267,
+  "Vendryně": 180017
+ },
+ "records": {
+  "O": "1797–1890"
+ },
+ "points": [
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1812,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1842,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1863,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1804,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 75,
+   "type": "O",
+   "year": 1813,
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-15"
+  }
+ ]
+}

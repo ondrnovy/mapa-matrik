@@ -15,6 +15,12 @@
  "district": "Frýdek-Místek",
  "points": [
   {
+   "scan": 14,
+   "type": "Z",
+   "year": 1836,
+   "by": "jkasztur"
+  },
+  {
    "scan": 24,
    "type": "Z",
    "year": 1838,
@@ -31,6 +37,30 @@
    "by": "mboron"
   },
   {
+   "scan": 85,
+   "type": "Z",
+   "year": 1848,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1849,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1850,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1850,
+   "by": "jkasztur"
+  },
+  {
    "scan": 107,
    "type": "Z",
    "year": 1851,
@@ -39,12 +69,30 @@
    "by": "mboron"
   },
   {
+   "scan": 128,
+   "type": "Z",
+   "year": 1853,
+   "by": "jkasztur"
+  },
+  {
    "scan": 134,
    "type": "Z",
    "year": 1853,
    "months": "VIII",
    "page": "132b–133",
    "by": "mboron"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1854,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 162,
+   "type": "Z",
+   "year": 1855,
+   "by": "jkasztur"
   },
   {
    "scan": 164,
@@ -59,6 +107,10 @@
   {
    "by": "mboron",
    "date": "2026-11-29"
+  },
+  {
+   "by": "jkasztur",
+   "date": "2026-12-15"
   }
  ]
 }

@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be891946-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be891946-f13c-102f-8255-0050568c0263",
+ "signature": "Ja IX 28",
+ "parish": "Vendryně",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Nýdek"
+ ],
+ "place_codes": {
+  "Nýdek": 108189
+ },
+ "records": {
+  "Z": "1786–1890"
+ },
+ "points": [
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1816,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1823,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1823,
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-15"
+  }
+ ]
+}

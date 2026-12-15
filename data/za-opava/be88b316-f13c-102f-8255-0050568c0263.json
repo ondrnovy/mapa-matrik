@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be88b316-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be88b316-f13c-102f-8255-0050568c0263",
+ "parish": "Petrovice u Karviné",
+ "district": "Karviná",
+ "signature": "F VIII 5",
+ "records": {
+  "N": "1836–1859"
+ },
+ "places": [
+  "Petrovice u Karviné",
+  "Prstná",
+  "Závada"
+ ],
+ "place_codes": {
+  "Petrovice u Karviné": 120359,
+  "Prstná": 120367,
+  "Závada": 120375
+ },
+ "points": [
+  {
+   "scan": 1,
+   "type": "N",
+   "year": 1836,
+   "place": "Petrovice u Karviné",
+   "note": "Tomus III",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1847,
+   "year_to": 1848,
+   "months": "XI–",
+   "page": "37–38",
+   "place": "Petrovice u Karviné",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1850,
+   "year_to": 1851,
+   "page": "42–43",
+   "place": "Petrovice u Karviné",
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-15"
+  }
+ ]
+}
