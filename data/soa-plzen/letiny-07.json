@@ -8,7 +8,8 @@
  "parish": "Letiny",
  "records": {
   "N": "1777–1783",
-  "O": "1777–1783"
+  "O": "1777–1783",
+  "Z": "1780–1783"
  },
  "points": [
   {
@@ -23,6 +24,20 @@
    "type": "N",
    "year": 1783,
    "months": "V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1780,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1783,
+   "months": "VIII",
    "by": "pe-pan"
   }
  ],

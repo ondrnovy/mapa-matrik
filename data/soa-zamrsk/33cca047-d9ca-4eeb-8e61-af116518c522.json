@@ -205,7 +205,14 @@
    "scan": 69,
    "type": "Z",
    "year": 1738,
-   "months": "IV–V",
+   "year_to": 1739,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1744,
+   "months": "X–XI",
    "by": "pe-pan"
   },
   {
@@ -216,10 +223,17 @@
    "by": "pe-pan"
   },
   {
+   "scan": 74,
+   "type": "Z",
+   "year": 1747,
+   "months": "III–IV",
+   "by": "pe-pan"
+  },
+  {
    "scan": 76,
    "type": "Z",
-   "year": 1750,
-   "months": "IV",
+   "year": 1749,
+   "year_to": 1750,
    "by": "pe-pan"
   }
  ],

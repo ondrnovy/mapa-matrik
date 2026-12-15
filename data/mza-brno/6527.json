@@ -16,11 +16,6 @@
    "year": 1844
   },
   {
-   "scan": 112,
-   "type": "O",
-   "year": 1880
-  },
-  {
    "scan": 101,
    "type": "O",
    "year": 1834,
@@ -34,6 +29,11 @@
    "page": "22",
    "place": "Kramolín",
    "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 112,
+   "type": "O",
+   "year": 1880
   }
  ],
  "sources": [
@@ -44,6 +44,10 @@
   {
    "by": "agentperi1492-cell",
    "date": "2026-12-13"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-15"
   }
  ]
 }

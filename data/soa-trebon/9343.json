@@ -7,7 +7,7 @@
  "signature": "Brloh 11A 1888-1932",
  "parish": "Brloh 11A 1888-1932",
  "records": {
-  "Z": "1890–1915"
+  "Z": "1890–1917"
  },
  "points": [
   {
@@ -37,6 +37,13 @@
    "year": 1891,
    "year_to": 1894,
    "by": "schranka"
+  },
+  {
+   "scan": 340,
+   "type": "Z",
+   "year": 1897,
+   "year_to": 1898,
+   "by": "pe-pan"
   },
   {
    "scan": 342,
@@ -71,6 +78,13 @@
    "type": "Z",
    "year": 1915,
    "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 352,
+   "type": "Z",
+   "year": 1916,
+   "year_to": 1917,
    "by": "pe-pan"
   }
  ],
