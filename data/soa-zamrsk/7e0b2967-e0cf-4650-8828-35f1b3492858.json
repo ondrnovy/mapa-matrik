@@ -7,7 +7,8 @@
  "signature": "1314",
  "parish": "Litomyšl",
  "records": {
-  "O": "1625–1691"
+  "O": "1625–1691",
+  "Z": "1646–1662"
  },
  "points": [
   {
@@ -997,6 +998,37 @@
    "type": "O",
    "year": 1691,
    "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 267,
+   "type": "Z",
+   "year": 1646,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 271,
+   "type": "Z",
+   "year": 1650,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 279,
+   "type": "Z",
+   "year": 1653,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 280,
+   "type": "Z",
+   "year": 1653,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 283,
+   "type": "Z",
+   "year": 1662,
+   "months": "XI",
    "by": "pe-pan"
   }
  ],
