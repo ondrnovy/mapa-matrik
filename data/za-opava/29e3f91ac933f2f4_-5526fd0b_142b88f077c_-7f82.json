@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:-5526fd0b:142b88f077c:-7f82",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:-5526fd0b:142b88f077c:-7f82",
+ "signature": "Ka II 49",
+ "parish": "Karviná",
+ "district": "Karviná",
+ "places": [
+  "Albrechtice",
+  "Karviná"
+ ],
+ "place_codes": {
+  "Albrechtice": 124
+ },
+ "records": {
+  "iO": "1892–1949"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "iO",
+   "letters": "C",
+   "year": 1892,
+   "year_to": 1906,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 9,
+   "type": "iO",
+   "letters": "C",
+   "year": 1938,
+   "year_to": 1949,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 10,
+   "type": "iO",
+   "letters": "D",
+   "year": 1892,
+   "year_to": 1913,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 11,
+   "type": "iO",
+   "letters": "D",
+   "year": 1913,
+   "year_to": 1947,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 12,
+   "type": "iO",
+   "letters": "D",
+   "year": 1948,
+   "year_to": 1949,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 18,
+   "type": "iO",
+   "letters": "G",
+   "year": 1901,
+   "year_to": 1922,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 19,
+   "type": "iO",
+   "letters": "G",
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-15"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be917c8a-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be917c8a-f13c-102f-8255-0050568c0263",
+ "signature": "Ka II 33",
+ "parish": "Karviná",
+ "district": "Karviná",
+ "places": [
+  "Albrechtice",
+  "Karviná"
+ ],
+ "place_codes": {
+  "Albrechtice": 124
+ },
+ "records": {
+  "iZ": "1892–1932"
+ },
+ "points": [
+  {
+   "scan": 21,
+   "type": "iZ",
+   "letters": "G",
+   "year": 1897,
+   "year_to": 1902,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 24,
+   "type": "iZ",
+   "letters": "G",
+   "year": 1921,
+   "year_to": 1932,
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-15"
+  }
+ ]
+}

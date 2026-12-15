@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:2c7af293:146ec53500c:-7f14",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:2c7af293:146ec53500c:-7f14",
+ "signature": "ET VI 5",
+ "parish": "Třinec (ev. a. v.)",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Třinec",
+  "Guty",
+  "Konská",
+  "Oldřichovice"
+ ],
+ "place_codes": {
+  "Guty": 36293,
+  "Konská": 171018,
+  "Oldřichovice": 110035
+ },
+ "records": {
+  "N": "1916–1920",
+  "iN": "1916–1920"
+ },
+ "points": [
+  {
+   "scan": 1,
+   "type": "iN",
+   "letters": "B–C",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 2,
+   "type": "iN",
+   "letters": "D–K",
+   "year": 1916,
+   "year_to": 1920,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 4,
+   "type": "iN",
+   "letters": "R–T",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1916,
+   "months": "VIII",
+   "page": "fol. 15",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1916,
+   "months": "VIII",
+   "page": "fol. 16",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1920,
+   "months": "XI",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1920,
+   "months": "XII",
+   "page": "fol. 120",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1920,
+   "months": "XII",
+   "page": "fol. 123",
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-15"
+  }
+ ]
+}

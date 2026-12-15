@@ -14,6 +14,28 @@
  "district": "Frýdek-Místek",
  "points": [
   {
+   "scan": 22,
+   "type": "iZ",
+   "letters": "L",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 23,
+   "type": "iZ",
+   "letters": "M",
+   "year": 1834,
+   "year_to": 1850,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 24,
+   "type": "iZ",
+   "letters": "M",
+   "year": 1834,
+   "year_to": 1850,
+   "by": "jkasztur"
+  },
+  {
    "scan": 27,
    "type": "iZ",
    "year": 1835,
@@ -21,12 +43,24 @@
    "letters": "R",
    "note": "R 1834 na sn. 26 vpravo dole, R 1848–1855 a S na sn. 28",
    "by": "mboron"
+  },
+  {
+   "scan": 33,
+   "type": "iZ",
+   "letters": "W",
+   "year": 1834,
+   "year_to": 1848,
+   "by": "jkasztur"
   }
  ],
  "sources": [
   {
    "by": "mboron",
    "date": "2026-11-29"
+  },
+  {
+   "by": "jkasztur",
+   "date": "2026-12-15"
   }
  ]
 }

@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:-10ce535a:1453af90ff7:-7f5b",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:-10ce535a:1453af90ff7:-7f5b",
+ "signature": "Ja VIII 10",
+ "parish": "Český Těšín",
+ "district": "Karviná",
+ "places": [
+  "Český Těšín",
+  "Chotěbuz"
+ ],
+ "place_codes": {
+  "Český Těšín": 413437,
+  "Chotěbuz": 52957
+ },
+ "records": {
+  "iZ": "1920–1949"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "iZ",
+   "letters": "Č",
+   "note": "konec písmene Č",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 10,
+   "type": "iZ",
+   "letters": "D",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 12,
+   "type": "iZ",
+   "letters": "D",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 14,
+   "type": "iZ",
+   "letters": "F",
+   "note": "F do 1949",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 15,
+   "type": "iZ",
+   "letters": "G",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 16,
+   "type": "iZ",
+   "letters": "G",
+   "year": 1930,
+   "year_to": 1947,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 18,
+   "type": "iZ",
+   "letters": "G",
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-15"
+  }
+ ]
+}

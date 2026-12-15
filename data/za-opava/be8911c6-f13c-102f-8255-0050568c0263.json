@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8911c6-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8911c6-f13c-102f-8255-0050568c0263",
+ "signature": "Ja IX 12",
+ "parish": "Bystřice",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Bystřice",
+  "Karpentná",
+  "Lyžbice",
+  "Nýdek",
+  "Vendryně"
+ ],
+ "place_codes": {
+  "Bystřice": 16926,
+  "Karpentná": 63819,
+  "Lyžbice": 413267,
+  "Nýdek": 108189,
+  "Vendryně": 180017
+ },
+ "records": {
+  "iN": "1823–1848"
+ },
+ "points": [
+  {
+   "scan": 21,
+   "type": "iN",
+   "letters": "H",
+   "year": 1823,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 22,
+   "type": "iN",
+   "letters": "H",
+   "year": 1825,
+   "year_to": 1830,
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-15"
+  }
+ ]
+}

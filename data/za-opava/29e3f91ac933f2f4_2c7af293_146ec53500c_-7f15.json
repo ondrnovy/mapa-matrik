@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:2c7af293:146ec53500c:-7f15",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:2c7af293:146ec53500c:-7f15",
+ "signature": "ET VI 4",
+ "parish": "Třinec (ev. a. v.)",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Třinec",
+  "Guty",
+  "Konská",
+  "Oldřichovice"
+ ],
+ "place_codes": {
+  "Guty": 36293,
+  "Konská": 171018,
+  "Oldřichovice": 110035
+ },
+ "records": {
+  "N": "1909–1915",
+  "iN": "1909–1915"
+ },
+ "points": [
+  {
+   "scan": 230,
+   "type": "N",
+   "year": 1915,
+   "months": "VII–VIII",
+   "page": "fol. 229",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 244,
+   "type": "iN",
+   "letters": "K",
+   "year": 1909,
+   "year_to": 1912,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 245,
+   "type": "iN",
+   "letters": "K",
+   "year": 1913,
+   "year_to": 1915,
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-15"
+  }
+ ]
+}

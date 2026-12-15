@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be89150e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be89150e-f13c-102f-8255-0050568c0263",
+ "signature": "Ja IX 19",
+ "parish": "Bystřice",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Bystřice",
+  "Karpentná",
+  "Lyžbice",
+  "Nýdek",
+  "Vendryně"
+ ],
+ "place_codes": {
+  "Bystřice": 16926,
+  "Karpentná": 63819,
+  "Lyžbice": 413267,
+  "Nýdek": 108189,
+  "Vendryně": 180017
+ },
+ "records": {
+  "iO": "1677–1800"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "iO",
+   "letters": "F",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 15,
+   "type": "iO",
+   "letters": "H",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 18,
+   "type": "iO",
+   "letters": "H",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 22,
+   "type": "iO",
+   "letters": "K",
+   "year": 1785,
+   "year_to": 1796,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 24,
+   "type": "iO",
+   "letters": "K",
+   "year": 1763,
+   "year_to": 1773,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 25,
+   "type": "iO",
+   "letters": "K",
+   "year": 1752,
+   "year_to": 1762,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 26,
+   "type": "iO",
+   "letters": "K",
+   "year": 1746,
+   "year_to": 1752,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 40,
+   "type": "iO",
+   "letters": "P",
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-15"
+  }
+ ]
+}
