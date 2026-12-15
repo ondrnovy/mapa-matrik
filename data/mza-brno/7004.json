@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7004",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7004",
+ "signature": "Z Třebíč-zámek (Podklášteří) 1785–1829, kniha č. 11043",
+ "parish": "Třebíč-zámek",
+ "records": {
+  "Z": "1785–1829"
+ },
+ "points": [
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1795
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1806
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-15"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7160",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7160",
+ "signature": "Z Vladislav 1784–1830, kniha č. 11109",
+ "parish": "Vladislav",
+ "records": {
+  "Z": "1784–1830"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1800
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1814
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1823
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-15"
+  }
+ ]
+}

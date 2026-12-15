@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1054",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1054",
+ "signature": "O Běhařovice 1667–1789, kniha č. 13389",
+ "parish": "Běhařovice",
+ "records": {
+  "O": "1667–1789"
+ },
+ "points": [
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1760
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1765
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-15"
+  }
+ ]
+}

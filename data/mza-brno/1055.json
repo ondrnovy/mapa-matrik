@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1055",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1055",
+ "signature": "O Běhařovice 1790–1851, kniha č. 13390",
+ "parish": "Běhařovice",
+ "records": {
+  "O": "1790–1851"
+ },
+ "points": [
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1796
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1816
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-15"
+  }
+ ]
+}

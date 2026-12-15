@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7002",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7002",
+ "signature": "O Třebíč-zámek (Podklášteří) 1785–1829, kniha č. 11039",
+ "parish": "Třebíč-zámek",
+ "records": {
+  "O": "1785–1829"
+ },
+ "points": [
+  {
+   "scan": 79,
+   "type": "O",
+   "year": 1792
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1817
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-15"
+  }
+ ]
+}

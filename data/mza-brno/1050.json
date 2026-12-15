@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1050",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1050",
+ "signature": "N Běhařovice 1718–1789, kniha č. 13384",
+ "parish": "Běhařovice",
+ "records": {
+  "N": "1718–1789"
+ },
+ "points": [
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1773
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1775
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-15"
+  }
+ ]
+}
