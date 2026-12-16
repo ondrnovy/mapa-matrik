@@ -1,0 +1,89 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11245",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11245",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/11245/{scan}",
+ "signature": "Petrovice-RA 04",
+ "parish": "Petrovice",
+ "district": "Rakovník",
+ "records": {
+  "Z": "1716–1758",
+  "iZ": "1716–1758"
+ },
+ "scans": 113,
+ "order": "chronological",
+ "language": "čeština",
+ "places": [
+  "Petrovice",
+  "Šanov",
+  "Příčina",
+  "Řeřichy",
+  "Rousínov",
+  "Skupá",
+  "Senec",
+  "Krakovec",
+  "Zhoř",
+  "Nouzov",
+  "Nová Ves",
+  "Nový Dvůr"
+ ],
+ "place_codes": {
+  "Petrovice": 119920,
+  "Šanov": 161951,
+  "Příčina": 135828,
+  "Řeřichy": 145319,
+  "Rousínov": 141917,
+  "Skupá": 149110,
+  "Senec": 147419,
+  "Krakovec": 72362,
+  "Zhoř": 72371,
+  "Nouzov": 147516,
+  "Nová Ves": 141909,
+  "Nový Dvůr": 403725
+ },
+ "points": [
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1732,
+   "year_to": 1733,
+   "page": "62–63",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1733,
+   "year_to": 1734,
+   "page": "64–65",
+   "note": "„Anno 1734“ na str. 64",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1745,
+   "year_to": 1746,
+   "page": "122–123",
+   "note": "„Anno 1746“ na str. 123",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 110,
+   "type": "iZ",
+   "year": 1716,
+   "year_to": 1758,
+   "letters": "M–S",
+   "note": "rejstřík odkazuje na strany; sn. 107 = B–G, 108 = G–K; str. ≈ 2 × sn − 4",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-16"
+  }
+ ]
+}
