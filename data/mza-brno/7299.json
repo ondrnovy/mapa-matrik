@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7299",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7299",
+ "signature": "Matriky, kniha č. 16483",
+ "parish": "Velké Meziříčí",
+ "records": {
+  "Z": "1865–1901"
+ },
+ "points": [
+  {
+   "scan": 263,
+   "type": "Z",
+   "year": 1882,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-16"
+  }
+ ]
+}

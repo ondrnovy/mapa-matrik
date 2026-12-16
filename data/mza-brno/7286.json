@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7286",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7286",
+ "signature": "Matriky, kniha č. 16470",
+ "parish": "Velké Meziříčí",
+ "records": {
+  "O": "1858–1885"
+ },
+ "points": [
+  {
+   "scan": 218,
+   "type": "O",
+   "year": 1868,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-16"
+  }
+ ]
+}

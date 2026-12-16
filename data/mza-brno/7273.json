@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7273",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7273",
+ "signature": "Matriky, kniha č. 16454",
+ "parish": "Velké Meziříčí",
+ "records": {
+  "N": "1877–1889"
+ },
+ "points": [
+  {
+   "scan": 284,
+   "type": "N",
+   "year": 1885,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-16"
+  }
+ ]
+}
