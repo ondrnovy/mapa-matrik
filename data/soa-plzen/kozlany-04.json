@@ -200,12 +200,26 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 108,
+   "type": "N",
+   "year": 1742,
+   "page": "210–211",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 118,
    "type": "N",
    "year": 1745,
    "months": "VI–VIII",
    "page": "230–231",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1747,
+   "page": "240–241",
+   "by": "ondrnovy"
   },
   {
    "scan": 127,
@@ -222,6 +236,16 @@
    "months": "VI–X",
    "page": "254–255",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1749,
+   "year_to": 1750,
+   "months": "XI 1749 – III 1750",
+   "page": "256–257",
+   "note": "„Anno 1750“ na str. 257",
+   "by": "ondrnovy"
   },
   {
    "scan": 133,
@@ -478,6 +502,13 @@
   {
    "scan": 221,
    "type": "O",
+   "year": 1756,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 221,
+   "type": "O",
    "year": 1755,
    "year_to": 1756,
    "months": "XI 1755 – X 1756",
@@ -485,13 +516,6 @@
    "place": "Kožlany",
    "note": "souhrn 1755: 16 sňatků",
    "by": "ondrnovy"
-  },
-  {
-   "scan": 221,
-   "type": "O",
-   "year": 1756,
-   "months": "IX",
-   "by": "matriky-index"
   },
   {
    "scan": 222,
@@ -718,6 +742,10 @@
   {
    "by": "kosarlukascz",
    "date": "2026-11-28"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-16"
   }
  ]
 }
