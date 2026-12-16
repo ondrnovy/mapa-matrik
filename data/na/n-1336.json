@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "na",
+ "portal": "zayt",
+ "portal_id": "n-1336",
+ "url": "https://zayt.org/collections/jewish-registers-1784-1949/n-1336",
+ "signature": "inv. č. 1336",
+ "parish": "inv. č.",
+ "records": {
+  "N": "1788–1830"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1790,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1799,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-16"
+  }
+ ]
+}

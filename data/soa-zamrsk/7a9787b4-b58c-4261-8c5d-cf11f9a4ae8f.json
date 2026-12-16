@@ -54,9 +54,44 @@
  "district": "Náchod",
  "points": [
   {
+   "scan": 8,
+   "type": "N",
+   "year": 1661,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1662,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1663,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1664,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
    "scan": 17,
    "type": "N",
    "year": 1663,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1664,
+   "months": "XII",
    "by": "pe-pan"
   },
   {
@@ -69,8 +104,8 @@
   {
    "scan": 23,
    "type": "N",
-   "year": 1664,
-   "months": "IV",
+   "year": 1666,
+   "months": "II",
    "by": "pe-pan"
   },
   {
@@ -78,6 +113,20 @@
    "type": "N",
    "year": 1668,
    "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1668,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1668,
+   "months": "XI",
    "by": "pe-pan"
   },
   {
@@ -102,6 +151,13 @@
    "by": "petriczech"
   },
   {
+   "scan": 73,
+   "type": "N",
+   "year": 1676,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
    "scan": 74,
    "type": "N",
    "year": 1676,
@@ -120,6 +176,13 @@
    "type": "N",
    "year": 1677,
    "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1677,
+   "months": "X",
    "by": "pe-pan"
   },
   {
@@ -151,10 +214,24 @@
    "by": "pe-pan"
   },
   {
+   "scan": 89,
+   "type": "N",
+   "year": 1680,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
    "scan": 90,
    "type": "N",
    "year": 1680,
    "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1680,
+   "months": "XI",
    "by": "pe-pan"
   },
   {
@@ -805,6 +882,19 @@
    "type": "O",
    "year": 1681,
    "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 206,
+   "type": "O",
+   "year": 1682,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 209,
+   "type": "O",
+   "year": 1683,
    "by": "pe-pan"
   },
   {
