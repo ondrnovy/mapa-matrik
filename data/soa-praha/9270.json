@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9270",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9270",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/9270/{scan}",
+ "signature": "Mutějovice 04",
+ "parish": "Mutějovice",
+ "district": "Rakovník",
+ "places": [
+  "Krupá"
+ ],
+ "place_codes": {
+  "Krupá": 75256
+ },
+ "records": {
+  "N": "1784–1840",
+  "iN": "1784–1840"
+ },
+ "scans": 104,
+ "order": "chronological",
+ "language": "němčina",
+ "points": [
+  {
+   "scan": 101,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1840,
+   "letters": "P–S",
+   "note": "rejstřík začíná sn. 96 (A–B); rok a folio",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-16"
+  }
+ ]
+}
