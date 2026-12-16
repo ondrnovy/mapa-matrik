@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4885",
+ "url": "https://ebadatelna.soapraha.cz/d/4885/1",
+ "signature": "Čistá 02",
+ "parish": "Čistá",
+ "district": "Rakovník",
+ "records": {
+  "N": "1667–1686",
+  "O": "1667–1687",
+  "Z": "1667–1688"
+ },
+ "order": "chronological",
+ "language": "čeština, latina, němčina",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/4885/{scan}",
+ "points": [
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1673,
+   "year_to": 1674,
+   "note": "„Anno 1674“ na pravé straně",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1674,
+   "year_to": 1675,
+   "note": "„Anno 1675“ na pravé straně",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1675,
+   "year_to": 1676,
+   "note": "„Anno 1676“ na levé straně; od 1676 písař německy",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1676,
+   "year_to": 1677,
+   "note": "„Anno 1677“ na pravé straně",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-16"
+  }
+ ]
+}
