@@ -251,19 +251,19 @@
   {
    "scan": 120,
    "type": "O",
+   "year": 1809,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 120,
+   "type": "O",
    "year": 1808,
    "year_to": 1812,
    "page": "fol. 4v–5",
    "place": "Příčina",
    "note": "pokračování fol. 6 na sn. 211",
    "by": "ondrnovy"
-  },
-  {
-   "scan": 120,
-   "type": "O",
-   "year": 1809,
-   "months": "V",
-   "by": "matriky-index"
   },
   {
    "scan": 127,
@@ -410,6 +410,15 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 213,
+   "type": "O",
+   "year": 1820,
+   "year_to": 1823,
+   "page": "7v–8",
+   "place": "Příčina",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 220,
    "type": "N",
    "year": 1809,
@@ -460,18 +469,18 @@
   {
    "scan": 244,
    "type": "Z",
+   "year": 1812,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 244,
+   "type": "Z",
    "year": 1811,
    "year_to": 1812,
    "page": "fol. 10v–11",
    "place": "Příčina",
    "by": "ondrnovy"
-  },
-  {
-   "scan": 244,
-   "type": "Z",
-   "year": 1812,
-   "months": "I",
-   "by": "matriky-index"
   },
   {
    "scan": 248,
@@ -498,6 +507,16 @@
    "year_to": 1832,
    "page": "fol. 16v–17",
    "place": "Příčina",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 255,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1830,
+   "place": "Příčina",
+   "letters": "K–M",
+   "note": "společný rejstřík N, O, Z (sloupce oddán / pokřtěn / zemřel)",
    "by": "ondrnovy"
   },
   {
@@ -543,6 +562,10 @@
   {
    "by": "ondrnovy",
    "date": "2026-11-27"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-16"
   }
  ]
 }
