@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be955e7c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be955e7c-f13c-102f-8255-0050568c0263",
+ "signature": "L VI 15",
+ "parish": "Z +",
+ "records": {
+  "O": "1728–1785"
+ },
+ "points": [
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1738,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1740,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 79,
+   "type": "O",
+   "year": 1766,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1768,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-16"
+  }
+ ]
+}

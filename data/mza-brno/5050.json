@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5050",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5050",
+ "signature": "O 1711 - 1785, kniha č. 5453, původce Kostelec",
+ "parish": "Kostelec",
+ "records": {
+  "O": "1711–1785"
+ },
+ "points": [
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1716,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1736,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 104,
+   "type": "O",
+   "year": 1762,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-16"
+  }
+ ]
+}

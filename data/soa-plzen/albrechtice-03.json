@@ -8,9 +8,16 @@
  "parish": "Albrechtice",
  "records": {
   "N": "1748–1756",
-  "O": "1748–1756"
+  "O": "1748–1762"
  },
  "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1748,
+   "months": "V",
+   "by": "matriky-index"
+  },
   {
    "scan": 27,
    "type": "N",
@@ -30,6 +37,13 @@
    "type": "O",
    "year": 1748,
    "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 151,
+   "type": "O",
+   "year": 1762,
+   "months": "XI",
    "by": "matriky-index"
   }
  ],
