@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9279",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9279",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/9279/{scan}",
+ "signature": "Mutějovice 13",
+ "parish": "Mutějovice",
+ "district": "Rakovník",
+ "places": [
+  "Krupá"
+ ],
+ "place_codes": {
+  "Krupá": 75256
+ },
+ "records": {
+  "O": "1784–1860",
+  "iO": "1784–1860"
+ },
+ "scans": 57,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 55,
+   "type": "iO",
+   "year": 1784,
+   "year_to": 1860,
+   "letters": "P–Š",
+   "note": "rejstřík ženichů s rokem a foliem; sn. 52 = C–G",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-16"
+  }
+ ]
+}
