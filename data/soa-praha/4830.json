@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4830",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4830",
+ "signature": "Čestín 14",
+ "parish": "Čestín",
+ "records": {
+  "iN": "1700–1784",
+  "iO": "1700–1784",
+  "iZ": "1700–1784"
+ },
+ "points": [
+  {
+   "scan": 65,
+   "type": "iZ",
+   "year": 1701,
+   "letters": "B",
+   "by": "vmachek"
+  },
+  {
+   "scan": 69,
+   "type": "iZ",
+   "year": 1700,
+   "year_to": 1778,
+   "letters": "G",
+   "note": "rejstřík řadí jména na J pod G",
+   "by": "vmachek"
+  },
+  {
+   "scan": 71,
+   "type": "iZ",
+   "year_to": 1784,
+   "page": "206",
+   "letters": "H",
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-12-10"
+  }
+ ]
+}

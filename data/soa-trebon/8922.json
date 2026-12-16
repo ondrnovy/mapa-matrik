@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8922",
+ "url": "https://digi.ceskearchivy.cz/8922",
+ "signature": "Žimutice 11",
+ "parish": "Žimutice",
+ "records": {
+  "iN": "1732–1777",
+  "iO": "1732–1777",
+  "iZ": "1732–1777"
+ },
+ "points": [
+  {
+   "scan": 19,
+   "type": "iN",
+   "year": 1732,
+   "year_to": 1777,
+   "letters": "M",
+   "by": "vmachek"
+  },
+  {
+   "scan": 25,
+   "type": "iZ",
+   "letters": "P",
+   "note": "konec P (oddaní, zemřelí)",
+   "by": "vmachek"
+  },
+  {
+   "scan": 26,
+   "type": "iN",
+   "year": 1732,
+   "year_to": 1777,
+   "letters": "R–Ř",
+   "by": "vmachek"
+  },
+  {
+   "scan": 26,
+   "type": "iO",
+   "letters": "R–Ř",
+   "by": "vmachek"
+  },
+  {
+   "scan": 26,
+   "type": "iZ",
+   "year": 1734,
+   "year_to": 1771,
+   "letters": "R–Ř",
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-12-10"
+  }
+ ]
+}

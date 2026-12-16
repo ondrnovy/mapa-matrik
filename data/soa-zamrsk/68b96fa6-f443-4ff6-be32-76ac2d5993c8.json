@@ -14,6 +14,70 @@
  "scans": 433,
  "points": [
   {
+   "scan": 183,
+   "type": "N",
+   "year": 1756,
+   "year_to": 1757,
+   "page": "198",
+   "by": "vmachek"
+  },
+  {
+   "scan": 184,
+   "type": "N",
+   "year": 1757,
+   "months": "I–III",
+   "page": "199",
+   "by": "vmachek"
+  },
+  {
+   "scan": 185,
+   "type": "N",
+   "year": 1757,
+   "months": "III–V",
+   "page": "200",
+   "by": "vmachek"
+  },
+  {
+   "scan": 186,
+   "type": "N",
+   "year": 1757,
+   "months": "V–VI",
+   "page": "201",
+   "by": "vmachek"
+  },
+  {
+   "scan": 187,
+   "type": "N",
+   "year": 1757,
+   "months": "VII–VIII",
+   "page": "202",
+   "by": "vmachek"
+  },
+  {
+   "scan": 188,
+   "type": "N",
+   "year": 1757,
+   "months": "VIII–IX",
+   "page": "203",
+   "by": "vmachek"
+  },
+  {
+   "scan": 189,
+   "type": "N",
+   "year": 1757,
+   "months": "X–XI",
+   "page": "204",
+   "by": "vmachek"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1757,
+   "year_to": 1758,
+   "page": "205",
+   "by": "vmachek"
+  },
+  {
    "scan": 203,
    "type": "N",
    "year": 1759,
@@ -65,6 +129,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "vmachek",
+   "date": "2026-12-14"
   }
  ]
 }

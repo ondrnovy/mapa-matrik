@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6558",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6558",
+ "signature": "Křižanov, kn. 15734",
+ "parish": "Křižanov",
+ "records": {
+  "iN": "1735–1754"
+ },
+ "points": [
+  {
+   "scan": 52,
+   "type": "iN",
+   "year": 1746,
+   "year_to": 1752,
+   "letters": "S",
+   "by": "vmachek"
+  },
+  {
+   "scan": 53,
+   "type": "iN",
+   "year": 1752,
+   "year_to": 1754,
+   "letters": "S",
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-12-10"
+  }
+ ]
+}
