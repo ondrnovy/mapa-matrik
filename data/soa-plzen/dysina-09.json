@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dysina-09",
+ "url": "https://www.portafontium.eu/register/soap-pn/dysina-09",
+ "signature": "Dýšina 09",
+ "parish": "Dýšina",
+ "district": "Plzeň-město",
+ "records": {
+  "O": "1781–1828"
+ },
+ "scans": 157,
+ "order": "by_village",
+ "language": "čeština, němčina, latina",
+ "places": [
+  "Dýšina",
+  "Bušovice",
+  "Chrást",
+  "Ejpovice",
+  "Červený Hrádek",
+  "Kyšice",
+  "Sedlecko",
+  "Smědčice",
+  "Nová Huť"
+ ],
+ "place_codes": {
+  "Dýšina": 34282,
+  "Chrást": 53783,
+  "Červený Hrádek": 21083,
+  "Kyšice": 78727,
+  "Nová Huť": 34291
+ },
+ "points": [
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1795,
+   "year_to": 1806,
+   "page": "fol. 138 (str. 3–4)",
+   "place": "Smědčice",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-16"
+  }
+ ]
+}

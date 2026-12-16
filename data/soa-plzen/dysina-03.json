@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dysina-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/dysina-03",
+ "signature": "Dýšina 03",
+ "parish": "Dýšina",
+ "district": "Plzeň-město",
+ "records": {
+  "N": "1754–1784",
+  "O": "1754–1781",
+  "Z": "1754–1781"
+ },
+ "scans": 335,
+ "order": "mixed",
+ "language": "latina",
+ "places": [
+  "Dýšina",
+  "Bušovice",
+  "Červený Hrádek",
+  "Ejpovice",
+  "Chrást",
+  "Kyšice",
+  "Smědčice"
+ ],
+ "place_codes": {
+  "Dýšina": 34282,
+  "Červený Hrádek": 21083,
+  "Chrást": 53783,
+  "Kyšice": 78727
+ },
+ "points": [
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1775,
+   "year_to": 1777,
+   "page": "str. 313",
+   "place": "Smědčice",
+   "note": "začátek oddílu Smědčice; vlevo Hrádek 1784",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 172,
+   "type": "N",
+   "year": 1780,
+   "year_to": 1782,
+   "page": "str. 316–317",
+   "place": "Smědčice",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-16"
+  }
+ ]
+}
