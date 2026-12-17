@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "district": "Blansko",
+ "order": "by_village",
+ "parish": "Bořitov",
+ "places": [
+  "Bořitov",
+  "Jestřebí",
+  "Spešov",
+  "Krhov"
+ ],
+ "place_codes": {
+  "Bořitov": 8265,
+  "Jestřebí": 138894,
+  "Spešov": 152820,
+  "Krhov": 74381
+ },
+ "portal": "actapublica",
+ "portal_id": "10614",
+ "records": {
+  "Z": "1833–1938"
+ },
+ "scans": 314,
+ "signature": "160",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10614",
+ "points": [
+  {
+   "scan": 282,
+   "type": "Z",
+   "year": 1869,
+   "page": "16",
+   "place": "Krhov",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 286,
+   "type": "Z",
+   "year": 1888,
+   "page": "25",
+   "place": "Krhov",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 293,
+   "type": "Z",
+   "year": 1905,
+   "page": "39",
+   "place": "Krhov",
+   "by": "zajdliklukas"
+  }
+ ],
+ "sources": [
+  {
+   "by": "zajdliklukas",
+   "date": "2026-12-17"
+  }
+ ]
+}

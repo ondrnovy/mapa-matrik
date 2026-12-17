@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "district": "Blansko",
+ "parish": "Bořitov",
+ "places": [
+  "Bořitov",
+  "Brťov u Černé Hory",
+  "Jeneč",
+  "Býkovice",
+  "Černá Hora",
+  "Dlouhá Lhota",
+  "Krhov",
+  "Jestřebí",
+  "Spešov",
+  "Žernovník"
+ ],
+ "place_codes": {
+  "Bořitov": 8265,
+  "Brťov u Černé Hory": 13005,
+  "Jeneč": 13013,
+  "Býkovice": 16527,
+  "Černá Hora": 19828,
+  "Dlouhá Lhota": 26417,
+  "Krhov": 74381,
+  "Jestřebí": 138894,
+  "Spešov": 152820,
+  "Žernovník": 196550
+ },
+ "portal": "actapublica",
+ "portal_id": "198",
+ "records": {
+  "iZ": "1784–1949"
+ },
+ "scans": 120,
+ "signature": "167",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/198",
+ "points": [
+  {
+   "scan": 90,
+   "type": "iZ",
+   "year": 1784,
+   "year_to": 1810,
+   "letters": "S",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 93,
+   "type": "iZ",
+   "year": 1852,
+   "year_to": 1870,
+   "letters": "S",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 95,
+   "type": "iZ",
+   "year": 1888,
+   "year_to": 1912,
+   "letters": "S",
+   "by": "zajdliklukas"
+  }
+ ],
+ "sources": [
+  {
+   "by": "zajdliklukas",
+   "date": "2026-12-17"
+  }
+ ]
+}
