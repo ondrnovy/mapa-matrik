@@ -8,7 +8,8 @@
  "parish": "Lanškroun",
  "records": {
   "O": "1735–1758",
-  "N": "1735–1737"
+  "N": "1735–1750",
+  "Z": "1739–1750"
  },
  "points": [
   {
@@ -26,10 +27,206 @@
    "by": "pe-pan"
   },
   {
+   "scan": 265,
+   "type": "N",
+   "year": 1750,
+   "months": "III–IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 266,
+   "type": "N",
+   "year": 1750,
+   "months": "IV–V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 383,
+   "type": "O",
+   "year": 1744,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 384,
+   "type": "O",
+   "year": 1744,
+   "months": "I–II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 385,
+   "type": "O",
+   "year": 1744,
+   "months": "II–VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 386,
+   "type": "O",
+   "year": 1744,
+   "months": "VII–IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 387,
+   "type": "O",
+   "year": 1744,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 388,
+   "type": "O",
+   "year": 1744,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 389,
+   "type": "O",
+   "year": 1745,
+   "months": "I–V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 390,
+   "type": "O",
+   "year": 1745,
+   "months": "V–VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 391,
+   "type": "O",
+   "year": 1745,
+   "months": "IX–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 392,
+   "type": "O",
+   "year": 1745,
+   "year_to": 1746,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 393,
+   "type": "O",
+   "year": 1746,
+   "months": "II–VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 394,
+   "type": "O",
+   "year": 1746,
+   "months": "VIII–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 395,
+   "type": "O",
+   "year": 1746,
+   "year_to": 1747,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 396,
+   "type": "O",
+   "year": 1747,
+   "months": "I–II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 397,
+   "type": "O",
+   "year": 1747,
+   "months": "II–VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 398,
+   "type": "O",
+   "year": 1747,
+   "months": "VIII–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 399,
+   "type": "O",
+   "year": 1747,
+   "year_to": 1748,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 400,
+   "type": "O",
+   "year": 1748,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 401,
+   "type": "O",
+   "year": 1748,
+   "months": "IV–VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 402,
+   "type": "O",
+   "year": 1748,
+   "months": "VII–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 403,
+   "type": "O",
+   "year": 1748,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 404,
+   "type": "O",
+   "year": 1748,
+   "year_to": 1749,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 405,
+   "type": "O",
+   "year": 1749,
+   "months": "II–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 406,
+   "type": "O",
+   "year": 1749,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 407,
+   "type": "O",
+   "year": 1749,
+   "year_to": 1750,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 408,
+   "type": "O",
+   "year": 1750,
+   "months": "II–V",
+   "by": "pe-pan"
+  },
+  {
    "scan": 409,
    "type": "O",
    "year": 1750,
-   "months": "VII",
+   "months": "V–VII",
    "by": "pe-pan"
   },
   {
@@ -37,6 +234,41 @@
    "type": "O",
    "year": 1753,
    "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 579,
+   "type": "Z",
+   "year": 1739,
+   "months": "IX–XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 603,
+   "type": "Z",
+   "year": 1743,
+   "months": "X–XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 616,
+   "type": "Z",
+   "year": 1746,
+   "months": "VIII–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 635,
+   "type": "Z",
+   "year": 1749,
+   "months": "VII–IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 638,
+   "type": "Z",
+   "year": 1750,
+   "months": "II–V",
    "by": "pe-pan"
   }
  ],

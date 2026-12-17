@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "fabf2203-328d-482f-a534-1fb43cdac32a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/fabf2203-328d-482f-a534-1fb43cdac32a",
+ "signature": "1299",
+ "parish": "Litomyšl",
+ "records": {
+  "N": "1728–1734"
+ },
+ "points": [
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1729,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1731,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 172,
+   "type": "N",
+   "year": 1733,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-17"
+  }
+ ]
+}
