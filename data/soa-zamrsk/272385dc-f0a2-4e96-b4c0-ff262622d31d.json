@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "272385dc-f0a2-4e96-b4c0-ff262622d31d",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/272385dc-f0a2-4e96-b4c0-ff262622d31d",
+ "signature": "144-3946",
+ "parish": "Sedloňov",
+ "records": {
+  "Z": "1795–1888"
+ },
+ "points": [
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1819,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1820,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 142,
+   "type": "Z",
+   "year": 1801,
+   "year_to": 1817,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-17"
+  }
+ ]
+}

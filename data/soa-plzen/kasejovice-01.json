@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "kasejovice-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/kasejovice-01",
+ "signature": "Kasejovice 01",
+ "parish": "Kasejovice",
+ "records": {
+  "N": "1646–1658"
+ },
+ "points": [
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1647,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1649,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1651,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1651,
+   "months": "III",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-17"
+  }
+ ]
+}

@@ -7,9 +7,24 @@
  "signature": "1130",
  "parish": "Lanškroun",
  "records": {
-  "O": "1735–1758"
+  "O": "1735–1758",
+  "N": "1735–1737"
  },
  "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1735,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1737,
+   "months": "IV",
+   "by": "pe-pan"
+  },
   {
    "scan": 409,
    "type": "O",

@@ -8,7 +8,7 @@
  "parish": "Malý Bor",
  "records": {
   "N": "1727–1745",
-  "O": "1727–1744",
+  "O": "1727–1745",
   "Z": "1727–1744"
  },
  "points": [
@@ -201,6 +201,13 @@
    "by": "pe-pan"
   },
   {
+   "scan": 71,
+   "type": "O",
+   "year": 1727,
+   "months": "II–X",
+   "by": "pe-pan"
+  },
+  {
    "scan": 72,
    "type": "O",
    "year": 1727,
@@ -222,38 +229,143 @@
    "by": "pe-pan"
   },
   {
+   "scan": 76,
+   "type": "O",
+   "year": 1732,
+   "year_to": 1733,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1733,
+   "year_to": 1734,
+   "by": "pe-pan"
+  },
+  {
    "scan": 79,
    "type": "O",
    "year": 1735,
-   "months": "IX",
+   "months": "IX–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1735,
+   "year_to": 1736,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 81,
+   "type": "O",
+   "year": 1736,
+   "months": "II–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1736,
+   "year_to": 1737,
    "by": "pe-pan"
   },
   {
    "scan": 83,
    "type": "O",
    "year": 1737,
-   "months": "XI",
+   "year_to": 1738,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1738,
+   "months": "IX–XI",
    "by": "pe-pan"
   },
   {
    "scan": 85,
    "type": "O",
    "year": 1739,
-   "months": "XII",
+   "months": "I–XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1739,
+   "months": "XI",
    "by": "pe-pan"
   },
   {
    "scan": 87,
    "type": "O",
+   "year": 1739,
+   "year_to": 1740,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 88,
+   "type": "O",
    "year": 1740,
-   "months": "VI",
+   "year_to": 1741,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1741,
+   "year_to": 1742,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1742,
+   "year_to": 1743,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 91,
+   "type": "O",
+   "year": 1743,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 92,
+   "type": "O",
+   "year": 1743,
+   "year_to": 1744,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 93,
+   "type": "O",
+   "year": 1744,
+   "year_to": 1745,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1727,
+   "year_to": 1728,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1729,
+   "year_to": 1730,
    "by": "pe-pan"
   },
   {
    "scan": 103,
    "type": "Z",
    "year": 1727,
-   "months": "IV–V",
+   "months": "I–VII",
    "by": "pe-pan"
   },
   {

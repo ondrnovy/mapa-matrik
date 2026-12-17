@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "8f456f42-d730-421b-b998-bb852003c3e9",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/8f456f42-d730-421b-b998-bb852003c3e9",
+ "signature": "1129",
+ "parish": "Lanškroun",
+ "records": {
+  "N": "1712–1734"
+ },
+ "points": [
+  {
+   "scan": 325,
+   "type": "N",
+   "year": 1724,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 331,
+   "type": "N",
+   "year": 1726,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 335,
+   "type": "N",
+   "year": 1729,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 336,
+   "type": "N",
+   "year": 1729,
+   "months": "IV",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-17"
+  }
+ ]
+}
