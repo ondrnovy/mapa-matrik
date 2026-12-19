@@ -20,6 +20,15 @@
   {
    "scan": 99,
    "type": "Z",
+   "year": 1805,
+   "year_to": 1807,
+   "place": "Babolky",
+   "page": "fol. 6–7",
+   "by": "bammalus"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
    "year": 1806,
    "months": "VII",
    "by": "bammalus"
@@ -30,21 +39,16 @@
    "year": 1807,
    "months": "XI",
    "by": "bammalus"
-  },
-  {
-   "scan": 99,
-   "type": "Z",
-   "year": 1805,
-   "year_to": 1807,
-   "place": "Babolky",
-   "page": "fol. 6–7",
-   "by": "bammalus"
   }
  ],
  "sources": [
   {
    "by": "bammalus",
    "date": "2026-12-17"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-19"
   }
  ]
 }
