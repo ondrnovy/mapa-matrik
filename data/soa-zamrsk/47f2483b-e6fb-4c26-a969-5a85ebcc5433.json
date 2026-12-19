@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "47f2483b-e6fb-4c26-a969-5a85ebcc5433",
+ "signature": "51-13",
+ "parish": "Hradec Králové",
+ "district": "Hradec Králové",
+ "places": [
+  "Hradec Králové"
+ ],
+ "place_codes": {
+  "Hradec Králové": 409804
+ },
+ "records": {
+  "N": "1793–1817"
+ },
+ "notes": [
+  "Narození, německy; 1814 s. 527 = sn. 535."
+ ],
+ "url": "https://aron.vychodoceskearchivy.cz/apu/47f2483b-e6fb-4c26-a969-5a85ebcc5433",
+ "points": [
+  {
+   "scan": 535,
+   "type": "N",
+   "year": 1814,
+   "months": "IX",
+   "page": "s. 527",
+   "place": "Hradec Králové",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-19"
+  }
+ ]
+}

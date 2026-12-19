@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a1b5eefa-6c69-4c36-a024-07cb1d4f5c67",
+ "signature": "2311",
+ "parish": "Zámrsk",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Zámrsk",
+  "Dobříkov",
+  "Rzy",
+  "Nová Ves",
+  "Slatina"
+ ],
+ "place_codes": {
+  "Zámrsk": 190951,
+  "Dobříkov": 27863,
+  "Rzy": 27871,
+  "Nová Ves": 190942,
+  "Slatina": 149683
+ },
+ "records": {
+  "N": "1811–1835"
+ },
+ "notes": [
+  "Narození po vsích; Dobříkov str. 142–163 = sn. 54–65; rejstřík v sign. 2317."
+ ],
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a1b5eefa-6c69-4c36-a024-07cb1d4f5c67",
+ "points": [
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1820,
+   "months": "IX",
+   "page": "str. 142",
+   "place": "Dobříkov",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1825,
+   "months": "X",
+   "page": "str. 152",
+   "place": "Dobříkov",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1828,
+   "months": "I",
+   "page": "str. 158",
+   "place": "Dobříkov",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-19"
+  }
+ ]
+}
