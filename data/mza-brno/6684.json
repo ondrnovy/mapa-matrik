@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6684",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6684",
+ "signature": "Matriky, kniha č. 10866",
+ "parish": "Rudíkov",
+ "records": {
+  "N": "1786–1808",
+  "O": "1786–1808"
+ },
+ "points": [
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1802,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1804,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-19"
+  }
+ ]
+}
