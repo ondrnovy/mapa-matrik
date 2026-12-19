@@ -11,6 +11,20 @@
  },
  "points": [
   {
+   "scan": 6,
+   "type": "N",
+   "year": 1770,
+   "months": "II",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1775,
+   "months": "II",
+   "by": "mpeterka"
+  },
+  {
    "scan": 52,
    "type": "N",
    "year": 1777,
@@ -23,12 +37,30 @@
    "year": 1777,
    "months": "XII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1779,
+   "months": "XI",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1780,
+   "months": "III",
+   "by": "mpeterka"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-15"
+  },
+  {
+   "by": "mpeterka",
+   "date": "2026-12-19"
   }
  ]
 }

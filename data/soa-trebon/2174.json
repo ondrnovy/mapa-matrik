@@ -11,17 +11,35 @@
  },
  "points": [
   {
+   "scan": 107,
+   "type": "N",
+   "year": 1855,
+   "months": "VI",
+   "by": "mpeterka"
+  },
+  {
    "scan": 142,
    "type": "N",
    "year": 1856,
    "months": "VI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 330,
+   "type": "N",
+   "year": 1861,
+   "months": "II",
+   "by": "mpeterka"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-15"
+  },
+  {
+   "by": "mpeterka",
+   "date": "2026-12-19"
   }
  ]
 }

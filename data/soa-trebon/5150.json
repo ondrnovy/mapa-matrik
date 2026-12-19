@@ -11,6 +11,20 @@
  },
  "points": [
   {
+   "scan": 8,
+   "type": "O",
+   "year": 1853,
+   "months": "I",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1861,
+   "months": "I",
+   "by": "mpeterka"
+  },
+  {
    "scan": 50,
    "type": "O",
    "year": 1849,
@@ -24,6 +38,13 @@
    "year": 1851,
    "months": "II",
    "by": "pe-pan"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1858,
+   "months": "VII",
+   "by": "mpeterka"
   }
  ],
  "sources": [
@@ -34,6 +55,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "mpeterka",
+   "date": "2026-12-19"
   }
  ]
 }

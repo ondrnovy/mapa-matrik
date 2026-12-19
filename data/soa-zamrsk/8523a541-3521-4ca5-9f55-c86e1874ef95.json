@@ -11,11 +11,60 @@
  },
  "points": [
   {
+   "scan": 5,
+   "type": "O",
+   "year": 1701,
+   "months": "VI",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1701,
+   "months": "XI",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1706,
+   "months": "X",
+   "by": "mpeterka"
+  },
+  {
    "scan": 12,
    "type": "O",
    "year": 1708,
    "months": "X",
    "by": "matriky-index"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1717,
+   "months": "XI",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1721,
+   "months": "XI",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1733,
+   "months": "XI",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1743,
+   "months": "X",
+   "by": "mpeterka"
   },
   {
    "scan": 42,
@@ -28,6 +77,10 @@
  "sources": [
   {
    "by": "matriky-index",
+   "date": "2026-12-19"
+  },
+  {
+   "by": "mpeterka",
    "date": "2026-12-19"
   }
  ]

@@ -11,16 +11,55 @@
  },
  "points": [
   {
+   "scan": 9,
+   "type": "Z",
+   "year": 1754,
+   "months": "III",
+   "by": "mpeterka"
+  },
+  {
    "scan": 42,
    "type": "Z",
    "year": 1761,
    "months": "XII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1763,
+   "months": "V",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1764,
+   "months": "III",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1766,
+   "months": "I",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1768,
+   "months": "I",
+   "by": "mpeterka"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
+   "date": "2026-12-19"
+  },
+  {
+   "by": "mpeterka",
    "date": "2026-12-19"
   }
  ]

@@ -11,17 +11,91 @@
  },
  "points": [
   {
+   "scan": 26,
+   "type": "Z",
+   "year": 1775,
+   "months": "VII",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1776,
+   "months": "IV",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1797,
+   "months": "II",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1800,
+   "months": "II",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1801,
+   "months": "VI",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1802,
+   "months": "I",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1809,
+   "months": "I",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1816,
+   "months": "VI",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 205,
+   "type": "Z",
+   "year": 1853,
+   "months": "III",
+   "by": "mpeterka"
+  },
+  {
    "scan": 214,
    "type": "Z",
    "year": 1855,
    "months": "VIII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 223,
+   "type": "Z",
+   "year": 1858,
+   "months": "IX",
+   "by": "mpeterka"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-15"
+  },
+  {
+   "by": "mpeterka",
+   "date": "2026-12-19"
   }
  ]
 }

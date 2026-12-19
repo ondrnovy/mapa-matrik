@@ -21,6 +21,27 @@
    "type": "N",
    "year": 1807,
    "by": "schranka"
+  },
+  {
+   "scan": 274,
+   "type": "N",
+   "year": 1817,
+   "months": "IV",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 293,
+   "type": "N",
+   "year": 1820,
+   "months": "IV",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 313,
+   "type": "N",
+   "year": 1822,
+   "months": "XI",
+   "by": "mpeterka"
   }
  ],
  "sources": [
@@ -31,6 +52,10 @@
   {
    "by": "schranka",
    "date": "2026-11-25"
+  },
+  {
+   "by": "mpeterka",
+   "date": "2026-12-19"
   }
  ]
 }
