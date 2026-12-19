@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a87f13a3-34e6-4815-b094-a360aa35d838",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a87f13a3-34e6-4815-b094-a360aa35d838",
+ "signature": "5657",
+ "parish": "Poniklá",
+ "records": {
+  "N": "1870–1893"
+ },
+ "points": [
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1878,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 171,
+   "type": "N",
+   "year": 1882,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 193,
+   "type": "N",
+   "year": 1884,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 216,
+   "type": "N",
+   "year": 1886,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 247,
+   "type": "N",
+   "year": 1889,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 268,
+   "type": "N",
+   "year": 1891,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 290,
+   "type": "N",
+   "year": 1893,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-19"
+  }
+ ]
+}

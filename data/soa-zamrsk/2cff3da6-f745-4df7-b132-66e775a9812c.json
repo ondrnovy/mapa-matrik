@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "2cff3da6-f745-4df7-b132-66e775a9812c",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/2cff3da6-f745-4df7-b132-66e775a9812c",
+ "signature": "6829",
+ "parish": "Poniklá",
+ "records": {
+  "N": "1894–1914"
+ },
+ "points": [
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1896,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-19"
+  }
+ ]
+}

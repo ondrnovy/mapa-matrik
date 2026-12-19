@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10175",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10175",
+ "signature": "Plazy 17, NOZ 1821–1879, oddíl Úhelnice",
+ "parish": "Plazy",
+ "records": {
+  "N": "1821–1879"
+ },
+ "points": [
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1873,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-19"
+  }
+ ]
+}

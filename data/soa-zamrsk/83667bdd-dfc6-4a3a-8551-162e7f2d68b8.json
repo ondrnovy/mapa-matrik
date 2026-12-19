@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "83667bdd-dfc6-4a3a-8551-162e7f2d68b8",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/83667bdd-dfc6-4a3a-8551-162e7f2d68b8",
+ "signature": "5083",
+ "parish": "Poniklá",
+ "records": {
+  "N": "1750–1769"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1750,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1752,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1753,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-19"
+  }
+ ]
+}
