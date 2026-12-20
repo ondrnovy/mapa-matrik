@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be92ae0c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be92ae0c-f13c-102f-8255-0050568c0263",
+ "signature": "U X 5",
+ "parish": "Šumvald u Uničova",
+ "records": {
+  "N": "1835–1857"
+ },
+ "points": [
+  {
+   "scan": 314,
+   "year": 1835,
+   "year_to": 1857,
+   "by": "xerus"
+  },
+  {
+   "scan": 324,
+   "year": 1847,
+   "year_to": 1857,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

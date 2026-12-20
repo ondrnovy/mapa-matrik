@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be92a04c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be92a04c-f13c-102f-8255-0050568c0263",
+ "signature": "VB I 5",
+ "parish": "Velká Bystřice",
+ "records": {
+  "N": "1789–1802"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1790,
+   "by": "xerus"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1798,
+   "by": "xerus"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1789,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5812",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5812",
+ "signature": "E 67",
+ "parish": "Mostkovice",
+ "records": {
+  "N": "1869–1901"
+ },
+ "points": [
+  {
+   "scan": 258,
+   "type": "iN",
+   "year": 1869,
+   "year_to": 1890,
+   "by": "xerus"
+  },
+  {
+   "scan": 259,
+   "type": "iN",
+   "year": 1890,
+   "year_to": 1901,
+   "by": "xerus"
+  },
+  {
+   "scan": 260,
+   "type": "iN",
+   "year": 1890,
+   "year_to": 1897,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

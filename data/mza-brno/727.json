@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "727",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/727",
+ "signature": "mza_9217",
+ "parish": "neznámá",
+ "records": {
+  "O": "1860–1923"
+ },
+ "points": [
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1890,
+   "by": "xerus"
+  },
+  {
+   "scan": 96,
+   "type": "O",
+   "year": 1923,
+   "by": "xerus"
+  },
+  {
+   "scan": 107,
+   "year": 1860,
+   "year_to": 1888,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

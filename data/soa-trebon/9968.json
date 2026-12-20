@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "9968",
+ "url": "https://digi.ceskearchivy.cz/9968",
+ "signature": "Horní Slatina 10A",
+ "parish": "Horní Slatina",
+ "records": {
+  "Z": "1865–1934"
+ },
+ "points": [
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1896,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

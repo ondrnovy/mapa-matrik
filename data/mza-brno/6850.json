@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6850",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6850",
+ "signature": "Brtnice",
+ "parish": "Brtnice",
+ "records": {
+  "N": "1870–1884"
+ },
+ "points": [
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1871,
+   "by": "xerus"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1871,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

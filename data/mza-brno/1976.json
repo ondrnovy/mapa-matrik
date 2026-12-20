@@ -1,0 +1,89 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1976",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1976",
+ "signature": "E 67",
+ "parish": "Slavkov u Brna",
+ "records": {
+  "iZ": "1852–1949"
+ },
+ "points": [
+  {
+   "scan": 39,
+   "type": "iZ",
+   "year": 1852,
+   "year_to": 1856,
+   "by": "xerus"
+  },
+  {
+   "scan": 40,
+   "type": "iZ",
+   "year": 1856,
+   "year_to": 1864,
+   "by": "xerus"
+  },
+  {
+   "scan": 41,
+   "type": "iZ",
+   "year": 1864,
+   "year_to": 1871,
+   "by": "xerus"
+  },
+  {
+   "scan": 42,
+   "type": "iZ",
+   "year": 1871,
+   "year_to": 1879,
+   "by": "xerus"
+  },
+  {
+   "scan": 43,
+   "type": "iZ",
+   "year": 1880,
+   "year_to": 1892,
+   "by": "xerus"
+  },
+  {
+   "scan": 44,
+   "type": "iZ",
+   "year": 1892,
+   "year_to": 1904,
+   "by": "xerus"
+  },
+  {
+   "scan": 45,
+   "type": "iZ",
+   "year": 1904,
+   "year_to": 1934,
+   "by": "xerus"
+  },
+  {
+   "scan": 46,
+   "type": "iZ",
+   "year": 1934,
+   "year_to": 1949,
+   "by": "xerus"
+  },
+  {
+   "scan": 166,
+   "type": "iZ",
+   "year": 1900,
+   "year_to": 1909,
+   "by": "xerus"
+  },
+  {
+   "scan": 167,
+   "year": 1909,
+   "year_to": 1920,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

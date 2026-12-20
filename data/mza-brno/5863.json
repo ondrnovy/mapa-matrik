@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5863",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5863",
+ "signature": "mza_9391",
+ "parish": "neznámá",
+ "records": {
+  "N": "1831–1857",
+  "iN": "1831–1857"
+ },
+ "points": [
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1835,
+   "by": "xerus"
+  },
+  {
+   "scan": 195,
+   "type": "iN",
+   "year": 1831,
+   "year_to": 1857,
+   "by": "xerus"
+  },
+  {
+   "scan": 196,
+   "type": "iN",
+   "year": 1857,
+   "year_to": 1874,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

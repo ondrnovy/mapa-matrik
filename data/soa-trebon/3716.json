@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3716",
+ "url": "https://digi.ceskearchivy.cz/3716",
+ "signature": "Horní Slatina 6",
+ "parish": "Horní Slatina",
+ "records": {
+  "N": "1855–1886"
+ },
+ "points": [
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1861,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

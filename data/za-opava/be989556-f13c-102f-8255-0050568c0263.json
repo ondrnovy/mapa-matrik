@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be989556-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be989556-f13c-102f-8255-0050568c0263",
+ "signature": "R VIII 8",
+ "parish": "Moravský Kočov",
+ "records": {
+  "N": "1807"
+ },
+ "points": [
+  {
+   "scan": 34,
+   "year": 1807,
+   "year_to": 1852,
+   "by": "xerus"
+  },
+  {
+   "scan": 35,
+   "year": 1807,
+   "year_to": 1852,
+   "by": "xerus"
+  },
+  {
+   "scan": 37,
+   "year": 1807,
+   "year_to": 1852,
+   "by": "xerus"
+  },
+  {
+   "scan": 38,
+   "year": 1807,
+   "year_to": 1852,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

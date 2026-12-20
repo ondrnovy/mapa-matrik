@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1495",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1495",
+ "signature": "E 67",
+ "parish": "E 67",
+ "records": {
+  "Z": "1690–1740"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "by": "xerus"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1690,
+   "year_to": 1691,
+   "by": "xerus"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1691,
+   "by": "xerus"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1691,
+   "by": "xerus"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1692,
+   "by": "xerus"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1692,
+   "by": "xerus"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1692,
+   "by": "xerus"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1692,
+   "year_to": 1693,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

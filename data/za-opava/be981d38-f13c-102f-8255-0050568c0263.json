@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be981d38-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be981d38-f13c-102f-8255-0050568c0263",
+ "signature": "Zá IX 16",
+ "parish": "Jestřebí / Zvole u Zábřehu",
+ "records": {
+  "N": "1784–1854",
+  "O": "1738–1853",
+  "Z": "1784–1854",
+  "iN": "1784–1854",
+  "iO": "1738–1853",
+  "iZ": "1784–1854"
+ },
+ "points": [
+  {
+   "scan": 14,
+   "year": 1785,
+   "year_to": 1816,
+   "by": "xerus"
+  },
+  {
+   "scan": 15,
+   "year": 1779,
+   "year_to": 1853,
+   "by": "xerus"
+  },
+  {
+   "scan": 16,
+   "year": 1740,
+   "year_to": 1779,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

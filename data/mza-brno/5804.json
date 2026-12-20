@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5804",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5804",
+ "signature": "mza_9269",
+ "parish": "neznámá",
+ "records": {
+  "N": "1742–1752",
+  "O": "1742–1752"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "year": 1742,
+   "year_to": 1744,
+   "by": "xerus"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1745,
+   "by": "xerus"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1752,
+   "by": "xerus"
+  },
+  {
+   "scan": 212,
+   "year": 1746,
+   "year_to": 1747,
+   "by": "xerus"
+  },
+  {
+   "scan": 213,
+   "type": "O",
+   "year": 1746,
+   "by": "xerus"
+  },
+  {
+   "scan": 374,
+   "year": 1743,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

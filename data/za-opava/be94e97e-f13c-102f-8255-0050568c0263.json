@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be94e97e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be94e97e-f13c-102f-8255-0050568c0263",
+ "signature": "Mh IV 1",
+ "parish": "Loštice",
+ "records": {
+  "N": "1647–1743",
+  "O": "1653–1743",
+  "Z": "1656–1743"
+ },
+ "points": [
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1714,
+   "by": "xerus"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1715,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

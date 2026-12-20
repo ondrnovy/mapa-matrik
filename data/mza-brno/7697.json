@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7697",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7697",
+ "signature": "Radkov",
+ "parish": "Radkov",
+ "records": {
+  "O": "1785–1908"
+ },
+ "points": [
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1796,
+   "by": "xerus"
+  },
+  {
+   "scan": 76,
+   "type": "O",
+   "year": 1874,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

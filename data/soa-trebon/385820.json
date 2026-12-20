@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "385820",
+ "url": "https://digi.ceskearchivy.cz/385820",
+ "signature": "Budeč 14",
+ "parish": "Budeč 14",
+ "records": {
+  "iN": "1784–1821"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "year": 1786,
+   "year_to": 1791,
+   "by": "xerus"
+  },
+  {
+   "scan": 11,
+   "year": 1791,
+   "year_to": 1795,
+   "by": "xerus"
+  },
+  {
+   "scan": 12,
+   "type": "iN",
+   "year": 1795,
+   "year_to": 1799,
+   "by": "xerus"
+  },
+  {
+   "scan": 13,
+   "type": "iN",
+   "year": 1800,
+   "year_to": 1804,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

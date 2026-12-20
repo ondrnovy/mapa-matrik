@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be965444-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be965444-f13c-102f-8255-0050568c0263",
+ "signature": "Ch I 17",
+ "parish": "Cholina",
+ "records": {
+  "O": "1720–1758"
+ },
+ "points": [
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1748,
+   "year_to": 1751,
+   "by": "xerus"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1754,
+   "by": "xerus"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1758,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

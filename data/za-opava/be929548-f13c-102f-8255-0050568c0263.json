@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be929548-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be929548-f13c-102f-8255-0050568c0263",
+ "signature": "VB I 24",
+ "parish": "Velká Bystřice",
+ "records": {
+  "Z": "1803–1823"
+ },
+ "points": [
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1806,
+   "by": "xerus"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1813,
+   "by": "xerus"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1815,
+   "by": "xerus"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1816,
+   "by": "xerus"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1819,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

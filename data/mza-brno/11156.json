@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "11156",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/11156",
+ "signature": "Velké Meziříčí",
+ "parish": "Velké Meziříčí",
+ "records": {
+  "N": "1914"
+ },
+ "points": [
+  {
+   "scan": 74,
+   "year": 1914,
+   "year_to": 1942,
+   "by": "xerus"
+  },
+  {
+   "scan": 75,
+   "year": 1914,
+   "year_to": 1942,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

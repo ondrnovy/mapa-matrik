@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "333",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/333",
+ "signature": "E 67",
+ "parish": "Pozlovice",
+ "records": {
+  "O": "1874–1922"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1875,
+   "by": "xerus"
+  },
+  {
+   "scan": 364,
+   "year": 1874,
+   "year_to": 1890,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "14264",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/14264",
+ "signature": "E 67",
+ "parish": "Mostkovice",
+ "records": {
+  "O": "1908–1949"
+ },
+ "points": [
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1928,
+   "by": "xerus"
+  },
+  {
+   "scan": 158,
+   "type": "iO",
+   "year": 1908,
+   "year_to": 1949,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

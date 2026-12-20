@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be93b1bc-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be93b1bc-f13c-102f-8255-0050568c0263",
+ "signature": "Št VI 16",
+ "parish": "Jívová",
+ "records": {
+  "O": "1848–1882"
+ },
+ "points": [
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1858,
+   "by": "xerus"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1873,
+   "by": "xerus"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1878,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

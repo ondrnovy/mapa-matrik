@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5785",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5785",
+ "signature": "E 67",
+ "parish": "Krumsín",
+ "records": {
+  "Z": "1842–1887"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1842,
+   "by": "xerus"
+  },
+  {
+   "scan": 136,
+   "type": "iN",
+   "year": 1842,
+   "year_to": 1887,
+   "by": "xerus"
+  },
+  {
+   "scan": 138,
+   "type": "iN",
+   "year": 1842,
+   "year_to": 1887,
+   "by": "xerus"
+  },
+  {
+   "scan": 139,
+   "type": "iN",
+   "year": 1842,
+   "year_to": 1887,
+   "by": "xerus"
+  },
+  {
+   "scan": 144,
+   "type": "iN",
+   "year": 1842,
+   "year_to": 1888,
+   "by": "xerus"
+  },
+  {
+   "scan": 250,
+   "type": "iZ",
+   "year": 1842,
+   "year_to": 1887,
+   "by": "xerus"
+  },
+  {
+   "scan": 255,
+   "type": "iZ",
+   "year": 1842,
+   "year_to": 1888,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

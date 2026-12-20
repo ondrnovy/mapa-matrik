@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1967",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1967",
+ "signature": "E 67",
+ "parish": "Slavkov u Brna",
+ "records": {
+  "Z": "1829–1880"
+ },
+ "points": [
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1842,
+   "by": "xerus"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1860,
+   "by": "xerus"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1869,
+   "by": "xerus"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1872,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

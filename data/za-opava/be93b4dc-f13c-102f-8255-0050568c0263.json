@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be93b4dc-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be93b4dc-f13c-102f-8255-0050568c0263",
+ "signature": "Št IV 21",
+ "parish": "Hnojice",
+ "records": {
+  "O": "1784–1882",
+  "iN": "1784–1882"
+ },
+ "points": [
+  {
+   "scan": 21,
+   "year": 1812,
+   "year_to": 1828,
+   "by": "xerus"
+  },
+  {
+   "scan": 152,
+   "year": 1784,
+   "year_to": 1843,
+   "by": "xerus"
+  },
+  {
+   "scan": 162,
+   "year": 1784,
+   "year_to": 1824,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

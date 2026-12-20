@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6067",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6067",
+ "signature": "E 67",
+ "parish": "Rozstání",
+ "records": {
+  "O": "1786–1815"
+ },
+ "points": [
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1811,
+   "by": "xerus"
+  },
+  {
+   "scan": 23,
+   "type": "iO",
+   "year": 1786,
+   "year_to": 1815,
+   "by": "xerus"
+  },
+  {
+   "scan": 24,
+   "type": "iO",
+   "year": 1786,
+   "year_to": 1815,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

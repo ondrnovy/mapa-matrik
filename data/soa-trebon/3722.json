@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3722",
+ "url": "https://digi.ceskearchivy.cz/3722",
+ "signature": "Horní Slatina 12",
+ "parish": "Horní Slatina",
+ "records": {
+  "iO": "1784–1854"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "iO",
+   "year": 1814,
+   "year_to": 1853,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

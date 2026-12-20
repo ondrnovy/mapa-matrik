@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "404222",
+ "url": "https://digi.ceskearchivy.cz/404222",
+ "signature": "Dačice",
+ "parish": "Dačice včetně Hradišťka",
+ "records": {
+  "iZ": "1864–1949"
+ },
+ "points": [
+  {
+   "scan": 33,
+   "year": 1864,
+   "year_to": 1885,
+   "by": "xerus"
+  },
+  {
+   "scan": 34,
+   "year": 1886,
+   "year_to": 1929,
+   "by": "xerus"
+  },
+  {
+   "scan": 65,
+   "year": 1870,
+   "year_to": 1881,
+   "by": "xerus"
+  },
+  {
+   "scan": 66,
+   "year": 1881,
+   "year_to": 1892,
+   "by": "xerus"
+  },
+  {
+   "scan": 67,
+   "year": 1892,
+   "year_to": 1903,
+   "by": "xerus"
+  },
+  {
+   "scan": 68,
+   "year": 1903,
+   "year_to": 1920,
+   "by": "xerus"
+  },
+  {
+   "scan": 69,
+   "year": 1920,
+   "year_to": 1940,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

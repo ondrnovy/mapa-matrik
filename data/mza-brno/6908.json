@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6908",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6908",
+ "signature": "Brtnice",
+ "parish": "Brtnice",
+ "records": {
+  "iN": "1804–1889"
+ },
+ "points": [
+  {
+   "scan": 143,
+   "year": 1833,
+   "year_to": 1850,
+   "by": "xerus"
+  },
+  {
+   "scan": 144,
+   "year": 1851,
+   "year_to": 1868,
+   "by": "xerus"
+  },
+  {
+   "scan": 145,
+   "year": 1868,
+   "year_to": 1879,
+   "by": "xerus"
+  },
+  {
+   "scan": 146,
+   "year": 1880,
+   "year_to": 1889,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

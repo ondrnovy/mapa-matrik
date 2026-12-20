@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5908",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5908",
+ "signature": "E 67",
+ "parish": "Plumlov",
+ "records": {
+  "iN": "1880–1900"
+ },
+ "points": [
+  {
+   "scan": 208,
+   "type": "N",
+   "year": 1899,
+   "by": "xerus"
+  },
+  {
+   "scan": 225,
+   "type": "iN",
+   "year": 1880,
+   "year_to": 1900,
+   "by": "xerus"
+  },
+  {
+   "scan": 239,
+   "type": "iN",
+   "year": 1880,
+   "year_to": 1900,
+   "by": "xerus"
+  },
+  {
+   "scan": 240,
+   "type": "iN",
+   "year": 1880,
+   "year_to": 1900,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

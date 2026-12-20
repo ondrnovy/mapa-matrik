@@ -1,0 +1,81 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be96d1d0-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be96d1d0-f13c-102f-8255-0050568c0263",
+ "signature": "D V 19",
+ "parish": "Charváty",
+ "records": {
+  "N": "1739–1784",
+  "O": "1739–1784",
+  "iN": "1739–1784",
+  "iO": "1739–1784",
+  "iZ": "1739–1742"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "year": 1745,
+   "year_to": 1774,
+   "by": "xerus"
+  },
+  {
+   "scan": 11,
+   "year": 1739,
+   "year_to": 1780,
+   "by": "xerus"
+  },
+  {
+   "scan": 12,
+   "year": 1781,
+   "year_to": 1782,
+   "by": "xerus"
+  },
+  {
+   "scan": 32,
+   "type": "iN",
+   "year": 1739,
+   "year_to": 1754,
+   "by": "xerus"
+  },
+  {
+   "scan": 33,
+   "type": "iN",
+   "year": 1754,
+   "year_to": 1767,
+   "by": "xerus"
+  },
+  {
+   "scan": 34,
+   "type": "iN",
+   "year": 1739,
+   "year_to": 1775,
+   "by": "xerus"
+  },
+  {
+   "scan": 61,
+   "year": 1742,
+   "year_to": 1784,
+   "by": "xerus"
+  },
+  {
+   "scan": 62,
+   "year": 1739,
+   "year_to": 1784,
+   "by": "xerus"
+  },
+  {
+   "scan": 63,
+   "year": 1739,
+   "year_to": 1783,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

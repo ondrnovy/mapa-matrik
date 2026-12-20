@@ -1,0 +1,104 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5570",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5570",
+ "signature": "E 67",
+ "parish": "Drahany",
+ "records": {
+  "iZ": "1885–1949"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1885,
+   "year_to": 1892,
+   "by": "xerus"
+  },
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1893,
+   "year_to": 1917,
+   "by": "xerus"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1918,
+   "year_to": 1948,
+   "by": "xerus"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1885,
+   "year_to": 1895,
+   "by": "xerus"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1896,
+   "year_to": 1935,
+   "by": "xerus"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1936,
+   "year_to": 1949,
+   "by": "xerus"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1885,
+   "year_to": 1888,
+   "by": "xerus"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1888,
+   "year_to": 1896,
+   "by": "xerus"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1896,
+   "year_to": 1908,
+   "by": "xerus"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1908,
+   "year_to": 1923,
+   "by": "xerus"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1923,
+   "year_to": 1947,
+   "by": "xerus"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1948,
+   "year_to": 1949,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

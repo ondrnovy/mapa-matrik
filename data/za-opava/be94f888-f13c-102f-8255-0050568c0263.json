@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be94f888-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be94f888-f13c-102f-8255-0050568c0263",
+ "signature": "Mh I 34",
+ "parish": "Mohelnice",
+ "records": {
+  "Z": "1721–1773"
+ },
+ "points": [
+  {
+   "scan": 332,
+   "type": "Z",
+   "year": 1736,
+   "by": "xerus"
+  },
+  {
+   "scan": 333,
+   "type": "Z",
+   "year": 1736,
+   "by": "xerus"
+  },
+  {
+   "scan": 337,
+   "type": "Z",
+   "year": 1756,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be923e4a-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be923e4a-f13c-102f-8255-0050568c0263",
+ "signature": "VB XIV 22",
+ "parish": "Velký Týnec",
+ "records": {
+  "N": "1694–1784",
+  "O": "1694–1770",
+  "iN": "1694–1784",
+  "iO": "1694–1770"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "iO",
+   "year": 1696,
+   "year_to": 1759,
+   "by": "xerus"
+  },
+  {
+   "scan": 29,
+   "type": "iO",
+   "year": 1717,
+   "year_to": 1770,
+   "by": "xerus"
+  },
+  {
+   "scan": 51,
+   "type": "iN",
+   "year": 1695,
+   "year_to": 1768,
+   "by": "xerus"
+  },
+  {
+   "scan": 52,
+   "type": "iN",
+   "year": 1768,
+   "year_to": 1784,
+   "by": "xerus"
+  },
+  {
+   "scan": 88,
+   "type": "iN",
+   "year": 1747,
+   "year_to": 1763,
+   "by": "xerus"
+  },
+  {
+   "scan": 89,
+   "type": "iN",
+   "year": 1763,
+   "year_to": 1781,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

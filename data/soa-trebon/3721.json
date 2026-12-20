@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3721",
+ "url": "https://digi.ceskearchivy.cz/3721",
+ "signature": "Horní Slatina 11",
+ "parish": "Horní Slatina",
+ "records": {
+  "iN": "1784–1837"
+ },
+ "points": [
+  {
+   "scan": 13,
+   "type": "iN",
+   "year": 1794,
+   "by": "xerus"
+  },
+  {
+   "scan": 14,
+   "type": "iN",
+   "year": 1795,
+   "by": "xerus"
+  },
+  {
+   "scan": 15,
+   "type": "iN",
+   "year": 1796,
+   "by": "xerus"
+  },
+  {
+   "scan": 16,
+   "type": "iN",
+   "year": 1796,
+   "year_to": 1797,
+   "by": "xerus"
+  },
+  {
+   "scan": 17,
+   "type": "iN",
+   "year": 1797,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6072",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6072",
+ "signature": "E 67",
+ "parish": "Rozstání",
+ "records": {
+  "Z": "1831–1859"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1837,
+   "by": "xerus"
+  },
+  {
+   "scan": 55,
+   "type": "iZ",
+   "year": 1831,
+   "year_to": 1859,
+   "by": "xerus"
+  },
+  {
+   "scan": 56,
+   "type": "iZ",
+   "year": 1831,
+   "year_to": 1859,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

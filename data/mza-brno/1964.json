@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1964",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1964",
+ "signature": "E 67",
+ "parish": "E 67",
+ "records": {
+  "Z": "1794–1836"
+ },
+ "points": [
+  {
+   "scan": 217,
+   "type": "Z",
+   "year": 1795,
+   "year_to": 1796,
+   "by": "xerus"
+  },
+  {
+   "scan": 234,
+   "type": "Z",
+   "year": 1815,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

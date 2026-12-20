@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7651",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7651",
+ "signature": "Nová Říše",
+ "parish": "Nová Říše",
+ "records": {
+  "N": "1799–1844"
+ },
+ "points": [
+  {
+   "scan": 13,
+   "year": 1799,
+   "year_to": 1842,
+   "by": "xerus"
+  },
+  {
+   "scan": 14,
+   "year": 1844,
+   "year_to": 1848,
+   "by": "xerus"
+  },
+  {
+   "scan": 34,
+   "year": 1799,
+   "year_to": 1808,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

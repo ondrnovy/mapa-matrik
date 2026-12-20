@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5567",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5567",
+ "signature": "E 67",
+ "parish": "Drahany",
+ "records": {
+  "iO": "1800–1885"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1800,
+   "year_to": 1842,
+   "by": "xerus"
+  },
+  {
+   "scan": 13,
+   "type": "iO",
+   "year": 1800,
+   "year_to": 1830,
+   "by": "xerus"
+  },
+  {
+   "scan": 32,
+   "type": "iO",
+   "year": 1800,
+   "year_to": 1815,
+   "by": "xerus"
+  },
+  {
+   "scan": 33,
+   "type": "iO",
+   "year": 1803,
+   "year_to": 1831,
+   "by": "xerus"
+  },
+  {
+   "scan": 34,
+   "type": "iO",
+   "year": 1820,
+   "year_to": 1846,
+   "by": "xerus"
+  },
+  {
+   "scan": 35,
+   "type": "iO",
+   "year": 1847,
+   "year_to": 1866,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

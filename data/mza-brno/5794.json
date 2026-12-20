@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5794",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5794",
+ "signature": "E 67",
+ "parish": "E 67",
+ "records": {
+  "N": "1785–1841",
+  "iN": "1785–1841"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1785,
+   "year_to": 1841,
+   "by": "xerus"
+  },
+  {
+   "scan": 12,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1841,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

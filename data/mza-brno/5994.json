@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5994",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5994",
+ "signature": "E 67",
+ "parish": "Prostějov – u sv",
+ "records": {
+  "iN": "1896–1900"
+ },
+ "points": [
+  {
+   "scan": 26,
+   "type": "iN",
+   "year": 1896,
+   "year_to": 1897,
+   "by": "xerus"
+  },
+  {
+   "scan": 27,
+   "type": "iN",
+   "year": 1897,
+   "year_to": 1898,
+   "by": "xerus"
+  },
+  {
+   "scan": 28,
+   "type": "iN",
+   "year": 1898,
+   "year_to": 1900,
+   "by": "xerus"
+  },
+  {
+   "scan": 29,
+   "type": "iN",
+   "year": 1900,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

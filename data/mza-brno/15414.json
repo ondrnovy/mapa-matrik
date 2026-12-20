@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "15414",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/15414",
+ "signature": "E 67",
+ "parish": "E 67",
+ "records": {
+  "iO": "1868–1942"
+ },
+ "points": [
+  {
+   "scan": 143,
+   "type": "iO",
+   "year": 1919,
+   "year_to": 1921,
+   "by": "xerus"
+  },
+  {
+   "scan": 144,
+   "type": "iO",
+   "year": 1921,
+   "year_to": 1922,
+   "by": "xerus"
+  },
+  {
+   "scan": 145,
+   "type": "iO",
+   "year": 1922,
+   "year_to": 1924,
+   "by": "xerus"
+  },
+  {
+   "scan": 146,
+   "type": "iO",
+   "year": 1924,
+   "year_to": 1925,
+   "by": "xerus"
+  },
+  {
+   "scan": 147,
+   "type": "iO",
+   "year": 1925,
+   "year_to": 1927,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

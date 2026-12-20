@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1952",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1952",
+ "signature": "E 67",
+ "parish": "E 67",
+ "records": {
+  "N": "1822–1856"
+ },
+ "points": [
+  {
+   "scan": 225,
+   "type": "N",
+   "year": 1825,
+   "by": "xerus"
+  },
+  {
+   "scan": 226,
+   "type": "N",
+   "year": 1825,
+   "year_to": 1826,
+   "by": "xerus"
+  },
+  {
+   "scan": 233,
+   "type": "N",
+   "year": 1828,
+   "by": "xerus"
+  },
+  {
+   "scan": 260,
+   "type": "N",
+   "year": 1837,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

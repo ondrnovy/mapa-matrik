@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "404161",
+ "url": "https://digi.ceskearchivy.cz/404161",
+ "signature": "Dačice",
+ "parish": "Dačice",
+ "records": {
+  "iO": "1864–1949"
+ },
+ "points": [
+  {
+   "scan": 19,
+   "year": 1864,
+   "year_to": 1924,
+   "by": "xerus"
+  },
+  {
+   "scan": 20,
+   "year": 1924,
+   "year_to": 1949,
+   "by": "xerus"
+  },
+  {
+   "scan": 34,
+   "year": 1864,
+   "year_to": 1882,
+   "by": "xerus"
+  },
+  {
+   "scan": 35,
+   "year": 1882,
+   "year_to": 1931,
+   "by": "xerus"
+  },
+  {
+   "scan": 43,
+   "year": 1866,
+   "year_to": 1933,
+   "by": "xerus"
+  },
+  {
+   "scan": 44,
+   "year": 1936,
+   "year_to": 1949,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

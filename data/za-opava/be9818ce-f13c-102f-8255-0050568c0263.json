@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be9818ce-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be9818ce-f13c-102f-8255-0050568c0263",
+ "signature": "Zá IX 8",
+ "parish": "Zvole",
+ "records": {
+  "O": "1707–1783"
+ },
+ "points": [
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1743,
+   "by": "xerus"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1751,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1997",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1997",
+ "signature": "mza_13180",
+ "parish": "neznámá",
+ "records": {
+  "N": "1731–1785"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "year": 1731,
+   "year_to": 1784,
+   "by": "xerus"
+  },
+  {
+   "scan": 19,
+   "year": 1731,
+   "year_to": 1781,
+   "by": "xerus"
+  },
+  {
+   "scan": 20,
+   "year": 1785,
+   "year_to": 1828,
+   "by": "xerus"
+  },
+  {
+   "scan": 54,
+   "year": 1765,
+   "year_to": 1780,
+   "by": "xerus"
+  },
+  {
+   "scan": 66,
+   "year": 1768,
+   "year_to": 1783,
+   "by": "xerus"
+  },
+  {
+   "scan": 67,
+   "year": 1784,
+   "year_to": 1808,
+   "by": "xerus"
+  },
+  {
+   "scan": 103,
+   "year": 1731,
+   "year_to": 1781,
+   "by": "xerus"
+  },
+  {
+   "scan": 111,
+   "year": 1731,
+   "year_to": 1781,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

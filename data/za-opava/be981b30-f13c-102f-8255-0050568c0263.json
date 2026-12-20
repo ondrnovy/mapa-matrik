@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be981b30-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be981b30-f13c-102f-8255-0050568c0263",
+ "signature": "Zá IX 12",
+ "parish": "Zá IX 12",
+ "records": {
+  "Z": "1707–1783"
+ },
+ "points": [
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1734,
+   "by": "xerus"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1751,
+   "by": "xerus"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1755,
+   "by": "xerus"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1755,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7604",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7604",
+ "signature": "Kostelní Myslová",
+ "parish": "Kostelní Myslová",
+ "records": {
+  "O": "1784–1860"
+ },
+ "points": [
+  {
+   "scan": 132,
+   "type": "O",
+   "year": 1794,
+   "by": "xerus"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1796,
+   "year_to": 1800,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

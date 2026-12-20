@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be94fc0c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be94fc0c-f13c-102f-8255-0050568c0263",
+ "signature": "Mh I 24",
+ "parish": "Mohelnice",
+ "records": {
+  "O": "1641–1683",
+  "Z": "1641–1652"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1656,
+   "by": "xerus"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1659,
+   "by": "xerus"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1643,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

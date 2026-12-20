@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2480",
+ "url": "https://digi.ceskearchivy.cz/2480",
+ "signature": "Budeč 3",
+ "parish": "Budeč",
+ "records": {
+  "N": "1784–1812"
+ },
+ "points": [
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1790,
+   "by": "xerus"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1793,
+   "by": "xerus"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1803,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:1f1b0d7c:14b5e388d23:-7f3c",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:1f1b0d7c:14b5e388d23:-7f3c",
+ "signature": "Št VIII 6",
+ "parish": "Moravská Huzová",
+ "records": {
+  "iZ": "1814–1949"
+ },
+ "points": [
+  {
+   "scan": 28,
+   "year": 1815,
+   "year_to": 1851,
+   "by": "xerus"
+  },
+  {
+   "scan": 29,
+   "year": 1851,
+   "year_to": 1947,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1983",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1983",
+ "signature": "mza_13164",
+ "parish": "neznámá",
+ "records": {
+  "N": "1768–1776",
+  "O": "1768–1776",
+  "Z": "1768–1776"
+ },
+ "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1773,
+   "by": "xerus"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1773,
+   "by": "xerus"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1768,
+   "by": "xerus"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1775,
+   "by": "xerus"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1775,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

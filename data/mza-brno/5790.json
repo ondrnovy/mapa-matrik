@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5790",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5790",
+ "signature": "E 67",
+ "parish": "Krumsín",
+ "records": {
+  "Z": "1785–1846"
+ },
+ "points": [
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1836,
+   "by": "xerus"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1840,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

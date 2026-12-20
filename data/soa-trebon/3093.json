@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3093",
+ "url": "https://digi.ceskearchivy.cz/3093",
+ "signature": "Dačice",
+ "parish": "Dačice",
+ "records": {
+  "N": "1793–1899",
+  "O": "1801–1904",
+  "Z": "1793–1902"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1830,
+   "by": "xerus"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1794,
+   "by": "xerus"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1800,
+   "by": "xerus"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1805,
+   "by": "xerus"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1827,
+   "by": "xerus"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1829,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

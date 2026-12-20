@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10298",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10298",
+ "signature": "E 67",
+ "parish": "Slavkov u Brna",
+ "records": {
+  "N": "1857–1911"
+ },
+ "points": [
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1909,
+   "by": "xerus"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1911,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

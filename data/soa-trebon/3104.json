@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3104",
+ "url": "https://digi.ceskearchivy.cz/3104",
+ "signature": "dacice_19_i_n",
+ "parish": "neznámá",
+ "records": {
+  "N": "1757–1765"
+ },
+ "points": [
+  {
+   "scan": 30,
+   "year": 1757,
+   "year_to": 1765,
+   "by": "xerus"
+  },
+  {
+   "scan": 31,
+   "year": 1765,
+   "year_to": 1774,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

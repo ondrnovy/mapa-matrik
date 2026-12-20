@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be989470-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be989470-f13c-102f-8255-0050568c0263",
+ "signature": "R VIII 6",
+ "parish": "Moravský Kočov",
+ "records": {
+  "iN": "1807–1940"
+ },
+ "points": [
+  {
+   "scan": 35,
+   "year": 1823,
+   "year_to": 1846,
+   "by": "xerus"
+  },
+  {
+   "scan": 36,
+   "year": 1846,
+   "year_to": 1899,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

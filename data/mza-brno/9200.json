@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9200",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9200",
+ "signature": "E 67",
+ "parish": "Záhlinice",
+ "records": {
+  "O": "1784–1865"
+ },
+ "points": [
+  {
+   "scan": 60,
+   "year": 1784,
+   "year_to": 1856,
+   "by": "xerus"
+  },
+  {
+   "scan": 70,
+   "year": 1784,
+   "year_to": 1856,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

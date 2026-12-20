@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be971096-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be971096-f13c-102f-8255-0050568c0263",
+ "signature": "Bu XI 10",
+ "parish": "Stará Voda",
+ "records": {
+  "Z": "1785–1872"
+ },
+ "points": [
+  {
+   "scan": 27,
+   "year": 1785,
+   "year_to": 1872,
+   "by": "xerus"
+  },
+  {
+   "scan": 33,
+   "year": 1808,
+   "year_to": 1856,
+   "by": "xerus"
+  },
+  {
+   "scan": 34,
+   "year": 1786,
+   "year_to": 1872,
+   "by": "xerus"
+  },
+  {
+   "scan": 35,
+   "year": 1815,
+   "year_to": 1870,
+   "by": "xerus"
+  },
+  {
+   "scan": 48,
+   "year": 1785,
+   "year_to": 1872,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8495",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8495",
+ "signature": "Urbanov",
+ "parish": "Urbanov",
+ "records": {
+  "Z": "1723–1784"
+ },
+ "points": [
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1758,
+   "by": "xerus"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1760,
+   "by": "xerus"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1769,
+   "by": "xerus"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1777,
+   "by": "xerus"
+  },
+  {
+   "scan": 189,
+   "type": "O",
+   "year": 1756,
+   "by": "xerus"
+  },
+  {
+   "scan": 228,
+   "type": "O",
+   "year": 1782,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

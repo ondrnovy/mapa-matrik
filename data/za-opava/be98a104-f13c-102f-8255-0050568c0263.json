@@ -1,0 +1,80 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be98a104-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be98a104-f13c-102f-8255-0050568c0263",
+ "signature": "Št VI 26",
+ "parish": "Jívová",
+ "records": {
+  "iZ": "1827–1949"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "year": 1827,
+   "year_to": 1852,
+   "by": "xerus"
+  },
+  {
+   "scan": 3,
+   "year": 1852,
+   "year_to": 1887,
+   "by": "xerus"
+  },
+  {
+   "scan": 4,
+   "year": 1888,
+   "year_to": 1946,
+   "by": "xerus"
+  },
+  {
+   "scan": 14,
+   "year": 1827,
+   "year_to": 1902,
+   "by": "xerus"
+  },
+  {
+   "scan": 15,
+   "year": 1903,
+   "year_to": 1948,
+   "by": "xerus"
+  },
+  {
+   "scan": 22,
+   "year": 1827,
+   "year_to": 1842,
+   "by": "xerus"
+  },
+  {
+   "scan": 23,
+   "year": 1842,
+   "year_to": 1866,
+   "by": "xerus"
+  },
+  {
+   "scan": 24,
+   "year": 1867,
+   "year_to": 1889,
+   "by": "xerus"
+  },
+  {
+   "scan": 25,
+   "year": 1890,
+   "year_to": 1917,
+   "by": "xerus"
+  },
+  {
+   "scan": 26,
+   "year": 1918,
+   "year_to": 1949,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

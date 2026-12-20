@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be929b92-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be929b92-f13c-102f-8255-0050568c0263",
+ "signature": "VB I 13",
+ "parish": "Velká Bystřice včetně Přáslavic",
+ "records": {
+  "N": "1884–1891"
+ },
+ "points": [
+  {
+   "scan": 157,
+   "type": "N",
+   "year": 1886,
+   "by": "xerus"
+  },
+  {
+   "scan": 177,
+   "type": "N",
+   "year": 1888,
+   "by": "xerus"
+  },
+  {
+   "scan": 194,
+   "type": "N",
+   "year": 1890,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

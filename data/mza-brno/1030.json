@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1030",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1030",
+ "signature": "Velké Meziříčí",
+ "parish": "Velké Meziříčí",
+ "records": {
+  "iZ": "1902–1933"
+ },
+ "points": [
+  {
+   "scan": 77,
+   "year": 1902,
+   "year_to": 1933,
+   "by": "xerus"
+  },
+  {
+   "scan": 78,
+   "year": 1902,
+   "year_to": 1933,
+   "by": "xerus"
+  },
+  {
+   "scan": 79,
+   "year": 1902,
+   "year_to": 1933,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

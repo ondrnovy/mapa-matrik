@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be96d144-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be96d144-f13c-102f-8255-0050568c0263",
+ "signature": "D V 20",
+ "parish": "Charváty",
+ "records": {
+  "N": "1784–1840"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "year": 1787,
+   "year_to": 1835,
+   "by": "xerus"
+  },
+  {
+   "scan": 57,
+   "year": 1784,
+   "year_to": 1810,
+   "by": "xerus"
+  },
+  {
+   "scan": 58,
+   "year": 1811,
+   "year_to": 1824,
+   "by": "xerus"
+  },
+  {
+   "scan": 59,
+   "year": 1824,
+   "year_to": 1839,
+   "by": "xerus"
+  },
+  {
+   "scan": 60,
+   "year": 1840,
+   "by": "xerus"
+  },
+  {
+   "scan": 169,
+   "year": 1784,
+   "year_to": 1818,
+   "by": "xerus"
+  },
+  {
+   "scan": 170,
+   "year": 1832,
+   "year_to": 1840,
+   "by": "xerus"
+  },
+  {
+   "scan": 171,
+   "year": 1816,
+   "year_to": 1831,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

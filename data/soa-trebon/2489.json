@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2489",
+ "url": "https://digi.ceskearchivy.cz/2489",
+ "signature": "Budeč 12",
+ "parish": "Budeč",
+ "records": {
+  "Z": "1873–1924"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1873,
+   "by": "xerus"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1876,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

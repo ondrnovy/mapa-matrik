@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "15219",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/15219",
+ "signature": "E 67",
+ "parish": "Luhačovice",
+ "records": {
+  "Z": "1906–1949"
+ },
+ "points": [
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1920,
+   "by": "xerus"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1925,
+   "by": "xerus"
+  },
+  {
+   "scan": 180,
+   "year": 1906,
+   "year_to": 1931,
+   "by": "xerus"
+  },
+  {
+   "scan": 181,
+   "year": 1931,
+   "year_to": 1949,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

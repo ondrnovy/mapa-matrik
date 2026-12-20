@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5865",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5865",
+ "signature": "mza_9397",
+ "parish": "neznámá",
+ "records": {
+  "O": "1785–1817",
+  "iO": "1785–1817"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1793,
+   "by": "xerus"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1799,
+   "by": "xerus"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1817,
+   "by": "xerus"
+  },
+  {
+   "scan": 26,
+   "type": "iO",
+   "year": 1785,
+   "year_to": 1826,
+   "by": "xerus"
+  },
+  {
+   "scan": 27,
+   "type": "iO",
+   "year": 1785,
+   "year_to": 1826,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

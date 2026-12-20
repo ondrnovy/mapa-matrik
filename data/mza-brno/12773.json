@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "12773",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/12773",
+ "signature": "E 67",
+ "parish": "E 67",
+ "records": {
+  "Z": "1900–1949"
+ },
+ "points": [
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1916,
+   "by": "xerus"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1927,
+   "by": "xerus"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1938,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

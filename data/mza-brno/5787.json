@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5787",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5787",
+ "signature": "mza_9215",
+ "parish": "neznámá",
+ "records": {
+  "N": "1862–1872"
+ },
+ "points": [
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1872,
+   "by": "xerus"
+  },
+  {
+   "scan": 109,
+   "year": 1862,
+   "year_to": 1877,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

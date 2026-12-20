@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1029",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1029",
+ "signature": "Velké Meziříčí",
+ "parish": "Velké Meziříčí",
+ "records": {
+  "iO": "1886–1913"
+ },
+ "points": [
+  {
+   "scan": 67,
+   "year": 1886,
+   "year_to": 1913,
+   "by": "xerus"
+  },
+  {
+   "scan": 68,
+   "year": 1886,
+   "year_to": 1913,
+   "by": "xerus"
+  },
+  {
+   "scan": 69,
+   "year": 1886,
+   "year_to": 1913,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}

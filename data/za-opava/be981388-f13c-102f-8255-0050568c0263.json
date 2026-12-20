@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be981388-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be981388-f13c-102f-8255-0050568c0263",
+ "signature": "Zá VIII 14",
+ "parish": "Rohle",
+ "records": {
+  "iN": "1720–1787"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "year": 1721,
+   "year_to": 1734,
+   "by": "xerus"
+  },
+  {
+   "scan": 7,
+   "year": 1734,
+   "year_to": 1757,
+   "by": "xerus"
+  },
+  {
+   "scan": 8,
+   "year": 1757,
+   "year_to": 1771,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-20"
+  }
+ ]
+}
