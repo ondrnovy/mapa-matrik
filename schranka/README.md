@@ -18,6 +18,10 @@ takže nesmysl nebo spam skončí jako zamítnutý PR.
 - zápisy: archivy indexu `portafontium`, `soapraha`, `ahmp`, `vca`, `mza`, `zaopava`, `soatrebon`, formát řádku indexu,
   lhůty (narození 100 let, sňatky a úmrtí 75 let), `cetl` s modelem/effortem, jistota; u Porta fontium snímek jako
   pořadí v prohlížeči portálu, ne číslo souboru (`0740-z` odmítne);
+- zápisy: datum ve tvaru indexu (`1756-01-14`, `1757-04`, `~1723`, rozsah `1756–1758` nebo `1786/1787`); z data
+  s `[?]` na konci otazník odebere a do `ostatni` připíše „datum čteno nejistě“;
+- zápisy: e-mail, telefon nebo cestu na disk v kterémkoli poli odmítne – do `cetl` patří jméno nebo přezdívka
+  a model/effort, ne adresa;
 - duplicity: bod, který v knize už je, se nepřidá; řádek indexu se stejným snímkem, datem a druhem jen tehdy, když ho
   četl jiný člověk nebo jiný model (`cetl` bez data) – nezávislé druhé čtení jde vedle prvního.
 
@@ -33,6 +37,9 @@ takže nesmysl nebo spam skončí jako zamítnutý PR.
 ```
 
 Nepovinně:
+- u zápisu `"text": "…"` – celý zápis doslovně, konec každého řádku zápisu `|` (do 4000 znaků; formát v `docs/FORMAT.md`
+  indexu). Index ho od 20. 12. 2026 u čtení jazykovým modelem vyžaduje, bez něj PR neprojde jeho kontrolou. Schránka
+  ho zapíše do sloupce `text` a hlavičku souboru o něj rozšíří;
 - `"klic": "…"` – náhodný řetězec 32–128 znaků (A–Z, a–z, 0–9, `_`, `-`), který si klient vytvoří jednou a nikde
   neukazuje. Schránka z něj spočítá pseudonym (HMAC se svým tajemstvím `PSEUDONYM_TAJEMSTVI`) a zapíše ho do popisu
   PR (`<!-- prispevatel: <pseudonym> -->`): index podle něj rozliší přispěvatele, kteří všichni posílají pod účtem

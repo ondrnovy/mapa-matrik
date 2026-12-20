@@ -15,6 +15,15 @@ test("ověření: lhůty, formát, neznámé archivy", () => {
   chyba({ zapisy: [{ ...ZAPIS, typ: "N", datum: "1930-01-01" }] }, /mladší než 100/);
   chyba({ zapisy: [{ ...ZAPIS, osoby: "a\tb" }] }, /tabulátorů/);
   chyba({ zapisy: [{ ...ZAPIS, cetl: "Claude" }] }, /model\/effort/);
+  chyba({ zapisy: [{ ...ZAPIS, cetl: "jan.novak@example.com + claude-opus-5-5/high" }] }, /pole cetl: e-mail/);
+  chyba({ zapisy: [{ ...ZAPIS, ostatni: "volat +420 601 234 567" }] }, /pole ostatni: e-mail/);
+  chyba({ zapisy: [{ ...ZAPIS, nazev: "/Users/jan/kniha" }] }, /pole nazev: e-mail/);
+  chyba({ zapisy: [{ ...ZAPIS, datum: "12. 3. 1817" }] }, /datum 12\. 3\. 1817/);
+  chyba({ zapisy: [{ ...ZAPIS, datum: "1817-13-01" }] }, /datum 1817-13-01/);
+  const nejiste = overPrispevek({ zapisy: [{ ...ZAPIS, datum: "1806-05-10 [?]" }, { ...ZAPIS, datum: "1739 [?]", ostatni: "" },
+    { ...ZAPIS, datum: "1786/1787" }, { ...ZAPIS, datum: "~1723" }] }, 2026).zapisy.map(z => z.radek);
+  assert.deepEqual(nejiste.map(r => r.datum), ["1806-05-10", "1739", "1786/1787", "~1723"]);
+  assert.deepEqual(nejiste.map(r => r.ostatni), ["záškrt; datum čteno nejistě", "datum čteno nejistě", "záškrt", "záškrt"]);
   chyba({ body: [{ ...BOD, archive: "mza" }] }, /nezná/);
   chyba({ body: [{ ...BOD, portal_id: "../x" }] }, /portal_id/);
   chyba({ body: [{ ...BOD, url: "https://zlo.example/x" }] }, /portál archivu/);
@@ -71,6 +80,19 @@ function falesnyGitHub({ vetve = {}, otevrene = {}, navic = {} } = {}) {
 }
 
 const ENV = { GITHUB_TOKEN: "x", REPO_MAPA: "ondrnovy/mapa-matrik", REPO_INDEXU: "pe-pan/matriky-index", FORK_INDEXU: "ondrnovy/matriky-index" };
+
+test("řádky indexu: doslovný text zápisu rozšíří hlavičku", () => {
+  const stary = "snimek\tdatum\ttyp\tobec\tosoby\tostatni\tjistota\tcetl\todkaz\n1\t1800-01-01\tN\tA\tdítě: X\t\tvysoká\tJan 2026-01-01\t\n";
+  const radek = overPrispevek({ zapisy: [{ ...ZAPIS, text: "Die 17 Jan:|obiit Udalricus" }] }, 2026).zapisy[0].radek;
+  const { tsv } = pridejRadky(stary, [radek, { ...radek, snimek: "75", text: undefined }]);
+  const radky = tsv.replace(/\n$/, "").split("\n").map(l => l.split("\t"));
+  assert.equal(radky[0][9], "text");
+  assert.equal(radky[1].length, 9);
+  assert.equal(radky[2][9], "Die 17 Jan:|obiit Udalricus");
+  assert.equal(radky[3].length, 9);
+  assert.equal(pridejRadky(null, [{ ...radek, text: undefined }]).tsv.split("\n")[0].split("\t").length, 9);
+  assert.throws(() => overPrispevek({ zapisy: [{ ...ZAPIS, text: "a\nb" }] }, 2026), /pole text/);
+});
 
 test("celý požadavek: dva PR", async () => {
   const { fetchFn, volani } = falesnyGitHub();

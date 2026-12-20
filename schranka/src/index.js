@@ -30,8 +30,11 @@ const LHUTA = { N: 100, O: 75, Z: 75 };
 const ID = /^[a-z0-9][a-z0-9-]{0,80}$/;
 const ID_MAPY = /^[A-Za-z0-9][A-Za-z0-9-]{0,80}$/;
 const UUID_ARCHIVY = new Set(["soa-zamrsk", "za-opava", "soa-litomerice"]);
-const TEXT = /^[^\t\r\n]{0,600}$/;
 const ROZSAH = /^(\d{4})(?:\s*[–-]\s*(\d{4}))?$/;
+const DEN = String.raw`~?\d{4}(?:-(?:0[1-9]|1[0-2])(?:-(?:0[1-9]|[12]\d|3[01]))?)?`;
+const DATUM = new RegExp(`^${DEN}(?:[–/]${DEN})?$`);
+const NEJISTE_DATUM = /^(.*?)\s*\[\?\]$/;
+const OSOBNI = /[\p{L}\p{N}_.+-]+@[\p{L}\p{N}_-]+\.[a-z]{2,}|\+42[01] ?\d{3} ?\d{3} ?\d{3}|\b[67]\d{2} \d{3} \d{3}\b|(?<![a-z])[a-z]:[\\/](?![\\/])|\/Users\/|\/home\//iu;
 
 export class Chyba extends Error {
   constructor(kod, zprava) { super(zprava); this.kod = kod; }
@@ -39,7 +42,7 @@ export class Chyba extends Error {
 
 function text(v, pole, max = 600) {
   if (v === undefined || v === null || v === "") return undefined;
-  if (typeof v !== "string" || v.length > max || !TEXT.test(v)) throw new Chyba(400, `pole ${pole}: text bez tabulátorů a nových řádků, nejvýš ${max} znaků`);
+  if (typeof v !== "string" || v.length > max || /[\t\r\n]/.test(v)) throw new Chyba(400, `pole ${pole}: text bez tabulátorů a nových řádků, nejvýš ${max} znaků`);
   return v.trim();
 }
 
@@ -135,7 +138,11 @@ export function overZapis(z, letos) {
   const kniha = String(z.kniha || "");
   if (!ID.test(kniha)) throw new Chyba(400, "kniha: malá písmena, číslice, pomlčky");
   if (!["N", "O", "Z"].includes(z.typ)) throw new Chyba(400, "typ zápisu N, O nebo Z");
-  const datum = text(z.datum, "datum", 20);
+  const nejiste = (text(z.datum, "datum", 20) || "").match(NEJISTE_DATUM);
+  const datum = nejiste ? nejiste[1] : text(z.datum, "datum", 20);
+  if (datum && !DATUM.test(datum)) {
+    throw new Chyba(400, `datum ${datum}: 1756-01-14, 1757-04, ~1723 nebo rozsah 1756–1758; neznámý den vynech, nejisté čtení patří do ostatni`);
+  }
   const roky = [...(datum || "").matchAll(/(?<!\d)(1\d{3}|20\d{2})(?!\d)/g)].map(m => Number(m[1]));
   const rok = roky.length ? Math.max(...roky) : 0;
   if (!rok || rok < 1500) throw new Chyba(400, "datum zápisu s rokem (1817-03-12, 1817-03, ~1817)");
@@ -143,8 +150,9 @@ export function overZapis(z, letos) {
   const radek = {
     snimek: text(String(z.snimek ?? ""), "snimek", 20), datum, typ: z.typ,
     obec: text(z.obec, "obec", 120) || "", osoby: text(z.osoby, "osoby"), ostatni: text(z.ostatni, "ostatni") || "",
-    jistota: text(z.jistota, "jistota", 20), cetl: text(z.cetl, "cetl", 200),
+    jistota: text(z.jistota, "jistota", 20), cetl: text(z.cetl, "cetl", 200), text: text(z.text, "text", 4000),
   };
+  if (nejiste) radek.ostatni = [radek.ostatni, "datum čteno nejistě"].filter(Boolean).join("; ");
   if (!radek.snimek) throw new Chyba(400, "zápis potřebuje snímek");
   if (archiv === "portafontium" && /\d{4}-[a-z]/.test(radek.snimek)) {
     throw new Chyba(400, `snímek ${radek.snimek}: u Porta fontium je snímek pořadí v prohlížeči portálu, ne číslo souboru`);
@@ -154,6 +162,11 @@ export function overZapis(z, letos) {
   if (!/[a-z][a-z0-9.-]*\/[a-z0-9]+/i.test(radek.cetl || "")) throw new Chyba(400, "cetl musí obsahovat model/effort (např. claude-opus-5-5/high)");
   const nazev = text(z.nazev, "nazev", 200);
   const url = text(z.url, "url", 300);
+  for (const [pole, v] of Object.entries({ ...radek, nazev, url })) {
+    if (OSOBNI.test(v || "")) {
+      throw new Chyba(400, `pole ${pole}: e-mail, telefon ani cesta na disk do veřejného indexu nepatří (v cetl stačí jméno nebo přezdívka a model/effort)`);
+    }
+  }
   return { archiv, kniha, radek, nazev, url };
 }
 
@@ -231,7 +244,10 @@ export function pridejRadky(tsv, radky) {
   for (const r of radky) {
     const klic = [r.snimek, r.datum, r.typ].join("\t");
     if (lines.some(l => l.startsWith(klic + "\t") && ctenar(l.split("\t")[iCetl]) === ctenar(r.cetl))) continue;
-    lines.push(HLAVICKA.map(k => r[k] || "").join("\t"));
+    if (r.text && lines[0] === HLAVICKA.join("\t")) lines[0] += "\ttext";
+    const sloupce = HLAVICKA.map(k => r[k] || "");
+    if (r.text && lines[0].split("\t")[HLAVICKA.length] === "text") sloupce.push(r.text);
+    lines.push(sloupce.join("\t"));
     pridano++;
   }
   return { tsv: lines.join("\n") + "\n", pridano };
