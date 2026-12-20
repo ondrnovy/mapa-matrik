@@ -19,6 +19,29 @@
  },
  "points": [
   {
+   "scan": 1,
+   "type": "Z",
+   "year": 1853,
+   "months": "I",
+   "page": "fol. 1",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 2,
+   "type": "Z",
+   "year": 1853,
+   "page": "fol. 2–3",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1853,
+   "year_to": 1854,
+   "page": "fol. 4–5",
+   "by": "strbackatomas"
+  },
+  {
    "scan": 38,
    "type": "Z",
    "year": 1866,
@@ -122,6 +145,14 @@
    "by": "strbackatomas"
   },
   {
+   "scan": 112,
+   "type": "Z",
+   "year": 1890,
+   "months": "IV–VII",
+   "page": "str. 217–218",
+   "by": "strbackatomas"
+  },
+  {
    "scan": 117,
    "type": "Z",
    "year": 1891,
@@ -134,6 +165,20 @@
    "year": 1891,
    "year_to": 1892,
    "page": "229–230",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 143,
+   "type": "Z",
+   "year": 1853,
+   "year_to": 1894,
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 144,
+   "type": "Z",
+   "year": 1888,
+   "year_to": 1894,
    "by": "strbackatomas"
   },
   {
@@ -205,6 +250,10 @@
   {
    "by": "strbackatomas",
    "date": "2026-12-05"
+  },
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-20"
   }
  ]
 }

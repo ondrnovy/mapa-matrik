@@ -28,6 +28,31 @@
  ],
  "points": [
   {
+   "scan": 3,
+   "type": "N",
+   "year": 1762,
+   "months": "I–III",
+   "page": "fol. 1",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1762,
+   "months": "IV–IX",
+   "page": "fol. 1B–2",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1762,
+   "year_to": 1763,
+   "months": "IX–IV",
+   "page": "fol. 2B–3",
+   "by": "strbackatomas"
+  },
+  {
    "scan": 6,
    "type": "N",
    "year": 1763,
@@ -289,6 +314,14 @@
    "by": "strbackatomas"
   },
   {
+   "scan": 41,
+   "type": "N",
+   "year": 1778,
+   "months": "IX–X",
+   "page": "fol. 38B–39",
+   "by": "strbackatomas"
+  },
+  {
    "scan": 42,
    "type": "N",
    "year": 1778,
@@ -301,6 +334,38 @@
    "type": "N",
    "year": 1779,
    "months": "I",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1779,
+   "months": "VII–X",
+   "page": "fol. 42B–43",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1780,
+   "months": "III–V",
+   "page": "fol. 47B–48",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1780,
+   "months": "V–VIII",
+   "page": "fol. 48B–49",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1780,
+   "months": "VIII–XI",
+   "page": "fol. 49B–50",
    "by": "strbackatomas"
   },
   {
@@ -417,6 +482,27 @@
    "by": "strbackatomas"
   },
   {
+   "scan": 202,
+   "type": "N",
+   "year": 1762,
+   "year_to": 1784,
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 194,
+   "type": "iN",
+   "year": 1762,
+   "year_to": 1782,
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 198,
+   "type": "iN",
+   "year": 1763,
+   "year_to": 1795,
+   "by": "strbackatomas"
+  },
+  {
    "scan": 199,
    "type": "iN",
    "letters": "G",
@@ -491,6 +577,13 @@
    "by": "FiikCz"
   },
   {
+   "scan": 206,
+   "type": "iN",
+   "year": 1762,
+   "year_to": 1773,
+   "by": "strbackatomas"
+  },
+  {
    "scan": 208,
    "type": "iN",
    "letters": "M, N",
@@ -509,9 +602,24 @@
    "by": "FiikCz"
   },
   {
+   "scan": 213,
+   "type": "iN",
+   "year": 1762,
+   "year_to": 1770,
+   "by": "strbackatomas"
+  },
+  {
    "scan": 214,
    "type": "iN",
    "letters": "S",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 217,
+   "type": "iN",
+   "year": 1762,
+   "year_to": 1784,
+   "letters": "T",
    "by": "strbackatomas"
   },
   {
@@ -684,10 +792,45 @@
    "by": "strbackatomas"
   },
   {
+   "scan": 247,
+   "type": "O",
+   "year": 1783,
+   "months": "I–XII",
+   "by": "strbackatomas"
+  },
+  {
    "scan": 250,
    "type": "Z",
    "year": 1762,
    "year_to": 1763,
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 261,
+   "type": "Z",
+   "year": 1770,
+   "year_to": 1771,
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 262,
+   "type": "Z",
+   "year": 1771,
+   "year_to": 1772,
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 263,
+   "type": "Z",
+   "year": 1772,
+   "months": "V–IX",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 264,
+   "type": "Z",
+   "year": 1772,
+   "year_to": 1773,
    "by": "strbackatomas"
   },
   {
@@ -964,6 +1107,33 @@
    "place": "Hovězí",
    "note": "začátek úmrtní matriky obce Hovězí od IX 1784",
    "by": "strbackatomas"
+  },
+  {
+   "scan": 298,
+   "type": "Z",
+   "year": 1785,
+   "place": "Hovězí",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 299,
+   "type": "Z",
+   "year": 1786,
+   "place": "Hovězí",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 306,
+   "type": "Z",
+   "year": 1787,
+   "place": "Hovězí",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 309,
+   "type": "Z",
+   "year": 1788,
+   "by": "strbackatomas"
   }
  ],
  "sources": [
@@ -982,6 +1152,10 @@
   {
    "by": "strbackatomas",
    "date": "2026-12-05"
+  },
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-20"
   }
  ]
 }

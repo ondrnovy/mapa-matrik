@@ -19,6 +19,54 @@
  },
  "points": [
   {
+   "scan": 12,
+   "type": "Z",
+   "year": 1809,
+   "months": "VIII–XII",
+   "page": "20–21",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1810,
+   "months": "II–IV",
+   "page": "fol. 24–25",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1812,
+   "months": "III–IV",
+   "page": "fol. 34–35",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1812,
+   "months": "V–VI",
+   "page": "fol. 36–37",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1812,
+   "months": "VIII–XII",
+   "page": "fol. 38–39",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1813,
+   "months": "I–II",
+   "page": "fol. 40–41",
+   "by": "strbackatomas"
+  },
+  {
    "scan": 23,
    "type": "Z",
    "year": 1813,
@@ -37,6 +85,13 @@
    "type": "Z",
    "year": 1823,
    "page": "84–85",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1832,
+   "page": "fol. 108–109",
    "by": "strbackatomas"
   },
   {
@@ -76,6 +131,14 @@
    "by": "strbackatomas"
   },
   {
+   "scan": 122,
+   "type": "Z",
+   "year": 1846,
+   "months": "III",
+   "page": "pag. 241–242",
+   "by": "strbackatomas"
+  },
+  {
    "scan": 126,
    "type": "Z",
    "page": "249–250",
@@ -102,6 +165,27 @@
    "by": "strbackatomas"
   },
   {
+   "scan": 156,
+   "type": "iZ",
+   "year": 1807,
+   "year_to": 1832,
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 157,
+   "type": "iZ",
+   "year": 1833,
+   "year_to": 1852,
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 159,
+   "type": "iZ",
+   "year": 1807,
+   "year_to": 1852,
+   "by": "strbackatomas"
+  },
+  {
    "scan": 162,
    "type": "iZ",
    "year": 1807,
@@ -118,9 +202,60 @@
    "by": "strbackatomas"
   },
   {
+   "scan": 164,
+   "type": "iZ",
+   "year": 1807,
+   "year_to": 1811,
+   "letters": "B",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 165,
+   "type": "iZ",
+   "year": 1811,
+   "year_to": 1833,
+   "letters": "B",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 166,
+   "type": "iZ",
+   "year": 1807,
+   "year_to": 1852,
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 167,
+   "type": "iZ",
+   "year": 1807,
+   "year_to": 1852,
+   "by": "strbackatomas"
+  },
+  {
    "scan": 170,
    "type": "iZ",
    "letters": "D",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 172,
+   "type": "iZ",
+   "year": 1807,
+   "year_to": 1852,
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 173,
+   "type": "iZ",
+   "year": 1807,
+   "year_to": 1852,
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 174,
+   "type": "iZ",
+   "year": 1807,
+   "year_to": 1852,
    "by": "strbackatomas"
   },
   {
@@ -136,6 +271,13 @@
    "letters": "T",
    "note": "rejstřík T na levé straně",
    "by": "strbackatomas"
+  },
+  {
+   "scan": 178,
+   "type": "iZ",
+   "year": 1848,
+   "year_to": 1852,
+   "by": "strbackatomas"
   }
  ],
  "sources": [
@@ -146,6 +288,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-24"
+  },
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-20"
   }
  ]
 }

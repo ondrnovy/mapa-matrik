@@ -83,6 +83,30 @@
    "by": "FiikCz"
   },
   {
+   "scan": 26,
+   "type": "iN",
+   "year": 1820,
+   "year_to": 1826,
+   "page": "rejstřík M (str. 36–37)",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 27,
+   "type": "iN",
+   "year": 1827,
+   "year_to": 1834,
+   "page": "rejstřík M (str. 37–38)",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 30,
+   "type": "iN",
+   "year": 1791,
+   "year_to": 1834,
+   "page": "rejstřík O (str. 41–42)",
+   "by": "strbackatomas"
+  },
+  {
    "scan": 31,
    "type": "iN",
    "letters": "O",
@@ -211,12 +235,34 @@
    "type": "iN",
    "letters": "Z",
    "by": "FiikCz"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1796,
+   "year_to": 1811,
+   "months": "I–VIII",
+   "page": "str. 35–36 (rejstřík M)",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1812,
+   "year_to": 1821,
+   "months": "IV–III",
+   "page": "str. 36 (rejstřík M)",
+   "by": "strbackatomas"
   }
  ],
  "sources": [
   {
    "by": "FiikCz",
    "date": "2026-11-24"
+  },
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-20"
   }
  ]
 }

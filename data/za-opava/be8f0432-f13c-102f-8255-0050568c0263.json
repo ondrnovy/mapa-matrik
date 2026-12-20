@@ -19,6 +19,14 @@
  },
  "points": [
   {
+   "scan": 6,
+   "type": "Z",
+   "year": 1895,
+   "months": "IX–XI",
+   "page": "str. 10–11",
+   "by": "strbackatomas"
+  },
+  {
    "scan": 8,
    "type": "Z",
    "year": 1896,
@@ -135,6 +143,27 @@
    "by": "strbackatomas"
   },
   {
+   "scan": 215,
+   "type": "Z",
+   "year": 1895,
+   "year_to": 1909,
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 216,
+   "type": "Z",
+   "year": 1909,
+   "year_to": 1924,
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 218,
+   "type": "Z",
+   "year": 1895,
+   "year_to": 1924,
+   "by": "strbackatomas"
+  },
+  {
    "scan": 207,
    "type": "iZ",
    "year": 1895,
@@ -198,6 +227,13 @@
    "by": "strbackatomas"
   },
   {
+   "scan": 221,
+   "type": "iZ",
+   "year": 1895,
+   "year_to": 1924,
+   "by": "strbackatomas"
+  },
+  {
    "scan": 222,
    "type": "iZ",
    "letters": "Š",
@@ -224,6 +260,10 @@
   {
    "by": "strbackatomas",
    "date": "2026-12-06"
+  },
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-20"
   }
  ]
 }

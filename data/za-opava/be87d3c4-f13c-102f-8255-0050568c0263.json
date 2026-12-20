@@ -226,6 +226,24 @@
    "by": "strbackatomas"
   },
   {
+   "scan": 84,
+   "type": "O",
+   "year": 1761,
+   "year_to": 1762,
+   "months": "XII–II",
+   "page": "str. 163–164",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1763,
+   "months": "VII–VIII",
+   "page": "165–166",
+   "place": "Vsetín",
+   "by": "strbackatomas"
+  },
+  {
    "scan": 95,
    "type": "O",
    "year": 1766,
@@ -294,6 +312,56 @@
    "by": "strbackatomas"
   },
   {
+   "scan": 103,
+   "type": "O",
+   "year": 1770,
+   "months": "IV–XI",
+   "page": "str. 201–202",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 104,
+   "type": "O",
+   "year": 1770,
+   "months": "X–XI",
+   "page": "str. 203–204",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 105,
+   "type": "O",
+   "year": 1770,
+   "year_to": 1771,
+   "months": "XI–X",
+   "page": "str. 205–206",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1771,
+   "year_to": 1772,
+   "months": "XI–III",
+   "page": "str. 207–208",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 107,
+   "type": "O",
+   "year": 1772,
+   "months": "III–XI",
+   "page": "str. 209–210",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 108,
+   "type": "O",
+   "year": 1772,
+   "months": "XI",
+   "page": "str. 211–212",
+   "by": "strbackatomas"
+  },
+  {
    "scan": 200,
    "type": "N",
    "page": "249–250",
@@ -325,6 +393,36 @@
    "year": 1765,
    "months": "I",
    "by": "strbackatomas"
+  },
+  {
+   "scan": 111,
+   "type": "iO",
+   "year": 1735,
+   "year_to": 1772,
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 122,
+   "type": "iO",
+   "year": 1758,
+   "year_to": 1769,
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 123,
+   "type": "iO",
+   "year": 1734,
+   "year_to": 1760,
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 124,
+   "type": "iO",
+   "year": 1734,
+   "year_to": 1752,
+   "page": "str. 125",
+   "letters": "Z",
+   "by": "strbackatomas"
   }
  ],
  "sources": [
@@ -335,6 +433,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-24"
+  },
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-20"
   }
  ]
 }
