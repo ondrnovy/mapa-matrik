@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "hlohovice-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/hlohovice-01",
+ "signature": "Hlohovice 01",
+ "parish": "Hlohovice",
+ "records": {
+  "N": "1794"
+ },
+ "scans": 92,
+ "points": [
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1794,
+   "months": "VIII",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

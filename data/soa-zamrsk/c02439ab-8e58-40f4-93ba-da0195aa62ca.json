@@ -94,6 +94,27 @@
    "year": 1781,
    "months": "IV",
    "by": "schranka"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1772,
+   "months": "I",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 210,
+   "type": "N",
+   "year": 1783,
+   "months": "I",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 211,
+   "type": "N",
+   "year": 1783,
+   "months": "III",
+   "by": "rudakvapil"
   }
  ],
  "sources": [
@@ -111,6 +132,10 @@
   },
   {
    "by": "schranka",
+   "date": "2026-12-20"
+  },
+  {
+   "by": "rudakvapil",
    "date": "2026-12-20"
   }
  ]

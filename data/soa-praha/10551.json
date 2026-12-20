@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10551",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10551",
+ "signature": "Trhový Štěpánov 11",
+ "parish": "Trhový Štěpánov",
+ "records": {
+  "N": "1857–1868"
+ },
+ "scans": 210,
+ "points": [
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1859,
+   "months": "XI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

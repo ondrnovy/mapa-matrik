@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "bukovnik-15",
+ "url": "https://www.portafontium.eu/register/soap-pn/bukovnik-15",
+ "signature": "Bukovník 15",
+ "parish": "Bukovník",
+ "records": {
+  "N": "1885"
+ },
+ "scans": 261,
+ "points": [
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1885,
+   "months": "VI",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

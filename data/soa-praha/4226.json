@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4226",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4226",
+ "signature": "Březnice 01",
+ "parish": "Březnice",
+ "records": {
+  "N": "1788–1810"
+ },
+ "scans": 76,
+ "points": [
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1792,
+   "months": "VIII",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

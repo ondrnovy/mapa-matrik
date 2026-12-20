@@ -55,6 +55,13 @@
    "year": 1810,
    "months": "XII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1809,
+   "months": "XII",
+   "by": "rudakvapil"
   }
  ],
  "sources": [
@@ -65,6 +72,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
   }
  ]
 }

@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4084",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4084",
+ "signature": "Borek 15",
+ "parish": "Borek",
+ "records": {
+  "Z": "1851–1868"
+ },
+ "scans": 122,
+ "points": [
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1859,
+   "months": "XII",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

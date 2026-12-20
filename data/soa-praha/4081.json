@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4081",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4081",
+ "signature": "Borek 12",
+ "parish": "Borek",
+ "records": {
+  "O": "1835–1850"
+ },
+ "scans": 87,
+ "points": [
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1837,
+   "months": "VIII",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

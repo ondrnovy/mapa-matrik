@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8686",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8686",
+ "signature": "Zásmuky 02",
+ "parish": "Zásmuky",
+ "records": {
+  "N": "1677–1716"
+ },
+ "scans": 217,
+ "points": [
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1686,
+   "months": "IV",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1698,
+   "months": "XI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

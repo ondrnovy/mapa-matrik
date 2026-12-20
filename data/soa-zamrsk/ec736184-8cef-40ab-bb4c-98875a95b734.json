@@ -563,6 +563,20 @@
    "type": "Z",
    "year": 1726,
    "by": "pe-pan"
+  },
+  {
+   "scan": 205,
+   "type": "N",
+   "year": 1721,
+   "months": "IV",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 229,
+   "type": "N",
+   "year": 1724,
+   "months": "I",
+   "by": "rudakvapil"
   }
  ],
  "sources": [
@@ -577,6 +591,10 @@
   {
    "by": "petriczech",
    "date": "2026-12-08"
+  },
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
   }
  ]
 }

@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12806",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12806",
+ "signature": "Svojšice 20",
+ "parish": "Svojšice",
+ "records": {
+  "N": "1828–1861"
+ },
+ "scans": 144,
+ "points": [
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1840,
+   "months": "V",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

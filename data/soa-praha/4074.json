@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4074",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4074",
+ "signature": "Borek 05",
+ "parish": "Borek",
+ "records": {
+  "N": "1784–1795",
+  "O": "1784–1796"
+ },
+ "scans": 141,
+ "points": [
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1787,
+   "months": "VIII",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

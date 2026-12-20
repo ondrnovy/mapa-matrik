@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5114",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5114",
+ "signature": "Dolní Bousov 06",
+ "parish": "Dolní Bousov",
+ "records": {
+  "Z": "1753–1784"
+ },
+ "scans": 114,
+ "points": [
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1756,
+   "months": "VIII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1782,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1784,
+   "months": "I",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

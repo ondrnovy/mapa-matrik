@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "8b7a8458-b480-4684-99a7-2c55744d1e89",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/8b7a8458-b480-4684-99a7-2c55744d1e89",
+ "signature": "2325",
+ "parish": "Havlíčkův Brod",
+ "records": {
+  "O": "1763"
+ },
+ "scans": 666,
+ "points": [
+  {
+   "scan": 474,
+   "type": "O",
+   "year": 1763,
+   "months": "XI",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

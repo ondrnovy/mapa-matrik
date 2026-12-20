@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "radnice-ro-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/radnice-ro-04",
+ "signature": "Radnice (RO) 04",
+ "parish": "Radnice (RO)",
+ "records": {
+  "Z": "1748–1749"
+ },
+ "scans": 132,
+ "points": [
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1748,
+   "months": "III",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1749,
+   "months": "XII",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

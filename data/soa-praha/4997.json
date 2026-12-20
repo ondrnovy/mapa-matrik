@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4997",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4997",
+ "signature": "Dobřichov 04",
+ "parish": "Dobřichov",
+ "records": {
+  "N": "1734–1742",
+  "O": "1732–1760",
+  "Z": "1746–1754"
+ },
+ "scans": 312,
+ "points": [
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1732,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1760,
+   "months": "II",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1734,
+   "months": "VI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1741,
+   "months": "III",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1742,
+   "months": "XII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 266,
+   "type": "Z",
+   "year": 1746,
+   "months": "I",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 291,
+   "type": "Z",
+   "year": 1754,
+   "months": "I",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

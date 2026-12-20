@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "hlohovice-18",
+ "url": "https://www.portafontium.eu/register/soap-pn/hlohovice-18",
+ "signature": "Hlohovice 18",
+ "parish": "Hlohovice",
+ "records": {
+  "Z": "1855–1873"
+ },
+ "scans": 268,
+ "points": [
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1855,
+   "months": "I",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1873,
+   "months": "VI",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

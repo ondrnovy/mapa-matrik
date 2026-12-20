@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11559",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11559",
+ "signature": "Plaňany 05",
+ "parish": "Plaňany",
+ "records": {
+  "O": "1751–1763"
+ },
+ "scans": 184,
+ "points": [
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1751,
+   "months": "VI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1763,
+   "months": "II",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

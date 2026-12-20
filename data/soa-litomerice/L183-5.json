@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "soal",
+ "portal_id": "L183-5",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/vysledekDetail/09ddd7cea03b9b8d:-1b1ffbd2:1261cfe24ad:-7ce1",
+ "signature": "L183/5",
+ "parish": "Vrbno nad Lesy",
+ "records": {
+  "N": "1768"
+ },
+ "scans": 79,
+ "points": [
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1768,
+   "months": "I",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

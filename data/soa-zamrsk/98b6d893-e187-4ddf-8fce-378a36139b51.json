@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "98b6d893-e187-4ddf-8fce-378a36139b51",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/98b6d893-e187-4ddf-8fce-378a36139b51",
+ "signature": "2319",
+ "parish": "Česká Bělá",
+ "records": {
+  "O": "1754–1783"
+ },
+ "scans": 234,
+ "points": [
+  {
+   "scan": 199,
+   "type": "O",
+   "year": 1754,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 222,
+   "type": "O",
+   "year": 1773,
+   "months": "II",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 229,
+   "type": "O",
+   "year": 1783,
+   "months": "II",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8783",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8783",
+ "signature": "Zásmuky 30",
+ "parish": "Zásmuky",
+ "records": {
+  "N": "1864–1879"
+ },
+ "scans": 290,
+ "points": [
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1870,
+   "months": "VI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

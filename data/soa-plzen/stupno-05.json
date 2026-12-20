@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stupno-05",
+ "url": "https://www.portafontium.eu/register/soap-pn/stupno-05",
+ "signature": "Stupno 05",
+ "parish": "Stupno",
+ "records": {
+  "N": "1844"
+ },
+ "scans": 550,
+ "points": [
+  {
+   "scan": 197,
+   "type": "N",
+   "year": 1844,
+   "months": "XII",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

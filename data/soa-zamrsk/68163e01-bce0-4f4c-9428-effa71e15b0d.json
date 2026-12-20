@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "68163e01-bce0-4f4c-9428-effa71e15b0d",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/68163e01-bce0-4f4c-9428-effa71e15b0d",
+ "signature": "8734",
+ "parish": "Havlíčkův Brod",
+ "records": {
+  "O": "1929–1940"
+ },
+ "scans": 160,
+ "points": [
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1932,
+   "months": "IX",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

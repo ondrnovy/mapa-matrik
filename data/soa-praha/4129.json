@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4129",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4129",
+ "signature": "Boseň 02",
+ "parish": "Boseň",
+ "records": {
+  "N": "1762–1773"
+ },
+ "points": [
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1762,
+   "months": "II",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 197,
+   "type": "N",
+   "year": 1767,
+   "months": "II",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 248,
+   "type": "N",
+   "year": 1773,
+   "months": "IX",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

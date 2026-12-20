@@ -60,12 +60,30 @@
    "year": 1796,
    "year_to": 1798,
    "by": "matriky-index"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1779,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 240,
+   "type": "O",
+   "year": 1765,
+   "months": "VII",
+   "by": "rudakvapil"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-29"
+  },
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
   }
  ]
 }

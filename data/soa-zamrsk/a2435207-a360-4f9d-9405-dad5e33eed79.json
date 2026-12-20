@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a2435207-a360-4f9d-9405-dad5e33eed79",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a2435207-a360-4f9d-9405-dad5e33eed79",
+ "signature": "21-5",
+ "parish": "Česká Skalice",
+ "records": {
+  "N": "1758–1775"
+ },
+ "scans": 276,
+ "points": [
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1761,
+   "months": "IV",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "58b77f6e-e458-4a47-9055-5436783e1c93",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/58b77f6e-e458-4a47-9055-5436783e1c93",
+ "signature": "21-17",
+ "parish": "Česká Skalice",
+ "records": {
+  "N": "1808",
+  "Z": "1822"
+ },
+ "scans": 139,
+ "points": [
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1808,
+   "months": "X",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1822,
+   "months": "VII",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

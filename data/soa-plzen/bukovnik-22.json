@@ -1,0 +1,73 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "bukovnik-22",
+ "url": "https://www.portafontium.eu/register/soap-pn/bukovnik-22",
+ "signature": "Bukovník 22",
+ "parish": "Bukovník",
+ "records": {
+  "Z": "1786–1802"
+ },
+ "scans": 116,
+ "points": [
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1793,
+   "months": "X",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1786,
+   "months": "X",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1796,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1798,
+   "months": "IV",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1800,
+   "months": "VI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1802,
+   "months": "IV",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1788,
+   "months": "VII",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

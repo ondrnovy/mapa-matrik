@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stupno-21",
+ "url": "https://www.portafontium.eu/register/soap-pn/stupno-21",
+ "signature": "Stupno 21",
+ "parish": "Stupno",
+ "records": {
+  "Z": "1878–1885"
+ },
+ "scans": 284,
+ "points": [
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1878,
+   "months": "V",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1885,
+   "months": "I",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

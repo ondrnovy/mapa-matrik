@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stupno-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/stupno-03",
+ "signature": "Stupno 03",
+ "parish": "Stupno",
+ "records": {
+  "N": "1831"
+ },
+ "scans": 329,
+ "points": [
+  {
+   "scan": 288,
+   "type": "N",
+   "year": 1831,
+   "months": "II",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

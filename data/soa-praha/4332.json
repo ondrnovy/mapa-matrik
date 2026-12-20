@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4332",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4332",
+ "signature": "Bubovice 05",
+ "parish": "Bubovice",
+ "records": {
+  "N": "1757–1781",
+  "Z": "1765–1784"
+ },
+ "scans": 262,
+ "points": [
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1762,
+   "months": "VI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

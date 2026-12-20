@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "myto-22",
+ "url": "https://www.portafontium.eu/register/soap-pn/myto-22",
+ "signature": "Mýto 22",
+ "parish": "Mýto",
+ "records": {
+  "Z": "1868–1874"
+ },
+ "scans": 318,
+ "points": [
+  {
+   "scan": 216,
+   "type": "Z",
+   "year": 1868,
+   "months": "II",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 224,
+   "type": "Z",
+   "year": 1874,
+   "months": "XII",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

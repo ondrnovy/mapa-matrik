@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13410",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13410",
+ "signature": "Velim 02",
+ "parish": "Velim",
+ "records": {
+  "N": "1785–1815"
+ },
+ "scans": 228,
+ "points": [
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1795,
+   "months": "III",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

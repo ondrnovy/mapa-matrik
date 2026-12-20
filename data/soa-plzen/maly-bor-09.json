@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "maly-bor-09",
+ "url": "https://www.portafontium.eu/register/soap-pn/maly-bor-09",
+ "signature": "Malý Bor 09",
+ "parish": "Malý Bor",
+ "records": {
+  "Z": "1782"
+ },
+ "scans": 113,
+ "points": [
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1782,
+   "months": "XII",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

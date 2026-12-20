@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12314",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12314",
+ "signature": "Soutice 10",
+ "parish": "Soutice",
+ "records": {
+  "N": "1853–1864"
+ },
+ "scans": 87,
+ "points": [
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1858,
+   "months": "VII",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

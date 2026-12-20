@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4137",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4137",
+ "signature": "Boseň 10",
+ "parish": "Boseň",
+ "records": {
+  "O": "1747–1784",
+  "Z": "1747–1784"
+ },
+ "scans": 277,
+ "points": [
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1753,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1759,
+   "months": "X",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "bukovnik-19",
+ "url": "https://www.portafontium.eu/register/soap-pn/bukovnik-19",
+ "signature": "Bukovník 19",
+ "parish": "Bukovník",
+ "records": {
+  "O": "1860"
+ },
+ "scans": 83,
+ "points": [
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1860,
+   "months": "VIII–X",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

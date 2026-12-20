@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "f131fb99-35f2-4e0d-beab-d7db6f40d170",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/f131fb99-35f2-4e0d-beab-d7db6f40d170",
+ "signature": "7964",
+ "parish": "Studnice",
+ "records": {
+  "O": "1921–1931"
+ },
+ "scans": 103,
+ "points": [
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1923,
+   "months": "VI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

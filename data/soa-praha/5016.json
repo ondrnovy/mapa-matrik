@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5016",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5016",
+ "signature": "Dobřichov 23",
+ "parish": "Dobřichov",
+ "records": {
+  "Z": "1847–1850"
+ },
+ "scans": 225,
+ "points": [
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1847,
+   "months": "IV",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1850,
+   "months": "VIII",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

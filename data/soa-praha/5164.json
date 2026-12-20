@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5164",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5164",
+ "signature": "Dolní Kralovice 02",
+ "parish": "Dolní Kralovice",
+ "records": {
+  "N": "1720–1764",
+  "O": "1720–1764",
+  "Z": "1720–1764"
+ },
+ "scans": 623,
+ "points": [
+  {
+   "scan": 437,
+   "type": "N",
+   "year": 1763,
+   "months": "IX",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

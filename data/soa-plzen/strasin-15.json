@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "strasin-15",
+ "url": "https://www.portafontium.eu/register/soap-pn/strasin-15",
+ "signature": "Strašín 15",
+ "parish": "Strašín",
+ "records": {
+  "N": "1848"
+ },
+ "scans": 96,
+ "points": [
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1848,
+   "months": "VI",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -72,12 +72,37 @@
    "year": 1765,
    "months": "XII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1754,
+   "months": "VIII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1757,
+   "months": "XII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 212,
+   "type": "O",
+   "year": 1777,
+   "months": "I",
+   "by": "rudakvapil"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
   }
  ]
 }

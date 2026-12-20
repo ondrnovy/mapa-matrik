@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9729",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9729",
+ "signature": "Neveklov 10",
+ "parish": "Neveklov",
+ "records": {
+  "Z": "1784–1840"
+ },
+ "scans": 133,
+ "points": [
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1809,
+   "months": "II",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1817,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1812,
+   "months": "II",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10596",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10596",
+ "signature": "Trhový Štěpánov 17",
+ "parish": "Trhový Štěpánov",
+ "records": {
+  "O": "1847–1864"
+ },
+ "scans": 124,
+ "points": [
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1863,
+   "months": "VI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7933",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7933",
+ "signature": "Liteň 20",
+ "parish": "Liteň",
+ "records": {
+  "Z": "1835–1854"
+ },
+ "scans": 193,
+ "points": [
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1841,
+   "months": "XII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1843,
+   "months": "V",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

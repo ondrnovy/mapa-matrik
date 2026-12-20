@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "7577bea8-6f51-4fe7-9ec8-a00a5dcc2443",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7577bea8-6f51-4fe7-9ec8-a00a5dcc2443",
+ "signature": "2588",
+ "parish": "Přibyslav",
+ "records": {
+  "N": "1768–1850"
+ },
+ "scans": 275,
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1768,
+   "months": "VI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1779,
+   "months": "VIII",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

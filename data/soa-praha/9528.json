@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9528",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9528",
+ "signature": "Netvořice 06",
+ "parish": "Netvořice",
+ "records": {
+  "N": "1785–1798"
+ },
+ "scans": 343,
+ "points": [
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1791,
+   "months": "X",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1798,
+   "months": "XII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 321,
+   "type": "N",
+   "year": 1785,
+   "months": "I",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

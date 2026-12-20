@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "c5ec97ef-af32-4e63-8a09-28055dc62304",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c5ec97ef-af32-4e63-8a09-28055dc62304",
+ "signature": "12-1",
+ "parish": "Boušín",
+ "records": {
+  "N": "1760–1769",
+  "O": "1747"
+ },
+ "scans": 362,
+ "points": [
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1760,
+   "months": "IX",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1769,
+   "months": "V",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1769,
+   "months": "VI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 201,
+   "type": "O",
+   "year": 1747,
+   "months": "II",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

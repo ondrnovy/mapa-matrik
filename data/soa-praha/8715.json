@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8715",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8715",
+ "signature": "Zásmuky 13",
+ "parish": "Zásmuky",
+ "records": {
+  "Z": "1763–1827"
+ },
+ "scans": 328,
+ "points": [
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1764,
+   "months": "II",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1779,
+   "months": "VII",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

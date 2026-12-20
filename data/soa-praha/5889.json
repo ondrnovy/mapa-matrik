@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5889",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5889",
+ "signature": "Chlum 16",
+ "parish": "Chlum",
+ "records": {
+  "O": "1860–1907"
+ },
+ "scans": 338,
+ "points": [
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1871,
+   "months": "IX",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

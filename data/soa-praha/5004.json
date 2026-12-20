@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5004",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5004",
+ "signature": "Dobřichov 11",
+ "parish": "Dobřichov",
+ "records": {
+  "N": "1825–1830"
+ },
+ "scans": 154,
+ "points": [
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1825,
+   "months": "XII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1828,
+   "months": "IX",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

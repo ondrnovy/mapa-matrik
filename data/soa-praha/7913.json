@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7913",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7913",
+ "signature": "Liteň 04",
+ "parish": "Liteň",
+ "records": {
+  "N": "1751–1784"
+ },
+ "scans": 207,
+ "points": [
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1773,
+   "months": "XII",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13754",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13754",
+ "signature": "Vlašim 15",
+ "parish": "Vlašim",
+ "records": {
+  "O": "1776–1833"
+ },
+ "points": [
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1809,
+   "months": "XI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

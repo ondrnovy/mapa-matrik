@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "05c0afdf-9fa0-47be-8b2c-96e1195eed15",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/05c0afdf-9fa0-47be-8b2c-96e1195eed15",
+ "signature": "70-18",
+ "parish": "Jičín",
+ "records": {
+  "N": "1774–1784"
+ },
+ "scans": 171,
+ "points": [
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1783,
+   "months": "VIII",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

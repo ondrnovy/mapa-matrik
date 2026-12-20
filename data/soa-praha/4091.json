@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4091",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4091",
+ "signature": "Borotice 05",
+ "parish": "Borotice",
+ "records": {
+  "N": "1758–1770",
+  "O": "1758–1770",
+  "Z": "1758–1770"
+ },
+ "scans": 168,
+ "points": [
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1766,
+   "months": "XI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

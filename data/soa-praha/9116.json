@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9116",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9116",
+ "signature": "Zdislavice 02",
+ "parish": "Zdislavice",
+ "records": {
+  "N": "1805–1832"
+ },
+ "points": [
+  {
+   "scan": 216,
+   "type": "N",
+   "year": 1807,
+   "months": "I",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

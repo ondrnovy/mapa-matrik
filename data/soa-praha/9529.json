@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9529",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9529",
+ "signature": "Netvořice 07",
+ "parish": "Netvořice",
+ "records": {
+  "N": "1803–1823"
+ },
+ "scans": 279,
+ "points": [
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1819,
+   "months": "VI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

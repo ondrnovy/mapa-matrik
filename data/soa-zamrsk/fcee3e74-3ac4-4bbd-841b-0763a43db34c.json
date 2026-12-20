@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "fcee3e74-3ac4-4bbd-841b-0763a43db34c",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/fcee3e74-3ac4-4bbd-841b-0763a43db34c",
+ "signature": "157-4275",
+ "parish": "Studnice",
+ "records": {
+  "N": "1835–1876"
+ },
+ "scans": 189,
+ "points": [
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1846,
+   "months": "IX",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 181,
+   "type": "N",
+   "year": 1875,
+   "months": "VII",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

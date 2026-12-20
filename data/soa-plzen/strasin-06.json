@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "strasin-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/strasin-06",
+ "signature": "Strašín 06",
+ "parish": "Strašín",
+ "records": {
+  "N": "1785"
+ },
+ "scans": 80,
+ "points": [
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1785,
+   "months": "V",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

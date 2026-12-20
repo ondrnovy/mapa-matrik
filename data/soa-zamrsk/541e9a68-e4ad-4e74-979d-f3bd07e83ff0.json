@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "541e9a68-e4ad-4e74-979d-f3bd07e83ff0",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/541e9a68-e4ad-4e74-979d-f3bd07e83ff0",
+ "signature": "48-4145",
+ "parish": "Hořičky",
+ "records": {
+  "O": "1785–1879"
+ },
+ "scans": 54,
+ "points": [
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1800,
+   "months": "X",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4075",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4075",
+ "signature": "Borek 06",
+ "parish": "Borek",
+ "records": {
+  "O": "1807"
+ },
+ "scans": 158,
+ "points": [
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1807,
+   "months": "V",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

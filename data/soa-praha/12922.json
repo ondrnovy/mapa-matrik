@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12922",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12922",
+ "signature": "Postupice 04",
+ "parish": "Postupice",
+ "records": {
+  "N": "1741–1784"
+ },
+ "points": [
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1746,
+   "months": "I",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 340,
+   "type": "N",
+   "year": 1780,
+   "months": "I",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

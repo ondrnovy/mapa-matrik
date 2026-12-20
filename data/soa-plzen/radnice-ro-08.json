@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "radnice-ro-08",
+ "url": "https://www.portafontium.eu/register/soap-pn/radnice-ro-08",
+ "signature": "Radnice (RO) 08",
+ "parish": "Radnice (RO)",
+ "records": {
+  "O": "1786"
+ },
+ "scans": 153,
+ "points": [
+  {
+   "scan": 149,
+   "type": "O",
+   "year": 1786,
+   "months": "XI",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "6581fde8-6ff3-4576-9cbb-d39c9924f3bf",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/6581fde8-6ff3-4576-9cbb-d39c9924f3bf",
+ "signature": "121-6201",
+ "parish": "Osenice",
+ "records": {
+  "N": "1811",
+  "O": "1804–1835",
+  "Z": "1849"
+ },
+ "scans": 154,
+ "points": [
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1811,
+   "months": "IV",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1804,
+   "months": "VII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1835,
+   "months": "VI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 128,
+   "type": "Z",
+   "year": 1849,
+   "months": "III",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

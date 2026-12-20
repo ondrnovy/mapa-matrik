@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11925",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11925",
+ "signature": "Skramníky 02",
+ "parish": "Skramníky",
+ "records": {
+  "N": "1664–1709",
+  "O": "1665–1709"
+ },
+ "scans": 198,
+ "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1670,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1698,
+   "months": "I",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1708,
+   "months": "III",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1692,
+   "months": "V",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4394",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4394",
+ "signature": "Budňany-Karlštejn 05",
+ "parish": "Budňany-Karlštejn",
+ "records": {
+  "O": "1760–1784",
+  "Z": "1760–1784"
+ },
+ "scans": 110,
+ "points": [
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1761,
+   "months": "I",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "3010ba65-8fd7-4fc4-9278-44cbdeb3440c",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/3010ba65-8fd7-4fc4-9278-44cbdeb3440c",
+ "signature": "87-10",
+ "parish": "Libáň",
+ "records": {
+  "N": "1747–1792"
+ },
+ "scans": 266,
+ "points": [
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1789,
+   "months": "V",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

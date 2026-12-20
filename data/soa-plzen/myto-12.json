@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "myto-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/myto-12",
+ "signature": "Mýto 12",
+ "parish": "Mýto",
+ "records": {
+  "N": "1841"
+ },
+ "scans": 448,
+ "points": [
+  {
+   "scan": 259,
+   "type": "N",
+   "year": 1841,
+   "months": "VIII",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

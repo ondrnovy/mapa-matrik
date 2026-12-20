@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13974",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13974",
+ "signature": "Slaný-oú 05",
+ "parish": "Slaný-oú",
+ "records": {
+  "O": "1925"
+ },
+ "scans": 606,
+ "points": [
+  {
+   "scan": 309,
+   "type": "O",
+   "year": 1925,
+   "months": "XI",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

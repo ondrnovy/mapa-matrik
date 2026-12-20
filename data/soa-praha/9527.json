@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9527",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9527",
+ "signature": "Netvořice 05",
+ "parish": "Netvořice",
+ "records": {
+  "N": "1778–1784"
+ },
+ "scans": 68,
+ "points": [
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1782,
+   "months": "XII",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

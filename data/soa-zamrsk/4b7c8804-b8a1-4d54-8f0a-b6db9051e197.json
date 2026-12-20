@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "4b7c8804-b8a1-4d54-8f0a-b6db9051e197",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/4b7c8804-b8a1-4d54-8f0a-b6db9051e197",
+ "signature": "4950",
+ "parish": "Libošovice",
+ "records": {
+  "Z": "1816–1859"
+ },
+ "scans": 146,
+ "points": [
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1817,
+   "months": "XII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1843,
+   "months": "VI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1849,
+   "months": "I",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1818,
+   "months": "III",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1823,
+   "months": "VIII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1832,
+   "months": "VI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1839,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1857,
+   "months": "IV",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1857,
+   "months": "IX",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

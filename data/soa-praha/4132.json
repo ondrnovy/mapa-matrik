@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4132",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4132",
+ "signature": "Boseň 05",
+ "parish": "Boseň",
+ "records": {
+  "N": "1805–1823"
+ },
+ "scans": 185,
+ "points": [
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1809,
+   "months": "X",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1814,
+   "months": "X",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1814,
+   "months": "I",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

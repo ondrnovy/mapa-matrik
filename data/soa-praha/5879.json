@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5879",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5879",
+ "signature": "Chlum 06",
+ "parish": "Chlum",
+ "records": {
+  "N": "1841–1850"
+ },
+ "scans": 292,
+ "points": [
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1846,
+   "months": "VI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

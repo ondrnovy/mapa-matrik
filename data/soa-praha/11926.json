@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11926",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11926",
+ "signature": "Skramníky 03",
+ "parish": "Skramníky",
+ "records": {
+  "N": "1711–1728",
+  "O": "1732",
+  "Z": "1726–1734"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1711,
+   "months": "VII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1728,
+   "months": "III",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 177,
+   "type": "O",
+   "year": 1732,
+   "months": "II",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 246,
+   "type": "Z",
+   "year": 1726,
+   "months": "I",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 268,
+   "type": "Z",
+   "year": 1732,
+   "months": "I",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 279,
+   "type": "Z",
+   "year": 1734,
+   "months": "VIII",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

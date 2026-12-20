@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14477",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14477",
+ "signature": "Trhový Štěpánov 33",
+ "parish": "Trhový Štěpánov",
+ "records": {
+  "Z": "1896–1925"
+ },
+ "scans": 331,
+ "points": [
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1896,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 236,
+   "type": "Z",
+   "year": 1925,
+   "months": "VI",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

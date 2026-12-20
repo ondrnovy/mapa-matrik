@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10374",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10374",
+ "signature": "Tetín 01",
+ "parish": "Tetín",
+ "records": {
+  "N": "1737–1784",
+  "O": "1737–1784",
+  "Z": "1737–1784"
+ },
+ "scans": 249,
+ "points": [
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1764,
+   "months": "VIII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1739,
+   "months": "XII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 144,
+   "type": "Z",
+   "year": 1772,
+   "months": "X",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

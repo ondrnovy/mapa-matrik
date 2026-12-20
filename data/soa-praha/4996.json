@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4996",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4996",
+ "signature": "Dobřichov 03",
+ "parish": "Dobřichov",
+ "records": {
+  "N": "1711–1722",
+  "O": "1711–1722",
+  "Z": "1711–1722"
+ },
+ "scans": 118,
+ "points": [
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1713,
+   "months": "III",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1720,
+   "months": "III",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1714,
+   "months": "I",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1720,
+   "months": "XII",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

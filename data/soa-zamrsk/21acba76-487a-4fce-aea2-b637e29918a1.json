@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "21acba76-487a-4fce-aea2-b637e29918a1",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/21acba76-487a-4fce-aea2-b637e29918a1",
+ "signature": "2892",
+ "parish": "Šlapanov",
+ "records": {
+  "O": "1784–1899"
+ },
+ "scans": 52,
+ "points": [
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1810,
+   "months": "XI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

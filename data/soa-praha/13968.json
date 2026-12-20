@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13968",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13968",
+ "signature": "Slaný 64",
+ "parish": "Slaný",
+ "records": {
+  "Z": "1930"
+ },
+ "scans": 204,
+ "points": [
+  {
+   "scan": 151,
+   "type": "Z",
+   "year": 1930,
+   "months": "XII",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

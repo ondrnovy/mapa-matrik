@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "00ed3930-3fa4-4457-935d-2e78c7ad8710",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/00ed3930-3fa4-4457-935d-2e78c7ad8710",
+ "signature": "121-6203",
+ "parish": "Osenice",
+ "records": {
+  "O": "1784–1906"
+ },
+ "scans": 93,
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1795,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1797,
+   "months": "IX",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

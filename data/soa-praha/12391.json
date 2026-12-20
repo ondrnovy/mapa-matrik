@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12391",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12391",
+ "signature": "Starý Knín 53",
+ "parish": "Starý Knín",
+ "records": {
+  "Z": "1854–1890"
+ },
+ "scans": 247,
+ "points": [
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1877,
+   "months": "VII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1878,
+   "months": "XI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

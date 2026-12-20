@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12162",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12162",
+ "signature": "Slivice 01",
+ "parish": "Slivice",
+ "records": {
+  "N": "1637–1672",
+  "O": "1638–1672",
+  "Z": "1635–1672"
+ },
+ "scans": 216,
+ "points": [
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1638,
+   "months": "XII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 155,
+   "type": "O",
+   "year": 1659,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 157,
+   "type": "O",
+   "year": 1663,
+   "months": "X",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 164,
+   "type": "O",
+   "year": 1672,
+   "months": "II",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1643,
+   "months": "IX",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a9950847-7a7e-48b2-ae70-a16ff4e433a4",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a9950847-7a7e-48b2-ae70-a16ff4e433a4",
+ "signature": "106-53",
+ "parish": "Náchod",
+ "records": {
+  "O": "1824–1840"
+ },
+ "scans": 193,
+ "points": [
+  {
+   "scan": 147,
+   "type": "O",
+   "year": 1830,
+   "months": "II",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

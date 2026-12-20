@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "osek-05",
+ "url": "https://www.portafontium.eu/register/soap-pn/osek-05",
+ "signature": "Osek 05",
+ "parish": "Osek",
+ "records": {
+  "N": "1779"
+ },
+ "scans": 164,
+ "points": [
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1779,
+   "months": "IX",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

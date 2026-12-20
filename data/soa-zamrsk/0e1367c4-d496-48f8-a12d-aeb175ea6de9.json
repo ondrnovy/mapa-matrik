@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "0e1367c4-d496-48f8-a12d-aeb175ea6de9",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0e1367c4-d496-48f8-a12d-aeb175ea6de9",
+ "signature": "167-12",
+ "parish": "Úpice",
+ "records": {
+  "O": "1789",
+  "Z": "1806–1813"
+ },
+ "scans": 116,
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1789,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1806,
+   "months": "V",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1813,
+   "months": "XII",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

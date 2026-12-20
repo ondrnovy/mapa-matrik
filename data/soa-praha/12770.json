@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12770",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12770",
+ "signature": "Svatý Kilián 09",
+ "parish": "Svatý Kilián",
+ "records": {
+  "N": "1770–1784",
+  "Z": "1770–1784"
+ },
+ "scans": 214,
+ "points": [
+  {
+   "scan": 152,
+   "type": "Z",
+   "year": 1772,
+   "months": "I",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 156,
+   "type": "Z",
+   "year": 1772,
+   "months": "III",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

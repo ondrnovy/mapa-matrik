@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a1e38617-fd13-4baf-9d14-1579bcf1ecbd",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a1e38617-fd13-4baf-9d14-1579bcf1ecbd",
+ "signature": "693",
+ "parish": "Chotěboř",
+ "records": {
+  "Z": "1788–1831"
+ },
+ "scans": 82,
+ "points": [
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1825,
+   "months": "I",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4253",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4253",
+ "signature": "Boseň 13",
+ "parish": "Boseň",
+ "records": {
+  "O": "1827–1844"
+ },
+ "scans": 105,
+ "points": [
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1832,
+   "months": "III",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

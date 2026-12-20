@@ -73,6 +73,27 @@
    "type": "N",
    "year": 1777,
    "by": "ondrnovy"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1766,
+   "months": "VIII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1774,
+   "months": "XII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 263,
+   "type": "Z",
+   "year": 1781,
+   "months": "I",
+   "by": "rudakvapil"
   }
  ],
  "sources": [
@@ -83,6 +104,10 @@
   {
    "by": "ondrnovy",
    "date": "2026-11-27"
+  },
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
   }
  ]
 }

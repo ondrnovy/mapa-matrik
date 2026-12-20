@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8581",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8581",
+ "signature": "Ždírec u Polné, kniha č. 7240",
+ "parish": "Ždírec u Polné",
+ "records": {
+  "O": "1784–1895"
+ },
+ "scans": 43,
+ "points": [
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1851,
+   "months": "X",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1875,
+   "months": "XI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

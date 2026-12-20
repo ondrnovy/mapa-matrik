@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "74221da8-2358-439f-84d3-bcdd418f1ceb",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/74221da8-2358-439f-84d3-bcdd418f1ceb",
+ "signature": "53-38",
+ "parish": "Hronov",
+ "records": {
+  "N": "1784–1804"
+ },
+ "scans": 50,
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1791,
+   "months": "I",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1796,
+   "months": "III",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

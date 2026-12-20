@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11541",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11541",
+ "signature": "Slaný 60",
+ "parish": "Slaný",
+ "records": {
+  "Z": "1918"
+ },
+ "scans": 303,
+ "points": [
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1918,
+   "months": "I",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

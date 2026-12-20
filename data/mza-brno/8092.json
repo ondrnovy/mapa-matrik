@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8092",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8092",
+ "signature": "Nížkov, kniha č. 15890",
+ "parish": "Nížkov",
+ "records": {
+  "O": "1785"
+ },
+ "scans": 78,
+ "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1785,
+   "months": "XI",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

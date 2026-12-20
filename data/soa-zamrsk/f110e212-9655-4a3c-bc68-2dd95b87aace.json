@@ -35,6 +35,34 @@
    "type": "N",
    "page": "228",
    "by": "vmachek"
+  },
+  {
+   "scan": 213,
+   "type": "N",
+   "year": 1774,
+   "months": "VI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 304,
+   "type": "N",
+   "year": 1781,
+   "months": "II",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 307,
+   "type": "N",
+   "year": 1781,
+   "months": "V",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 313,
+   "type": "N",
+   "year": 1782,
+   "months": "IV",
+   "by": "rudakvapil"
   }
  ],
  "sources": [
@@ -45,6 +73,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
   }
  ]
 }

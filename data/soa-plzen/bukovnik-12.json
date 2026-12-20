@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "bukovnik-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/bukovnik-12",
+ "signature": "Bukovník 12",
+ "parish": "Bukovník",
+ "records": {
+  "N": "1858"
+ },
+ "scans": 142,
+ "points": [
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1858,
+   "months": "III",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "238b4590-e25b-40c1-a6a5-f6a49091ab83",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/238b4590-e25b-40c1-a6a5-f6a49091ab83",
+ "signature": "106-86",
+ "parish": "Náchod",
+ "records": {
+  "Z": "1842–1865"
+ },
+ "scans": 40,
+ "points": [
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1851,
+   "months": "IV",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

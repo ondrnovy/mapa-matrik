@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "soal",
+ "portal_id": "L47-22",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/vysledekDetail/09ddd7cea03b9b8d:30bdd2c7:1201ea2ef5b:-79ec",
+ "signature": "L47/22",
+ "parish": "Charvatce",
+ "records": {
+  "N": "1847–1875",
+  "O": "1847–1875",
+  "Z": "1847–1875"
+ },
+ "scans": 179,
+ "points": [
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1855,
+   "months": "XI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

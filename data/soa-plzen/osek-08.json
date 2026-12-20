@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "osek-08",
+ "url": "https://www.portafontium.eu/register/soap-pn/osek-08",
+ "signature": "Osek 08",
+ "parish": "Osek",
+ "records": {
+  "Z": "1809"
+ },
+ "scans": 171,
+ "points": [
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1809,
+   "months": "I",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1809,
+   "months": "IX",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

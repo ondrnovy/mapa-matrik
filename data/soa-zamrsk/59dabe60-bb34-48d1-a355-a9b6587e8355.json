@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "59dabe60-bb34-48d1-a355-a9b6587e8355",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/59dabe60-bb34-48d1-a355-a9b6587e8355",
+ "signature": "70-7799",
+ "parish": "Jičín",
+ "records": {
+  "Z": "1905–1928"
+ },
+ "scans": 611,
+ "points": [
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1908,
+   "months": "VI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

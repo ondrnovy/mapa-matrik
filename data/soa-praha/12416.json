@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12416",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12416",
+ "signature": "Starý Knín 24",
+ "parish": "Starý Knín",
+ "records": {
+  "O": "1797–1830"
+ },
+ "scans": 100,
+ "points": [
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1816,
+   "months": "VII",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

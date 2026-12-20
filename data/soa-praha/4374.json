@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4374",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4374",
+ "signature": "Bubovice 11",
+ "parish": "Bubovice",
+ "records": {
+  "O": "1771–1844"
+ },
+ "scans": 119,
+ "points": [
+  {
+   "scan": 103,
+   "type": "O",
+   "year": 1789,
+   "months": "X",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

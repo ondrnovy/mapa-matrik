@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "1d5df098-6043-4a55-91bd-98dfe4692940",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/1d5df098-6043-4a55-91bd-98dfe4692940",
+ "signature": "2414",
+ "parish": "Skuhrov",
+ "records": {
+  "O": "1756"
+ },
+ "scans": 198,
+ "points": [
+  {
+   "scan": 187,
+   "type": "O",
+   "year": 1756,
+   "months": "XI",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

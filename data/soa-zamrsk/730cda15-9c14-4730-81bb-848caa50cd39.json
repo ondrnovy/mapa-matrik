@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "730cda15-9c14-4730-81bb-848caa50cd39",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/730cda15-9c14-4730-81bb-848caa50cd39",
+ "signature": "5236",
+ "parish": "Sobotka",
+ "records": {
+  "O": "1784–1841"
+ },
+ "scans": 351,
+ "points": [
+  {
+   "scan": 192,
+   "type": "O",
+   "year": 1828,
+   "months": "I",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "soal",
+ "portal_id": "L47-23",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/vysledekDetail/09ddd7cea03b9b8d:30bdd2c7:1201ea2ef5b:-79eb",
+ "signature": "L47/23",
+ "parish": "Charvatce",
+ "records": {
+  "N": "1876–1902",
+  "O": "1876–1902",
+  "Z": "1876–1902"
+ },
+ "scans": 212,
+ "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1876,
+   "months": "X",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1893,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1879,
+   "months": "V",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1881,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 183,
+   "type": "Z",
+   "year": 1885,
+   "months": "II",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 184,
+   "type": "Z",
+   "year": 1885,
+   "months": "VII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 189,
+   "type": "Z",
+   "year": 1889,
+   "months": "V",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 197,
+   "type": "Z",
+   "year": 1893,
+   "months": "IV",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

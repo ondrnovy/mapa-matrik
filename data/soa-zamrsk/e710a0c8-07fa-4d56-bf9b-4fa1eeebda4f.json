@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e710a0c8-07fa-4d56-bf9b-4fa1eeebda4f",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e710a0c8-07fa-4d56-bf9b-4fa1eeebda4f",
+ "signature": "5237",
+ "parish": "Sobotka",
+ "records": {
+  "O": "1842–1871"
+ },
+ "scans": 206,
+ "points": [
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1851,
+   "months": "III",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 188,
+   "type": "O",
+   "year": 1844,
+   "months": "II",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

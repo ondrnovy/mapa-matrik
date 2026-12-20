@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "bukovnik-26",
+ "url": "https://www.portafontium.eu/register/soap-pn/bukovnik-26",
+ "signature": "Bukovník 26",
+ "parish": "Bukovník",
+ "records": {
+  "Z": "1864–1871"
+ },
+ "scans": 137,
+ "points": [
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1864,
+   "months": "III",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1871,
+   "months": "III",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

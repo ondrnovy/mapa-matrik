@@ -1,0 +1,88 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "386d9d68-cc96-40f3-89ee-82c336a62806",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/386d9d68-cc96-40f3-89ee-82c336a62806",
+ "signature": "87-3",
+ "parish": "Libáň",
+ "records": {
+  "N": "1750–1779",
+  "O": "1757–1760"
+ },
+ "scans": 410,
+ "points": [
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1750,
+   "months": "X",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1759,
+   "months": "VII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1762,
+   "months": "III",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1764,
+   "months": "V",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1776,
+   "months": "XII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1778,
+   "months": "III",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 169,
+   "type": "N",
+   "year": 1779,
+   "months": "VII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 225,
+   "type": "O",
+   "year": 1757,
+   "months": "IV",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 229,
+   "type": "O",
+   "year": 1760,
+   "months": "IX",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

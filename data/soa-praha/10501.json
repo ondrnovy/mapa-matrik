@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10501",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10501",
+ "signature": "Trhový Štěpánov 04",
+ "parish": "Trhový Štěpánov",
+ "records": {
+  "N": "1787–1806"
+ },
+ "scans": 147,
+ "points": [
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1803,
+   "months": "IX",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1787,
+   "months": "XII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1802,
+   "months": "XII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1806,
+   "months": "VI",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

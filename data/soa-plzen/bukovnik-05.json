@@ -1,0 +1,95 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "bukovnik-05",
+ "url": "https://www.portafontium.eu/register/soap-pn/bukovnik-05",
+ "signature": "Bukovník 05",
+ "parish": "Bukovník",
+ "records": {
+  "N": "1729–1757",
+  "O": "1754–1761"
+ },
+ "scans": 349,
+ "points": [
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1729,
+   "months": "IV",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1729,
+   "months": "IX",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1757,
+   "months": "II",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1735,
+   "months": "IX",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1745,
+   "months": "VII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 218,
+   "type": "N",
+   "year": 1757,
+   "months": "IX",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 224,
+   "type": "O",
+   "year": 1754,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 232,
+   "type": "O",
+   "year": 1760,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 237,
+   "type": "O",
+   "year": 1760,
+   "months": "IX",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 256,
+   "type": "O",
+   "year": 1761,
+   "months": "VI",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

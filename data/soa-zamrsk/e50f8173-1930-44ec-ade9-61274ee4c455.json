@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e50f8173-1930-44ec-ade9-61274ee4c455",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e50f8173-1930-44ec-ade9-61274ee4c455",
+ "signature": "53-6",
+ "parish": "Hronov",
+ "records": {
+  "N": "1742–1780"
+ },
+ "scans": 60,
+ "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1755,
+   "months": "III",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12204",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12204",
+ "signature": "Sluštice 07",
+ "parish": "Sluštice",
+ "records": {
+  "N": "1785–1849",
+  "O": "1785–1849",
+  "Z": "1785–1872"
+ },
+ "scans": 99,
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1787,
+   "months": "I",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1816,
+   "months": "I",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1822,
+   "months": "XII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1786,
+   "months": "II",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

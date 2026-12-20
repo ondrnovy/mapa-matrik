@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6774",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6774",
+ "signature": "Kondrac 03",
+ "parish": "Kondrac",
+ "records": {
+  "N": "1743–1784"
+ },
+ "scans": 213,
+ "points": [
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1748,
+   "months": "VI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1776,
+   "months": "V",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1778,
+   "months": "X",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1762,
+   "months": "IX",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "0cfa279b-02a8-4a57-a1cf-a390f39117e5",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0cfa279b-02a8-4a57-a1cf-a390f39117e5",
+ "signature": "4944",
+ "parish": "Libošovice",
+ "records": {
+  "N": "1795–1809"
+ },
+ "scans": 145,
+ "points": [
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1807,
+   "months": "III",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

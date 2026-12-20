@@ -86,6 +86,27 @@
    "year_to": 1849,
    "place": "Nezamyslice",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1848,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1860,
+   "months": "X",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1882,
+   "months": "IV",
+   "by": "rudakvapil"
   }
  ],
  "sources": [
@@ -96,6 +117,10 @@
   {
    "by": "ondrnovy",
    "date": "2026-11-26"
+  },
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
   }
  ]
 }

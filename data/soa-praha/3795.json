@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3795",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3795",
+ "signature": "Bělice 05",
+ "parish": "Bělice",
+ "records": {
+  "N": "1811–1850"
+ },
+ "scans": 204,
+ "points": [
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1849,
+   "months": "VI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

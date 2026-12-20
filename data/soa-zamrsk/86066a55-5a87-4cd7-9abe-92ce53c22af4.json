@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "86066a55-5a87-4cd7-9abe-92ce53c22af4",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/86066a55-5a87-4cd7-9abe-92ce53c22af4",
+ "signature": "20-10",
+ "parish": "Červený Kostelec",
+ "records": {
+  "N": "1834–1842"
+ },
+ "scans": 38,
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1834,
+   "months": "VIII",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

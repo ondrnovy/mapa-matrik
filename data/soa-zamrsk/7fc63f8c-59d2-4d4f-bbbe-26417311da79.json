@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "7fc63f8c-59d2-4d4f-bbbe-26417311da79",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7fc63f8c-59d2-4d4f-bbbe-26417311da79",
+ "signature": "2425",
+ "parish": "Svatý Kříž",
+ "records": {
+  "N": "1785–1835"
+ },
+ "scans": 45,
+ "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1799,
+   "months": "I",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

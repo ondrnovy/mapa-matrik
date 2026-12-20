@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5886",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5886",
+ "signature": "Chlum 13",
+ "parish": "Chlum",
+ "records": {
+  "Z": "1842–1859"
+ },
+ "scans": 218,
+ "points": [
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1842,
+   "months": "X",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 168,
+   "type": "Z",
+   "year": 1853,
+   "months": "VI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12808",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12808",
+ "signature": "Svojšice 18",
+ "parish": "Svojšice",
+ "records": {
+  "N": "1785–1819",
+  "O": "1785–1819",
+  "Z": "1785–1819"
+ },
+ "scans": 80,
+ "points": [
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1787,
+   "months": "I",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1789,
+   "months": "VI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

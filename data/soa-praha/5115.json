@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5115",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5115",
+ "signature": "Dolní Bousov 07",
+ "parish": "Dolní Bousov",
+ "records": {
+  "Z": "1784–1841"
+ },
+ "scans": 308,
+ "points": [
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1787,
+   "months": "IV",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 123,
+   "type": "Z",
+   "year": 1809,
+   "months": "X",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1815,
+   "months": "III",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1837,
+   "months": "IV",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 188,
+   "type": "Z",
+   "year": 1835,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 195,
+   "type": "Z",
+   "year": 1840,
+   "months": "II",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 238,
+   "type": "Z",
+   "year": 1811,
+   "months": "II",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

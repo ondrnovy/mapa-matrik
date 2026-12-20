@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4413",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4413",
+ "signature": "Budňany-Karlštejn 16",
+ "parish": "Budňany-Karlštejn",
+ "records": {
+  "N": "1669–1682",
+  "O": "1669–1682",
+  "Z": "1669–1682"
+ },
+ "scans": 66,
+ "points": [
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1675,
+   "months": "XII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1674,
+   "months": "XI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

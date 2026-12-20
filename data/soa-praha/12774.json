@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12774",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12774",
+ "signature": "Svatý Kilián 08",
+ "parish": "Svatý Kilián",
+ "records": {
+  "N": "1740–1769",
+  "O": "1740–1769",
+  "Z": "1740–1769"
+ },
+ "scans": 444,
+ "points": [
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1755,
+   "months": "VIII",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

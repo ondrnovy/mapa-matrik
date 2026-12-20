@@ -151,6 +151,27 @@
    "year": 1783,
    "months": "IV",
    "by": "bammalus"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1761,
+   "months": "IX",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1781,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1761,
+   "months": "V",
+   "by": "rudakvapil"
   }
  ],
  "sources": [
@@ -172,6 +193,10 @@
   },
   {
    "by": "schranka",
+   "date": "2026-12-20"
+  },
+  {
+   "by": "rudakvapil",
    "date": "2026-12-20"
   }
  ]

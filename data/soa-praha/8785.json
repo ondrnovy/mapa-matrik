@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8785",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8785",
+ "signature": "Zásmuky 32",
+ "parish": "Zásmuky",
+ "records": {
+  "Z": "1871–1892"
+ },
+ "scans": 146,
+ "points": [
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1879,
+   "months": "XII",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

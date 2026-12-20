@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3919",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3919",
+ "signature": "Beroun 18",
+ "parish": "Beroun",
+ "records": {
+  "O": "1758–1784"
+ },
+ "scans": 116,
+ "points": [
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1778,
+   "months": "X",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "osek-16",
+ "url": "https://www.portafontium.eu/register/soap-pn/osek-16",
+ "signature": "Osek 16",
+ "parish": "Osek",
+ "records": {
+  "O": "1869"
+ },
+ "scans": 217,
+ "points": [
+  {
+   "scan": 154,
+   "type": "O",
+   "year": 1869,
+   "months": "XI",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4073",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4073",
+ "signature": "Borek 04",
+ "parish": "Borek",
+ "records": {
+  "N": "1773–1784",
+  "O": "1773–1784",
+  "Z": "1773–1784"
+ },
+ "points": [
+  {
+   "scan": 165,
+   "type": "Z",
+   "year": 1775,
+   "months": "VI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1777,
+   "months": "VIII",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

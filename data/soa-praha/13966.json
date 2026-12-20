@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13966",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13966",
+ "signature": "Slaný 62",
+ "parish": "Slaný",
+ "records": {
+  "N": "1914"
+ },
+ "points": [
+  {
+   "scan": 344,
+   "type": "N",
+   "year": 1914,
+   "months": "VI",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

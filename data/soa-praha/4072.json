@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4072",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4072",
+ "signature": "Borek 03",
+ "parish": "Borek",
+ "records": {
+  "N": "1748–1773",
+  "O": "1748–1773",
+  "Z": "1748–1773"
+ },
+ "points": [
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1752,
+   "months": "XII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 201,
+   "type": "O",
+   "year": 1753,
+   "months": "II",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 227,
+   "type": "O",
+   "year": 1766,
+   "months": "X",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

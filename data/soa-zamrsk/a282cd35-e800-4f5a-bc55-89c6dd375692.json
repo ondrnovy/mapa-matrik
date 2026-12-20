@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a282cd35-e800-4f5a-bc55-89c6dd375692",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a282cd35-e800-4f5a-bc55-89c6dd375692",
+ "signature": "70-17",
+ "parish": "Jičín",
+ "records": {
+  "N": "1757",
+  "O": "1752",
+  "Z": "1772"
+ },
+ "scans": 180,
+ "points": [
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1757,
+   "months": "VI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 109,
+   "type": "O",
+   "year": 1752,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 178,
+   "type": "Z",
+   "year": 1772,
+   "months": "VIII",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9526",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9526",
+ "signature": "Netvořice 04",
+ "parish": "Netvořice",
+ "records": {
+  "N": "1756–1777"
+ },
+ "scans": 236,
+ "points": [
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1760,
+   "months": "V",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

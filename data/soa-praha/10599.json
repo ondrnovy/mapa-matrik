@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10599",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10599",
+ "signature": "Trhový Štěpánov 20",
+ "parish": "Trhový Štěpánov",
+ "records": {
+  "Z": "1784–1806"
+ },
+ "scans": 89,
+ "points": [
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1799,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1790,
+   "months": "I",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1793,
+   "months": "V",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1794,
+   "months": "I",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

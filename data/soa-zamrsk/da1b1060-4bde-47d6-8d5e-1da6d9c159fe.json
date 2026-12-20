@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "da1b1060-4bde-47d6-8d5e-1da6d9c159fe",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/da1b1060-4bde-47d6-8d5e-1da6d9c159fe",
+ "signature": "2324",
+ "parish": "Havlíčkův Brod",
+ "records": {
+  "N": "1703–1743"
+ },
+ "scans": 468,
+ "points": [
+  {
+   "scan": 296,
+   "type": "N",
+   "year": 1738,
+   "months": "V",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 336,
+   "type": "N",
+   "year": 1741,
+   "months": "XI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

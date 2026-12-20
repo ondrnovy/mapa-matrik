@@ -103,6 +103,27 @@
    "place": "Přibyslav",
    "note": "konec knihy, bez rejstříku",
    "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1773,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1779,
+   "months": "II",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1783,
+   "months": "XI",
+   "by": "rudakvapil"
   }
  ],
  "sources": [
@@ -117,6 +138,10 @@
   {
    "by": "agentperi1492-cell",
    "date": "2026-12-17"
+  },
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
   }
  ]
 }

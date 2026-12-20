@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12432",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12432",
+ "signature": "Starý Knín 08",
+ "parish": "Starý Knín",
+ "records": {
+  "N": "1787–1794"
+ },
+ "scans": 118,
+ "points": [
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1793,
+   "months": "I",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1793,
+   "months": "XII",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

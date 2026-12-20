@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stupno-13",
+ "url": "https://www.portafontium.eu/register/soap-pn/stupno-13",
+ "signature": "Stupno 13",
+ "parish": "Stupno",
+ "records": {
+  "Z": "1852–1858"
+ },
+ "scans": 176,
+ "points": [
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1852,
+   "months": "V",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1858,
+   "months": "II",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

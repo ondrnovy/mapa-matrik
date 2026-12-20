@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "bukovnik-07",
+ "url": "https://www.portafontium.eu/register/soap-pn/bukovnik-07",
+ "signature": "Bukovník 07",
+ "parish": "Bukovník",
+ "records": {
+  "N": "1783"
+ },
+ "scans": 63,
+ "points": [
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1783,
+   "months": "III",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

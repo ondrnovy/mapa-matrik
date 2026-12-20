@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9725",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9725",
+ "signature": "Neveklov 06",
+ "parish": "Neveklov",
+ "records": {
+  "N": "1772–1803",
+  "O": "1772–1802",
+  "Z": "1772–1803"
+ },
+ "scans": 143,
+ "points": [
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1792,
+   "months": "VI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1787,
+   "months": "X",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1794,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 139,
+   "type": "Z",
+   "year": 1802,
+   "months": "XI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10621",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10621",
+ "signature": "Trhový Štěpánov 24",
+ "parish": "Trhový Štěpánov",
+ "records": {
+  "Z": "1837–1891"
+ },
+ "scans": 143,
+ "points": [
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1848,
+   "months": "IV",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1850,
+   "months": "VII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1866,
+   "months": "XI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "13161",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/13161",
+ "signature": "Ždírec u Polné, kniha č. 7241",
+ "parish": "Ždírec u Polné",
+ "records": {
+  "O": "1899–1949"
+ },
+ "scans": 32,
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1908,
+   "months": "II",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

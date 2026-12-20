@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12407",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12407",
+ "signature": "Starý Knín 34",
+ "parish": "Starý Knín",
+ "records": {
+  "Z": "1818–1853"
+ },
+ "scans": 261,
+ "points": [
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1827,
+   "months": "I",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "8f2d9f6d-e6ee-4941-8717-0ba1e5487539",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/8f2d9f6d-e6ee-4941-8717-0ba1e5487539",
+ "signature": "625",
+ "parish": "Heřmaň",
+ "records": {
+  "Z": "1779–1802"
+ },
+ "scans": 97,
+ "points": [
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1787,
+   "months": "I",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1798,
+   "months": "I",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1795,
+   "months": "VI–X",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

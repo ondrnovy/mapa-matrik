@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "ba84fbe1-2a2e-4c1a-9f24-70a5e2a82de2",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ba84fbe1-2a2e-4c1a-9f24-70a5e2a82de2",
+ "signature": "2590",
+ "parish": "Přibyslav",
+ "records": {
+  "N": "1798",
+  "O": "1787",
+  "Z": "1826–1828"
+ },
+ "scans": 89,
+ "points": [
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1798,
+   "months": "IV",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1787,
+   "months": "I",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1826,
+   "months": "II",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1828,
+   "months": "II",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

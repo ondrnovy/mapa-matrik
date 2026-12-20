@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7677",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7677",
+ "signature": "Polná, kniha č. 6769",
+ "parish": "Polná",
+ "records": {
+  "N": "1827–1879"
+ },
+ "scans": 205,
+ "points": [
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1827,
+   "months": "VI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1853,
+   "months": "V",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1879,
+   "months": "I",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

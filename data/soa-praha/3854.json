@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3854",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3854",
+ "signature": "Benešov 14",
+ "parish": "Benešov",
+ "records": {
+  "O": "1695–1737"
+ },
+ "scans": 282,
+ "points": [
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1701,
+   "months": "I",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

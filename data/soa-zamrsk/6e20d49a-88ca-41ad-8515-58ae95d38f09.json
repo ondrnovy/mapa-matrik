@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "6e20d49a-88ca-41ad-8515-58ae95d38f09",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/6e20d49a-88ca-41ad-8515-58ae95d38f09",
+ "signature": "127",
+ "parish": "Ronov nad Doubravou",
+ "records": {
+  "O": "1749"
+ },
+ "scans": 534,
+ "points": [
+  {
+   "scan": 438,
+   "type": "O",
+   "year": 1749,
+   "months": "V",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

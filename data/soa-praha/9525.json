@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9525",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9525",
+ "signature": "Netvořice 03",
+ "parish": "Netvořice",
+ "records": {
+  "N": "1734–1754",
+  "O": "1734–1761",
+  "Z": "1734–1761"
+ },
+ "scans": 359,
+ "points": [
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1746,
+   "months": "III",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1748,
+   "months": "VII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1753,
+   "months": "VI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 190,
+   "type": "O",
+   "year": 1747,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 214,
+   "type": "O",
+   "year": 1753,
+   "months": "V",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 217,
+   "type": "O",
+   "year": 1754,
+   "months": "XI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

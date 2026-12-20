@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8706",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8706",
+ "signature": "Zásmuky 04",
+ "parish": "Zásmuky",
+ "records": {
+  "N": "1717–1737",
+  "O": "1725–1737",
+  "Z": "1724–1737"
+ },
+ "scans": 705,
+ "points": [
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1727,
+   "months": "IV",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1733,
+   "months": "I",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

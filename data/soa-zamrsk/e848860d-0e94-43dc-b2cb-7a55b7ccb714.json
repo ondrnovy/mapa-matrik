@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e848860d-0e94-43dc-b2cb-7a55b7ccb714",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e848860d-0e94-43dc-b2cb-7a55b7ccb714",
+ "signature": "5035",
+ "parish": "Markvartice",
+ "records": {
+  "O": "1784–1859"
+ },
+ "scans": 249,
+ "points": [
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1811,
+   "months": "II",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1847,
+   "months": "X",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

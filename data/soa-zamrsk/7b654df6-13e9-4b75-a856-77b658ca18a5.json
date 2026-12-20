@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "7b654df6-13e9-4b75-a856-77b658ca18a5",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7b654df6-13e9-4b75-a856-77b658ca18a5",
+ "signature": "87-3414",
+ "parish": "Libáň",
+ "records": {
+  "O": "1852–1877"
+ },
+ "scans": 234,
+ "points": [
+  {
+   "scan": 170,
+   "type": "O",
+   "year": 1862,
+   "months": "III",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 172,
+   "type": "O",
+   "year": 1865,
+   "months": "II",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

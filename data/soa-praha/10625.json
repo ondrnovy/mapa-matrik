@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10625",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10625",
+ "signature": "Trhový Štěpánov 28",
+ "parish": "Trhový Štěpánov",
+ "records": {
+  "Z": "1867–1891"
+ },
+ "scans": 147,
+ "points": [
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1868,
+   "months": "VIII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1883,
+   "months": "X",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

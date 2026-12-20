@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6226",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6226",
+ "signature": "Kácov 17",
+ "parish": "Kácov",
+ "records": {
+  "Z": "1818"
+ },
+ "points": [
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1818,
+   "months": "III",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

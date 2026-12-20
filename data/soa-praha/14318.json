@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14318",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14318",
+ "signature": "Kováry 23",
+ "parish": "Kováry",
+ "records": {
+  "N": "1879–1913",
+  "O": "1879–1915",
+  "Z": "1879–1934"
+ },
+ "scans": 192,
+ "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1880,
+   "months": "IV",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1881,
+   "months": "VI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1883,
+   "months": "III",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1884,
+   "months": "III",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1886,
+   "months": "VIII",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

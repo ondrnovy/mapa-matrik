@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5014",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5014",
+ "signature": "Dobřichov 21",
+ "parish": "Dobřichov",
+ "records": {
+  "Z": "1796–1824"
+ },
+ "scans": 149,
+ "points": [
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1819,
+   "months": "I",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

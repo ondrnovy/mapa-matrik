@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "2750b2d6-647d-4d73-8ec8-5a5bcafa8199",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/2750b2d6-647d-4d73-8ec8-5a5bcafa8199",
+ "signature": "157-7302",
+ "parish": "Studnice",
+ "records": {
+  "N": "1835–1901"
+ },
+ "scans": 188,
+ "points": [
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1848,
+   "months": "XII",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

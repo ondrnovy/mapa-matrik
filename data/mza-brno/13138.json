@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "13138",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/13138",
+ "signature": "Polná, kniha č. 6791",
+ "parish": "Polná",
+ "records": {
+  "O": "1849–1885"
+ },
+ "points": [
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1849,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1885,
+   "months": "VII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1885,
+   "months": "VII",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

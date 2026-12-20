@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "959455ec-1780-4733-bae0-884731faf8c4",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/959455ec-1780-4733-bae0-884731faf8c4",
+ "signature": "20-8",
+ "parish": "Červený Kostelec",
+ "records": {
+  "N": "1791",
+  "Z": "1790–1814"
+ },
+ "scans": 42,
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1791,
+   "months": "II–XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1790,
+   "months": "VII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1797,
+   "months": "V",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1814,
+   "months": "IX",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

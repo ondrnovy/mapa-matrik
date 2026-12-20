@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "22dc4b19-63a5-4b6b-bdcf-1464a0b2a27c",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/22dc4b19-63a5-4b6b-bdcf-1464a0b2a27c",
+ "signature": "684",
+ "parish": "Čachotín",
+ "records": {
+  "N": "1847–1860"
+ },
+ "scans": 71,
+ "points": [
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1860,
+   "months": "IX",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

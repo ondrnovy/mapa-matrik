@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11928",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11928",
+ "signature": "Skramníky 05",
+ "parish": "Skramníky",
+ "records": {
+  "N": "1761–1784",
+  "O": "1761–1784",
+  "Z": "1761–1784"
+ },
+ "scans": 201,
+ "points": [
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1764,
+   "months": "VI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1770,
+   "months": "VII",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

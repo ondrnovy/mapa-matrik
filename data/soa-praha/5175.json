@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5175",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5175",
+ "signature": "Dolní Kralovice 13",
+ "parish": "Dolní Kralovice",
+ "records": {
+  "O": "1806–1816"
+ },
+ "scans": 64,
+ "points": [
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1806,
+   "months": "VII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1816,
+   "months": "XI",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8561",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8561",
+ "signature": "Zhoř, kniha č. 7189",
+ "parish": "Zhoř",
+ "records": {
+  "O": "1800–1841"
+ },
+ "scans": 75,
+ "points": [
+  {
+   "scan": 68,
+   "type": "O",
+   "year": 1821,
+   "months": "II",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "af3a5479-2865-4840-ae51-f5b6e905da0d",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/af3a5479-2865-4840-ae51-f5b6e905da0d",
+ "signature": "20-4102",
+ "parish": "Červený Kostelec",
+ "records": {
+  "Z": "1843–1877"
+ },
+ "scans": 22,
+ "points": [
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1861,
+   "months": "VI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

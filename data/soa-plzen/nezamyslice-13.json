@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "nezamyslice-13",
+ "url": "https://www.portafontium.eu/register/soap-pn/nezamyslice-13",
+ "signature": "Nezamyslice 13",
+ "parish": "Nezamyslice",
+ "records": {
+  "O": "1762"
+ },
+ "scans": 65,
+ "points": [
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1762,
+   "months": "IX",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

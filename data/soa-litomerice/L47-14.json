@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "soal",
+ "portal_id": "L47-14",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/vysledekDetail/09ddd7cea03b9b8d:30bdd2c7:1201ea2ef5b:-79ed",
+ "signature": "L47/14",
+ "parish": "Charvatce",
+ "records": {
+  "Z": "1784–1847"
+ },
+ "scans": 40,
+ "points": [
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1831,
+   "months": "XII",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

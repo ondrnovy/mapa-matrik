@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10549",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10549",
+ "signature": "Trhový Štěpánov 09",
+ "parish": "Trhový Štěpánov",
+ "records": {
+  "N": "1833–1845"
+ },
+ "scans": 139,
+ "points": [
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1838,
+   "months": "IX",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11554",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11554",
+ "signature": "Plaňany 01",
+ "parish": "Plaňany",
+ "records": {
+  "N": "1662–1686",
+  "O": "1662–1686"
+ },
+ "points": [
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1672,
+   "months": "X",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

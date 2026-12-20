@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13422",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13422",
+ "signature": "Veliš 04",
+ "parish": "Veliš",
+ "records": {
+  "O": "1787–1837"
+ },
+ "scans": 86,
+ "points": [
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1805,
+   "months": "X",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

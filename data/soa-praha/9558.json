@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9558",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9558",
+ "signature": "Netvořice 12",
+ "parish": "Netvořice",
+ "records": {
+  "Z": "1809–1838"
+ },
+ "scans": 173,
+ "points": [
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1829,
+   "months": "VI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1830,
+   "months": "VIII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1827,
+   "months": "XI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

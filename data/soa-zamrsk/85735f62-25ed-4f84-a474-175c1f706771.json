@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "85735f62-25ed-4f84-a474-175c1f706771",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/85735f62-25ed-4f84-a474-175c1f706771",
+ "signature": "20-9",
+ "parish": "Červený Kostelec",
+ "records": {
+  "Z": "1829"
+ },
+ "scans": 37,
+ "points": [
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1829,
+   "months": "V",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

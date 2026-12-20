@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "soal",
+ "portal_id": "105-25",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/vysledekDetail/09ddd7cea03b9b8d:4e496e4e:12216bae987:-6efc",
+ "signature": "105/25",
+ "parish": "Mariánské Radčice",
+ "records": {
+  "O": "1902–1913"
+ },
+ "scans": 305,
+ "points": [
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1902,
+   "months": "X",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

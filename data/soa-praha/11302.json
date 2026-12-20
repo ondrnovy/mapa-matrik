@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11302",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11302",
+ "signature": "Tuklaty 03",
+ "parish": "Tuklaty",
+ "records": {
+  "N": "1730–1785",
+  "O": "1730–1785",
+  "Z": "1730–1785"
+ },
+ "scans": 594,
+ "points": [
+  {
+   "scan": 422,
+   "type": "O",
+   "year": 1785,
+   "months": "II",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

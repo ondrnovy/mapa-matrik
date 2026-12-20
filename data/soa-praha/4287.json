@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4287",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4287",
+ "signature": "Budenice 08",
+ "parish": "Budenice",
+ "records": {
+  "O": "1784–1836"
+ },
+ "scans": 17,
+ "points": [
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1831,
+   "months": "VI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

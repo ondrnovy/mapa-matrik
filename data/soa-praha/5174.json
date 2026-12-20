@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5174",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5174",
+ "signature": "Dolní Kralovice 12",
+ "parish": "Dolní Kralovice",
+ "records": {
+  "O": "1784–1806"
+ },
+ "scans": 43,
+ "points": [
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1786,
+   "months": "II",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

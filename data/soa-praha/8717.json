@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8717",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8717",
+ "signature": "Zásmuky 15",
+ "parish": "Zásmuky",
+ "records": {
+  "Z": "1856–1870"
+ },
+ "scans": 123,
+ "points": [
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1868,
+   "months": "IX",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

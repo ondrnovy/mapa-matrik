@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "bukovnik-21",
+ "url": "https://www.portafontium.eu/register/soap-pn/bukovnik-21",
+ "signature": "Bukovník 21",
+ "parish": "Bukovník",
+ "records": {
+  "Z": "1780"
+ },
+ "scans": 28,
+ "points": [
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1780,
+   "months": "X",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

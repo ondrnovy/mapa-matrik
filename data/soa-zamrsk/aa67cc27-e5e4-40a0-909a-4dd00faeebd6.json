@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "aa67cc27-e5e4-40a0-909a-4dd00faeebd6",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/aa67cc27-e5e4-40a0-909a-4dd00faeebd6",
+ "signature": "112-3376",
+ "parish": "Nemyčeves",
+ "records": {
+  "Z": "1812–1877"
+ },
+ "scans": 140,
+ "points": [
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1843,
+   "months": "VI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1850,
+   "months": "VIII",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

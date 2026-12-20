@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5121",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5121",
+ "signature": "Dolní Bousov 13",
+ "parish": "Dolní Bousov",
+ "records": {
+  "O": "1868–1907"
+ },
+ "scans": 288,
+ "points": [
+  {
+   "scan": 161,
+   "type": "O",
+   "year": 1879,
+   "months": "IX",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 175,
+   "type": "O",
+   "year": 1898,
+   "months": "X",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

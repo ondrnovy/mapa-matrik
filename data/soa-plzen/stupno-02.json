@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stupno-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/stupno-02",
+ "signature": "Stupno 02",
+ "parish": "Stupno",
+ "records": {
+  "N": "1791–1810"
+ },
+ "scans": 296,
+ "points": [
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1808,
+   "months": "II",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1791,
+   "months": "X",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1796,
+   "months": "VII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1805,
+   "months": "VI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 178,
+   "type": "N",
+   "year": 1810,
+   "months": "XI",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

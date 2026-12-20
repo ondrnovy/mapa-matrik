@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12309",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12309",
+ "signature": "Soutice 15",
+ "parish": "Soutice",
+ "records": {
+  "Z": "1848–1873"
+ },
+ "points": [
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1871,
+   "months": "XI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

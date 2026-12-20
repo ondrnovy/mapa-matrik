@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "cf6629ad-eab8-495c-be60-f4af04db5646",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/cf6629ad-eab8-495c-be60-f4af04db5646",
+ "signature": "12-4143",
+ "parish": "Boušín",
+ "records": {
+  "N": "1863–1882"
+ },
+ "scans": 241,
+ "points": [
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1869,
+   "months": "IX",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1872,
+   "months": "VII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 186,
+   "type": "N",
+   "year": 1877,
+   "months": "VIII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 195,
+   "type": "N",
+   "year": 1878,
+   "months": "VII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 213,
+   "type": "N",
+   "year": 1880,
+   "months": "VIII",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

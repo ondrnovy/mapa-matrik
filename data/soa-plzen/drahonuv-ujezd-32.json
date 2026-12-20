@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "drahonuv-ujezd-32",
+ "url": "https://www.portafontium.eu/register/soap-pn/drahonuv-ujezd-32",
+ "signature": "Drahoňův Újezd 32",
+ "parish": "Drahoňův Újezd",
+ "records": {
+  "O": "1887"
+ },
+ "scans": 108,
+ "points": [
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1887,
+   "months": "XI",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

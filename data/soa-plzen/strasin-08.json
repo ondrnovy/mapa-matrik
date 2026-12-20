@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "strasin-08",
+ "url": "https://www.portafontium.eu/register/soap-pn/strasin-08",
+ "signature": "Strašín 08",
+ "parish": "Strašín",
+ "records": {
+  "Z": "1788–1791"
+ },
+ "scans": 47,
+ "points": [
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1791,
+   "months": "IV",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1788,
+   "months": "X",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

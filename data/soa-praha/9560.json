@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9560",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9560",
+ "signature": "Netvořice 14",
+ "parish": "Netvořice",
+ "records": {
+  "O": "1759"
+ },
+ "scans": 154,
+ "points": [
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1759,
+   "months": "XI",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

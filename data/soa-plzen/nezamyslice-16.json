@@ -72,6 +72,20 @@
    "page": "str. 38",
    "place": "Hejná",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1787,
+   "months": "X",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1842,
+   "months": "XI",
+   "by": "rudakvapil"
   }
  ],
  "sources": [
@@ -86,6 +100,10 @@
   {
    "by": "ondrnovy",
    "date": "2026-11-26"
+  },
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
   }
  ]
 }

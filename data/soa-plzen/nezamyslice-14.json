@@ -69,6 +69,20 @@
    "place": "Žichovice",
    "note": "konec oddílu",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1808,
+   "months": "II",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 99,
+   "type": "O",
+   "year": 1792,
+   "months": "X",
+   "by": "rudakvapil"
   }
  ],
  "sources": [
@@ -79,6 +93,10 @@
   {
    "by": "ondrnovy",
    "date": "2026-11-26"
+  },
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
   }
  ]
 }

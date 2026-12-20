@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4089",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4089",
+ "signature": "Borotice 03",
+ "parish": "Borotice",
+ "records": {
+  "N": "1734–1749",
+  "O": "1734–1757",
+  "Z": "1733–1757"
+ },
+ "scans": 269,
+ "points": [
+  {
+   "scan": 170,
+   "type": "O",
+   "year": 1752,
+   "months": "V",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

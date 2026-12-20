@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12411",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12411",
+ "signature": "Starý Knín 29",
+ "parish": "Starý Knín",
+ "records": {
+  "O": "1841"
+ },
+ "scans": 293,
+ "points": [
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1841,
+   "months": "II",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

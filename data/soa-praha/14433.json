@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14433",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14433",
+ "signature": "Slaný 65",
+ "parish": "Slaný",
+ "records": {
+  "Z": "1934"
+ },
+ "scans": 307,
+ "points": [
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1934,
+   "months": "III",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

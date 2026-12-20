@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12875",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12875",
+ "signature": "Pičín 03",
+ "parish": "Pičín",
+ "records": {
+  "N": "1720–1745",
+  "O": "1720–1745",
+  "Z": "1720–1745"
+ },
+ "scans": 183,
+ "points": [
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1725,
+   "months": "I",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1728,
+   "months": "II",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1729,
+   "months": "V",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

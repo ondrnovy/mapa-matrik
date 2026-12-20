@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "hlohovice-13",
+ "url": "https://www.portafontium.eu/register/soap-pn/hlohovice-13",
+ "signature": "Hlohovice 13",
+ "parish": "Hlohovice",
+ "records": {
+  "Z": "1812"
+ },
+ "scans": 60,
+ "points": [
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1812,
+   "months": "V",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

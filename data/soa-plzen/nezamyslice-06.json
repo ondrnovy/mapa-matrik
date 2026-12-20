@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "nezamyslice-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/nezamyslice-06",
+ "signature": "Nezamyslice 06",
+ "parish": "Nezamyslice",
+ "records": {
+  "N": "1787–1790"
+ },
+ "scans": 129,
+ "points": [
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1787,
+   "months": "IX",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1790,
+   "months": "IV",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

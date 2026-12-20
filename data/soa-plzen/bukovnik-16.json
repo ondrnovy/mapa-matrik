@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "bukovnik-16",
+ "url": "https://www.portafontium.eu/register/soap-pn/bukovnik-16",
+ "signature": "Bukovník 16",
+ "parish": "Bukovník",
+ "records": {
+  "O": "1784–1817"
+ },
+ "scans": 85,
+ "points": [
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1784,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1792,
+   "months": "II",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1817,
+   "months": "X",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1797,
+   "months": "X",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

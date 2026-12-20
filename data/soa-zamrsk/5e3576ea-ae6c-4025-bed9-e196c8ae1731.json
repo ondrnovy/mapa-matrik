@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "5e3576ea-ae6c-4025-bed9-e196c8ae1731",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5e3576ea-ae6c-4025-bed9-e196c8ae1731",
+ "signature": "5950",
+ "parish": "Dolní Krupá",
+ "records": {
+  "Z": "1778–1912"
+ },
+ "scans": 135,
+ "points": [
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1783,
+   "months": "II",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

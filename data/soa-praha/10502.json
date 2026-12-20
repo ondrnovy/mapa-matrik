@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10502",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10502",
+ "signature": "Trhový Štěpánov 05",
+ "parish": "Trhový Štěpánov",
+ "records": {
+  "N": "1805–1830"
+ },
+ "scans": 206,
+ "points": [
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1812,
+   "months": "IV",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 168,
+   "type": "N",
+   "year": 1819,
+   "months": "III",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

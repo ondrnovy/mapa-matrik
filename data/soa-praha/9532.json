@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9532",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9532",
+ "signature": "Netvořice 08",
+ "parish": "Netvořice",
+ "records": {
+  "N": "1823–1838"
+ },
+ "scans": 302,
+ "points": [
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1824,
+   "months": "XI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

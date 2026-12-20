@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "hlohovice-17",
+ "url": "https://www.portafontium.eu/register/soap-pn/hlohovice-17",
+ "signature": "Hlohovice 17",
+ "parish": "Hlohovice",
+ "records": {
+  "O": "1853"
+ },
+ "scans": 262,
+ "points": [
+  {
+   "scan": 126,
+   "type": "O",
+   "year": 1853,
+   "months": "XI",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

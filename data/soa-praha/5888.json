@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5888",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5888",
+ "signature": "Chlum 15",
+ "parish": "Chlum",
+ "records": {
+  "N": "1860–1886"
+ },
+ "scans": 522,
+ "points": [
+  {
+   "scan": 424,
+   "type": "N",
+   "year": 1882,
+   "months": "IX",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

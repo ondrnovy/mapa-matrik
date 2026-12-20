@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "drahonuv-ujezd-19",
+ "url": "https://www.portafontium.eu/register/soap-pn/drahonuv-ujezd-19",
+ "signature": "Drahoňův Újezd 19",
+ "parish": "Drahoňův Újezd",
+ "records": {
+  "N": "1866"
+ },
+ "scans": 241,
+ "points": [
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1866,
+   "months": "IX",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

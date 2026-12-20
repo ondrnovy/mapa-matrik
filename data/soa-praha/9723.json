@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9723",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9723",
+ "signature": "Neveklov 04",
+ "parish": "Neveklov",
+ "records": {
+  "N": "1731–1747",
+  "O": "1731–1747",
+  "Z": "1731–1747"
+ },
+ "scans": 286,
+ "points": [
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1733,
+   "months": "IX",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1736,
+   "months": "VI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1742,
+   "months": "VIII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 172,
+   "type": "O",
+   "year": 1745,
+   "months": "IX",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 216,
+   "type": "Z",
+   "year": 1742,
+   "months": "VI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 253,
+   "type": "N",
+   "year": 1746,
+   "months": "X",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 265,
+   "type": "O",
+   "year": 1747,
+   "months": "I",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 274,
+   "type": "Z",
+   "year": 1747,
+   "months": "VI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

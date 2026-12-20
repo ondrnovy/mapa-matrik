@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5100",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5100",
+ "signature": "Dolní Chvatliny 02",
+ "parish": "Dolní Chvatliny",
+ "records": {
+  "N": "1810–1844",
+  "O": "1810–1839",
+  "Z": "1810–1856"
+ },
+ "scans": 134,
+ "points": [
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1824,
+   "months": "VIII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1827,
+   "months": "I",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1838,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1843,
+   "months": "VI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1829,
+   "months": "X",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1838,
+   "months": "V",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

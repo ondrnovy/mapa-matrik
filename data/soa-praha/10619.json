@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10619",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10619",
+ "signature": "Trhový Štěpánov 22",
+ "parish": "Trhový Štěpánov",
+ "records": {
+  "Z": "1831–1852"
+ },
+ "scans": 123,
+ "points": [
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1841,
+   "months": "IV–VI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

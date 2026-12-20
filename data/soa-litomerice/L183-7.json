@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "soal",
+ "portal_id": "L183-7",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/vysledekDetail/09ddd7cea03b9b8d:-1b1ffbd2:1261cfe24ad:-7cdf",
+ "signature": "L183/7",
+ "parish": "Vrbno nad Lesy",
+ "records": {
+  "N": "1784–1819",
+  "O": "1784–1819",
+  "Z": "1784–1819"
+ },
+ "scans": 181,
+ "points": [
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1805,
+   "months": "I",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1788,
+   "months": "I",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 92,
+   "type": "O",
+   "year": 1806,
+   "months": "VIII",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

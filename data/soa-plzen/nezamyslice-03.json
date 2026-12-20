@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "nezamyslice-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/nezamyslice-03",
+ "signature": "Nezamyslice 03",
+ "parish": "Nezamyslice",
+ "records": {
+  "N": "1742",
+  "Z": "1738–1762"
+ },
+ "scans": 242,
+ "points": [
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1742,
+   "months": "III",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 178,
+   "type": "Z",
+   "year": 1762,
+   "months": "III",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 181,
+   "type": "Z",
+   "year": 1738,
+   "months": "I",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 182,
+   "type": "Z",
+   "year": 1739,
+   "months": "IV",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

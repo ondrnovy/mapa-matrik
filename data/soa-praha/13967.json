@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13967",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13967",
+ "signature": "Slaný 63",
+ "parish": "Slaný",
+ "records": {
+  "O": "1928–1930"
+ },
+ "scans": 201,
+ "points": [
+  {
+   "scan": 92,
+   "type": "O",
+   "year": 1928,
+   "months": "XII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 93,
+   "type": "O",
+   "year": 1928,
+   "months": "XII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 119,
+   "type": "O",
+   "year": 1930,
+   "months": "IX",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

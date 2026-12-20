@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10627",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10627",
+ "signature": "Trhový Štěpánov 30",
+ "parish": "Trhový Štěpánov",
+ "records": {
+  "N": "1882–1902"
+ },
+ "scans": 275,
+ "points": [
+  {
+   "scan": 195,
+   "type": "N",
+   "year": 1899,
+   "months": "I",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

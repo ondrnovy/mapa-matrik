@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12880",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12880",
+ "signature": "Pičín 08",
+ "parish": "Pičín",
+ "records": {
+  "O": "1746–1771",
+  "Z": "1746–1771"
+ },
+ "scans": 86,
+ "points": [
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1755,
+   "months": "IX",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stupno-33",
+ "url": "https://www.portafontium.eu/register/soap-pn/stupno-33",
+ "signature": "Stupno 33",
+ "parish": "Stupno",
+ "records": {
+  "Z": "1915–1933"
+ },
+ "scans": 326,
+ "points": [
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1915,
+   "months": "II",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 184,
+   "type": "Z",
+   "year": 1933,
+   "months": "XII",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

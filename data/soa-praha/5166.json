@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5166",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5166",
+ "signature": "Dolní Kralovice 04",
+ "parish": "Dolní Kralovice",
+ "records": {
+  "N": "1765–1784",
+  "O": "1765–1784",
+  "Z": "1765–1784"
+ },
+ "scans": 54,
+ "points": [
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1779,
+   "months": "V",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1778,
+   "months": "IX",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

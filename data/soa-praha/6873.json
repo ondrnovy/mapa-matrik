@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6873",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6873",
+ "signature": "Kostelec nad Černými lesy 01",
+ "parish": "Kostelec nad Černými lesy",
+ "records": {
+  "N": "1655–1678",
+  "O": "1656–1674",
+  "Z": "1658–1667"
+ },
+ "scans": 153,
+ "points": [
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1666,
+   "months": "VI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1669,
+   "months": "IV",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1664,
+   "months": "VI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

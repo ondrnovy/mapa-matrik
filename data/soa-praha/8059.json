@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8059",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8059",
+ "signature": "Lošany 12",
+ "parish": "Lošany",
+ "records": {
+  "O": "1784–1808"
+ },
+ "scans": 78,
+ "points": [
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1805,
+   "months": "VI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

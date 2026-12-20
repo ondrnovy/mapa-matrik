@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5170",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5170",
+ "signature": "Dolní Kralovice 08",
+ "parish": "Dolní Kralovice",
+ "records": {
+  "N": "1801–1819"
+ },
+ "scans": 216,
+ "points": [
+  {
+   "scan": 198,
+   "type": "N",
+   "year": 1803,
+   "months": "VII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 212,
+   "type": "N",
+   "year": 1817,
+   "months": "II",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "3e8de13b-d35f-45e3-9c4f-827af504aa81",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/3e8de13b-d35f-45e3-9c4f-827af504aa81",
+ "signature": "3032",
+ "parish": "Přibyslav",
+ "records": {
+  "N": "1785–1822",
+  "O": "1816–1842",
+  "Z": "1795–1847"
+ },
+ "scans": 195,
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1785,
+   "months": "VII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1792,
+   "months": "IV",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1822,
+   "months": "V",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 113,
+   "type": "O",
+   "year": 1816,
+   "months": "V",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1842,
+   "months": "V",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1795,
+   "months": "I",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1796,
+   "months": "V",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 156,
+   "type": "Z",
+   "year": 1815,
+   "months": "X–XII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 157,
+   "type": "Z",
+   "year": 1819,
+   "months": "X",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1833,
+   "months": "III",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 167,
+   "type": "Z",
+   "year": 1847,
+   "months": "V",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

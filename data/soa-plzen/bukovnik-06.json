@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "bukovnik-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/bukovnik-06",
+ "signature": "Bukovník 06",
+ "parish": "Bukovník",
+ "records": {
+  "N": "1779",
+  "O": "1768",
+  "Z": "1774"
+ },
+ "scans": 253,
+ "points": [
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1779,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 142,
+   "type": "O",
+   "year": 1768,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 251,
+   "type": "Z",
+   "year": 1774,
+   "months": "XII",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

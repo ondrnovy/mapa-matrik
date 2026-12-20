@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9694",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9694",
+ "signature": "Netvořice 46",
+ "parish": "Netvořice",
+ "records": {
+  "Z": "1882–1915"
+ },
+ "scans": 133,
+ "points": [
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1896,
+   "months": "VI",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

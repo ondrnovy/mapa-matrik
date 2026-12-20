@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "osek-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/osek-06",
+ "signature": "Osek 06",
+ "parish": "Osek",
+ "records": {
+  "N": "1809"
+ },
+ "scans": 129,
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1809,
+   "months": "III",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

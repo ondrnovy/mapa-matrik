@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8707",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8707",
+ "signature": "Zásmuky 05",
+ "parish": "Zásmuky",
+ "records": {
+  "O": "1751",
+  "Z": "1756"
+ },
+ "points": [
+  {
+   "scan": 248,
+   "type": "O",
+   "year": 1751,
+   "months": "X",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 372,
+   "type": "Z",
+   "year": 1756,
+   "months": "XI",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

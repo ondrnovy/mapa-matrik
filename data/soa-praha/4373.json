@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4373",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4373",
+ "signature": "Bubovice 10",
+ "parish": "Bubovice",
+ "records": {
+  "O": "1739–1784"
+ },
+ "scans": 171,
+ "points": [
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1750,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1755,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1757,
+   "months": "I",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

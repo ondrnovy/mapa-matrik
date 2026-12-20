@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "plzen-u-panny-marie-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/plzen-u-panny-marie-03",
+ "signature": "Plzeň - U panny Marie 03",
+ "parish": "Plzeň - U Panny Marie",
+ "records": {
+  "Z": "1918"
+ },
+ "scans": 602,
+ "points": [
+  {
+   "scan": 525,
+   "type": "Z",
+   "year": 1918,
+   "months": "X",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

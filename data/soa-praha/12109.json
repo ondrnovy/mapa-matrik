@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12109",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12109",
+ "signature": "Popovice 08",
+ "parish": "Popovice",
+ "records": {
+  "Z": "1785–1831"
+ },
+ "scans": 118,
+ "points": [
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1791,
+   "months": "VI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1797,
+   "months": "II",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1810,
+   "months": "I",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

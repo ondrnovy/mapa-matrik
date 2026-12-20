@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12210",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12210",
+ "signature": "Sluštice 01",
+ "parish": "Sluštice",
+ "records": {
+  "N": "1754–1770",
+  "O": "1754–1784",
+  "Z": "1754–1773"
+ },
+ "scans": 257,
+ "points": [
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1767,
+   "months": "IX",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

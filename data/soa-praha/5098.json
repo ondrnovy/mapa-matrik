@@ -1,0 +1,109 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5098",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5098",
+ "signature": "Dolní Bousov 01",
+ "parish": "Dolní Bousov",
+ "records": {
+  "N": "1764–1775",
+  "O": "1755–1774"
+ },
+ "scans": 299,
+ "points": [
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1764,
+   "months": "I",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1766,
+   "months": "III",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1766,
+   "months": "XII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1773,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1775,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 226,
+   "type": "O",
+   "year": 1755,
+   "months": "I",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 227,
+   "type": "O",
+   "year": 1755,
+   "months": "VII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 229,
+   "type": "O",
+   "year": 1756,
+   "months": "IX",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 230,
+   "type": "O",
+   "year": 1756,
+   "months": "XI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 244,
+   "type": "O",
+   "year": 1762,
+   "months": "II",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 263,
+   "type": "O",
+   "year": 1770,
+   "months": "VII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 272,
+   "type": "O",
+   "year": 1774,
+   "months": "I",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

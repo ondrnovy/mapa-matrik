@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5119",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5119",
+ "signature": "Dolní Bousov 11",
+ "parish": "Dolní Bousov",
+ "records": {
+  "N": "1842–1897"
+ },
+ "scans": 335,
+ "points": [
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1857,
+   "months": "I",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1880,
+   "months": "VI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1881,
+   "months": "X",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

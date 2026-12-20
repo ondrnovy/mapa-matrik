@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5001",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5001",
+ "signature": "Dobřichov 08",
+ "parish": "Dobřichov",
+ "records": {
+  "N": "1789–1804"
+ },
+ "scans": 151,
+ "points": [
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1793,
+   "months": "XII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1796,
+   "months": "X",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1797,
+   "months": "III",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "albrechtice-05",
+ "url": "https://www.portafontium.eu/register/soap-pn/albrechtice-05",
+ "signature": "Albrechtice 05",
+ "parish": "Albrechtice",
+ "records": {
+  "N": "1788"
+ },
+ "scans": 141,
+ "points": [
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1788,
+   "months": "XII",
+   "by": "rudakvapil"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených zápisů; kniha může být širší."
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

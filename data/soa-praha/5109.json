@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5109",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5109",
+ "signature": "Dolní Chvatliny 11",
+ "parish": "Dolní Chvatliny",
+ "records": {
+  "Z": "1857–1905"
+ },
+ "scans": 109,
+ "points": [
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1860,
+   "months": "XII",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1861,
+   "months": "X",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

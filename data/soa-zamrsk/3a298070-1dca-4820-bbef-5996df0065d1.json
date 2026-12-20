@@ -505,6 +505,13 @@
    "type": "Z",
    "year": 1750,
    "by": "pe-pan"
+  },
+  {
+   "scan": 369,
+   "type": "O",
+   "year": 1742,
+   "months": "X",
+   "by": "rudakvapil"
   }
  ],
  "sources": [
@@ -519,6 +526,10 @@
   {
    "by": "petriczech",
    "date": "2026-12-08"
+  },
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
   }
  ]
 }
