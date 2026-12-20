@@ -7,16 +7,30 @@
  "signature": "Stupno 21",
  "parish": "Stupno",
  "records": {
-  "Z": "1878–1885"
+  "Z": "1876–1885"
  },
  "scans": 284,
  "points": [
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1876,
+   "months": "XII",
+   "by": "pe-pan"
+  },
   {
    "scan": 95,
    "type": "Z",
    "year": 1878,
    "months": "V",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1884,
+   "months": "III",
+   "by": "pe-pan"
   },
   {
    "scan": 170,
@@ -32,6 +46,10 @@
  "sources": [
   {
    "by": "rudakvapil",
+   "date": "2026-12-20"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-20"
   }
  ]

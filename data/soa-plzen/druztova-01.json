@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "druztova-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/druztova-01",
+ "signature": "Druztová 01, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Druztová",
+ "records": {
+  "O": "1722"
+ },
+ "points": [
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1722,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

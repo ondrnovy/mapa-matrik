@@ -7,10 +7,17 @@
  "signature": "Stupno 05",
  "parish": "Stupno",
  "records": {
-  "N": "1844"
+  "N": "1844–1847"
  },
  "scans": 550,
  "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1847,
+   "months": "XII",
+   "by": "pe-pan"
+  },
   {
    "scan": 197,
    "type": "N",
@@ -25,6 +32,10 @@
  "sources": [
   {
    "by": "rudakvapil",
+   "date": "2026-12-20"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-20"
   }
  ]

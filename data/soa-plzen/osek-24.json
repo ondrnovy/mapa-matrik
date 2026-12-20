@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "osek-24",
+ "url": "https://www.portafontium.eu/register/soap-pn/osek-24",
+ "signature": "Osek 24, Matrika zemřelých Index zemřelých",
+ "parish": "Osek",
+ "records": {
+  "Z": "1887–1912"
+ },
+ "points": [
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1887,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1889,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1891,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1893,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1898,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 184,
+   "type": "Z",
+   "year": 1912,
+   "months": "III",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "druztova-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/druztova-12",
+ "signature": "Druztová 12, Matrika narozených Index narozených",
+ "parish": "Druztová",
+ "records": {
+  "N": "1857–1858"
+ },
+ "points": [
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1857,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1858,
+   "months": "I",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

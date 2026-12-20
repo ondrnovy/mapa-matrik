@@ -7,16 +7,30 @@
  "signature": "Stupno 12",
  "parish": "Stupno",
  "records": {
-  "Z": "1834–1845"
+  "Z": "1830–1845"
  },
  "scans": 149,
  "points": [
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1830,
+   "months": "VII",
+   "by": "pe-pan"
+  },
   {
    "scan": 123,
    "type": "Z",
    "year": 1834,
    "months": "III",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1836,
+   "months": "X",
+   "by": "pe-pan"
   },
   {
    "scan": 128,
@@ -46,6 +60,10 @@
  "sources": [
   {
    "by": "rudakvapil",
+   "date": "2026-12-20"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-20"
   }
  ]

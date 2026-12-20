@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klatovy-21",
+ "url": "https://www.portafontium.eu/register/soap-pn/klatovy-21",
+ "signature": "Klatovy 21, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Klatovy",
+ "records": {
+  "N": "1833–1840",
+  "Z": "1833–1840"
+ },
+ "points": [
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1833,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 433,
+   "type": "Z",
+   "year": 1840,
+   "months": "V",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

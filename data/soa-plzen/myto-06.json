@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "myto-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/myto-06",
+ "signature": "Mýto 06, Matrika narozených Index narozených",
+ "parish": "Mýto",
+ "records": {
+  "N": "1792"
+ },
+ "points": [
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1792,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

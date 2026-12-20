@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolni-lukavice-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolni-lukavice-02",
+ "signature": "Dolní Lukavice 02",
+ "parish": "Dolní Lukavice",
+ "records": {
+  "O": "1653–1784"
+ },
+ "points": [
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1769,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 142,
+   "type": "O",
+   "year": 1771,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

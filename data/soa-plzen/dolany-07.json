@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolany-07",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolany-07",
+ "signature": "Dolany 07, Matrika narozených",
+ "parish": "Dolany",
+ "records": {
+  "N": "1815"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1815,
+   "months": "III",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

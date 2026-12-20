@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dnesice-15",
+ "url": "https://www.portafontium.eu/register/soap-pn/dnesice-15",
+ "signature": "Dnešice 15, Matrika zemřelých",
+ "parish": "Dnešice",
+ "records": {
+  "Z": "1871"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1871,
+   "months": "XII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

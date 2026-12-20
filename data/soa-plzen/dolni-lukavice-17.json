@@ -1,0 +1,74 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolni-lukavice-17",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolni-lukavice-17",
+ "signature": "Dolní Lukavice 17, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Dolní Lukavice",
+ "records": {
+  "N": "1804–1860",
+  "O": "1804–1860",
+  "Z": "1804–1860"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1825,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1804,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1839,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1853,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1859,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1860,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1847,
+   "months": "XII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

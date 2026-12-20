@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "plzen-018",
+ "url": "https://www.portafontium.eu/register/soap-pn/plzen-018",
+ "signature": "Plzeň 018, Matrika narozených Index narozených",
+ "parish": "Plzeň",
+ "records": {
+  "N": "1735–1782"
+ },
+ "points": [
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1741,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1735,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1742,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1753,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1756,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1782,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1758,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1747,
+   "months": "V",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

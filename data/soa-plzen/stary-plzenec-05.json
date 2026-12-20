@@ -38,6 +38,13 @@
  "order": "mixed",
  "points": [
   {
+   "scan": 148,
+   "type": "N",
+   "year": 1748,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
    "scan": 161,
    "type": "N",
    "year": 1750,
@@ -52,6 +59,13 @@
    "year": 1758,
    "months": "XI",
    "by": "mpeterka"
+  },
+  {
+   "scan": 469,
+   "type": "Z",
+   "year": 1760,
+   "months": "V",
+   "by": "pe-pan"
   },
   {
    "scan": 481,
@@ -69,6 +83,10 @@
   {
    "by": "mpeterka",
    "date": "2026-12-19"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
   }
  ]
 }

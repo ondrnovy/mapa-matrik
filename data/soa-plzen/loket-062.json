@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "loket-062",
+ "url": "https://www.portafontium.eu/register/soap-pn/loket-062",
+ "signature": "Loket 062, Matrika zemřelých Index zemřelých",
+ "parish": "Loket",
+ "records": {
+  "Z": "1810–1844"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1810,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1811,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1844,
+   "months": "I",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

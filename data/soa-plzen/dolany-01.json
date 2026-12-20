@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolany-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolany-01",
+ "signature": "Dolany 01, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Dolany",
+ "records": {
+  "N": "1744–1753"
+ },
+ "points": [
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1744,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1750,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1753,
+   "months": "IV",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

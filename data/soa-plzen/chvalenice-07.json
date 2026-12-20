@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "chvalenice-07",
+ "url": "https://www.portafontium.eu/register/soap-pn/chvalenice-07",
+ "signature": "Chválenice 07, Matrika zemřelých",
+ "parish": "Chválenice",
+ "records": {
+  "Z": "1744–1766"
+ },
+ "points": [
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1744,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1748,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1752,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1766,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

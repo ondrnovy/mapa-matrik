@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "jindrichovice-07",
+ "url": "https://www.portafontium.eu/register/soap-pn/jindrichovice-07",
+ "signature": "Jindřichovice 07, Matrika oddaných Index oddaných",
+ "parish": "Jindřichovice",
+ "records": {
+  "O": "1780"
+ },
+ "points": [
+  {
+   "scan": 119,
+   "type": "O",
+   "year": 1780,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

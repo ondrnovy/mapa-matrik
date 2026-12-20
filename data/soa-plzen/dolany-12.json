@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolany-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolany-12",
+ "signature": "Dolany 12, Matrika oddaných",
+ "parish": "Dolany",
+ "records": {
+  "O": "1841"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1841,
+   "months": "I",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "rokycany-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/rokycany-12",
+ "signature": "Rokycany 12, Matrika narozených Index narozených",
+ "parish": "Rokycany",
+ "records": {
+  "N": "1828–1832"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1828,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1828,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1830,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 335,
+   "type": "N",
+   "year": 1830,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 338,
+   "type": "N",
+   "year": 1832,
+   "months": "II",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

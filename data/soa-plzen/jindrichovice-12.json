@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "jindrichovice-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/jindrichovice-12",
+ "signature": "Jindřichovice 12, Matrika narozených Index narozených",
+ "parish": "Jindřichovice",
+ "records": {
+  "N": "1763"
+ },
+ "points": [
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1763,
+   "months": "V",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

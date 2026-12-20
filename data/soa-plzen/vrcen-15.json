@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "vrcen-15",
+ "url": "https://www.portafontium.eu/register/soap-pn/vrcen-15",
+ "signature": "Vrčeň 15, Matrika zemřelých",
+ "parish": "Vrčeň",
+ "records": {
+  "Z": "1815"
+ },
+ "points": [
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1815,
+   "months": "IV",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

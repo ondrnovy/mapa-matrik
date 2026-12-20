@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "kozojedy-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/kozojedy-06",
+ "signature": "Kozojedy 06, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Kozojedy",
+ "records": {
+  "Z": "1838–1846"
+ },
+ "points": [
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1838,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1846,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

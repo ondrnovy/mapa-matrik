@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dysina-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/dysina-04",
+ "signature": "Dýšina 04, Matrika narozených",
+ "parish": "Dýšina",
+ "records": {
+  "N": "1798–1802"
+ },
+ "points": [
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1798,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1802,
+   "months": "II",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

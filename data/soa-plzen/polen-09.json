@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "polen-09",
+ "url": "https://www.portafontium.eu/register/soap-pn/polen-09",
+ "signature": "Poleň 09, Matrika oddaných",
+ "parish": "Poleň",
+ "records": {
+  "O": "1789–1796"
+ },
+ "points": [
+  {
+   "scan": 87,
+   "type": "O",
+   "year": 1796,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1789,
+   "months": "IV",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "svihov-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/svihov-02",
+ "signature": "Švihov 02, Matrika oddaných",
+ "parish": "Švihov",
+ "records": {
+  "O": "1784"
+ },
+ "points": [
+  {
+   "scan": 256,
+   "type": "O",
+   "year": 1784,
+   "months": "II",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

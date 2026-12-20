@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "druztova-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/druztova-04",
+ "signature": "Druztová 04, Matrika narozených Index narozených",
+ "parish": "Druztová",
+ "records": {
+  "N": "1835–1842"
+ },
+ "points": [
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1841,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1835,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1842,
+   "months": "X",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

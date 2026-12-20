@@ -7,7 +7,7 @@
  "signature": "Mýto 21",
  "parish": "Mýto",
  "records": {
-  "Z": "1844–1855"
+  "Z": "1844–1857"
  },
  "scans": 329,
  "points": [
@@ -24,6 +24,13 @@
    "year": 1855,
    "months": "II",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 282,
+   "type": "Z",
+   "year": 1857,
+   "months": "V",
+   "by": "pe-pan"
   }
  ],
  "notes": [
@@ -32,6 +39,10 @@
  "sources": [
   {
    "by": "rudakvapil",
+   "date": "2026-12-20"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-20"
   }
  ]

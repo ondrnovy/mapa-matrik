@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "prusiny-07",
+ "url": "https://www.portafontium.eu/register/soap-pn/prusiny-07",
+ "signature": "Prusiny 07, Matrika zemřelých",
+ "parish": "Prusiny",
+ "records": {
+  "Z": "1771–1817"
+ },
+ "points": [
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1771,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 202,
+   "type": "Z",
+   "year": 1817,
+   "months": "IV",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

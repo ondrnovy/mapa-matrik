@@ -1,0 +1,100 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "rokycany-07",
+ "url": "https://www.portafontium.eu/register/soap-pn/rokycany-07",
+ "signature": "Rokycany 07, Matrika narozených Index narozených",
+ "parish": "Rokycany",
+ "records": {
+  "N": "1794–1806"
+ },
+ "points": [
+  {
+   "scan": 278,
+   "type": "N",
+   "year": 1804,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 283,
+   "type": "N",
+   "year": 1805,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 287,
+   "type": "N",
+   "year": 1794,
+   "months": "VII–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 290,
+   "type": "N",
+   "year": 1796,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 291,
+   "type": "N",
+   "year": 1796,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 296,
+   "type": "N",
+   "year": 1798,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 298,
+   "type": "N",
+   "year": 1799,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 300,
+   "type": "N",
+   "year": 1800,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 305,
+   "type": "N",
+   "year": 1802,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 310,
+   "type": "N",
+   "year": 1804,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 314,
+   "type": "N",
+   "year": 1806,
+   "months": "III",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

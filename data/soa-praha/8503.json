@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8503",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8503",
+ "signature": "Městečko 03, N 1842–1867",
+ "parish": "Městečko",
+ "records": {
+  "N": "1842–1867"
+ },
+ "points": [
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1845,
+   "months": "I",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

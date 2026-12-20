@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "osek-09",
+ "url": "https://www.portafontium.eu/register/soap-pn/osek-09",
+ "signature": "Osek 09, Matrika narozených Index narozených",
+ "parish": "Osek",
+ "records": {
+  "N": "1821–1831"
+ },
+ "points": [
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1821,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1823,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1823,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1824,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1826,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1827,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1827,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 181,
+   "type": "N",
+   "year": 1829,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 224,
+   "type": "N",
+   "year": 1831,
+   "months": "V",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

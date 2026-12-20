@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "mirosov-08",
+ "url": "https://www.portafontium.eu/register/soap-pn/mirosov-08",
+ "signature": "Mirošov 08, Matrika narozených Index narozených",
+ "parish": "Mirošov",
+ "records": {
+  "N": "1811"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1811,
+   "months": "XII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

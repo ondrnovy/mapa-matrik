@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolany-16",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolany-16",
+ "signature": "Dolany 16, Matrika zemřelých Index zemřelých",
+ "parish": "Dolany",
+ "records": {
+  "Z": "1761–1774"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1761,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1768,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1774,
+   "months": "V",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

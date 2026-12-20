@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "polen-05",
+ "url": "https://www.portafontium.eu/register/soap-pn/polen-05",
+ "signature": "Poleň 05, Matrika narozených Matrika oddaných",
+ "parish": "Poleň",
+ "records": {
+  "O": "1770"
+ },
+ "points": [
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1770,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

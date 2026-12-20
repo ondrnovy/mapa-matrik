@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dysina-13",
+ "url": "https://www.portafontium.eu/register/soap-pn/dysina-13",
+ "signature": "Dýšina 13, Matrika zemřelých Index zemřelých",
+ "parish": "Dýšina",
+ "records": {
+  "Z": "1825–1843"
+ },
+ "points": [
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1840,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1843,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 167,
+   "type": "Z",
+   "year": 1825,
+   "months": "III",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

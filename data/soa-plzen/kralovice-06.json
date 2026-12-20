@@ -38,6 +38,41 @@
  "order": "by_village",
  "points": [
   {
+   "scan": 256,
+   "type": "O",
+   "year": 1833,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 280,
+   "type": "N",
+   "year": 1814,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 303,
+   "type": "Z",
+   "year": 1798,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 309,
+   "type": "Z",
+   "year": 1811,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 312,
+   "type": "Z",
+   "year": 1816,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
    "scan": 412,
    "type": "Z",
    "year": 1819,
@@ -100,6 +135,10 @@
   {
    "by": "ondrnovy",
    "date": "2026-11-18"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
   }
  ]
 }

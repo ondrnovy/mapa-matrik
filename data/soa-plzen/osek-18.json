@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "osek-18",
+ "url": "https://www.portafontium.eu/register/soap-pn/osek-18",
+ "signature": "Osek 18, Matrika narozených Index narozených",
+ "parish": "Osek",
+ "records": {
+  "N": "1859–1863"
+ },
+ "points": [
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1859,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1860,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 192,
+   "type": "N",
+   "year": 1863,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

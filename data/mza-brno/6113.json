@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6113",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6113",
+ "signature": "Z Šubířov 1835–1875, kniha 9789b",
+ "parish": "Šubířov",
+ "records": {
+  "Z": "1835–1875"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1843,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1845,
+   "months": "I–II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1856,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1868,
+   "months": "X",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

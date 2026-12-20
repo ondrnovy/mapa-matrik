@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "jindrichovice-29",
+ "url": "https://www.portafontium.eu/register/soap-pn/jindrichovice-29",
+ "signature": "Jindřichovice 29, Matrika zemřelých Index zemřelých",
+ "parish": "Jindřichovice",
+ "records": {
+  "Z": "1798"
+ },
+ "points": [
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1798,
+   "months": "VII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

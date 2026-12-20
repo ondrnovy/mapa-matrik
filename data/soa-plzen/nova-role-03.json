@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "nova-role-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/nova-role-03",
+ "signature": "Nová Role 03, Matrika narozených",
+ "parish": "Nová Role",
+ "records": {
+  "N": "1770–1775"
+ },
+ "points": [
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1770,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1770,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1772,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1775,
+   "months": "IV",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "rokycany-50",
+ "url": "https://www.portafontium.eu/register/soap-pn/rokycany-50",
+ "signature": "Rokycany 50, Matrika zemřelých",
+ "parish": "Rokycany",
+ "records": {
+  "Z": "1927–1942"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1927,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 156,
+   "type": "Z",
+   "year": 1942,
+   "months": "XII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

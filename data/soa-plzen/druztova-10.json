@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "druztova-10",
+ "url": "https://www.portafontium.eu/register/soap-pn/druztova-10",
+ "signature": "Druztová 10, Matrika zemřelých Index zemřelých",
+ "parish": "Druztová",
+ "records": {
+  "Z": "1845–1850"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1845,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1850,
+   "months": "IX",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

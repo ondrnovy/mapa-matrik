@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "osek-17",
+ "url": "https://www.portafontium.eu/register/soap-pn/osek-17",
+ "signature": "Osek 17, Matrika zemřelých Index zemřelých",
+ "parish": "Osek",
+ "records": {
+  "Z": "1854–1869"
+ },
+ "points": [
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1854,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1858,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1863,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 172,
+   "type": "Z",
+   "year": 1866,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1867,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 186,
+   "type": "Z",
+   "year": 1868,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1869,
+   "months": "VIII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

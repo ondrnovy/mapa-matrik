@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "plana-ps-21",
+ "url": "https://www.portafontium.eu/register/soap-pn/plana-ps-21",
+ "signature": "Planá",
+ "parish": "Planá",
+ "records": {
+  "Z": "1831–1863"
+ },
+ "points": [
+  {
+   "scan": 161,
+   "type": "Z",
+   "year": 1854,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 174,
+   "type": "Z",
+   "year": 1863,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 488,
+   "type": "Z",
+   "year": 1831,
+   "months": "VIII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

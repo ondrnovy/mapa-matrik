@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "lazne-kynzvart-77",
+ "url": "https://www.portafontium.eu/register/soap-pn/lazne-kynzvart-77",
+ "signature": "Lázně Kynžvart 77, Matrika oddaných Index oddaných",
+ "parish": "Lázně Kynžvart",
+ "records": {
+  "O": "1894"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1894,
+   "months": "I",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

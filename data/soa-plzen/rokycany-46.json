@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "rokycany-46",
+ "url": "https://www.portafontium.eu/register/soap-pn/rokycany-46",
+ "signature": "Rokycany 46, Matrika zemřelých Index zemřelých",
+ "parish": "Rokycany",
+ "records": {
+  "Z": "1915"
+ },
+ "points": [
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1915,
+   "months": "VIII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klatovy-54",
+ "url": "https://www.portafontium.eu/register/soap-pn/klatovy-54",
+ "signature": "Klatovy 54, Matrika narozených",
+ "parish": "Klatovy",
+ "records": {
+  "N": "1855"
+ },
+ "points": [
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1855,
+   "months": "IX",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "myto-32",
+ "url": "https://www.portafontium.eu/register/soap-pn/myto-32",
+ "signature": "Mýto 32, Matrika zemřelých Index zemřelých",
+ "parish": "Mýto",
+ "records": {
+  "Z": "1916"
+ },
+ "points": [
+  {
+   "scan": 228,
+   "type": "Z",
+   "year": 1916,
+   "months": "V",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

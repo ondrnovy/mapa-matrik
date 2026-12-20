@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dysina-19",
+ "url": "https://www.portafontium.eu/register/soap-pn/dysina-19",
+ "signature": "Dýšina 19, Matrika zemřelých Index zemřelých",
+ "parish": "Dýšina",
+ "records": {
+  "Z": "1884–1892"
+ },
+ "points": [
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1884,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1892,
+   "months": "VII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

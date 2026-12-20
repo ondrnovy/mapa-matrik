@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12654",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12654",
+ "signature": "Svárov 05, O 1784–1863",
+ "parish": "Svárov",
+ "records": {
+  "O": "1784–1863"
+ },
+ "points": [
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1827,
+   "months": "I",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

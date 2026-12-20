@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "druztova-15",
+ "url": "https://www.portafontium.eu/register/soap-pn/druztova-15",
+ "signature": "Druztová 15, Matrika oddaných Index oddaných",
+ "parish": "Druztová",
+ "records": {
+  "O": "1860–1897"
+ },
+ "points": [
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1860,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1868,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 169,
+   "type": "O",
+   "year": 1884,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 178,
+   "type": "O",
+   "year": 1885,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 252,
+   "type": "O",
+   "year": 1897,
+   "months": "VII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

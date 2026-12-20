@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "karlovy-vary-51",
+ "url": "https://www.portafontium.eu/register/soap-pn/karlovy-vary-51",
+ "signature": "Karlovy Vary 51, Matrika oddaných Index oddaných",
+ "parish": "Karlovy Vary",
+ "records": {
+  "O": "1894"
+ },
+ "points": [
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1894,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

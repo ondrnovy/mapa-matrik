@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "nyrany-07",
+ "url": "https://www.portafontium.eu/register/soap-pn/nyrany-07",
+ "signature": "Nýřany 07, Matrika zemřelých Index zemřelých",
+ "parish": "Nýřany",
+ "records": {
+  "Z": "1910"
+ },
+ "points": [
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1910,
+   "months": "IX",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

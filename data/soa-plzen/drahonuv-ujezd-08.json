@@ -7,15 +7,9 @@
  "signature": "Drahoňův Újezd 08",
  "parish": "Drahoňův Újezd",
  "records": {
-  "O": "1803"
+  "O": "1803–1822"
  },
  "points": [
-  {
-   "scan": 26,
-   "type": "O",
-   "year": 1803,
-   "by": "schranka"
-  },
   {
    "scan": 13,
    "type": "O",
@@ -38,11 +32,24 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 26,
+   "type": "O",
+   "year": 1803,
+   "by": "schranka"
+  },
+  {
    "scan": 48,
    "type": "O",
    "year": 1814,
    "months": "VII",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 81,
+   "type": "O",
+   "year": 1822,
+   "months": "VII",
+   "by": "pe-pan"
   },
   {
    "scan": 86,
@@ -73,6 +80,10 @@
   },
   {
    "by": "rudakvapil",
+   "date": "2026-12-20"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-20"
   }
  ],

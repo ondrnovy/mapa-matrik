@@ -7,9 +7,16 @@
  "signature": "Drahoňův Újezd 11",
  "parish": "Drahoňův Újezd",
  "records": {
-  "Z": "1765–1798"
+  "Z": "1765–1801"
  },
  "points": [
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1765,
+   "months": "III",
+   "by": "rudakvapil"
+  },
   {
    "scan": 77,
    "type": "Z",
@@ -41,23 +48,17 @@
    "by": "schranka"
   },
   {
+   "scan": 183,
+   "type": "Z",
+   "year": 1783,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
    "scan": 185,
    "type": "Z",
    "year": 1783,
    "by": "schranka"
-  },
-  {
-   "scan": 270,
-   "type": "Z",
-   "year": 1798,
-   "by": "schranka"
-  },
-  {
-   "scan": 75,
-   "type": "Z",
-   "year": 1765,
-   "months": "III",
-   "by": "rudakvapil"
   },
   {
    "scan": 243,
@@ -67,11 +68,24 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 270,
+   "type": "Z",
+   "year": 1798,
+   "by": "schranka"
+  },
+  {
    "scan": 286,
    "type": "Z",
    "year": 1799,
    "months": "XI",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 293,
+   "type": "Z",
+   "year": 1801,
+   "months": "III",
+   "by": "pe-pan"
   },
   {
    "scan": 307,
@@ -88,6 +102,10 @@
   },
   {
    "by": "rudakvapil",
+   "date": "2026-12-20"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-20"
   }
  ],

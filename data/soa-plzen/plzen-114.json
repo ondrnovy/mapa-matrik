@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "plzen-114",
+ "url": "https://www.portafontium.eu/register/soap-pn/plzen-114",
+ "signature": "Plzeň 114, Matrika narozených",
+ "parish": "Plzeň",
+ "records": {
+  "N": "1902"
+ },
+ "points": [
+  {
+   "scan": 231,
+   "type": "N",
+   "year": 1902,
+   "months": "X",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

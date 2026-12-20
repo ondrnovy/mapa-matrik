@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dysina-10",
+ "url": "https://www.portafontium.eu/register/soap-pn/dysina-10",
+ "signature": "Dýšina 10, Matrika oddaných Index oddaných",
+ "parish": "Dýšina",
+ "records": {
+  "O": "1830–1836"
+ },
+ "points": [
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1834,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 157,
+   "type": "O",
+   "year": 1830,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 161,
+   "type": "O",
+   "year": 1836,
+   "months": "VII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

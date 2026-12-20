@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klatovy-55",
+ "url": "https://www.portafontium.eu/register/soap-pn/klatovy-55",
+ "signature": "Klatovy 55, Matrika oddaných",
+ "parish": "Klatovy",
+ "records": {
+  "O": "1852–1875"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1852,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 92,
+   "type": "O",
+   "year": 1875,
+   "months": "II",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

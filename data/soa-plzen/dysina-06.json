@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dysina-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/dysina-06",
+ "signature": "Dýšina 06, Matrika narozených Index narozených",
+ "parish": "Dýšina",
+ "records": {
+  "N": "1837"
+ },
+ "points": [
+  {
+   "scan": 222,
+   "type": "N",
+   "year": 1837,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

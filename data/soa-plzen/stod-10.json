@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stod-10",
+ "url": "https://www.portafontium.eu/register/soap-pn/stod-10",
+ "signature": "Stod 10, Matrika zemřelých Index zemřelých",
+ "parish": "Stod",
+ "records": {
+  "Z": "1819–1850"
+ },
+ "points": [
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1819,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1835,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1837,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1850,
+   "months": "IX",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

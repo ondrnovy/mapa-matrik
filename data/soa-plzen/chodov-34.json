@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "chodov-34",
+ "url": "https://www.portafontium.eu/register/soap-pn/chodov-34",
+ "signature": "Chodov 34, Matrika zemřelých Index zemřelých",
+ "parish": "Chodov",
+ "records": {
+  "Z": "1813–1823"
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1813,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1822,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1823,
+   "months": "III",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

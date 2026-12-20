@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "budislavice-05",
+ "url": "https://www.portafontium.eu/register/soap-pn/budislavice-05",
+ "signature": "Budislavice 05, Matrika narozených",
+ "parish": "Budislavice",
+ "records": {
+  "N": "1788–1801"
+ },
+ "points": [
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1788,
+   "year_to": 1790,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1801,
+   "months": "XII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

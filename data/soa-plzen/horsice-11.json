@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "horsice-11",
+ "url": "https://www.portafontium.eu/register/soap-pn/horsice-11",
+ "signature": "Horšice 11, Matrika narozených",
+ "parish": "Horšice",
+ "records": {
+  "N": "1890"
+ },
+ "points": [
+  {
+   "scan": 304,
+   "type": "N",
+   "year": 1890,
+   "months": "IX",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "osek-23",
+ "url": "https://www.portafontium.eu/register/soap-pn/osek-23",
+ "signature": "Osek 23, Matrika oddaných Index oddaných",
+ "parish": "Osek",
+ "records": {
+  "O": "1882–1897"
+ },
+ "points": [
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1882,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 168,
+   "type": "O",
+   "year": 1897,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 170,
+   "type": "O",
+   "year": 1897,
+   "months": "VIII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

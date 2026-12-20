@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "rokycany-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/rokycany-03",
+ "signature": "Rokycany 03, Matrika narozených Index narozených",
+ "parish": "Rokycany",
+ "records": {
+  "N": "1722"
+ },
+ "points": [
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1722,
+   "months": "VII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

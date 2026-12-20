@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "chodov-39",
+ "url": "https://www.portafontium.eu/register/soap-pn/chodov-39",
+ "signature": "Chodov 39, Matrika zemřelých Index zemřelých",
+ "parish": "Chodov",
+ "records": {
+  "Z": "1827"
+ },
+ "points": [
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1827,
+   "months": "XII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

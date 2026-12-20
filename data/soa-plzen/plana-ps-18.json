@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "plana-ps-18",
+ "url": "https://www.portafontium.eu/register/soap-pn/plana-ps-18",
+ "signature": "Planá",
+ "parish": "Planá",
+ "records": {
+  "N": "1787–1820",
+  "O": "1787–1820"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1787,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1820,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1820,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

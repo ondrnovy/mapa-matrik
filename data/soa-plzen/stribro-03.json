@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stribro-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/stribro-03",
+ "signature": "Stříbro 03, Matrika narozených Index narozených",
+ "parish": "Stříbro",
+ "records": {
+  "N": "1773"
+ },
+ "points": [
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1773,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1773,
+   "months": "IX",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

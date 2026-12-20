@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stod-11",
+ "url": "https://www.portafontium.eu/register/soap-pn/stod-11",
+ "signature": "Stod 11, Matrika narozených Index narozených",
+ "parish": "Stod",
+ "records": {
+  "N": "1868–1872"
+ },
+ "points": [
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1868,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1872,
+   "months": "X",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "myto-27",
+ "url": "https://www.portafontium.eu/register/soap-pn/myto-27",
+ "signature": "Mýto 27, Matrika narozených Index narozených",
+ "parish": "Mýto",
+ "records": {
+  "N": "1887–1891"
+ },
+ "points": [
+  {
+   "scan": 203,
+   "type": "N",
+   "year": 1887,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 214,
+   "type": "N",
+   "year": 1889,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 260,
+   "type": "N",
+   "year": 1891,
+   "months": "VI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

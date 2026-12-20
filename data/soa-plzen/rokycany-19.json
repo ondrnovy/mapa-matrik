@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "rokycany-19",
+ "url": "https://www.portafontium.eu/register/soap-pn/rokycany-19",
+ "signature": "Rokycany 19, Matrika oddaných Index oddaných",
+ "parish": "Rokycany",
+ "records": {
+  "O": "1775–1777"
+ },
+ "points": [
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1777,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1775,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

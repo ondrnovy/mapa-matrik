@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "chodov-17",
+ "url": "https://www.portafontium.eu/register/soap-pn/chodov-17",
+ "signature": "Chodov 17, Matrika narozených Index narozených",
+ "parish": "Chodov",
+ "records": {
+  "N": "1804–1842"
+ },
+ "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1804,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1842,
+   "months": "I",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

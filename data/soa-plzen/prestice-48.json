@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "prestice-48",
+ "url": "https://www.portafontium.eu/register/soap-pn/prestice-48",
+ "signature": "Přeštice 48, Matrika narozených Matrika oddaných Matrika zemřelých Index narozených Index oddaných Index zemřelých",
+ "parish": "Přeštice",
+ "records": {
+  "O": "1851"
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1851,
+   "months": "II",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

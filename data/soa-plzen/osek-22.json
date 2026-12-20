@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "osek-22",
+ "url": "https://www.portafontium.eu/register/soap-pn/osek-22",
+ "signature": "Osek 22, Matrika narozených Index narozených",
+ "parish": "Osek",
+ "records": {
+  "N": "1894–1899"
+ },
+ "points": [
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1894,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 212,
+   "type": "N",
+   "year": 1899,
+   "months": "X",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

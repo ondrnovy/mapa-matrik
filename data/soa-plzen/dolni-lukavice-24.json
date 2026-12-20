@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolni-lukavice-24",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolni-lukavice-24",
+ "signature": "Dolní Lukavice 24, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Dolní Lukavice",
+ "records": {
+  "Z": "1906–1910"
+ },
+ "points": [
+  {
+   "scan": 203,
+   "type": "Z",
+   "year": 1906,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 213,
+   "type": "Z",
+   "year": 1910,
+   "months": "III",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

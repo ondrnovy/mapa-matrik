@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "rokycany-32",
+ "url": "https://www.portafontium.eu/register/soap-pn/rokycany-32",
+ "signature": "Rokycany 32, Matrika zemřelých Index zemřelých",
+ "parish": "Rokycany",
+ "records": {
+  "Z": "1819–1849"
+ },
+ "points": [
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1828,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1830,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1831,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1847,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1819,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1834,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 146,
+   "type": "Z",
+   "year": 1824,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 152,
+   "type": "Z",
+   "year": 1831,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 154,
+   "type": "Z",
+   "year": 1832,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1832,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 162,
+   "type": "Z",
+   "year": 1839,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 174,
+   "type": "Z",
+   "year": 1849,
+   "months": "II",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

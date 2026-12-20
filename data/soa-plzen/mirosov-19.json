@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "mirosov-19",
+ "url": "https://www.portafontium.eu/register/soap-pn/mirosov-19",
+ "signature": "Mirošov 19, Matrika zemřelých",
+ "parish": "Mirošov",
+ "records": {
+  "Z": "1880–1881"
+ },
+ "points": [
+  {
+   "scan": 514,
+   "type": "Z",
+   "year": 1880,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 539,
+   "type": "Z",
+   "year": 1881,
+   "months": "IX",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

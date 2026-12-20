@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stupno-10",
+ "url": "https://www.portafontium.eu/register/soap-pn/stupno-10",
+ "signature": "Stupno 10, Matrika oddaných Index oddaných",
+ "parish": "Stupno",
+ "records": {
+  "O": "1870–1871"
+ },
+ "points": [
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1870,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1871,
+   "months": "V",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

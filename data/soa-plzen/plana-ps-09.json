@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "plana-ps-09",
+ "url": "https://www.portafontium.eu/register/soap-pn/plana-ps-09",
+ "signature": "Planá",
+ "parish": "Planá",
+ "records": {
+  "Z": "1795–1799"
+ },
+ "points": [
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1795,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1799,
+   "months": "VI–IX",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

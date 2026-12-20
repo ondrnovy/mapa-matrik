@@ -7,15 +7,9 @@
  "signature": "Drahoňův Újezd 12",
  "parish": "Drahoňův Újezd",
  "records": {
-  "Z": "1812"
+  "Z": "1812–1813"
  },
  "points": [
-  {
-   "scan": 13,
-   "type": "Z",
-   "year": 1812,
-   "by": "schranka"
-  },
   {
    "scan": 3,
    "type": "Z",
@@ -31,11 +25,24 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 13,
+   "type": "Z",
+   "year": 1812,
+   "by": "schranka"
+  },
+  {
    "scan": 19,
    "type": "Z",
    "year": 1813,
    "months": "X",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1813,
+   "months": "XII",
+   "by": "pe-pan"
   },
   {
    "scan": 22,
@@ -73,6 +80,10 @@
   },
   {
    "by": "rudakvapil",
+   "date": "2026-12-20"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-20"
   }
  ],

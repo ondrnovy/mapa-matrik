@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "prusiny-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/prusiny-04",
+ "signature": "Prusiny 04, Matrika narozených",
+ "parish": "Prusiny",
+ "records": {
+  "N": "1750"
+ },
+ "points": [
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1750,
+   "months": "VIII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

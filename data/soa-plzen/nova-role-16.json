@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "nova-role-16",
+ "url": "https://www.portafontium.eu/register/soap-pn/nova-role-16",
+ "signature": "Nová Role 16, Matrika oddaných Index oddaných",
+ "parish": "Nová Role",
+ "records": {
+  "O": "1861"
+ },
+ "points": [
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1861,
+   "months": "I",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

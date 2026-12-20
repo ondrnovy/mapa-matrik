@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "kozojedy-26",
+ "url": "https://www.portafontium.eu/register/soap-pn/kozojedy-26",
+ "signature": "Kozojedy 26, Matrika zemřelých",
+ "parish": "Kozojedy",
+ "records": {
+  "Z": "1867–1868"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1867,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1868,
+   "months": "IV",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

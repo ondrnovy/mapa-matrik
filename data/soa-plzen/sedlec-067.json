@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "sedlec-067",
+ "url": "https://www.portafontium.eu/register/soap-pn/sedlec-067",
+ "signature": "Sedlec 067, Matrika narozených Index narozených",
+ "parish": "Sedlec",
+ "records": {
+  "N": "1869–1875"
+ },
+ "points": [
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1869,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1875,
+   "months": "II",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

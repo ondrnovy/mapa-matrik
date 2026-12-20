@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10431",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10431",
+ "signature": "Nymburk 32, N 1840–1885",
+ "parish": "Nymburk",
+ "records": {
+  "N": "1840–1885"
+ },
+ "points": [
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1866,
+   "months": "VI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

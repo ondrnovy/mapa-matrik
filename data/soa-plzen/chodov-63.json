@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "chodov-63",
+ "url": "https://www.portafontium.eu/register/soap-pn/chodov-63",
+ "signature": "Chodov 63, Matrika zemřelých Index zemřelých",
+ "parish": "Chodov",
+ "records": {
+  "Z": "1911"
+ },
+ "points": [
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1911,
+   "months": "XII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

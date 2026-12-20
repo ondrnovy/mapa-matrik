@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stod-16",
+ "url": "https://www.portafontium.eu/register/soap-pn/stod-16",
+ "signature": "Stod 16, Matrika narozených Index narozených",
+ "parish": "Stod",
+ "records": {
+  "N": "1898"
+ },
+ "points": [
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1898,
+   "months": "VIII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

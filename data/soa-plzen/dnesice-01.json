@@ -34,6 +34,20 @@
  "order": "by_village",
  "points": [
   {
+   "scan": 30,
+   "type": "N",
+   "year": 1726,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1731,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
    "scan": 136,
    "type": "N",
    "year": 1729,
@@ -46,6 +60,13 @@
    "year": 1730,
    "months": "V",
    "by": "BorgDogCZ"
+  },
+  {
+   "scan": 180,
+   "type": "O",
+   "year": 1723,
+   "year_to": 1724,
+   "by": "pe-pan"
   },
   {
    "scan": 214,

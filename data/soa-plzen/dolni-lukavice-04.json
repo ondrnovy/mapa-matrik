@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolni-lukavice-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolni-lukavice-04",
+ "signature": "Dolní Lukavice 04, Matrika narozených Index narozených",
+ "parish": "Dolní Lukavice",
+ "records": {
+  "N": "1770–1782"
+ },
+ "points": [
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1770,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1776,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1782,
+   "months": "VII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

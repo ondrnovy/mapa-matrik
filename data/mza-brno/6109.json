@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6109",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6109",
+ "signature": "N Šubířov 1834–1875, kniha 9781b",
+ "parish": "Šubířov",
+ "records": {
+  "N": "1834–1875"
+ },
+ "points": [
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1848,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1871,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1873,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1875,
+   "months": "II",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

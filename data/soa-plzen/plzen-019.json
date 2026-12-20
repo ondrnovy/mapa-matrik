@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "plzen-019",
+ "url": "https://www.portafontium.eu/register/soap-pn/plzen-019",
+ "signature": "Plzeň 019, Matrika narozených",
+ "parish": "Plzeň",
+ "records": {
+  "N": "1814–1825"
+ },
+ "points": [
+  {
+   "scan": 215,
+   "type": "N",
+   "year": 1814,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 228,
+   "type": "N",
+   "year": 1825,
+   "months": "VII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

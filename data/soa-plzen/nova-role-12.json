@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "nova-role-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/nova-role-12",
+ "signature": "Nová Role 12, Matrika zemřelých Index zemřelých",
+ "parish": "Nová Role",
+ "records": {
+  "Z": "1822–1841"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1822,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1841,
+   "months": "VI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

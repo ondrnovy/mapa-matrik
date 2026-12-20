@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "rokycany-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/rokycany-04",
+ "signature": "Rokycany 04, Matrika narozených Index narozených",
+ "parish": "Rokycany",
+ "records": {
+  "N": "1752–1762"
+ },
+ "points": [
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1752,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 189,
+   "type": "N",
+   "year": 1758,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 193,
+   "type": "N",
+   "year": 1758,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 223,
+   "type": "N",
+   "year": 1762,
+   "months": "II",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

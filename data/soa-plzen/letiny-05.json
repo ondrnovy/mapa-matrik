@@ -7,8 +7,9 @@
  "signature": "Letiny 05",
  "parish": "Letiny",
  "records": {
-  "O": "1802",
-  "Z": "1815–1818"
+  "O": "1802–1825",
+  "Z": "1806–1820",
+  "N": "1803"
  },
  "points": [
   {
@@ -16,6 +17,27 @@
    "type": "O",
    "year": 1802,
    "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1825,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1803,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 185,
+   "type": "Z",
+   "year": 1806,
+   "months": "VII",
    "by": "pe-pan"
   },
   {
@@ -30,6 +52,12 @@
    "type": "Z",
    "year": 1818,
    "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1820,
    "by": "pe-pan"
   }
  ],

@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "rokycany-47",
+ "url": "https://www.portafontium.eu/register/soap-pn/rokycany-47",
+ "signature": "Rokycany 47, Matrika zemřelých Index zemřelých",
+ "parish": "Rokycany",
+ "records": {
+  "Z": "1904"
+ },
+ "points": [
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1904,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

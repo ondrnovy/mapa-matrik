@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5522",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5522",
+ "signature": "Hořelice 05, N 1784–1810, O 1784–1809, Z 1784–1810, Dušníky",
+ "parish": "Hořelice",
+ "records": {
+  "N": "1784–1810"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1786,
+   "months": "VII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

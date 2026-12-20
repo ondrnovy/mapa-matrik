@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "plzen-037",
+ "url": "https://www.portafontium.eu/register/soap-pn/plzen-037",
+ "signature": "Plzeň 037, Matrika zemřelých",
+ "parish": "Plzeň",
+ "records": {
+  "Z": "1827–1833"
+ },
+ "points": [
+  {
+   "scan": 360,
+   "type": "Z",
+   "year": 1827,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 362,
+   "type": "Z",
+   "year": 1833,
+   "months": "III",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

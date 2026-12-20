@@ -7,9 +7,16 @@
  "signature": "Velenice-ev 02",
  "parish": "Velenice-ev",
  "records": {
-  "N": "1811–1812"
+  "N": "1806–1812"
  },
  "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1806,
+   "months": "IV",
+   "by": "pe-pan"
+  },
   {
    "scan": 44,
    "type": "N",
@@ -27,6 +34,10 @@
   {
    "by": "schranka",
    "date": "2026-11-16"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
   }
  ]
 }

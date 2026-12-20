@@ -8,9 +8,23 @@
  "parish": "Dnešice",
  "records": {
   "N": "1735–1770",
-  "O": "1755"
+  "O": "1735–1763"
  },
  "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1737,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1740,
+   "months": "IV",
+   "by": "pe-pan"
+  },
   {
    "scan": 66,
    "type": "N",
@@ -82,6 +96,20 @@
    "by": "BorgDogCZ"
   },
   {
+   "scan": 113,
+   "type": "N",
+   "year": 1764,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1766,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
    "scan": 124,
    "type": "N",
    "year": 1766,
@@ -96,11 +124,39 @@
    "by": "BorgDogCZ"
   },
   {
+   "scan": 136,
+   "type": "N",
+   "year": 1770,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 163,
+   "type": "O",
+   "year": 1735,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
    "scan": 194,
    "type": "O",
    "year": 1755,
    "months": "X",
    "by": "BorgDogCZ"
+  },
+  {
+   "scan": 202,
+   "type": "O",
+   "year": 1760,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 207,
+   "type": "O",
+   "year": 1763,
+   "months": "XI",
+   "by": "pe-pan"
   }
  ],
  "sources": [

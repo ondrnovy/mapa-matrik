@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stribro-17",
+ "url": "https://www.portafontium.eu/register/soap-pn/stribro-17",
+ "signature": "Stříbro 17, Matrika zemřelých",
+ "parish": "Stříbro",
+ "records": {
+  "Z": "1856–1857"
+ },
+ "points": [
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1856,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1857,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

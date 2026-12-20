@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stribro-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/stribro-04",
+ "signature": "Stříbro 04, Matrika oddaných",
+ "parish": "Stříbro",
+ "records": {
+  "O": "1779"
+ },
+ "points": [
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1779,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -12,6 +12,13 @@
  "scans": 602,
  "points": [
   {
+   "scan": 468,
+   "type": "Z",
+   "year": 1918,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
    "scan": 525,
    "type": "Z",
    "year": 1918,
@@ -25,6 +32,10 @@
  "sources": [
   {
    "by": "rudakvapil",
+   "date": "2026-12-20"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-20"
   }
  ]

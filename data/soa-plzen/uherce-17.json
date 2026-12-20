@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "uherce-17",
+ "url": "https://www.portafontium.eu/register/soap-pn/uherce-17",
+ "signature": "Úherce 17, Matrika narozených",
+ "parish": "Úherce",
+ "records": {
+  "N": "1874"
+ },
+ "points": [
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1874,
+   "months": "III",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

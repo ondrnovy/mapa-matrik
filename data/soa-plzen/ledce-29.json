@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "ledce-29",
+ "url": "https://www.portafontium.eu/register/soap-pn/ledce-29",
+ "signature": "Ledce 29, Matrika narozených Matrika oddaných Matrika zemřelých Index narozených Index oddaných Index zemřelých",
+ "parish": "Ledce",
+ "records": {
+  "O": "1916"
+ },
+ "points": [
+  {
+   "scan": 366,
+   "type": "O",
+   "year": 1916,
+   "months": "I",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

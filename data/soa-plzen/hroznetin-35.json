@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "hroznetin-35",
+ "url": "https://www.portafontium.eu/register/soap-pn/hroznetin-35",
+ "signature": "Hroznětín 35, Matrika zemřelých",
+ "parish": "Hroznětín",
+ "records": {
+  "Z": "1815"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1815,
+   "months": "VIII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

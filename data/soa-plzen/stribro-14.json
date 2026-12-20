@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stribro-14",
+ "url": "https://www.portafontium.eu/register/soap-pn/stribro-14",
+ "signature": "Stříbro 14, Matrika oddaných",
+ "parish": "Stříbro",
+ "records": {
+  "O": "1838–1857"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1838,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1857,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

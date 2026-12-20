@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "osek-21",
+ "url": "https://www.portafontium.eu/register/soap-pn/osek-21",
+ "signature": "Osek 21, Matrika narozených Index narozených",
+ "parish": "Osek",
+ "records": {
+  "N": "1874–1887"
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1874,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1877,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1878,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 178,
+   "type": "N",
+   "year": 1882,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 208,
+   "type": "N",
+   "year": 1883,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 285,
+   "type": "N",
+   "year": 1887,
+   "months": "V",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

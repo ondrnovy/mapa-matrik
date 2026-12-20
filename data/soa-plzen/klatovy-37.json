@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klatovy-37",
+ "url": "https://www.portafontium.eu/register/soap-pn/klatovy-37",
+ "signature": "Klatovy 37, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Klatovy",
+ "records": {
+  "N": "1789–1811",
+  "O": "1789–1811"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1811,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1789,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1791,
+   "months": "XII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

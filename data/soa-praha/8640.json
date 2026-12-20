@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8640",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8640",
+ "signature": "Záboří nad Labem 05, N 1784–1829",
+ "parish": "Záboří nad Labem",
+ "records": {
+  "N": "1784–1829"
+ },
+ "points": [
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1816,
+   "months": "II",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

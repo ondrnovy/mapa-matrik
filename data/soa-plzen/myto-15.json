@@ -7,15 +7,29 @@
  "signature": "Mýto 15, Matrika oddaných Index oddaných",
  "parish": "Mýto",
  "records": {
-  "O": "1829"
+  "O": "1827–1832"
  },
  "points": [
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1832,
+   "months": "I",
+   "by": "pe-pan"
+  },
   {
    "scan": 155,
    "type": "O",
    "year": 1829,
    "months": "VII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 195,
+   "type": "O",
+   "year": 1827,
+   "months": "VI–VII",
+   "by": "pe-pan"
   }
  ],
  "sources": [

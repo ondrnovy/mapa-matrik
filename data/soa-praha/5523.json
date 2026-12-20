@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5523",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5523",
+ "signature": "Hořelice 06, N 1810–1841, O 1810–1849, Z 1810–1858, Dušníky",
+ "parish": "Hořelice",
+ "records": {
+  "N": "1810–1858",
+  "O": "1810–1858"
+ },
+ "points": [
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1828,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 147,
+   "type": "O",
+   "year": 1848,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

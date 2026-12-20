@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5624",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5624",
+ "signature": "Hostivice 08, O 1734–1840",
+ "parish": "Hostivice",
+ "records": {
+  "O": "1734–1840"
+ },
+ "points": [
+  {
+   "scan": 218,
+   "type": "O",
+   "year": 1810,
+   "months": "II",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

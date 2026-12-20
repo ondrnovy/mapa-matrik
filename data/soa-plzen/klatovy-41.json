@@ -7,9 +7,31 @@
  "signature": "Klatovy 41, Matrika narozených Matrika oddaných Matrika zemřelých",
  "parish": "Klatovy",
  "records": {
-  "O": "1817"
+  "O": "1817",
+  "N": "1807–1815"
  },
  "points": [
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1807,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1812,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1815,
+   "months": "I",
+   "by": "pe-pan"
+  },
   {
    "scan": 38,
    "type": "O",

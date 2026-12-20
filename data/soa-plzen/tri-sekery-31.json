@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "tri-sekery-31",
+ "url": "https://www.portafontium.eu/register/soap-pn/tri-sekery-31",
+ "signature": "Tři Sekery 31, Matrika narozených Index narozených",
+ "parish": "Tři Sekery",
+ "records": {
+  "N": "1894"
+ },
+ "points": [
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1894,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

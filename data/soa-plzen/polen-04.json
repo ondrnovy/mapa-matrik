@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "polen-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/polen-04",
+ "signature": "Poleň 04, Matrika narozených",
+ "parish": "Poleň",
+ "records": {
+  "N": "1751–1775"
+ },
+ "points": [
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1751,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1753,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 151,
+   "type": "N",
+   "year": 1769,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 178,
+   "type": "N",
+   "year": 1775,
+   "months": "X",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

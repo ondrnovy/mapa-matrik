@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "vrcen-16",
+ "url": "https://www.portafontium.eu/register/soap-pn/vrcen-16",
+ "signature": "Vrčeň 16, Matrika zemřelých",
+ "parish": "Vrčeň",
+ "records": {
+  "Z": "1840–1848"
+ },
+ "points": [
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1840,
+   "year_to": 1841,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1848,
+   "months": "VIII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

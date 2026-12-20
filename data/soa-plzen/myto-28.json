@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "myto-28",
+ "url": "https://www.portafontium.eu/register/soap-pn/myto-28",
+ "signature": "Mýto 28, Matrika narozených Index narozených",
+ "parish": "Mýto",
+ "records": {
+  "N": "1893"
+ },
+ "points": [
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1893,
+   "months": "VII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

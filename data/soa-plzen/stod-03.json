@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stod-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/stod-03",
+ "signature": "Stod 03, Matrika narozených Index narozených",
+ "parish": "Stod",
+ "records": {
+  "N": "1757–1799"
+ },
+ "points": [
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1757,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 151,
+   "type": "N",
+   "year": 1799,
+   "months": "I",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8623",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8623",
+ "signature": "Chleby-ev 02, N 1819–1854",
+ "parish": "Chleby-ev",
+ "records": {
+  "N": "1819–1854"
+ },
+ "points": [
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1827,
+   "months": "III",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

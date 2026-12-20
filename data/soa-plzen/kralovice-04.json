@@ -39,6 +39,20 @@
  "language": "latina",
  "points": [
   {
+   "scan": 135,
+   "type": "N",
+   "year": 1785,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 174,
+   "type": "Z",
+   "year": 1770,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
    "scan": 222,
    "type": "O",
    "year": 1764,
@@ -70,6 +84,10 @@
   {
    "by": "ondrnovy",
    "date": "2026-11-26"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
   }
  ]
 }

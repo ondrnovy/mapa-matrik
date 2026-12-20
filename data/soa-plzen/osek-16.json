@@ -7,16 +7,51 @@
  "signature": "Osek 16",
  "parish": "Osek",
  "records": {
-  "O": "1869"
+  "O": "1854–1871"
  },
  "scans": 217,
  "points": [
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1854,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1858,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1860,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 153,
+   "type": "O",
+   "year": 1869,
+   "months": "XI",
+   "by": "pe-pan"
+  },
   {
    "scan": 154,
    "type": "O",
    "year": 1869,
    "months": "XI",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 166,
+   "type": "O",
+   "year": 1871,
+   "months": "II–IV",
+   "by": "pe-pan"
   }
  ],
  "notes": [
@@ -25,6 +60,10 @@
  "sources": [
   {
    "by": "rudakvapil",
+   "date": "2026-12-20"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-20"
   }
  ]

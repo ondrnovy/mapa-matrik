@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "cizkov-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/cizkov-04",
+ "signature": "Čížkov 04, Matrika narozených Index narozených",
+ "parish": "Čížkov",
+ "records": {
+  "N": "1760"
+ },
+ "points": [
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1760,
+   "months": "VII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

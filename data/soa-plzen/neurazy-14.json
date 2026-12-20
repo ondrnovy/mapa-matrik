@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "neurazy-14",
+ "url": "https://www.portafontium.eu/register/soap-pn/neurazy-14",
+ "signature": "Neurazy 14, Matrika zemřelých",
+ "parish": "Neurazy",
+ "records": {
+  "Z": "1799–1801"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1799,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1801,
+   "months": "I",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

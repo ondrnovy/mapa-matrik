@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8615",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8615",
+ "signature": "Chleby-ev 10, Z 1840–1889",
+ "parish": "Chleby-ev",
+ "records": {
+  "Z": "1840–1889"
+ },
+ "points": [
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1869,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1888,
+   "months": "IX",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

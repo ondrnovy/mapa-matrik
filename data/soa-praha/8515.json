@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8515",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8515",
+ "signature": "Městečko 15, N 1867–1915",
+ "parish": "Městečko",
+ "records": {
+  "N": "1867–1915"
+ },
+ "points": [
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1870,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1871,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1872,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1874,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1877,
+   "months": "II",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

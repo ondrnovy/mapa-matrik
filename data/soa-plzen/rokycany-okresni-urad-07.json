@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "rokycany-okresni-urad-07",
+ "url": "https://www.portafontium.eu/register/soap-pn/rokycany-okresni-urad-07",
+ "signature": "Rokycany - okresní úřad 07, Matrika zemřelých",
+ "parish": "Rokycany - okresní úřad",
+ "records": {
+  "Z": "1942"
+ },
+ "points": [
+  {
+   "scan": 379,
+   "type": "Z",
+   "year": 1942,
+   "months": "II",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

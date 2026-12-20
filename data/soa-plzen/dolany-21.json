@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolany-21",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolany-21",
+ "signature": "Dolany 21, Matrika zemřelých",
+ "parish": "Dolany",
+ "records": {
+  "Z": "1818–1839"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1818,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1824,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1839,
+   "months": "V",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

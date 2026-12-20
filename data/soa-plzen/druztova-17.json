@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "druztova-17",
+ "url": "https://www.portafontium.eu/register/soap-pn/druztova-17",
+ "signature": "Druztová 17, Matrika narozených Index narozených",
+ "parish": "Druztová",
+ "records": {
+  "N": "1910–1913"
+ },
+ "points": [
+  {
+   "scan": 209,
+   "type": "N",
+   "year": 1910,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 243,
+   "type": "N",
+   "year": 1912,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 246,
+   "type": "N",
+   "year": 1912,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 266,
+   "type": "N",
+   "year": 1913,
+   "months": "X",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

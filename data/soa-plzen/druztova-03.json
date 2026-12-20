@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "druztova-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/druztova-03",
+ "signature": "Druztová 03, Matrika narozených Index narozených",
+ "parish": "Druztová",
+ "records": {
+  "N": "1788–1824"
+ },
+ "points": [
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1802,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1824,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1788,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1803,
+   "months": "VI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

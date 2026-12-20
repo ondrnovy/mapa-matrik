@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "myto-29",
+ "url": "https://www.portafontium.eu/register/soap-pn/myto-29",
+ "signature": "Mýto 29, Matrika zemřelých Index zemřelých",
+ "parish": "Mýto",
+ "records": {
+  "Z": "1880–1889"
+ },
+ "points": [
+  {
+   "scan": 212,
+   "type": "Z",
+   "year": 1885,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 216,
+   "type": "Z",
+   "year": 1887,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 297,
+   "type": "Z",
+   "year": 1880,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 319,
+   "type": "Z",
+   "year": 1889,
+   "months": "I",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "rokycany-27",
+ "url": "https://www.portafontium.eu/register/soap-pn/rokycany-27",
+ "signature": "Rokycany 27, Matrika zemřelých",
+ "parish": "Rokycany",
+ "records": {
+  "Z": "1780"
+ },
+ "points": [
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1780,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

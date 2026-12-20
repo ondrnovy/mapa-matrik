@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "osek-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/osek-12",
+ "signature": "Osek 12, Matrika narozených Index narozených",
+ "parish": "Osek",
+ "records": {
+  "N": "1833–1844"
+ },
+ "points": [
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1833,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1835,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1836,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1836,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1838,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 234,
+   "type": "N",
+   "year": 1844,
+   "months": "III",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "druztova-20",
+ "url": "https://www.portafontium.eu/register/soap-pn/druztova-20",
+ "signature": "Druztová 20, Matrika zemřelých Index zemřelých",
+ "parish": "Druztová",
+ "records": {
+  "Z": "1930–1944"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1930,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1935,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1940,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1944,
+   "months": "V",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

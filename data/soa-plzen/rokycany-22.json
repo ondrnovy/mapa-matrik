@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "rokycany-22",
+ "url": "https://www.portafontium.eu/register/soap-pn/rokycany-22",
+ "signature": "Rokycany 22, Matrika oddaných Index oddaných",
+ "parish": "Rokycany",
+ "records": {
+  "O": "1824–1827"
+ },
+ "points": [
+  {
+   "scan": 155,
+   "type": "O",
+   "year": 1824,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 207,
+   "type": "O",
+   "year": 1827,
+   "months": "I",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "chodov-22",
+ "url": "https://www.portafontium.eu/register/soap-pn/chodov-22",
+ "signature": "Chodov 22, Matrika oddaných Index oddaných",
+ "parish": "Chodov",
+ "records": {
+  "O": "1814"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1814,
+   "months": "I",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

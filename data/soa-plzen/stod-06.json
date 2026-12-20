@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stod-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/stod-06",
+ "signature": "Stod 06, Matrika narozených Index narozených",
+ "parish": "Stod",
+ "records": {
+  "N": "1827"
+ },
+ "points": [
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1827,
+   "months": "IX",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

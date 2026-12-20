@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "hroznetin-09",
+ "url": "https://www.portafontium.eu/register/soap-pn/hroznetin-09",
+ "signature": "Hroznětín 09, Matrika narozených Index narozených",
+ "parish": "Hroznětín",
+ "records": {
+  "N": "1785–1812"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1785,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1809,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1812,
+   "months": "XII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

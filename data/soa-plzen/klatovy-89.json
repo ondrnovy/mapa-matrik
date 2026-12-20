@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klatovy-89",
+ "url": "https://www.portafontium.eu/register/soap-pn/klatovy-89",
+ "signature": "Klatovy 89, Matrika zemřelých",
+ "parish": "Klatovy",
+ "records": {
+  "Z": "1917"
+ },
+ "points": [
+  {
+   "scan": 149,
+   "type": "Z",
+   "year": 1917,
+   "months": "I",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "chvalenice-13",
+ "url": "https://www.portafontium.eu/register/soap-pn/chvalenice-13",
+ "signature": "Chválenice 13, Matrika narozených",
+ "parish": "Chválenice",
+ "records": {
+  "N": "1775–1780"
+ },
+ "points": [
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1775,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1777,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1780,
+   "months": "IX",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

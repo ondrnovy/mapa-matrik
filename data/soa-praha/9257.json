@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9257",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9257",
+ "signature": "Krakovany ev. 03",
+ "parish": "Krakovany ev.",
+ "records": {
+  "N": "1830–1858"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1832,
+   "months": "X",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

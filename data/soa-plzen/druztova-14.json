@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "druztova-14",
+ "url": "https://www.portafontium.eu/register/soap-pn/druztova-14",
+ "signature": "Druztová 14, Matrika narozených Index narozených",
+ "parish": "Druztová",
+ "records": {
+  "N": "1886–1895"
+ },
+ "points": [
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1886,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1887,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1888,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 179,
+   "type": "N",
+   "year": 1893,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 202,
+   "type": "N",
+   "year": 1894,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 208,
+   "type": "N",
+   "year": 1895,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 215,
+   "type": "N",
+   "year": 1895,
+   "months": "VII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

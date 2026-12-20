@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dnesice-09",
+ "url": "https://www.portafontium.eu/register/soap-pn/dnesice-09",
+ "signature": "Dnešice 09, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Dnešice",
+ "records": {
+  "N": "1813–1854",
+  "O": "1813–1854",
+  "Z": "1813–1854"
+ },
+ "points": [
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1831,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 75,
+   "type": "O",
+   "year": 1825,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1854,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1813,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1850,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1854,
+   "months": "X",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "kralovice-20",
+ "url": "https://www.portafontium.eu/register/soap-pn/kralovice-20",
+ "signature": "Kralovice 20, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Kralovice",
+ "records": {
+  "N": "1850–1856",
+  "Z": "1850–1856"
+ },
+ "points": [
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1856,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1850,
+   "months": "XII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "chvalenice-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/chvalenice-01",
+ "signature": "Chválenice 01, Matrika narozených",
+ "parish": "Chválenice",
+ "records": {
+  "N": "1718"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1718,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stribro-15",
+ "url": "https://www.portafontium.eu/register/soap-pn/stribro-15",
+ "signature": "Stříbro 15, Matrika zemřelých",
+ "parish": "Stříbro",
+ "records": {
+  "Z": "1814"
+ },
+ "points": [
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1814,
+   "months": "I",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

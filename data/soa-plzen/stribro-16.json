@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stribro-16",
+ "url": "https://www.portafontium.eu/register/soap-pn/stribro-16",
+ "signature": "Stříbro 16, Matrika zemřelých",
+ "parish": "Stříbro",
+ "records": {
+  "Z": "1836"
+ },
+ "points": [
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1836,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -21,11 +21,25 @@
  "scans": 177,
  "points": [
   {
+   "scan": 38,
+   "type": "N",
+   "year": 1789,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
    "scan": 51,
    "type": "N",
    "year": 1808,
    "months": "X",
    "by": "BorgDogCZ"
+  },
+  {
+   "scan": 143,
+   "type": "Z",
+   "year": 1829,
+   "year_to": 1831,
+   "by": "pe-pan"
   }
  ],
  "sources": [

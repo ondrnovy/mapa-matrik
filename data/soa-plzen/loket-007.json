@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "loket-007",
+ "url": "https://www.portafontium.eu/register/soap-pn/loket-007",
+ "signature": "Loket 007, Matrika zemřelých",
+ "parish": "Loket",
+ "records": {
+  "Z": "1785–1786"
+ },
+ "points": [
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1785,
+   "year_to": 1786,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

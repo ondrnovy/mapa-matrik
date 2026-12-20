@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolni-lukavice-08",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolni-lukavice-08",
+ "signature": "Dolní Lukavice 08, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Dolní Lukavice",
+ "records": {
+  "N": "1831–1835",
+  "O": "1831–1835"
+ },
+ "points": [
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1835,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1831,
+   "months": "X",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

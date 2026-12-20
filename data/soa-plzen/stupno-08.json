@@ -7,10 +7,17 @@
  "signature": "Stupno 08",
  "parish": "Stupno",
  "records": {
-  "O": "1830"
+  "O": "1830–1833"
  },
  "scans": 179,
  "points": [
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1833,
+   "months": "IX",
+   "by": "pe-pan"
+  },
   {
    "scan": 141,
    "type": "O",
@@ -25,6 +32,10 @@
  "sources": [
   {
    "by": "rudakvapil",
+   "date": "2026-12-20"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-20"
   }
  ]

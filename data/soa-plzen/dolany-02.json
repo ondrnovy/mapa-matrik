@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolany-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolany-02",
+ "signature": "Dolany 02, Matrika narozených",
+ "parish": "Dolany",
+ "records": {
+  "N": "1776–1783"
+ },
+ "points": [
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1776,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1778,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1781,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1783,
+   "months": "VII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klatovy-56",
+ "url": "https://www.portafontium.eu/register/soap-pn/klatovy-56",
+ "signature": "Klatovy 56, Matrika zemřelých",
+ "parish": "Klatovy",
+ "records": {
+  "Z": "1865–1875"
+ },
+ "points": [
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1875,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 172,
+   "type": "Z",
+   "year": 1865,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 173,
+   "type": "Z",
+   "year": 1867,
+   "months": "IV",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

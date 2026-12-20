@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "karlovy-vary-110",
+ "url": "https://www.portafontium.eu/register/soap-pn/karlovy-vary-110",
+ "signature": "Karlovy Vary 110, Matrika zemřelých Index zemřelých",
+ "parish": "Karlovy Vary",
+ "records": {
+  "Z": "1941"
+ },
+ "points": [
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1941,
+   "months": "XII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "plzen-024",
+ "url": "https://www.portafontium.eu/register/soap-pn/plzen-024",
+ "signature": "Plzeň 024, Matrika oddaných",
+ "parish": "Plzeň",
+ "records": {
+  "O": "1784–1807"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1784,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 326,
+   "type": "O",
+   "year": 1807,
+   "months": "X",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

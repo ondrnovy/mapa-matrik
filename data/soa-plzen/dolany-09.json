@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolany-09",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolany-09",
+ "signature": "Dolany 09, Matrika oddaných Index oddaných",
+ "parish": "Dolany",
+ "records": {
+  "O": "1766–1782"
+ },
+ "points": [
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1766,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1782,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

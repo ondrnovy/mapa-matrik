@@ -14,6 +14,33 @@
  ],
  "points": [
   {
+   "scan": 12,
+   "type": "Z",
+   "year": 1807,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1802,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1817,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1833,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
    "scan": 127,
    "type": "Z",
    "year": 1836,
@@ -26,6 +53,10 @@
   {
    "by": "jindraj",
    "date": "2026-12-14"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
   }
  ]
 }

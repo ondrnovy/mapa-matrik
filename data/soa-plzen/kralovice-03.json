@@ -1,0 +1,74 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "kralovice-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/kralovice-03",
+ "signature": "Kralovice 03, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Kralovice",
+ "records": {
+  "N": "1720–1762",
+  "O": "1720–1762",
+  "Z": "1720–1762"
+ },
+ "points": [
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1721,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1722,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 225,
+   "type": "N",
+   "year": 1758,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 252,
+   "type": "N",
+   "year": 1762,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 282,
+   "type": "Z",
+   "year": 1739,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 374,
+   "type": "O",
+   "year": 1720,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 408,
+   "type": "O",
+   "year": 1745,
+   "months": "X",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

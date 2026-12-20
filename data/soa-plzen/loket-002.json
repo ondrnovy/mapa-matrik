@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "loket-002",
+ "url": "https://www.portafontium.eu/register/soap-pn/loket-002",
+ "signature": "Loket 002, Matrika narozených",
+ "parish": "Loket",
+ "records": {
+  "N": "1770"
+ },
+ "points": [
+  {
+   "scan": 265,
+   "type": "N",
+   "year": 1770,
+   "months": "VI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

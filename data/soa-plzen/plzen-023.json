@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "plzen-023",
+ "url": "https://www.portafontium.eu/register/soap-pn/plzen-023",
+ "signature": "Plzeň 023, Matrika oddaných",
+ "parish": "Plzeň",
+ "records": {
+  "O": "1734–1782"
+ },
+ "points": [
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1738,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 154,
+   "type": "O",
+   "year": 1746,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 257,
+   "type": "O",
+   "year": 1752,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 260,
+   "type": "O",
+   "year": 1776,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 261,
+   "type": "O",
+   "year": 1782,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 266,
+   "type": "O",
+   "year": 1753,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 273,
+   "type": "O",
+   "year": 1734,
+   "months": "I",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

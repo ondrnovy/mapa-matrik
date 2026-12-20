@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "drahonuv-ujezd-34",
+ "url": "https://www.portafontium.eu/register/soap-pn/drahonuv-ujezd-34",
+ "signature": "Drahoňův Újezd 34, Matrika zemřelých Index zemřelých",
+ "parish": "Drahoňův Újezd",
+ "records": {
+  "Z": "1849"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1849,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

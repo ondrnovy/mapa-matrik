@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "plzen-082",
+ "url": "https://www.portafontium.eu/register/soap-pn/plzen-082",
+ "signature": "Plzeň 082, Matrika oddaných",
+ "parish": "Plzeň",
+ "records": {
+  "O": "1891"
+ },
+ "points": [
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1891,
+   "months": "V",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

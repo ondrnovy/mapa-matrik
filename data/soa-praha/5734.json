@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5734",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5734",
+ "signature": "Hrubý Jeseník 14, N 1837–1857, O 1837–1865, Z 1837–1897",
+ "parish": "Hrubý Jeseník",
+ "records": {
+  "N": "1837–1897",
+  "O": "1837–1897",
+  "Z": "1837–1897"
+ },
+ "points": [
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1840,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 269,
+   "type": "O",
+   "year": 1860,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 355,
+   "type": "Z",
+   "year": 1868,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dysina-05",
+ "url": "https://www.portafontium.eu/register/soap-pn/dysina-05",
+ "signature": "Dýšina 05, Matrika narozených Index narozených",
+ "parish": "Dýšina",
+ "records": {
+  "N": "1812–1822"
+ },
+ "points": [
+  {
+   "scan": 184,
+   "type": "N",
+   "year": 1822,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 272,
+   "type": "N",
+   "year": 1815,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 366,
+   "type": "N",
+   "year": 1812,
+   "months": "V",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

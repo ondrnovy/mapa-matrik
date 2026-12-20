@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolany-17",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolany-17",
+ "signature": "Dolany 17, Matrika zemřelých",
+ "parish": "Dolany",
+ "records": {
+  "Z": "1805–1806"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1805,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1806,
+   "months": "II",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

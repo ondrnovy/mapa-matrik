@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "osek-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/osek-04",
+ "signature": "Osek 04, Matrika narozených Matrika oddaných Matrika zemřelých Index narozených Index oddaných Index zemřelých",
+ "parish": "Osek",
+ "records": {
+  "N": "1761–1771",
+  "O": "1761–1771",
+  "Z": "1761–1771"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1761,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1763,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1764,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1771,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1766,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1771,
+   "months": "IX",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

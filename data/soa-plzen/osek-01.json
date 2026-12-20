@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "osek-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/osek-01",
+ "signature": "Osek 01, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Osek",
+ "records": {
+  "N": "1705–1714",
+  "O": "1705–1714"
+ },
+ "points": [
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1713,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1714,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 151,
+   "type": "O",
+   "year": 1705,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 155,
+   "type": "O",
+   "year": 1709,
+   "months": "X",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

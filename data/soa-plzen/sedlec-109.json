@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "sedlec-109",
+ "url": "https://www.portafontium.eu/register/soap-pn/sedlec-109",
+ "signature": "Sedlec 109, Matrika zemřelých Index zemřelých",
+ "parish": "Sedlec",
+ "records": {
+  "Z": "1876–1884"
+ },
+ "points": [
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1876,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1881,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1884,
+   "months": "X",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

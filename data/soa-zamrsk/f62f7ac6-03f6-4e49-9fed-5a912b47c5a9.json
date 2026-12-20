@@ -7,15 +7,52 @@
  "signature": "51-8",
  "parish": "Hradec Králové",
  "records": {
-  "Z": "1753–1770"
+  "Z": "1753–1770",
+  "N": "1766–1769",
+  "O": "1768"
  },
  "points": [
+  {
+   "scan": 220,
+   "type": "N",
+   "year": 1766,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 236,
+   "type": "N",
+   "year": 1768,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 263,
+   "type": "N",
+   "year": 1769,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 398,
+   "type": "O",
+   "year": 1768,
+   "months": "VI",
+   "by": "pe-pan"
+  },
   {
    "scan": 430,
    "type": "Z",
    "year": 1756,
    "months": "II",
    "by": "matriky-index"
+  },
+  {
+   "scan": 519,
+   "type": "Z",
+   "year": 1770,
+   "months": "I",
+   "by": "pe-pan"
   },
   {
    "scan": 522,

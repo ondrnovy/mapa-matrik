@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "plzen-022",
+ "url": "https://www.portafontium.eu/register/soap-pn/plzen-022",
+ "signature": "Plzeň 022, Matrika oddaných",
+ "parish": "Plzeň",
+ "records": {
+  "O": "1729"
+ },
+ "points": [
+  {
+   "scan": 178,
+   "type": "O",
+   "year": 1729,
+   "months": "I",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

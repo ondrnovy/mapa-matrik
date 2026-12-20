@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "rokycany-40",
+ "url": "https://www.portafontium.eu/register/soap-pn/rokycany-40",
+ "signature": "Rokycany 40, Matrika zemřelých Index zemřelých",
+ "parish": "Rokycany",
+ "records": {
+  "Z": "1853–1886"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "Z",
+   "year": 1853,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1858,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1886,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1856,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1881,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 210,
+   "type": "Z",
+   "year": 1854,
+   "months": "XII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

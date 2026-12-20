@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klatovy-49",
+ "url": "https://www.portafontium.eu/register/soap-pn/klatovy-49",
+ "signature": "Klatovy 49, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Klatovy",
+ "records": {
+  "O": "1830–1850",
+  "Z": "1830–1850"
+ },
+ "points": [
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1830,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1850,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1843,
+   "months": "I",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

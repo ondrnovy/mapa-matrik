@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "plzen-035",
+ "url": "https://www.portafontium.eu/register/soap-pn/plzen-035",
+ "signature": "Plzeň 035, Matrika zemřelých",
+ "parish": "Plzeň",
+ "records": {
+  "Z": "1809"
+ },
+ "points": [
+  {
+   "scan": 301,
+   "type": "Z",
+   "year": 1809,
+   "months": "II",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

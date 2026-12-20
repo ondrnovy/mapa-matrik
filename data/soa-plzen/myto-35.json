@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "myto-35",
+ "url": "https://www.portafontium.eu/register/soap-pn/myto-35",
+ "signature": "Mýto 35, Matrika zemřelých Index zemřelých",
+ "parish": "Mýto",
+ "records": {
+  "Z": "1923"
+ },
+ "points": [
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1923,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

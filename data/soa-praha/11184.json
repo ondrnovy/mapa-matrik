@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11184",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11184",
+ "signature": "Rožďalovice 05, N 1806–1826",
+ "parish": "Rožďalovice",
+ "records": {
+  "N": "1806–1826"
+ },
+ "points": [
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1812,
+   "months": "III",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

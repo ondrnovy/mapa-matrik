@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dysina-11",
+ "url": "https://www.portafontium.eu/register/soap-pn/dysina-11",
+ "signature": "Dýšina 11, Matrika oddaných Index oddaných",
+ "parish": "Dýšina",
+ "records": {
+  "O": "1859–1869"
+ },
+ "points": [
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1869,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 99,
+   "type": "O",
+   "year": 1859,
+   "months": "IX",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

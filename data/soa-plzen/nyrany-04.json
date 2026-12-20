@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "nyrany-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/nyrany-04",
+ "signature": "Nýřany 04, Matrika zemřelých Index zemřelých",
+ "parish": "Nýřany",
+ "records": {
+  "Z": "1899"
+ },
+ "points": [
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1899,
+   "months": "I",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

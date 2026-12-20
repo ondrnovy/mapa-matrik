@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "druztova-11",
+ "url": "https://www.portafontium.eu/register/soap-pn/druztova-11",
+ "signature": "Druztová 11, Matrika zemřelých Index zemřelých",
+ "parish": "Druztová",
+ "records": {
+  "Z": "1861–1881"
+ },
+ "points": [
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1861,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1868,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1869,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1875,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1877,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1881,
+   "months": "IX",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

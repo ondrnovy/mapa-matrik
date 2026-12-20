@@ -40,22 +40,6 @@
  "district": "Rokycany",
  "points": [
   {
-   "scan": 64,
-   "type": "Z",
-   "year": 1773,
-   "page": "62",
-   "place": "Bezděkov",
-   "by": "ondrnovy"
-  },
-  {
-   "scan": 88,
-   "type": "Z",
-   "year": 1774,
-   "page": "86",
-   "place": "Březina",
-   "by": "ondrnovy"
-  },
-  {
    "scan": 6,
    "type": "N",
    "year": 1784,
@@ -70,11 +54,27 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 64,
+   "type": "Z",
+   "year": 1773,
+   "page": "62",
+   "place": "Bezděkov",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 66,
    "type": "Z",
    "year": 1788,
    "months": "III",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1774,
+   "page": "86",
+   "place": "Březina",
+   "by": "ondrnovy"
   },
   {
    "scan": 91,
@@ -103,6 +103,13 @@
    "year": 1773,
    "months": "XI",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1787,
+   "months": "VI",
+   "by": "pe-pan"
   }
  ],
  "sources": [
@@ -112,6 +119,10 @@
   },
   {
    "by": "rudakvapil",
+   "date": "2026-12-20"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-20"
   }
  ]

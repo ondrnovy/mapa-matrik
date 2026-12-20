@@ -7,16 +7,37 @@
  "signature": "Mýto 17",
  "parish": "Mýto",
  "records": {
-  "O": "1862"
+  "O": "1854–1864"
  },
  "scans": 395,
  "points": [
+  {
+   "scan": 207,
+   "type": "O",
+   "year": 1864,
+   "months": "II",
+   "by": "pe-pan"
+  },
   {
    "scan": 255,
    "type": "O",
    "year": 1862,
    "months": "VI",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 313,
+   "type": "O",
+   "year": 1854,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 314,
+   "type": "O",
+   "year": 1856,
+   "months": "II",
+   "by": "pe-pan"
   }
  ],
  "notes": [
@@ -25,6 +46,10 @@
  "sources": [
   {
    "by": "rudakvapil",
+   "date": "2026-12-20"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-20"
   }
  ]

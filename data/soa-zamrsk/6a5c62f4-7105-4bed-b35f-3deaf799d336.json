@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "6a5c62f4-7105-4bed-b35f-3deaf799d336",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/6a5c62f4-7105-4bed-b35f-3deaf799d336",
+ "signature": "R",
+ "parish": "Chvaletice",
+ "records": {
+  "N": "1843–1863"
+ },
+ "points": [
+  {
+   "scan": 177,
+   "type": "N",
+   "year": 1856,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 189,
+   "type": "N",
+   "year": 1857,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 220,
+   "type": "N",
+   "year": 1859,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 266,
+   "type": "N",
+   "year": 1862,
+   "months": "III",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

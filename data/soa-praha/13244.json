@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13244",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13244",
+ "signature": "Uhlířské Janovice 19, N 1866–1881",
+ "parish": "Uhlířské Janovice",
+ "records": {
+  "N": "1866–1881"
+ },
+ "points": [
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1869,
+   "months": "VII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stary-plzenec-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/stary-plzenec-04",
+ "signature": "Starý Plzenec 04, Matrika narozených, oddaných a zemřelých",
+ "parish": "Starý Plzenec",
+ "records": {
+  "N": "1719–1722"
+ },
+ "points": [
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1719,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1722,
+   "months": "III",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

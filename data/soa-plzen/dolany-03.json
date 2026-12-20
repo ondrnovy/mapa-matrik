@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolany-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolany-03",
+ "signature": "Dolany 03, Matrika narozených",
+ "parish": "Dolany",
+ "records": {
+  "N": "1785"
+ },
+ "points": [
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1785,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "rokycany-36",
+ "url": "https://www.portafontium.eu/register/soap-pn/rokycany-36",
+ "signature": "Rokycany 36, Matrika narozených Index narozených",
+ "parish": "Rokycany",
+ "records": {
+  "N": "1870"
+ },
+ "points": [
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1870,
+   "months": "VI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

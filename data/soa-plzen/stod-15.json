@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stod-15",
+ "url": "https://www.portafontium.eu/register/soap-pn/stod-15",
+ "signature": "Stod 15, Matrika zemřelých Index zemřelých",
+ "parish": "Stod",
+ "records": {
+  "Z": "1879–1890"
+ },
+ "points": [
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1879,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1890,
+   "months": "XII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

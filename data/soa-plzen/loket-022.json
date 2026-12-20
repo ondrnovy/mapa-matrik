@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "loket-022",
+ "url": "https://www.portafontium.eu/register/soap-pn/loket-022",
+ "signature": "Loket 022, Matrika narozených Index narozených",
+ "parish": "Loket",
+ "records": {
+  "N": "1812–1828"
+ },
+ "points": [
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1812,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1828,
+   "months": "II",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

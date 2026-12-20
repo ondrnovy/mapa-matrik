@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolni-lukavice-19",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolni-lukavice-19",
+ "signature": "Dolní Lukavice 19, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Dolní Lukavice",
+ "records": {
+  "O": "1886"
+ },
+ "points": [
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1886,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

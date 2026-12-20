@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "chvalenice-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/chvalenice-06",
+ "signature": "Chválenice 06, Matrika oddaných",
+ "parish": "Chválenice",
+ "records": {
+  "O": "1774"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1774,
+   "months": "IV",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

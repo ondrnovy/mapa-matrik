@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "rokycany-31",
+ "url": "https://www.portafontium.eu/register/soap-pn/rokycany-31",
+ "signature": "Rokycany 31, Matrika zemřelých Index zemřelých",
+ "parish": "Rokycany",
+ "records": {
+  "Z": "1817–1827"
+ },
+ "points": [
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1817,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1827,
+   "months": "VI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolni-lukavice-07",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolni-lukavice-07",
+ "signature": "Dolní Lukavice 07, Matrika zemřelých Index zemřelých",
+ "parish": "Dolní Lukavice",
+ "records": {
+  "Z": "1796"
+ },
+ "points": [
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1796,
+   "months": "III",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

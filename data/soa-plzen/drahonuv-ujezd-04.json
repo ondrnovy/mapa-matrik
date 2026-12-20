@@ -23,16 +23,51 @@
    "by": "schranka"
   },
   {
+   "scan": 115,
+   "type": "N",
+   "year": 1795,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1798,
+   "months": "VI",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1801,
+   "months": "IX",
+   "by": "rudakvapil"
+  },
+  {
    "scan": 154,
    "type": "N",
    "year": 1804,
    "by": "schranka"
   },
   {
+   "scan": 155,
+   "type": "N",
+   "year": 1804,
+   "months": "XII",
+   "by": "rudakvapil"
+  },
+  {
    "scan": 158,
    "type": "N",
    "year": 1806,
    "by": "schranka"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1807,
+   "months": "II",
+   "by": "pe-pan"
   },
   {
    "scan": 165,
@@ -71,38 +106,17 @@
    "by": "schranka"
   },
   {
-   "scan": 264,
-   "type": "N",
-   "year": 1827,
-   "by": "schranka"
-  },
-  {
-   "scan": 134,
-   "type": "N",
-   "year": 1798,
-   "months": "VI",
-   "by": "rudakvapil"
-  },
-  {
-   "scan": 147,
-   "type": "N",
-   "year": 1801,
-   "months": "IX",
-   "by": "rudakvapil"
-  },
-  {
-   "scan": 155,
-   "type": "N",
-   "year": 1804,
-   "months": "XII",
-   "by": "rudakvapil"
-  },
-  {
    "scan": 258,
    "type": "N",
    "year": 1825,
    "months": "IX",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 264,
+   "type": "N",
+   "year": 1827,
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -112,6 +126,10 @@
   },
   {
    "by": "rudakvapil",
+   "date": "2026-12-20"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-20"
   }
  ],

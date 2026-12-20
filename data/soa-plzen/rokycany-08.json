@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "rokycany-08",
+ "url": "https://www.portafontium.eu/register/soap-pn/rokycany-08",
+ "signature": "Rokycany 08, Matrika narozených Index narozených",
+ "parish": "Rokycany",
+ "records": {
+  "N": "1807–1810"
+ },
+ "points": [
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1807,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1808,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1810,
+   "months": "X",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

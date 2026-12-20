@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "vrcen-11",
+ "url": "https://www.portafontium.eu/register/soap-pn/vrcen-11",
+ "signature": "Vrčeň 11, Matrika oddaných Index oddaných",
+ "parish": "Vrčeň",
+ "records": {
+  "O": "1787"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1787,
+   "months": "I",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

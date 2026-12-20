@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "prusiny-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/prusiny-06",
+ "signature": "Prusiny 06, Matrika narozených",
+ "parish": "Prusiny",
+ "records": {
+  "N": "1786–1796"
+ },
+ "points": [
+  {
+   "scan": 197,
+   "type": "N",
+   "year": 1786,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 203,
+   "type": "N",
+   "year": 1796,
+   "months": "III",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

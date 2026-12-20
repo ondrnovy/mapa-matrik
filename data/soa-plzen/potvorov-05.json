@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "potvorov-05",
+ "url": "https://www.portafontium.eu/register/soap-pn/potvorov-05",
+ "signature": "Potvorov 05, Matrika narozených Matrika oddaných Matrika zemřelých Index narozených Index oddaných Index zemřelých",
+ "parish": "Potvorov",
+ "records": {
+  "Z": "1831–1842"
+ },
+ "points": [
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1831,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1842,
+   "months": "IV",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}
