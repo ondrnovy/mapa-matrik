@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "myto-15",
+ "url": "https://www.portafontium.eu/register/soap-pn/myto-15",
+ "signature": "Mýto 15, Matrika oddaných Index oddaných",
+ "parish": "Mýto",
+ "records": {
+  "O": "1829"
+ },
+ "points": [
+  {
+   "scan": 155,
+   "type": "O",
+   "year": 1829,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

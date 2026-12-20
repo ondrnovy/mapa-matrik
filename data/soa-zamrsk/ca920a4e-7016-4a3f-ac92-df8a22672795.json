@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "ca920a4e-7016-4a3f-ac92-df8a22672795",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ca920a4e-7016-4a3f-ac92-df8a22672795",
+ "signature": "1062",
+ "parish": "Žumberk",
+ "records": {
+  "N": "1760–1783"
+ },
+ "points": [
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1769,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1769,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1770,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1773,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

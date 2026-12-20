@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be87eac6-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be87eac6-f13c-102f-8255-0050568c0263",
+ "signature": "Vs IV 7",
+ "parish": "Z + I-Z Halenkov",
+ "records": {
+  "Z": "1784–1806"
+ },
+ "points": [
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1788,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1795,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1797,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1799,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1802,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

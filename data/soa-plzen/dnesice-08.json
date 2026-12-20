@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dnesice-08",
+ "url": "https://www.portafontium.eu/register/soap-pn/dnesice-08",
+ "signature": "Dnešice 08, Matrika zemřelých",
+ "parish": "Dnešice",
+ "records": {
+  "Z": "1791"
+ },
+ "points": [
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1791,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

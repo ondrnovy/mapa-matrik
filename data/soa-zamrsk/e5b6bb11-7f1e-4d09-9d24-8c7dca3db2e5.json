@@ -41,6 +41,20 @@
  "district": "Rychnov nad Kněžnou",
  "points": [
   {
+   "scan": 45,
+   "type": "N",
+   "year": 1797,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1804,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
    "scan": 69,
    "type": "N",
    "year": 1804,
@@ -83,6 +97,10 @@
   {
    "by": "schranka",
    "date": "2026-12-01"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
   }
  ]
 }

@@ -1,0 +1,112 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "7e77ec89-fa81-4ab5-b2e7-8f4b791e9b60",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7e77ec89-fa81-4ab5-b2e7-8f4b791e9b60",
+ "signature": "1061",
+ "parish": "Žumberk",
+ "records": {
+  "N": "1708–1783",
+  "O": "1708–1783"
+ },
+ "points": [
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1709,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1712,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1724,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1734,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1741,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1743,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1745,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 281,
+   "type": "O",
+   "year": 1730,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 287,
+   "type": "O",
+   "year": 1733,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 298,
+   "type": "O",
+   "year": 1738,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 344,
+   "type": "O",
+   "year": 1761,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 353,
+   "type": "O",
+   "year": 1765,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 363,
+   "type": "O",
+   "year": 1768,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

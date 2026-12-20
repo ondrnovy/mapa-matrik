@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "9311219a-08a6-4274-9dca-fb77babd88b5",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/9311219a-08a6-4274-9dca-fb77babd88b5",
+ "signature": "1312",
+ "parish": "- vojenské zápisy",
+ "records": {
+  "N": "1802–1819"
+ },
+ "points": [
+  {
+   "scan": 406,
+   "type": "N",
+   "year": 1812,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

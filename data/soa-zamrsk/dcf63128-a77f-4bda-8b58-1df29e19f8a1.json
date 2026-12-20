@@ -8,15 +8,29 @@
  "parish": "Častolovice",
  "records": {
   "N": "1728–1764",
-  "O": "1735–1762",
+  "O": "1733–1762",
   "Z": "1731–1763"
  },
  "points": [
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1729,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
   {
    "scan": 25,
    "type": "N",
    "year": 1731,
    "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1732,
+   "months": "X",
    "by": "matriky-index"
   },
   {
@@ -41,10 +55,66 @@
    "by": "matriky-index"
   },
   {
+   "scan": 42,
+   "type": "N",
+   "year": 1738,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1745,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1746,
+   "months": "I–III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1747,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1750,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
    "scan": 88,
    "type": "N",
    "year": 1750,
    "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1751,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1752,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1756,
+   "months": "IV",
    "by": "matriky-index"
   },
   {
@@ -62,10 +132,24 @@
    "by": "matriky-index"
   },
   {
+   "scan": 121,
+   "type": "N",
+   "year": 1758,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
    "scan": 127,
    "type": "N",
    "year": 1759,
    "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1763,
+   "months": "II",
    "by": "matriky-index"
   },
   {
@@ -83,10 +167,38 @@
    "by": "matriky-index"
   },
   {
+   "scan": 168,
+   "type": "O",
+   "year": 1733,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 169,
    "type": "O",
    "year": 1735,
    "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 172,
+   "type": "O",
+   "year": 1739,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 186,
+   "type": "O",
+   "year": 1748,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 193,
+   "type": "O",
+   "year": 1753,
+   "months": "X",
    "by": "matriky-index"
   },
   {
@@ -107,6 +219,13 @@
    "scan": 199,
    "type": "O",
    "year": 1756,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 205,
+   "type": "O",
+   "year": 1758,
    "months": "XI",
    "by": "matriky-index"
   },

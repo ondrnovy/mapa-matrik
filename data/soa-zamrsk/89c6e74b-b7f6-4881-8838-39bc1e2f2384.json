@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "89c6e74b-b7f6-4881-8838-39bc1e2f2384",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/89c6e74b-b7f6-4881-8838-39bc1e2f2384",
+ "signature": "15-11",
+ "parish": "Častolovice",
+ "records": {
+  "N": "1843–1853"
+ },
+ "points": [
+  {
+   "scan": 304,
+   "type": "N",
+   "year": 1849,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

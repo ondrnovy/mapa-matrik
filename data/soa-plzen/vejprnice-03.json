@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "vejprnice-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/vejprnice-03",
+ "signature": "Vejprnice 03, Matrika narozených",
+ "parish": "Vejprnice",
+ "records": {
+  "N": "1698–1712"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1698,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1701,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1704,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1705,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1709,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1712,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

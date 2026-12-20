@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8826",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8826",
+ "signature": "Mnichovo Hradiště 15",
+ "parish": "Mnichovo Hradiště",
+ "records": {
+  "N": "1866–1881"
+ },
+ "points": [
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1868,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5504",
+ "url": "https://digi.ceskearchivy.cz/5504",
+ "signature": "Malšice 12 1820-1862",
+ "parish": "Malšice",
+ "records": {
+  "Z": "1820–1862"
+ },
+ "points": [
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1841,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

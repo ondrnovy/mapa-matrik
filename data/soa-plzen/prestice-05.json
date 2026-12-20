@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "prestice-05",
+ "url": "https://www.portafontium.eu/register/soap-pn/prestice-05",
+ "signature": "Přeštice 05, Matrika zemřelých",
+ "parish": "Přeštice",
+ "records": {
+  "Z": "1758–1776"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1758,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1776,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1776,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

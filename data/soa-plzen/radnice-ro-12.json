@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "radnice-ro-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/radnice-ro-12",
+ "signature": "Radnice",
+ "parish": "Radnice",
+ "records": {
+  "N": "1839"
+ },
+ "points": [
+  {
+   "scan": 227,
+   "type": "N",
+   "year": 1839,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

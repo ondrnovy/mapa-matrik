@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "8bd661a8-ebb2-4e4e-a966-eef1ede42733",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/8bd661a8-ebb2-4e4e-a966-eef1ede42733",
+ "signature": "21-6",
+ "parish": "Česká Skalice",
+ "records": {
+  "O": "1775–1823"
+ },
+ "points": [
+  {
+   "scan": 197,
+   "type": "O",
+   "year": 1777,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

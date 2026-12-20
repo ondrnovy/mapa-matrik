@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "89e1ac71-73c1-4ff7-8c50-a20fe68d0f38",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/89e1ac71-73c1-4ff7-8c50-a20fe68d0f38",
+ "signature": "1320",
+ "parish": "Litomyšl",
+ "records": {
+  "O": "1824–1842"
+ },
+ "points": [
+  {
+   "scan": 344,
+   "type": "O",
+   "year": 1835,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

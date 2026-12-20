@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5141",
+ "url": "https://digi.ceskearchivy.cz/5141",
+ "signature": "Ledenice BMD 1733-1770",
+ "parish": "Ledenice",
+ "records": {
+  "N": "1733–1770",
+  "O": "1733–1770"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1733,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1733,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 433,
+   "type": "O",
+   "year": 1758,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

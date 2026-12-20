@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8816",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8816",
+ "signature": "Mnichovo Hradiště 05",
+ "parish": "Mnichovo Hradiště",
+ "records": {
+  "N": "1804–1840"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1805,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 182,
+   "type": "N",
+   "year": 1833,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 269,
+   "type": "N",
+   "year": 1840,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

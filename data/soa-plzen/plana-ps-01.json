@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "plana-ps-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/plana-ps-01",
+ "signature": "Planá",
+ "parish": "Planá",
+ "records": {
+  "N": "1698–1708",
+  "O": "1698–1708",
+  "Z": "1698–1708"
+ },
+ "points": [
+  {
+   "scan": 182,
+   "type": "N",
+   "year": 1698,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1699,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 201,
+   "type": "N",
+   "year": 1701,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 217,
+   "type": "N",
+   "year": 1704,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 277,
+   "type": "O",
+   "year": 1708,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 292,
+   "type": "Z",
+   "year": 1707,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8824",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8824",
+ "signature": "Mnichovo Hradiště 13",
+ "parish": "Mnichovo Hradiště",
+ "records": {
+  "Z": "1804–1866"
+ },
+ "points": [
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1863,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

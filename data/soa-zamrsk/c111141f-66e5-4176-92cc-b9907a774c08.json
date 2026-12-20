@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "c111141f-66e5-4176-92cc-b9907a774c08",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c111141f-66e5-4176-92cc-b9907a774c08",
+ "signature": "113-3455",
+ "parish": "Stará Paka",
+ "records": {
+  "Z": "1853–1877"
+ },
+ "points": [
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1873,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5495",
+ "url": "https://digi.ceskearchivy.cz/5495",
+ "signature": "Malšice 3 1784-1816",
+ "parish": "Malšice",
+ "records": {
+  "N": "1784–1816"
+ },
+ "points": [
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1792,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

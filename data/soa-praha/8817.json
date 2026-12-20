@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8817",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8817",
+ "signature": "Mnichovo Hradiště 06",
+ "parish": "Mnichovo Hradiště",
+ "records": {
+  "N": "1841–1866"
+ },
+ "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1842,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

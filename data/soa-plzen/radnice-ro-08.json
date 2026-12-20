@@ -7,10 +7,18 @@
  "signature": "Radnice (RO) 08",
  "parish": "Radnice (RO)",
  "records": {
-  "O": "1786"
+  "O": "1786",
+  "N": "1811"
  },
  "scans": 153,
  "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1811,
+   "months": "IX",
+   "by": "matriky-index"
+  },
   {
    "scan": 149,
    "type": "O",
@@ -25,6 +33,10 @@
  "sources": [
   {
    "by": "rudakvapil",
+   "date": "2026-12-20"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-20"
   }
  ]

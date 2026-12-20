@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "d5243480-7060-43a4-b18b-3cf515a02a97",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d5243480-7060-43a4-b18b-3cf515a02a97",
+ "signature": "5070",
+ "parish": "Bělá",
+ "records": {
+  "O": "1787–1819"
+ },
+ "points": [
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1801,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}
