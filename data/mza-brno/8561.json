@@ -12,16 +12,34 @@
  "scans": 75,
  "points": [
   {
+   "scan": 67,
+   "type": "O",
+   "year": 1815,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 68,
    "type": "O",
    "year": 1821,
    "months": "II",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1825,
+   "months": "II",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "rudakvapil",
+   "date": "2026-12-20"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-20"
   }
  ]

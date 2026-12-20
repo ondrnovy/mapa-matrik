@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5680",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5680",
+ "signature": "Matrika, MZA Acta Publica detail 5680",
+ "parish": "Matrika",
+ "records": {
+  "N": "1869"
+ },
+ "points": [
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1869,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

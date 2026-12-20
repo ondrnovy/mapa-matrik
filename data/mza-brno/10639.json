@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10639",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10639",
+ "signature": "Matrika, MZA Acta Publica detail 10639",
+ "parish": "Matrika",
+ "records": {
+  "O": "1882–1902"
+ },
+ "points": [
+  {
+   "scan": 96,
+   "type": "O",
+   "year": 1882,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 97,
+   "type": "O",
+   "year": 1884,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 105,
+   "type": "O",
+   "year": 1896,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 109,
+   "type": "O",
+   "year": 1902,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

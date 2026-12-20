@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10640",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10640",
+ "signature": "Matrika, MZA Acta Publica detail 10640",
+ "parish": "Matrika",
+ "records": {
+  "N": "1899–1905"
+ },
+ "points": [
+  {
+   "scan": 173,
+   "type": "N",
+   "year": 1899,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 186,
+   "type": "N",
+   "year": 1904,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 188,
+   "type": "N",
+   "year": 1905,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

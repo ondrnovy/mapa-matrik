@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6422",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6422",
+ "signature": "Matrika, MZA Acta Publica detail 6422",
+ "parish": "Matrika",
+ "records": {
+  "Z": "1804–1827"
+ },
+ "points": [
+  {
+   "scan": 243,
+   "type": "Z",
+   "year": 1804,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 245,
+   "type": "Z",
+   "year": 1827,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

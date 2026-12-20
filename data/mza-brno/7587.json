@@ -13,18 +13,26 @@
   {
    "scan": 54,
    "type": "N",
-   "year": 1777
-  },
-  {
-   "scan": 95,
-   "type": "N",
-   "year": 1785
+   "year": 1774,
+   "by": "michal-source"
   },
   {
    "scan": 54,
    "type": "N",
-   "year": 1774,
+   "year": 1777
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1781,
    "by": "michal-source"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1783,
+   "months": "IV",
+   "by": "matriky-index"
   },
   {
    "scan": 83,
@@ -33,16 +41,19 @@
    "by": "michal-source"
   },
   {
-   "scan": 73,
+   "scan": 95,
    "type": "N",
-   "year": 1781,
-   "by": "michal-source"
+   "year": 1785
   }
  ],
  "sources": [
   {
    "by": "michal-source",
    "date": "2026-11-24"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
   }
  ]
 }

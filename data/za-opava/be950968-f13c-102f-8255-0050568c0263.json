@@ -26,8 +26,22 @@
   {
    "scan": 108,
    "type": "N",
+   "year": 1631,
+   "year_to": 1636,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 108,
+   "type": "N",
    "year": 1636,
    "by": "xerus"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1638,
+   "year_to": 1643,
+   "by": "matriky-index"
   },
   {
    "scan": 109,
@@ -87,6 +101,10 @@
  "sources": [
   {
    "by": "xerus",
+   "date": "2026-12-20"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-20"
   }
  ]

@@ -1,0 +1,77 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6598",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6598",
+ "signature": "Matrika, MZA Acta Publica detail 6598",
+ "parish": "Matrika",
+ "records": {
+  "N": "1641–1684",
+  "Z": "1641–1684"
+ },
+ "points": [
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1662,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1665,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1680,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1682,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1684,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 173,
+   "type": "N",
+   "year": 1684,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 177,
+   "type": "N",
+   "year": 1641,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 179,
+   "type": "N",
+   "year": 1650,
+   "year_to": 1653,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

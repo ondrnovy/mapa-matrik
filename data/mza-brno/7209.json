@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7209",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7209",
+ "signature": "Matrika, MZA Acta Publica detail 7209",
+ "parish": "Matrika",
+ "records": {
+  "N": "1832"
+ },
+ "points": [
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1832,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

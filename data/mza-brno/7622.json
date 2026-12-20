@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7622",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7622",
+ "signature": "Matrika, MZA Acta Publica detail 7622",
+ "parish": "Matrika",
+ "records": {
+  "N": "1828–1845"
+ },
+ "points": [
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1828,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 157,
+   "type": "N",
+   "year": 1831,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1833,
+   "year_to": 1835,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1839,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1841,
+   "year_to": 1845,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

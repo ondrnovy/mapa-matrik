@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6702",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6702",
+ "signature": "Matrika, MZA Acta Publica detail 6702",
+ "parish": "Matrika",
+ "records": {
+  "Z": "1777"
+ },
+ "points": [
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1777,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

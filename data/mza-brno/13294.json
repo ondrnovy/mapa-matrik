@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "13294",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/13294",
+ "signature": "Matrika, MZA Acta Publica detail 13294",
+ "parish": "Matrika",
+ "records": {
+  "O": "1923–1926"
+ },
+ "points": [
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1923,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1926,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

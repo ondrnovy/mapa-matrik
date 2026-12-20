@@ -7,7 +7,9 @@
  "signature": "D V 3",
  "parish": "Charváty",
  "records": {
-  "Z": "1688–1738"
+  "Z": "1688–1738",
+  "N": "1692–1738",
+  "O": "1698–1734"
  },
  "points": [
   {
@@ -16,6 +18,13 @@
    "year": 1691,
    "year_to": 1692,
    "by": "xerus"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1692,
+   "months": "II–V",
+   "by": "matriky-index"
   },
   {
    "scan": 15,
@@ -87,6 +96,12 @@
    "year": 1696,
    "year_to": 1697,
    "by": "xerus"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1697,
+   "by": "matriky-index"
   },
   {
    "scan": 26,
@@ -392,6 +407,13 @@
   {
    "scan": 107,
    "type": "N",
+   "year": 1735,
+   "year_to": 1736,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 107,
+   "type": "N",
    "year": 1736,
    "by": "xerus"
   },
@@ -453,6 +475,10 @@
  "sources": [
   {
    "by": "xerus",
+   "date": "2026-12-20"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-20"
   }
  ]

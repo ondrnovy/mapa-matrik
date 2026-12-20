@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7211",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7211",
+ "signature": "Matrika, MZA Acta Publica detail 7211",
+ "parish": "Matrika",
+ "records": {
+  "N": "1872–1880"
+ },
+ "points": [
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1872,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1879,
+   "months": "IV–VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1879,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1880,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

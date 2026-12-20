@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8019",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8019",
+ "signature": "Matrika, MZA Acta Publica detail 8019",
+ "parish": "Matrika",
+ "records": {
+  "O": "1677–1685",
+  "Z": "1677–1685"
+ },
+ "points": [
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1680,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1677,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1679,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1685,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

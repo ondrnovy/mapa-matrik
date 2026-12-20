@@ -12,6 +12,13 @@
  "scans": 301,
  "points": [
   {
+   "scan": 112,
+   "type": "N",
+   "year": 1888,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 113,
    "type": "N",
    "year": 1889
@@ -150,11 +157,22 @@
    "type": "N",
    "year": 1898,
    "year_to": 1899
+  },
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1899,
+   "months": "V",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "walterX12",
+   "date": "2026-12-20"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-20"
   }
  ],

@@ -7,7 +7,9 @@
  "signature": "D V 4",
  "parish": "Charváty",
  "records": {
-  "Z": "1739–1784"
+  "Z": "1739–1784",
+  "N": "1753–1778",
+  "O": "1752–1757"
  },
  "points": [
   {
@@ -331,6 +333,13 @@
   {
    "scan": 322,
    "type": "Z",
+   "year": 1775,
+   "year_to": 1776,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 322,
+   "type": "Z",
    "year": 1776,
    "by": "xerus"
   },
@@ -363,6 +372,10 @@
  "sources": [
   {
    "by": "xerus",
+   "date": "2026-12-20"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-20"
   }
  ]
