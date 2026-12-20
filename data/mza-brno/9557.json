@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9557",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9557",
+ "signature": "Z Korytná 1814–1865, kniha č. 11650",
+ "parish": "Korytná",
+ "records": {
+  "Z": "1814–1865"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "Z",
+   "year": 1814,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1844,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1847,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

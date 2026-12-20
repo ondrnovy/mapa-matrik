@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "11994",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/11994",
+ "signature": "O Nivnice 1926–1945, kniha č. 11753",
+ "parish": "Nivnice",
+ "records": {
+  "O": "1926–1945"
+ },
+ "points": [
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1930,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 185,
+   "type": "O",
+   "year": 1941,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 229,
+   "type": "O",
+   "year": 1945,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

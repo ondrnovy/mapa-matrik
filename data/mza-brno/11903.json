@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "11903",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/11903",
+ "signature": "N, O, Z Tištín – Koválovice 1887–1920, kniha č. 9806",
+ "parish": "N",
+ "records": {
+  "Z": "1887–1920"
+ },
+ "points": [
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1896,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1899,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1903,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

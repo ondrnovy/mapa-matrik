@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be892a4e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be892a4e-f13c-102f-8255-0050568c0263",
+ "signature": "Ka II 21",
+ "parish": "Z",
+ "records": {
+  "Z": "1799–1877"
+ },
+ "points": [
+  {
+   "scan": 167,
+   "type": "Z",
+   "year": 1834,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 169,
+   "type": "Z",
+   "year": 1836,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

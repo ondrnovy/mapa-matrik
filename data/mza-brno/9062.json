@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9062",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9062",
+ "signature": "O Pačlavice 1784–1854, kniha č. 8208",
+ "parish": "Pačlavice",
+ "records": {
+  "O": "1784–1854"
+ },
+ "points": [
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1821,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1824,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1841,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1847,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 113,
+   "type": "O",
+   "year": 1832,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

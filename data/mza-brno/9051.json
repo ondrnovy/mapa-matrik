@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9051",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9051",
+ "signature": "O Morkovice 1784–1828, kniha č. 8187",
+ "parish": "Morkovice",
+ "records": {
+  "O": "1784–1828"
+ },
+ "points": [
+  {
+   "scan": 113,
+   "type": "O",
+   "year": 1817,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

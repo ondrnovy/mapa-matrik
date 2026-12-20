@@ -41,6 +41,13 @@
  ],
  "points": [
   {
+   "scan": 5,
+   "type": "O",
+   "year": 1874,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
    "scan": 12,
    "type": "O",
    "year": 1875,
@@ -51,12 +58,23 @@
    "type": "O",
    "year": 1885,
    "by": "mboron"
+  },
+  {
+   "scan": 195,
+   "type": "O",
+   "year": 1892,
+   "months": "II",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "mboron",
    "date": "2026-11-17"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
   }
  ]
 }

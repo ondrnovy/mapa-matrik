@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9040",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9040",
+ "signature": "N 1679–1712, O 1679–1716, Z 1679–1712 Morkovice, kniha č. 8170",
+ "parish": "1679–1712",
+ "records": {
+  "N": "1679–1716",
+  "O": "1679–1716",
+  "Z": "1679–1716"
+ },
+ "points": [
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1684,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1691,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1691,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 179,
+   "type": "O",
+   "year": 1689,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 181,
+   "type": "O",
+   "year": 1691,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 191,
+   "type": "O",
+   "year": 1698,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 236,
+   "type": "Z",
+   "year": 1688,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 238,
+   "type": "Z",
+   "year": 1690,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 296,
+   "type": "Z",
+   "year": 1711,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

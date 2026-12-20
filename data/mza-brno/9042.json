@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9042",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9042",
+ "signature": "N, O, Z Morkovice 1740–1765, kniha č. 8172",
+ "parish": "N",
+ "records": {
+  "N": "1740–1765",
+  "O": "1740–1765",
+  "Z": "1740–1765"
+ },
+ "points": [
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1751,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1742,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1748,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 166,
+   "type": "O",
+   "year": 1758,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 175,
+   "type": "O",
+   "year": 1763,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1747,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 207,
+   "type": "Z",
+   "year": 1753,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 231,
+   "type": "Z",
+   "year": 1758,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 239,
+   "type": "Z",
+   "year": 1761,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

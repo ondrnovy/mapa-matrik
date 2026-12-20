@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10005",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10005",
+ "signature": "N Nivnice 1848–1869, kniha č. 11742",
+ "parish": "Nivnice",
+ "records": {
+  "N": "1848–1869"
+ },
+ "points": [
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1858,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1860,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1861,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1863,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 198,
+   "type": "N",
+   "year": 1867,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 220,
+   "type": "N",
+   "year": 1869,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

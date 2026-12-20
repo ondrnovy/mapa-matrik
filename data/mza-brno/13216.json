@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "13216",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/13216",
+ "signature": "N Nivnice 1899–1919, Tom. VIII",
+ "parish": "Nivnice",
+ "records": {
+  "N": "1899–1919"
+ },
+ "points": [
+  {
+   "scan": 172,
+   "type": "N",
+   "year": 1907,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 214,
+   "type": "N",
+   "year": 1909,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 278,
+   "type": "N",
+   "year": 1912,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 348,
+   "type": "N",
+   "year": 1917,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

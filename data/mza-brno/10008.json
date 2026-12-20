@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10008",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10008",
+ "signature": "O Nivnice 1838–1873, kniha č. 11751",
+ "parish": "Nivnice",
+ "records": {
+  "O": "1838–1873"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1842,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1849,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1857,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1859,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1863,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

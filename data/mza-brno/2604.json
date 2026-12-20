@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2604",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2604",
+ "signature": "N 1652–1717, O 1653–1717, Z 1660–1719 Švábenice, kniha č. 13212",
+ "parish": "1652–1717",
+ "records": {
+  "N": "1652–1719",
+  "O": "1652–1719"
+ },
+ "points": [
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1662,
+   "year_to": 1663,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1664,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1655,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 104,
+   "type": "O",
+   "year": 1658,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 116,
+   "type": "O",
+   "year": 1686,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

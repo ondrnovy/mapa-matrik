@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6121",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6121",
+ "signature": "N, O, Z Tištín – Koválovice 1833–1886, kniha č. 9804",
+ "parish": "N",
+ "records": {
+  "N": "1833–1886",
+  "O": "1833–1886",
+  "Z": "1833–1886"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1850,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1877,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1852,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1846,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

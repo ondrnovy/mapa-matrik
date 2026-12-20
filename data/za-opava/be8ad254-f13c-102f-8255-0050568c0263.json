@@ -150,11 +150,25 @@
    "by": "mboron"
   },
   {
+   "scan": 146,
+   "type": "N",
+   "year": 1801,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 164,
    "type": "N",
    "year": 1804,
    "page": "fol. 302",
    "by": "mboron"
+  },
+  {
+   "scan": 169,
+   "type": "N",
+   "year": 1804,
+   "months": "XI",
+   "by": "matriky-index"
   }
  ],
  "sources": [
@@ -169,6 +183,10 @@
   {
    "by": "mboron",
    "date": "2026-12-10"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
   }
  ]
 }

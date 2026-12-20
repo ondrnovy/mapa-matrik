@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9604",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9604",
+ "signature": "Z Nivnice 1711–1787, kniha č. 11756",
+ "parish": "Nivnice",
+ "records": {
+  "Z": "1711–1787"
+ },
+ "points": [
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1743,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1750,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 158,
+   "type": "Z",
+   "year": 1770,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 166,
+   "type": "Z",
+   "year": 1772,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 177,
+   "type": "Z",
+   "year": 1775,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1776,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 181,
+   "type": "Z",
+   "year": 1776,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 183,
+   "type": "Z",
+   "year": 1777,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 188,
+   "type": "Z",
+   "year": 1779,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

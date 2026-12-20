@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be95b246-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be95b246-f13c-102f-8255-0050568c0263",
+ "signature": "Km VI 2",
+ "parish": "N",
+ "records": {
+  "N": "1760–1777",
+  "O": "1760–1777"
+ },
+ "points": [
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1764,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1764,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1766,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 219,
+   "type": "O",
+   "year": 1764,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 254,
+   "type": "O",
+   "year": 1773,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 260,
+   "type": "O",
+   "year": 1775,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

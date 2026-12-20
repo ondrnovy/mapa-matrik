@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "802",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/802",
+ "signature": "O Nivnice 1873–1925, kniha č. 11752",
+ "parish": "Nivnice",
+ "records": {
+  "O": "1873–1925"
+ },
+ "points": [
+  {
+   "scan": 75,
+   "type": "O",
+   "year": 1892,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 107,
+   "type": "O",
+   "year": 1897,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1899,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 310,
+   "type": "O",
+   "year": 1921,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 311,
+   "type": "O",
+   "year": 1921,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 313,
+   "type": "O",
+   "year": 1921,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 329,
+   "type": "O",
+   "year": 1922,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

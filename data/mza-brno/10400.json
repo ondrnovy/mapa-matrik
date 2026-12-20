@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10400",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10400",
+ "signature": "Opis matrik Nivnice 1688–1715",
+ "parish": "Opis matrik",
+ "records": {
+  "N": "1688–1715"
+ },
+ "points": [
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1692,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1694,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1695,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1697,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

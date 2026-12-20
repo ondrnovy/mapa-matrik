@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1265",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1265",
+ "signature": "O Dědice 1810–1839, kniha č. 12488",
+ "parish": "Dědice",
+ "records": {
+  "O": "1810–1839"
+ },
+ "points": [
+  {
+   "scan": 111,
+   "type": "O",
+   "year": 1830,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

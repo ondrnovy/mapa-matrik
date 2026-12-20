@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9046",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9046",
+ "signature": "N Morkovice 1829–1848, kniha č. 8176",
+ "parish": "Morkovice",
+ "records": {
+  "N": "1829–1848"
+ },
+ "points": [
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1831,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

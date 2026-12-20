@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9795",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9795",
+ "signature": "N Uherský Brod 1756–1770, kniha č. 12150",
+ "parish": "Uherský Brod",
+ "records": {
+  "N": "1756–1770"
+ },
+ "points": [
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1766,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

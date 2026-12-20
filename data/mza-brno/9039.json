@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9039",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9039",
+ "signature": "N, O, Z Morkovice 1666–1678, kniha č. 8169",
+ "parish": "N",
+ "records": {
+  "N": "1666–1678"
+ },
+ "points": [
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1678,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

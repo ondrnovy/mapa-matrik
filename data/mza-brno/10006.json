@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10006",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10006",
+ "signature": "O Nivnice 1707–1787, kniha č. 11749",
+ "parish": "Nivnice",
+ "records": {
+  "O": "1707–1787"
+ },
+ "points": [
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1742,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1743,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 113,
+   "type": "O",
+   "year": 1756,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1765,
+   "year_to": 1766,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 132,
+   "type": "O",
+   "year": 1769,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

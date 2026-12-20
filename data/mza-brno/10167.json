@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10167",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10167",
+ "signature": "N Nivnice 1870–1887, kniha č. 11743",
+ "parish": "Nivnice",
+ "records": {
+  "N": "1870–1887"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1870,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1873,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1874,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1875,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1877,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 157,
+   "type": "N",
+   "year": 1879,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

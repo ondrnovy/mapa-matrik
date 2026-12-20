@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be95af12-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be95af12-f13c-102f-8255-0050568c0263",
+ "signature": "Km VI 10",
+ "parish": "O",
+ "records": {
+  "O": "1784–1870"
+ },
+ "points": [
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1791,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 108,
+   "type": "O",
+   "year": 1811,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1816,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 225,
+   "type": "O",
+   "year": 1839,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9043",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9043",
+ "signature": "N, O, Z Morkovice 1766–1785, kniha č. 8173",
+ "parish": "N",
+ "records": {
+  "N": "1766–1785",
+  "O": "1766–1785",
+  "Z": "1766–1785"
+ },
+ "points": [
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1776,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1777,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1772,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 144,
+   "type": "O",
+   "year": 1777,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 162,
+   "type": "Z",
+   "year": 1766,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 175,
+   "type": "Z",
+   "year": 1769,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 178,
+   "type": "Z",
+   "year": 1770,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

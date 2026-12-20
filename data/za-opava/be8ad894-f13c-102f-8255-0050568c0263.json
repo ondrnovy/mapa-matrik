@@ -59,6 +59,13 @@
    "by": "mboron"
   },
   {
+   "scan": 18,
+   "type": "O",
+   "year": 1790,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
    "scan": 75,
    "type": "O",
    "year": 1810,
@@ -75,6 +82,13 @@
    "type": "O",
    "year": 1825,
    "by": "mboron"
+  },
+  {
+   "scan": 181,
+   "type": "O",
+   "year": 1832,
+   "months": "X",
+   "by": "matriky-index"
   }
  ],
  "sources": [
@@ -85,6 +99,10 @@
   {
    "by": "mboron",
    "date": "2026-12-09"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
   }
  ]
 }
