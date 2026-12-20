@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "soal",
+ "portal_id": "L47-16",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/vysledekDetail/09ddd7cea03b9b8d:30bdd2c7:1201ea2ef5b:-79f9",
+ "signature": "L47/16",
+ "parish": "Charvatce",
+ "places": [
+  "Martiněves"
+ ],
+ "place_codes": {
+  "Martiněves": 92029
+ },
+ "records": {
+  "N": "1847–1881",
+  "O": "1847–1881",
+  "Z": "1847–1881"
+ },
+ "language": "cs",
+ "order": "chronological",
+ "district": "Litoměřice",
+ "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1847,
+   "year_to": 1848,
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1849,
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1850,
+   "year_to": 1851,
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1851,
+   "year_to": 1852,
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1852,
+   "year_to": 1853,
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1853,
+   "year_to": 1854,
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1854,
+   "year_to": 1856,
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

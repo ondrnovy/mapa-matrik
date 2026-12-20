@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "soal",
+ "portal_id": "L47-19",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/vysledekDetail/09ddd7cea03b9b8d:30bdd2c7:1201ea2ef5b:-79f2",
+ "signature": "L47/19",
+ "parish": "Charvatce",
+ "places": [
+  "Podolí"
+ ],
+ "place_codes": {},
+ "records": {
+  "N": "1847–1879",
+  "O": "1847–1879",
+  "Z": "1847–1879"
+ },
+ "language": "cs",
+ "order": "chronological",
+ "district": "Litoměřice",
+ "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1848,
+   "year_to": 1856,
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}

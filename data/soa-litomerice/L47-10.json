@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "soal",
+ "portal_id": "L47-10",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/vysledekDetail/09ddd7cea03b9b8d:30bdd2c7:1201ea2ef5b:-79f6",
+ "signature": "L47/10",
+ "parish": "Charvatce",
+ "places": [
+  "Mšené-lázně",
+  "Podolí",
+  "Vrbice"
+ ],
+ "place_codes": {
+  "Mšené-lázně": 100251,
+  "Vrbice": 100269
+ },
+ "records": {
+  "O": "1784–1847"
+ },
+ "language": "cs",
+ "order": "chronological",
+ "district": "Litoměřice",
+ "scans": 55,
+ "points": [
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1843,
+   "place": "Mšené-lázně",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1843,
+   "year_to": 1844,
+   "place": "Mšené-lázně",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1844,
+   "year_to": 1845,
+   "place": "Mšené-lázně",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1845,
+   "place": "Mšené-lázně",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1846,
+   "place": "Mšené-lázně",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1845,
+   "place": "Vrbice",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1846,
+   "place": "Vrbice",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1846,
+   "place": "Vrbice",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1819,
+   "year_to": 1837,
+   "place": "Podolí",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1837,
+   "year_to": 1845,
+   "place": "Podolí",
+   "by": "rudakvapil"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rudakvapil",
+   "date": "2026-12-20"
+  }
+ ]
+}
