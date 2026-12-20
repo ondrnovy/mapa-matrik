@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6820",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6820",
+ "signature": "Nové Veselí, kn. 15951, N 1747–1784",
+ "parish": "Nové Veselí",
+ "district": "Žďár nad Sázavou",
+ "records": {
+  "N": "1747–1784"
+ },
+ "scans": 173,
+ "points": [
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1760,
+   "months": "XII",
+   "page": "84",
+   "by": "michalbilka-source"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1762,
+   "months": "VII–VIII",
+   "page": "101",
+   "by": "michalbilka-source"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1767,
+   "months": "XI",
+   "page": "152",
+   "by": "michalbilka-source"
+  }
+ ],
+ "sources": [
+  {
+   "by": "michalbilka-source",
+   "date": "2026-12-20"
+  }
+ ]
+}
