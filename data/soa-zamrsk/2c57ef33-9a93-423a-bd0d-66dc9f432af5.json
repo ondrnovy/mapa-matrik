@@ -1,0 +1,158 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "2c57ef33-9a93-423a-bd0d-66dc9f432af5",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/2c57ef33-9a93-423a-bd0d-66dc9f432af5",
+ "signature": "168-5",
+ "parish": "Vamberk",
+ "district": "Rychnov nad Kněžnou",
+ "places": [
+  "Jahodov",
+  "Lupenice",
+  "Merklovice",
+  "Peklo",
+  "Roveň",
+  "Vamberk"
+ ],
+ "place_codes": {
+  "Jahodov": 142034,
+  "Lupenice": 89095,
+  "Merklovice": 93203,
+  "Peklo": 118877,
+  "Roveň": 142042,
+  "Vamberk": 176788
+ },
+ "records": {
+  "N": "1716–1750",
+  "Z": "1716–1750",
+  "O": "1716–1750"
+ },
+ "points": [
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1732,
+   "months": "IX",
+   "by": "patekova"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1735,
+   "months": "III",
+   "by": "patekova"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1734,
+   "months": "II",
+   "by": "patekova"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1737,
+   "months": "XII",
+   "by": "patekova"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1740,
+   "months": "IX",
+   "by": "patekova"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1742,
+   "months": "I",
+   "by": "patekova"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1743,
+   "months": "X",
+   "by": "patekova"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1748,
+   "months": "I",
+   "by": "patekova"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1749,
+   "months": "I",
+   "by": "patekova"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1750,
+   "months": "V",
+   "by": "patekova"
+  },
+  {
+   "scan": 152,
+   "type": "O",
+   "year": 1731,
+   "months": "XI",
+   "by": "patekova"
+  },
+  {
+   "scan": 199,
+   "type": "Z",
+   "year": 1734,
+   "months": "III",
+   "by": "patekova"
+  },
+  {
+   "scan": 208,
+   "type": "Z",
+   "year": 1741,
+   "months": "I",
+   "by": "patekova"
+  },
+  {
+   "scan": 211,
+   "type": "Z",
+   "year": 1742,
+   "months": "VII",
+   "by": "patekova"
+  },
+  {
+   "scan": 214,
+   "type": "Z",
+   "year": 1745,
+   "months": "IV",
+   "by": "patekova"
+  },
+  {
+   "scan": 218,
+   "type": "Z",
+   "year": 1748,
+   "months": "III",
+   "by": "patekova"
+  },
+  {
+   "scan": 219,
+   "type": "Z",
+   "year": 1749,
+   "months": "IV–VI",
+   "by": "patekova"
+  }
+ ],
+ "sources": [
+  {
+   "by": "patekova",
+   "date": "2026-12-20"
+  }
+ ]
+}

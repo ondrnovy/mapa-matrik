@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "2d5e818e-b39c-47f6-a1aa-098ae93cb637",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/2d5e818e-b39c-47f6-a1aa-098ae93cb637",
+ "signature": "142-14",
+ "parish": "Rychnov nad Kněžnou",
+ "district": "Rychnov nad Kněžnou",
+ "places": [
+  "Dlouhá Ves",
+  "Lipovka",
+  "Jámy"
+ ],
+ "place_codes": {
+  "Dlouhá Ves": 26581,
+  "Lipovka": 84727,
+  "Jámy": 26590
+ },
+ "records": {
+  "N": "1784–1799"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1789,
+   "months": "VI",
+   "by": "patekova"
+  }
+ ],
+ "sources": [
+  {
+   "by": "patekova",
+   "date": "2026-12-20"
+  }
+ ]
+}

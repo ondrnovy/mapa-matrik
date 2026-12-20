@@ -1,0 +1,123 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "b79e3947-ce6f-4e7a-8070-3d7de1a149c9",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/b79e3947-ce6f-4e7a-8070-3d7de1a149c9",
+ "signature": "168-6",
+ "parish": "Vamberk",
+ "district": "Rychnov nad Kněžnou",
+ "places": [
+  "Jahodov",
+  "Lupenice",
+  "Merklovice",
+  "Peklo",
+  "Roveň",
+  "Vamberk"
+ ],
+ "place_codes": {
+  "Jahodov": 142034,
+  "Lupenice": 89095,
+  "Merklovice": 93203,
+  "Peklo": 118877,
+  "Roveň": 142042,
+  "Vamberk": 176788
+ },
+ "records": {
+  "N": "1751–1784",
+  "Z": "1751–1784",
+  "O": "1751–1784"
+ },
+ "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1753,
+   "months": "II",
+   "by": "patekova"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1755,
+   "months": "VI",
+   "by": "patekova"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1774,
+   "months": "XI",
+   "by": "patekova"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1775,
+   "months": "VII",
+   "by": "patekova"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1778,
+   "months": "V",
+   "by": "patekova"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1781,
+   "months": "II",
+   "by": "patekova"
+  },
+  {
+   "scan": 161,
+   "type": "O",
+   "year": 1758,
+   "months": "V",
+   "by": "patekova"
+  },
+  {
+   "scan": 175,
+   "type": "O",
+   "year": 1773,
+   "months": "I",
+   "by": "patekova"
+  },
+  {
+   "scan": 176,
+   "type": "O",
+   "year": 1773,
+   "months": "XI",
+   "by": "patekova"
+  },
+  {
+   "scan": 180,
+   "type": "O",
+   "year": 1776,
+   "months": "II",
+   "by": "patekova"
+  },
+  {
+   "scan": 204,
+   "type": "Z",
+   "year": 1757,
+   "months": "VIII",
+   "by": "patekova"
+  },
+  {
+   "scan": 238,
+   "type": "Z",
+   "year": 1777,
+   "months": "X",
+   "by": "patekova"
+  }
+ ],
+ "sources": [
+  {
+   "by": "patekova",
+   "date": "2026-12-20"
+  }
+ ]
+}

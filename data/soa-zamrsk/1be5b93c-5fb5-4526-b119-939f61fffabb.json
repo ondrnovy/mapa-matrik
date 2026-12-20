@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "1be5b93c-5fb5-4526-b119-939f61fffabb",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/1be5b93c-5fb5-4526-b119-939f61fffabb",
+ "signature": "142-15",
+ "parish": "Rychnov nad Kněžnou",
+ "district": "Rychnov nad Kněžnou",
+ "places": [
+  "Dlouhá Ves"
+ ],
+ "place_codes": {
+  "Dlouhá Ves": 26581
+ },
+ "records": {
+  "N": "1799–1862"
+ },
+ "points": [
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1826,
+   "months": "V",
+   "by": "patekova"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1834,
+   "months": "V",
+   "by": "patekova"
+  }
+ ],
+ "sources": [
+  {
+   "by": "patekova",
+   "date": "2026-12-20"
+  }
+ ]
+}

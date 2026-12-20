@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "edd7b445-54dc-4524-8d8f-5ea34657c531",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/edd7b445-54dc-4524-8d8f-5ea34657c531",
+ "signature": "168-3982",
+ "parish": "Vamberk",
+ "district": "Rychnov nad Kněžnou",
+ "places": [
+  "Lupenice",
+  "Peklo",
+  "Roveň",
+  "Jahodov"
+ ],
+ "place_codes": {
+  "Lupenice": 89095,
+  "Peklo": 118877,
+  "Roveň": 142042,
+  "Jahodov": 142034
+ },
+ "records": {
+  "O": "1856–1898"
+ },
+ "points": [
+  {
+   "scan": 176,
+   "type": "O",
+   "year": 1873,
+   "months": "VI",
+   "by": "patekova"
+  }
+ ],
+ "sources": [
+  {
+   "by": "patekova",
+   "date": "2026-12-20"
+  }
+ ]
+}

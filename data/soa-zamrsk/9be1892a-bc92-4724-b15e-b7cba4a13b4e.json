@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "9be1892a-bc92-4724-b15e-b7cba4a13b4e",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/9be1892a-bc92-4724-b15e-b7cba4a13b4e",
+ "signature": "168-3976",
+ "parish": "Vamberk",
+ "district": "Rychnov nad Kněžnou",
+ "places": [
+  "Jahodov"
+ ],
+ "place_codes": {
+  "Jahodov": 142034
+ },
+ "records": {
+  "N": "1843–1874"
+ },
+ "points": [
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1862,
+   "months": "III",
+   "by": "patekova"
+  }
+ ],
+ "sources": [
+  {
+   "by": "patekova",
+   "date": "2026-12-20"
+  }
+ ]
+}

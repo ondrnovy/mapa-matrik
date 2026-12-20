@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "43082be6-7abe-4d7e-9de1-9b923097bde0",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/43082be6-7abe-4d7e-9de1-9b923097bde0",
+ "signature": "142-5",
+ "parish": "Rychnov nad Kněžnou",
+ "district": "Rychnov nad Kněžnou",
+ "places": [
+  "Jedlina",
+  "Lipovka",
+  "Rychnov nad Kněžnou",
+  "Liberk",
+  "Prorubky",
+  "Rampuše",
+  "Lukavice",
+  "Panská Habrová"
+ ],
+ "place_codes": {
+  "Jedlina": 161799,
+  "Lipovka": 84727,
+  "Rychnov nad Kněžnou": 410667,
+  "Liberk": 82520,
+  "Prorubky": 82538,
+  "Rampuše": 82546,
+  "Lukavice": 88854,
+  "Panská Habrová": 144193
+ },
+ "records": {
+  "N": "1680–1692",
+  "Z": "1680–1692"
+ },
+ "points": [
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1689,
+   "months": "IX",
+   "by": "patekova"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1692,
+   "months": "III",
+   "by": "patekova"
+  }
+ ],
+ "sources": [
+  {
+   "by": "patekova",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "3a2f5ca8-08e3-4a9f-a877-56af7e95ac03",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/3a2f5ca8-08e3-4a9f-a877-56af7e95ac03",
+ "signature": "142-25",
+ "parish": "Rychnov nad Kněžnou",
+ "district": "Rychnov nad Kněžnou",
+ "places": [
+  "Dlouhá Ves",
+  "Jedlina"
+ ],
+ "place_codes": {
+  "Dlouhá Ves": 26581,
+  "Jedlina": 161799
+ },
+ "records": {
+  "Z": "1799–1867",
+  "O": "1799–1867"
+ },
+ "points": [
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1825,
+   "months": "I",
+   "by": "patekova"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1827,
+   "months": "XI",
+   "by": "patekova"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1832,
+   "months": "XII",
+   "by": "patekova"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1848,
+   "months": "I",
+   "by": "patekova"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1854,
+   "months": "VIII",
+   "by": "patekova"
+  },
+  {
+   "scan": 102,
+   "type": "O",
+   "year": 1833,
+   "months": "II",
+   "by": "patekova"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1856,
+   "months": "IX",
+   "by": "patekova"
+  }
+ ],
+ "sources": [
+  {
+   "by": "patekova",
+   "date": "2026-12-20"
+  }
+ ]
+}

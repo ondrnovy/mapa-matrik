@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "76698ead-6a55-4962-a4d0-f49cfda4a7a3",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/76698ead-6a55-4962-a4d0-f49cfda4a7a3",
+ "signature": "142-7",
+ "parish": "Rychnov nad Kněžnou",
+ "district": "Rychnov nad Kněžnou",
+ "places": [
+  "Dlouhá Ves",
+  "Lipovka",
+  "Rychnov nad Kněžnou",
+  "Javornice",
+  "Liberk",
+  "Prorubky",
+  "Rampuše",
+  "Lukavice"
+ ],
+ "place_codes": {
+  "Dlouhá Ves": 26581,
+  "Lipovka": 84727,
+  "Rychnov nad Kněžnou": 410667,
+  "Javornice": 57819,
+  "Liberk": 82520,
+  "Prorubky": 82538,
+  "Rampuše": 82546,
+  "Lukavice": 88854
+ },
+ "records": {
+  "N": "1734–1771",
+  "Z": "1734–1771",
+  "O": "1734–1771"
+ },
+ "points": [
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1748,
+   "months": "X",
+   "by": "patekova"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1751,
+   "months": "VI",
+   "by": "patekova"
+  },
+  {
+   "scan": 177,
+   "type": "N",
+   "year": 1754,
+   "months": "I",
+   "by": "patekova"
+  },
+  {
+   "scan": 207,
+   "type": "N",
+   "year": 1756,
+   "months": "VII",
+   "by": "patekova"
+  },
+  {
+   "scan": 253,
+   "type": "N",
+   "year": 1761,
+   "months": "IV",
+   "by": "patekova"
+  },
+  {
+   "scan": 588,
+   "type": "Z",
+   "year": 1770,
+   "months": "IV",
+   "by": "patekova"
+  }
+ ],
+ "sources": [
+  {
+   "by": "patekova",
+   "date": "2026-12-20"
+  }
+ ]
+}

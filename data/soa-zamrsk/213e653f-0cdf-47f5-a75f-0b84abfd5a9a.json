@@ -1,0 +1,88 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "213e653f-0cdf-47f5-a75f-0b84abfd5a9a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/213e653f-0cdf-47f5-a75f-0b84abfd5a9a",
+ "signature": "142-8",
+ "parish": "Rychnov nad Kněžnou",
+ "district": "Rychnov nad Kněžnou",
+ "places": [
+  "Dlouhá Ves",
+  "Jámy",
+  "Jedlina",
+  "Lipovka",
+  "Lokot",
+  "Rychnov nad Kněžnou"
+ ],
+ "place_codes": {
+  "Dlouhá Ves": 26581,
+  "Jámy": 26590,
+  "Jedlina": 161799,
+  "Lipovka": 84727,
+  "Lokot": 84743,
+  "Rychnov nad Kněžnou": 410667
+ },
+ "records": {
+  "N": "1771–1784",
+  "Z": "1771–1784",
+  "O": "1771–1784"
+ },
+ "points": [
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1774,
+   "months": "X",
+   "by": "patekova"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1777,
+   "months": "I",
+   "by": "patekova"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1779,
+   "months": "III",
+   "by": "patekova"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1781,
+   "months": "VII",
+   "by": "patekova"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1783,
+   "months": "IX",
+   "by": "patekova"
+  },
+  {
+   "scan": 232,
+   "type": "Z",
+   "year": 1772,
+   "months": "VI",
+   "by": "patekova"
+  },
+  {
+   "scan": 245,
+   "type": "Z",
+   "year": 1775,
+   "months": "XI",
+   "by": "patekova"
+  }
+ ],
+ "sources": [
+  {
+   "by": "patekova",
+   "date": "2026-12-20"
+  }
+ ]
+}

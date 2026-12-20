@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "62f0e146-04dc-4e14-a6c6-93dc7f770df5",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/62f0e146-04dc-4e14-a6c6-93dc7f770df5",
+ "signature": "168-14",
+ "parish": "Vamberk",
+ "district": "Rychnov nad Kněžnou",
+ "places": [
+  "Vamberk",
+  "Zádolí",
+  "Merklovice",
+  "Lupenice",
+  "Peklo",
+  "Roveň",
+  "Jahodov"
+ ],
+ "place_codes": {
+  "Vamberk": 176788,
+  "Zádolí": 168360,
+  "Merklovice": 93203,
+  "Lupenice": 89095,
+  "Peklo": 118877,
+  "Roveň": 142042,
+  "Jahodov": 142034
+ },
+ "records": {
+  "Z": "1814–1862"
+ },
+ "points": [
+  {
+   "scan": 199,
+   "type": "Z",
+   "year": 1817,
+   "months": "X",
+   "by": "patekova"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1818,
+   "months": "VII",
+   "by": "patekova"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1819,
+   "months": "VIII",
+   "by": "patekova"
+  },
+  {
+   "scan": 206,
+   "type": "Z",
+   "year": 1834,
+   "months": "V",
+   "by": "patekova"
+  }
+ ],
+ "sources": [
+  {
+   "by": "patekova",
+   "date": "2026-12-20"
+  }
+ ]
+}
