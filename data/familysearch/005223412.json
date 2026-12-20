@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005223412",
+ "url": "https://www.familysearch.org/search/film/005223412",
+ "signature": "FamilySearch DGS 005223412",
+ "parish": "Nevidzany",
+ "places": [
+  "Nevidzany",
+  "Červený Hrádok"
+ ],
+ "records": {
+  "N": "1788–1849"
+ },
+ "language": "latina",
+ "points": [
+  {
+   "scan": 548,
+   "type": "N",
+   "year": 1790,
+   "year_to": 1791,
+   "months": "X–II",
+   "by": "ra100"
+  },
+  {
+   "scan": 587,
+   "type": "N",
+   "year": 1812,
+   "months": "XI",
+   "page": "78",
+   "by": "ra100"
+  }
+ ],
+ "notes": [
+  "Slovensko; snímek = číslo snímku ve filmu FamilySearch (Slovakia Church and Synagogue Books)."
+ ],
+ "sources": [
+  {
+   "by": "ra100",
+   "date": "2026-12-20"
+  }
+ ]
+}

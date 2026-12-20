@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "dfbbe12f-674f-40e2-8640-e351efc8d62b",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/dfbbe12f-674f-40e2-8640-e351efc8d62b",
+ "signature": "8722",
+ "parish": "Havlíčkův Brod",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Havlíčkův Brod"
+ ],
+ "records": {
+  "Z": "1939–1941"
+ },
+ "language": "čeština",
+ "points": [
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1939,
+   "months": "II",
+   "by": "ra100"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1939,
+   "months": "VI",
+   "by": "ra100"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ra100",
+   "date": "2026-12-20"
+  }
+ ]
+}

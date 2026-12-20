@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "15359",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/15359",
+ "signature": "Štěchovice 05",
+ "parish": "Štěchovice",
+ "district": "Praha-západ",
+ "places": [
+  "Štěchovice"
+ ],
+ "records": {
+  "iO": "1916–1949"
+ },
+ "language": "čeština",
+ "points": [
+  {
+   "scan": 15,
+   "type": "iO",
+   "letters": "K",
+   "by": "ra100"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ra100",
+   "date": "2026-12-20"
+  }
+ ]
+}

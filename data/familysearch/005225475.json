@@ -1,0 +1,128 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005225475",
+ "url": "https://www.familysearch.org/search/film/005225475",
+ "signature": "FamilySearch DGS 005225475",
+ "parish": "Starý Tekov",
+ "places": [
+  "Kozárovce",
+  "Starý Tekov",
+  "Veľké Kozmálovce"
+ ],
+ "records": {
+  "O": "1812–1896",
+  "N": "1860–1895"
+ },
+ "language": "maďarština/latina",
+ "points": [
+  {
+   "scan": 235,
+   "type": "N",
+   "year": 1866,
+   "months": "I",
+   "page": "39a",
+   "by": "ra100"
+  },
+  {
+   "scan": 252,
+   "type": "N",
+   "year": 1868,
+   "months": "VII",
+   "page": "56a",
+   "by": "ra100"
+  },
+  {
+   "scan": 359,
+   "type": "N",
+   "year": 1885,
+   "months": "XI",
+   "by": "ra100"
+  },
+  {
+   "scan": 418,
+   "type": "N",
+   "year": 1894,
+   "months": "I",
+   "by": "ra100"
+  },
+  {
+   "scan": 490,
+   "type": "O",
+   "year": 1846,
+   "months": "II–XI",
+   "page": "100",
+   "by": "ra100"
+  },
+  {
+   "scan": 491,
+   "type": "O",
+   "year": 1846,
+   "year_to": 1847,
+   "by": "ra100"
+  },
+  {
+   "scan": 492,
+   "type": "O",
+   "year": 1847,
+   "year_to": 1848,
+   "by": "ra100"
+  },
+  {
+   "scan": 493,
+   "type": "O",
+   "year": 1848,
+   "by": "ra100"
+  },
+  {
+   "scan": 494,
+   "type": "O",
+   "year": 1849,
+   "by": "ra100"
+  },
+  {
+   "scan": 495,
+   "type": "O",
+   "year": 1849,
+   "by": "ra100"
+  },
+  {
+   "scan": 502,
+   "type": "O",
+   "year": 1854,
+   "page": "123",
+   "by": "ra100"
+  },
+  {
+   "scan": 503,
+   "type": "O",
+   "year": 1855,
+   "by": "ra100"
+  },
+  {
+   "scan": 519,
+   "type": "O",
+   "year": 1864,
+   "year_to": 1865,
+   "page": "142a",
+   "by": "ra100"
+  },
+  {
+   "scan": 558,
+   "type": "O",
+   "year": 1885,
+   "months": "IX",
+   "by": "ra100"
+  }
+ ],
+ "notes": [
+  "Slovensko; snímek = číslo snímku ve filmu FamilySearch (Slovakia Church and Synagogue Books)."
+ ],
+ "sources": [
+  {
+   "by": "ra100",
+   "date": "2026-12-20"
+  }
+ ]
+}

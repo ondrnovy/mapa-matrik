@@ -1,0 +1,110 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005223406",
+ "url": "https://www.familysearch.org/search/film/005223406",
+ "signature": "FamilySearch DGS 005223406",
+ "parish": "Nemčiňany",
+ "places": [
+  "Malé Vozokany",
+  "Nemčiňany",
+  "Valkovce",
+  "Veľké Vozokany"
+ ],
+ "records": {
+  "N": "1716–1813",
+  "O": "1716–1813",
+  "Z": "1716–1813"
+ },
+ "language": "latina",
+ "points": [
+  {
+   "scan": 261,
+   "type": "N",
+   "year": 1796,
+   "note": "rok podle pořadí stran, na protější straně Anno 1797",
+   "by": "ra100"
+  },
+  {
+   "scan": 295,
+   "note": "poznámka o navrácení fary Nagy Vezekény pod Nemčiňany od 1814",
+   "by": "ra100"
+  },
+  {
+   "scan": 296,
+   "type": "O",
+   "year": 1788,
+   "year_to": 1789,
+   "page": "91",
+   "by": "ra100"
+  },
+  {
+   "scan": 343,
+   "type": "N",
+   "year": 1725,
+   "months": "XII",
+   "page": "51",
+   "by": "ra100"
+  },
+  {
+   "scan": 359,
+   "type": "N",
+   "year": 1734,
+   "months": "I",
+   "by": "ra100"
+  },
+  {
+   "scan": 436,
+   "type": "O",
+   "year": 1724,
+   "months": "XI",
+   "by": "ra100"
+  },
+  {
+   "scan": 439,
+   "type": "O",
+   "year": 1729,
+   "by": "ra100"
+  },
+  {
+   "scan": 440,
+   "type": "O",
+   "year": 1730,
+   "months": "I",
+   "page": "138",
+   "by": "ra100"
+  },
+  {
+   "scan": 563,
+   "type": "N",
+   "year": 1758,
+   "months": "IV",
+   "by": "ra100"
+  },
+  {
+   "scan": 565,
+   "type": "N",
+   "year": 1759,
+   "months": "V–VIII",
+   "page": "119",
+   "by": "ra100"
+  },
+  {
+   "scan": 569,
+   "type": "N",
+   "year": 1760,
+   "months": "XII",
+   "by": "ra100"
+  }
+ ],
+ "notes": [
+  "Slovensko; snímek = číslo snímku ve filmu FamilySearch (Slovakia Church and Synagogue Books)."
+ ],
+ "sources": [
+  {
+   "by": "ra100",
+   "date": "2026-12-20"
+  }
+ ]
+}

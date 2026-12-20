@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-wien",
+ "portal": "matricula",
+ "portal_id": "05-st-florian-matzleinsdorf-02-42",
+ "url": "https://data.matricula-online.eu/de/oesterreich/wien/05-st-florian-matzleinsdorf/02-42/",
+ "signature": "St. Florian 02-42",
+ "parish": "Wien-St. Florian (Matzleinsdorf)",
+ "records": {
+  "O": "1909"
+ },
+ "language": "němčina",
+ "points": [
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1909,
+   "months": "V",
+   "page": "fol. 107",
+   "by": "ra100"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ra100",
+   "date": "2026-12-20"
+  }
+ ]
+}

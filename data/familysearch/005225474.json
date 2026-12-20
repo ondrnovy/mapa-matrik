@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005225474",
+ "url": "https://www.familysearch.org/search/film/005225474",
+ "signature": "FamilySearch DGS 005225474",
+ "parish": "Starý Tekov",
+ "places": [
+  "Starý Tekov",
+  "Veľké Kozmálovce"
+ ],
+ "records": {
+  "N": "1820–1859"
+ },
+ "language": "maďarština",
+ "points": [
+  {
+   "scan": 379,
+   "type": "N",
+   "year": 1838,
+   "months": "III",
+   "page": "145",
+   "by": "ra100"
+  },
+  {
+   "scan": 406,
+   "type": "N",
+   "year": 1843,
+   "months": "VII",
+   "page": "200",
+   "by": "ra100"
+  },
+  {
+   "scan": 509,
+   "type": "N",
+   "year": 1856,
+   "months": "XI",
+   "page": "379a",
+   "by": "ra100"
+  },
+  {
+   "scan": 517,
+   "type": "N",
+   "year": 1858,
+   "months": "II",
+   "page": "388a",
+   "by": "ra100"
+  }
+ ],
+ "notes": [
+  "Slovensko; snímek = číslo snímku ve filmu FamilySearch (Slovakia Church and Synagogue Books)."
+ ],
+ "sources": [
+  {
+   "by": "ra100",
+   "date": "2026-12-20"
+  }
+ ]
+}

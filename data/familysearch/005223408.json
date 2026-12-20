@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005223408",
+ "url": "https://www.familysearch.org/search/film/005223408",
+ "signature": "FamilySearch DGS 005223408",
+ "parish": "Nemčiňany",
+ "places": [
+  "Malé Vozokany",
+  "Nemčiňany",
+  "Valkovce",
+  "Veľké Vozokany"
+ ],
+ "records": {
+  "Z": "1843–1875",
+  "N": "1866–1876"
+ },
+ "language": "maďarština",
+ "points": [
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1876,
+   "months": "II",
+   "by": "ra100"
+  },
+  {
+   "scan": 486,
+   "type": "Z",
+   "year": 1846,
+   "months": "VIII",
+   "by": "ra100"
+  },
+  {
+   "scan": 509,
+   "type": "Z",
+   "year": 1849,
+   "months": "XI",
+   "by": "ra100"
+  }
+ ],
+ "notes": [
+  "Slovensko; snímek = číslo snímku ve filmu FamilySearch (Slovakia Church and Synagogue Books)."
+ ],
+ "sources": [
+  {
+   "by": "ra100",
+   "date": "2026-12-20"
+  }
+ ]
+}

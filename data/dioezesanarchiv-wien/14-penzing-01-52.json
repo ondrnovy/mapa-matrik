@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-wien",
+ "portal": "matricula",
+ "portal_id": "14-penzing-01-52",
+ "url": "https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-52/",
+ "signature": "Penzing 01-52",
+ "parish": "Wien-Penzing",
+ "records": {
+  "N": "1913"
+ },
+ "language": "němčina",
+ "points": [
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1913,
+   "months": "II",
+   "page": "fol. 21",
+   "by": "ra100"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ra100",
+   "date": "2026-12-20"
+  }
+ ]
+}

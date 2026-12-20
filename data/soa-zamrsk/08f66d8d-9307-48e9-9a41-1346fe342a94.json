@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "08f66d8d-9307-48e9-9a41-1346fe342a94",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/08f66d8d-9307-48e9-9a41-1346fe342a94",
+ "signature": "8721",
+ "parish": "Havlíčkův Brod",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Havlíčkův Brod"
+ ],
+ "records": {
+  "Z": "1930–1939"
+ },
+ "scans": 404,
+ "language": "čeština",
+ "points": [
+  {
+   "scan": 340,
+   "type": "title",
+   "note": "štítek 1930–1939",
+   "by": "ra100"
+  },
+  {
+   "scan": 359,
+   "type": "Z",
+   "year": 1938,
+   "months": "IV",
+   "by": "ra100"
+  },
+  {
+   "scan": 380,
+   "type": "Z",
+   "year": 1939,
+   "months": "I",
+   "by": "ra100"
+  },
+  {
+   "scan": 404,
+   "type": "Z",
+   "year": 1939,
+   "months": "II",
+   "note": "konec knihy, poslední zápis 20. 2. 1939",
+   "by": "ra100"
+  }
+ ],
+ "notes": [
+  "Zahrnuje i městskou nemocnici a zemský ústav pro choromyslné."
+ ],
+ "sources": [
+  {
+   "by": "ra100",
+   "date": "2026-12-20"
+  }
+ ]
+}

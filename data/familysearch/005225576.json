@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005225576",
+ "url": "https://www.familysearch.org/search/film/005225576",
+ "signature": "FamilySearch DGS 005225576",
+ "parish": "Tesáre nad Žitavou",
+ "places": [
+  "Slepčany",
+  "Tesáre nad Žitavou",
+  "Veľké Vozokany"
+ ],
+ "records": {
+  "O": "1868–1885",
+  "Z": "1868–1881"
+ },
+ "language": "latina",
+ "points": [
+  {
+   "scan": 482,
+   "type": "O",
+   "year": 1871,
+   "months": "VI",
+   "by": "ra100"
+  },
+  {
+   "scan": 655,
+   "type": "Z",
+   "year": 1875,
+   "months": "III",
+   "by": "ra100"
+  }
+ ],
+ "notes": [
+  "Slovensko; snímek = číslo snímku ve filmu FamilySearch (Slovakia Church and Synagogue Books)."
+ ],
+ "sources": [
+  {
+   "by": "ra100",
+   "date": "2026-12-20"
+  }
+ ]
+}

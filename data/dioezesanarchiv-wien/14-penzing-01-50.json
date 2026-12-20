@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-wien",
+ "portal": "matricula",
+ "portal_id": "14-penzing-01-50",
+ "url": "https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-50/",
+ "signature": "Penzing 01-50",
+ "parish": "Wien-Penzing",
+ "records": {
+  "N": "1911"
+ },
+ "language": "němčina",
+ "points": [
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1911,
+   "months": "IV–V",
+   "page": "fol. 65",
+   "by": "ra100"
+  },
+  {
+   "scan": 229,
+   "type": "iN",
+   "year": 1911,
+   "letters": "K",
+   "by": "ra100"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ra100",
+   "date": "2026-12-20"
+  }
+ ]
+}

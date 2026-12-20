@@ -1,0 +1,97 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005219622",
+ "url": "https://www.familysearch.org/search/film/005219622",
+ "signature": "FamilySearch DGS 005219622",
+ "parish": "Veľké Chrašťany",
+ "places": [
+  "Veľké Chrašťany"
+ ],
+ "records": {
+  "N": "1756–1853",
+  "O": "1756–1853",
+  "Z": "1756–1853"
+ },
+ "language": "latina",
+ "points": [
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1771,
+   "months": "III",
+   "by": "ra100"
+  },
+  {
+   "scan": 284,
+   "type": "O",
+   "year": 1758,
+   "months": "VI",
+   "by": "ra100"
+  },
+  {
+   "scan": 286,
+   "type": "O",
+   "year": 1760,
+   "year_to": 1761,
+   "by": "ra100"
+  },
+  {
+   "scan": 287,
+   "type": "O",
+   "year": 1762,
+   "by": "ra100"
+  },
+  {
+   "scan": 288,
+   "type": "O",
+   "year": 1763,
+   "year_to": 1764,
+   "by": "ra100"
+  },
+  {
+   "scan": 408,
+   "type": "Z",
+   "year": 1793,
+   "months": "III",
+   "page": "97",
+   "by": "ra100"
+  },
+  {
+   "scan": 414,
+   "type": "Z",
+   "year": 1799,
+   "months": "VI",
+   "page": "108",
+   "by": "ra100"
+  },
+  {
+   "scan": 545,
+   "type": "iZ",
+   "note": "začátek rejstříku zemřelých A–Ž",
+   "by": "ra100"
+  },
+  {
+   "scan": 560,
+   "type": "iZ",
+   "letters": "P",
+   "by": "ra100"
+  },
+  {
+   "scan": 561,
+   "type": "iZ",
+   "letters": "P",
+   "by": "ra100"
+  }
+ ],
+ "notes": [
+  "Slovensko; snímek = číslo snímku ve filmu FamilySearch (Slovakia Church and Synagogue Books)."
+ ],
+ "sources": [
+  {
+   "by": "ra100",
+   "date": "2026-12-20"
+  }
+ ]
+}
