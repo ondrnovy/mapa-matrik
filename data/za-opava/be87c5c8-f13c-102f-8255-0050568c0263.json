@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be87c5c8-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be87c5c8-f13c-102f-8255-0050568c0263",
+ "signature": "VM XII 1",
+ "parish": "Zašová",
+ "district": "Vsetín",
+ "places": [
+  "Zašová"
+ ],
+ "place_codes": {
+  "Zašová": 191167
+ },
+ "records": {
+  "N": "1785–1853",
+  "O": "1785–1853",
+  "Z": "1785–1853"
+ },
+ "points": [
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1796,
+   "by": "O-Palda"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1823,
+   "by": "O-Palda"
+  },
+  {
+   "scan": 99,
+   "type": "O",
+   "year": 1785,
+   "by": "O-Palda"
+  },
+  {
+   "scan": 117,
+   "type": "O",
+   "year": 1822,
+   "by": "O-Palda"
+  }
+ ],
+ "sources": [
+  {
+   "by": "O-Palda",
+   "date": "2026-12-20"
+  }
+ ]
+}

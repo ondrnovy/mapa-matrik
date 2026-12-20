@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be95ea68-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be95ea68-f13c-102f-8255-0050568c0263",
+ "signature": "Ke I 9",
+ "parish": "Kelč",
+ "district": "Vsetín",
+ "places": [
+  "Kelč"
+ ],
+ "place_codes": {
+  "Kelč": 414794
+ },
+ "records": {
+  "O": "1785–1839",
+  "iO": "1785–1839"
+ },
+ "notes": [
+  "Ruční foliace „Fol.“, rejstřík oddaných na konci knihy."
+ ],
+ "points": [
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1798,
+   "by": "O-Palda"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1809,
+   "by": "O-Palda"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1828,
+   "by": "O-Palda"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1832,
+   "by": "O-Palda"
+  }
+ ],
+ "sources": [
+  {
+   "by": "O-Palda",
+   "date": "2026-12-20"
+  }
+ ]
+}

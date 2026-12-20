@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be878a68-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be878a68-f13c-102f-8255-0050568c0263",
+ "signature": "VM III 1",
+ "parish": "Rožnov pod Radhoštěm",
+ "district": "Vsetín",
+ "places": [
+  "Dolní Bečva"
+ ],
+ "place_codes": {
+  "Dolní Bečva": 28525
+ },
+ "records": {
+  "N": "1796–1850",
+  "iN": "1796–1850"
+ },
+ "notes": [
+  "Číslování „folium“, rejstřík na konci knihy."
+ ],
+ "points": [
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1834,
+   "by": "O-Palda"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1837,
+   "by": "O-Palda"
+  },
+  {
+   "scan": 177,
+   "type": "iN",
+   "letters": "M",
+   "by": "O-Palda"
+  },
+  {
+   "scan": 179,
+   "type": "iN",
+   "letters": "M",
+   "by": "O-Palda"
+  }
+ ],
+ "sources": [
+  {
+   "by": "O-Palda",
+   "date": "2026-12-20"
+  }
+ ]
+}

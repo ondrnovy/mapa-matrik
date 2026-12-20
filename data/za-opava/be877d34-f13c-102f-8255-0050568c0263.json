@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be877d34-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be877d34-f13c-102f-8255-0050568c0263",
+ "signature": "VM I 41",
+ "parish": "Valašské Meziříčí",
+ "district": "Vsetín",
+ "places": [
+  "Poličná"
+ ],
+ "place_codes": {
+  "Poličná": 125458
+ },
+ "records": {
+  "O": "1800–1902"
+ },
+ "notes": [
+  "Snímek ≈ (strana + 1) / 2."
+ ],
+ "points": [
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1872,
+   "by": "O-Palda"
+  }
+ ],
+ "sources": [
+  {
+   "by": "O-Palda",
+   "date": "2026-12-20"
+  }
+ ]
+}

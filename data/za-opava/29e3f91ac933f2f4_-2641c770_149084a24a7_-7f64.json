@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:-2641c770:149084a24a7:-7f64",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:-2641c770:149084a24a7:-7f64",
+ "signature": "VM I 60",
+ "parish": "Valašské Meziříčí",
+ "district": "Vsetín",
+ "places": [
+  "Křivé"
+ ],
+ "records": {
+  "O": "1890–1932"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1892,
+   "by": "O-Palda"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1902,
+   "by": "O-Palda"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1926,
+   "by": "O-Palda"
+  }
+ ],
+ "sources": [
+  {
+   "by": "O-Palda",
+   "date": "2026-12-20"
+  }
+ ]
+}

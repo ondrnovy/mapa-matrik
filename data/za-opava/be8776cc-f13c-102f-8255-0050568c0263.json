@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8776cc-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8776cc-f13c-102f-8255-0050568c0263",
+ "signature": "VM I 27",
+ "parish": "Valašské Meziříčí",
+ "district": "Vsetín",
+ "places": [
+  "Křivé"
+ ],
+ "records": {
+  "N": "1875–1911"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1877,
+   "by": "O-Palda"
+  },
+  {
+   "scan": 197,
+   "type": "N",
+   "year": 1903,
+   "by": "O-Palda"
+  },
+  {
+   "scan": 235,
+   "type": "N",
+   "year": 1906,
+   "by": "O-Palda"
+  }
+ ],
+ "sources": [
+  {
+   "by": "O-Palda",
+   "date": "2026-12-20"
+  }
+ ]
+}

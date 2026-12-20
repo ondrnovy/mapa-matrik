@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8798aa-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8798aa-f13c-102f-8255-0050568c0263",
+ "signature": "VM V 11",
+ "parish": "Hutisko",
+ "district": "Vsetín",
+ "places": [
+  "Hutisko",
+  "Prostřední Bečva",
+  "Solanec pod Soláněm"
+ ],
+ "place_codes": {
+  "Hutisko": 50016,
+  "Prostřední Bečva": 133752,
+  "Solanec pod Soláněm": 50067
+ },
+ "records": {
+  "N": "1839–1853"
+ },
+ "order": "by_village",
+ "notes": [
+  "Oddíly podle obcí, foliováno."
+ ],
+ "points": [
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1849,
+   "place": "Hutisko",
+   "by": "O-Palda"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1840,
+   "place": "Solanec pod Soláněm",
+   "by": "O-Palda"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1840,
+   "place": "Solanec pod Soláněm",
+   "by": "O-Palda"
+  }
+ ],
+ "sources": [
+  {
+   "by": "O-Palda",
+   "date": "2026-12-20"
+  }
+ ]
+}

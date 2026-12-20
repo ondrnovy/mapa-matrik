@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be879d32-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be879d32-f13c-102f-8255-0050568c0263",
+ "signature": "VM V 20",
+ "parish": "Hutisko",
+ "district": "Vsetín",
+ "places": [
+  "Solanec pod Soláněm"
+ ],
+ "place_codes": {
+  "Solanec pod Soláněm": 50067
+ },
+ "records": {
+  "N": "1854–1879"
+ },
+ "points": [
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1874,
+   "by": "O-Palda"
+  }
+ ],
+ "sources": [
+  {
+   "by": "O-Palda",
+   "date": "2026-12-20"
+  }
+ ]
+}

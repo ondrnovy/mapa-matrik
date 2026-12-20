@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be95ecca-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be95ecca-f13c-102f-8255-0050568c0263",
+ "signature": "Ke I 5",
+ "parish": "Kelč",
+ "district": "Vsetín",
+ "places": [
+  "Kelč"
+ ],
+ "place_codes": {
+  "Kelč": 414794
+ },
+ "records": {
+  "N": "1785–1812",
+  "iN": "1785–1812"
+ },
+ "notes": [
+  "Ruční foliace „Folio“, rejstřík narozených (podle jmen dětí) na konci knihy."
+ ],
+ "points": [
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1803,
+   "by": "O-Palda"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1812,
+   "by": "O-Palda"
+  }
+ ],
+ "sources": [
+  {
+   "by": "O-Palda",
+   "date": "2026-12-20"
+  }
+ ]
+}

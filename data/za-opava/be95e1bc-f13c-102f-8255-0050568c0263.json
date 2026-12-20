@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be95e1bc-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be95e1bc-f13c-102f-8255-0050568c0263",
+ "signature": "Ke I 10",
+ "parish": "Kelč",
+ "district": "Vsetín",
+ "places": [
+  "Kelč"
+ ],
+ "place_codes": {
+  "Kelč": 414794
+ },
+ "records": {
+  "O": "1840–1871",
+  "iO": "1840–1871"
+ },
+ "notes": [
+  "Strany 1–230, rejstřík oddaných na konci knihy."
+ ],
+ "points": [
+  {
+   "scan": 134,
+   "type": "O",
+   "year": 1860,
+   "by": "O-Palda"
+  }
+ ],
+ "sources": [
+  {
+   "by": "O-Palda",
+   "date": "2026-12-20"
+  }
+ ]
+}

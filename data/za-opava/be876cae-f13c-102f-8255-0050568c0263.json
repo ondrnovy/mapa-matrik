@@ -1,0 +1,114 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be876cae-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be876cae-f13c-102f-8255-0050568c0263",
+ "signature": "VM I 5",
+ "parish": "Valašské Meziříčí",
+ "district": "Vsetín",
+ "places": [
+  "Valašské Meziříčí",
+  "Bynina",
+  "Hrachovec",
+  "Jarcová",
+  "Jasenice",
+  "Juřinka",
+  "Krásno",
+  "Krhová",
+  "Křivé",
+  "Mštěnovice",
+  "Oznice",
+  "Poličná"
+ ],
+ "place_codes": {
+  "Valašské Meziříčí": 414816,
+  "Bynina": 16594,
+  "Hrachovec": 47627,
+  "Jarcová": 57274,
+  "Jasenice": 57665,
+  "Juřinka": 61557,
+  "Krhová": 176508,
+  "Mštěnovice": 100315,
+  "Oznice": 117161,
+  "Poličná": 125458
+ },
+ "records": {
+  "N": "1770–1799",
+  "iN": "1770–1799"
+ },
+ "notes": [
+  "U zápisů z let 1786–1795: snímek = strana + 80."
+ ],
+ "points": [
+  {
+   "scan": 399,
+   "type": "N",
+   "year": 1787,
+   "place": "Krhová",
+   "by": "O-Palda"
+  },
+  {
+   "scan": 404,
+   "type": "N",
+   "year": 1789,
+   "place": "Krhová",
+   "by": "O-Palda"
+  },
+  {
+   "scan": 415,
+   "type": "N",
+   "year": 1792,
+   "place": "Krhová",
+   "by": "O-Palda"
+  },
+  {
+   "scan": 423,
+   "type": "N",
+   "year": 1795,
+   "place": "Krhová",
+   "by": "O-Palda"
+  },
+  {
+   "scan": 429,
+   "type": "N",
+   "year": 1798,
+   "place": "Krhová",
+   "by": "O-Palda"
+  },
+  {
+   "scan": 459,
+   "type": "N",
+   "year": 1786,
+   "place": "Křivé",
+   "by": "O-Palda"
+  },
+  {
+   "scan": 467,
+   "type": "N",
+   "year": 1792,
+   "place": "Křivé",
+   "by": "O-Palda"
+  },
+  {
+   "scan": 469,
+   "type": "N",
+   "year": 1792,
+   "place": "Křivé",
+   "by": "O-Palda"
+  },
+  {
+   "scan": 474,
+   "type": "N",
+   "year": 1795,
+   "place": "Křivé",
+   "by": "O-Palda"
+  }
+ ],
+ "sources": [
+  {
+   "by": "O-Palda",
+   "date": "2026-12-20"
+  }
+ ]
+}

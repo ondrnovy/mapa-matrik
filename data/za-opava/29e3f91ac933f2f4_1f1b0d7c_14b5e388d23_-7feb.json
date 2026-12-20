@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:1f1b0d7c:14b5e388d23:-7feb",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:1f1b0d7c:14b5e388d23:-7feb",
+ "signature": "VM XII 23",
+ "parish": "Zašová",
+ "district": "Vsetín",
+ "places": [
+  "Střítež nad Bečvou"
+ ],
+ "place_codes": {
+  "Střítež nad Bečvou": 157945
+ },
+ "records": {
+  "O": "1889–1949"
+ },
+ "points": [
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1919,
+   "by": "O-Palda"
+  }
+ ],
+ "sources": [
+  {
+   "by": "O-Palda",
+   "date": "2026-12-20"
+  }
+ ]
+}

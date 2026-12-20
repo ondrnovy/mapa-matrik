@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:1f1b0d7c:14b5e388d23:-7ff3",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:1f1b0d7c:14b5e388d23:-7ff3",
+ "signature": "VM XII 15",
+ "parish": "Zašová",
+ "district": "Vsetín",
+ "places": [
+  "Zašová"
+ ],
+ "place_codes": {
+  "Zašová": 191167
+ },
+ "records": {
+  "O": "1895–1919"
+ },
+ "points": [
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1903,
+   "by": "O-Palda"
+  }
+ ],
+ "sources": [
+  {
+   "by": "O-Palda",
+   "date": "2026-12-20"
+  }
+ ]
+}

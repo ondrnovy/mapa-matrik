@@ -1,0 +1,97 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be87724e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be87724e-f13c-102f-8255-0050568c0263",
+ "signature": "VM I 17",
+ "parish": "Valašské Meziříčí",
+ "district": "Vsetín",
+ "places": [
+  "Křivé"
+ ],
+ "records": {
+  "N": "1800–1874"
+ },
+ "notes": [
+  "Snímek ≈ strana / 2 (dvoustrana na snímek)."
+ ],
+ "points": [
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1807,
+   "by": "O-Palda"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1818,
+   "by": "O-Palda"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1820,
+   "by": "O-Palda"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1836,
+   "by": "O-Palda"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1836,
+   "page": "98–99",
+   "by": "O-Palda"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1843,
+   "page": "126–127",
+   "by": "O-Palda"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1861,
+   "by": "O-Palda"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1861,
+   "year_to": 1862,
+   "page": "224–225",
+   "by": "O-Palda"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1863,
+   "by": "O-Palda"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1863,
+   "by": "O-Palda"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1873,
+   "by": "O-Palda"
+  }
+ ],
+ "sources": [
+  {
+   "by": "O-Palda",
+   "date": "2026-12-20"
+  }
+ ]
+}

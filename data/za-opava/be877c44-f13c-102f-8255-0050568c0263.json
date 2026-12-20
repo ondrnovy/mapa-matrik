@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be877c44-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be877c44-f13c-102f-8255-0050568c0263",
+ "signature": "VM I 39",
+ "parish": "Valašské Meziříčí",
+ "district": "Vsetín",
+ "places": [
+  "Krhová"
+ ],
+ "place_codes": {
+  "Krhová": 176508
+ },
+ "records": {
+  "O": "1800–1889"
+ },
+ "points": [
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1859,
+   "by": "O-Palda"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1873,
+   "by": "O-Palda"
+  }
+ ],
+ "sources": [
+  {
+   "by": "O-Palda",
+   "date": "2026-12-20"
+  }
+ ]
+}

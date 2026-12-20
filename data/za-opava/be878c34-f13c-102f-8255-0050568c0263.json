@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be878c34-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be878c34-f13c-102f-8255-0050568c0263",
+ "signature": "VM III 5",
+ "parish": "Rožnov pod Radhoštěm",
+ "district": "Vsetín",
+ "places": [
+  "Dolní Bečva"
+ ],
+ "place_codes": {
+  "Dolní Bečva": 28525
+ },
+ "records": {
+  "O": "1796–1890",
+  "iO": "1796–1890"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1819,
+   "by": "O-Palda"
+  },
+  {
+   "scan": 134,
+   "type": "iO",
+   "note": "začátek rejstříku",
+   "by": "O-Palda"
+  },
+  {
+   "scan": 151,
+   "type": "iO",
+   "note": "konec rejstříku",
+   "by": "O-Palda"
+  }
+ ],
+ "sources": [
+  {
+   "by": "O-Palda",
+   "date": "2026-12-20"
+  }
+ ]
+}
