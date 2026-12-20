@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e52706e8-3c40-41ec-b92a-3bef077b41b3",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e52706e8-3c40-41ec-b92a-3bef077b41b3",
+ "signature": "5187",
+ "parish": "Semily",
+ "records": {
+  "N": "1682–1702"
+ },
+ "points": [
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1685,
+   "months": "X",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1686,
+   "months": "XII",
+   "by": "mpeterka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mpeterka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 271
+}

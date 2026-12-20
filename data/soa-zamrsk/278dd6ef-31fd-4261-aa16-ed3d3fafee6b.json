@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "278dd6ef-31fd-4261-aa16-ed3d3fafee6b",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/278dd6ef-31fd-4261-aa16-ed3d3fafee6b",
+ "signature": "4976",
+ "parish": "Lomnice nad Popelkou",
+ "records": {
+  "N": "1679–1690",
+  "O": "1679–1741",
+  "Z": "1679–1741"
+ },
+ "points": [
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1715,
+   "months": "XI",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 330,
+   "type": "N",
+   "year": 1734,
+   "months": "I",
+   "by": "mpeterka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mpeterka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 450,
+ "places": [
+  "Bystrá nad Jizerou",
+  "Čikvásky",
+  "Košťálov",
+  "Libštát",
+  "Pohoří",
+  "Svojek",
+  "Valdice",
+  "Vynikla",
+  "Bělá",
+  "Syřenov",
+  "Žďár u Kumburku",
+  "filiální obvod Libštát",
+  "Čer"
+ ]
+}

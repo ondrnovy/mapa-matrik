@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "2d47fa66-7d6e-427e-aa9f-b67535f33f77",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/2d47fa66-7d6e-427e-aa9f-b67535f33f77",
+ "signature": "5086",
+ "parish": "Poniklá",
+ "records": {
+  "O": "1755–1781"
+ },
+ "points": [
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1759,
+   "months": "XI",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1765,
+   "months": "VI",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 99,
+   "type": "O",
+   "year": 1766,
+   "months": "X",
+   "by": "mpeterka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mpeterka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 157,
+ "places": [
+  "Jestřabí v Krkonoších",
+  "Nová Ves",
+  "Poniklá",
+  "Víchovská Lhota",
+  "Křížlice",
+  "Roudnice",
+  "Vítkovice"
+ ]
+}

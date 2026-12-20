@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "82d97197-4d64-4f04-a2b6-27e5837fcccd",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/82d97197-4d64-4f04-a2b6-27e5837fcccd",
+ "signature": "113-15",
+ "parish": "Nová Paka",
+ "records": {
+  "O": "1812–1836"
+ },
+ "points": [
+  {
+   "scan": 132,
+   "type": "O",
+   "year": 1833,
+   "months": "XI",
+   "by": "mpeterka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mpeterka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 167,
+ "places": [
+  "Heřmanice",
+  "Nová Paka",
+  "Podlevín",
+  "Vlkov",
+  "Štikov",
+  "Vidochov",
+  "Vrchovina",
+  "Stará Paka",
+  "Roškopov",
+  "Ústí",
+  "Krsmol",
+  "Brdo"
+ ]
+}

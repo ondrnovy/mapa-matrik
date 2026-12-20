@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "33124928-4b94-4802-ac75-d5ed42c90cea",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/33124928-4b94-4802-ac75-d5ed42c90cea",
+ "signature": "113-19",
+ "parish": "Nová Paka",
+ "records": {
+  "Z": "1784–1795"
+ },
+ "points": [
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1787,
+   "months": "III",
+   "by": "mpeterka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mpeterka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 132,
+ "places": [
+  "Nová Paka",
+  "Štikov",
+  "Vidochov",
+  "Vrchovina",
+  "Stará Paka",
+  "Ústí",
+  "Brdo",
+  "Krsmol",
+  "Roškopov",
+  "Levínská Olešnice",
+  "Žď"
+ ]
+}

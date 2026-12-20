@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "aa00dbfd-a96b-4160-a16f-338fb96a6941",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/aa00dbfd-a96b-4160-a16f-338fb96a6941",
+ "signature": "113-13",
+ "parish": "Nová Paka",
+ "records": {
+  "O": "1771–1784"
+ },
+ "points": [
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1772,
+   "months": "IX",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1776,
+   "months": "VII",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1783,
+   "months": "X",
+   "by": "mpeterka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mpeterka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 49,
+ "places": [
+  "Nová Paka",
+  "Štikov",
+  "Vidochov",
+  "Vrchovina",
+  "Brdo",
+  "Krsmol",
+  "Roškopov",
+  "Stará Paka",
+  "Ústí",
+  "Česká Proseč",
+  "Chloumek",
+  "Štěpanice",
+  "Úbislavice",
+  "Zboží",
+  "obvod kaple Le"
+ ]
+}

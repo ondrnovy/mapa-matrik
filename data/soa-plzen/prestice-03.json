@@ -34,6 +34,20 @@
  "scans": 270,
  "points": [
   {
+   "scan": 96,
+   "type": "N",
+   "year": 1767,
+   "months": "X",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1769,
+   "months": "VII",
+   "by": "mpeterka"
+  },
+  {
    "scan": 145,
    "type": "N",
    "year": 1775,
@@ -65,6 +79,10 @@
  "sources": [
   {
    "by": "BorgDogCZ",
+   "date": "2026-12-20"
+  },
+  {
+   "by": "mpeterka",
    "date": "2026-12-20"
   }
  ]

@@ -1,0 +1,78 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "45ab2a4a-849f-4b89-aa2b-a3ff696675f2",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/45ab2a4a-849f-4b89-aa2b-a3ff696675f2",
+ "signature": "113-20",
+ "parish": "Nová Paka",
+ "records": {
+  "Z": "1795–1834"
+ },
+ "points": [
+  {
+   "scan": 232,
+   "type": "Z",
+   "year": 1795,
+   "months": "V",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 259,
+   "type": "Z",
+   "year": 1814,
+   "months": "II",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 261,
+   "type": "Z",
+   "year": 1815,
+   "months": "V",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 275,
+   "type": "Z",
+   "year": 1824,
+   "months": "VIII",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 287,
+   "type": "Z",
+   "year": 1830,
+   "months": "IX",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 320,
+   "type": "Z",
+   "year": 1834,
+   "months": "IV",
+   "by": "mpeterka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mpeterka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 391,
+ "places": [
+  "Heřmanice",
+  "Nová Paka",
+  "Podlevín",
+  "Vlkov",
+  "Štikov",
+  "Vidochov",
+  "Vrchovina",
+  "Stará Paka",
+  "Roškopov",
+  "Ústí",
+  "Brdo",
+  "Krsmol",
+  "Kumburský Ú"
+ ]
+}

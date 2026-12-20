@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "62699d45-24aa-44dc-b90a-e55d73a59c98",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/62699d45-24aa-44dc-b90a-e55d73a59c98",
+ "signature": "4978",
+ "parish": "Lomnice nad Popelkou",
+ "records": {
+  "O": "1741–1784",
+  "Z": "1741–1784"
+ },
+ "points": [
+  {
+   "scan": 229,
+   "type": "Z",
+   "year": 1758,
+   "months": "IV",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 232,
+   "type": "Z",
+   "year": 1758,
+   "months": "VIII",
+   "by": "mpeterka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mpeterka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 328,
+ "places": [
+  "Bezděčín",
+  "Černá",
+  "Dolní Lomnice",
+  "Chlum",
+  "Karlov",
+  "Košov",
+  "Kotelsko",
+  "Lomnice nad Popelkou",
+  "Ploužnice",
+  "Rváčov",
+  "Skuhrov",
+  "Stará Lomnice",
+  "Stružinec",
+  "Tábor",
+  "Tuhaň",
+  "Želechy",
+  "Nová Ves nad Pop"
+ ]
+}

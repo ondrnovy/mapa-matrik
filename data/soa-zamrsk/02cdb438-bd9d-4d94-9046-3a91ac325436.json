@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "02cdb438-bd9d-4d94-9046-3a91ac325436",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/02cdb438-bd9d-4d94-9046-3a91ac325436",
+ "signature": "113-14",
+ "parish": "Nová Paka",
+ "records": {
+  "O": "1784–1812"
+ },
+ "points": [
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1793,
+   "months": "X",
+   "by": "mpeterka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mpeterka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 127,
+ "places": [
+  "Heřmanice",
+  "Nová Paka",
+  "Podlevín",
+  "Štikov",
+  "Vidochov",
+  "Vrchovina",
+  "Stará Paka",
+  "Ústí",
+  "Brdo",
+  "Krsmol",
+  "Roškopov",
+  "Levínská Olešn"
+ ]
+}

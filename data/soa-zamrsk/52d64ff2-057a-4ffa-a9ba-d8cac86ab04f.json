@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "52d64ff2-057a-4ffa-a9ba-d8cac86ab04f",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/52d64ff2-057a-4ffa-a9ba-d8cac86ab04f",
+ "signature": "4919",
+ "parish": "Jilemnice",
+ "records": {
+  "N": "1765–1807",
+  "iN": "1765–1807"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1765,
+   "months": "II",
+   "by": "mpeterka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mpeterka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 332,
+ "places": [
+  "Horní Sytová",
+  "Hrabačov",
+  "Jilem",
+  "Jilemnice",
+  "Víchová nad Jizerou",
+  "Kundratice",
+  "Mříčná",
+  "Peřimov",
+  "Karlov",
+  "Kruh",
+  "Martinice",
+  "Roztoky u Jilemnice",
+  "Tampl"
+ ]
+}

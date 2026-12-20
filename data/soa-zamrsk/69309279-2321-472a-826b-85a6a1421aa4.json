@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "69309279-2321-472a-826b-85a6a1421aa4",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/69309279-2321-472a-826b-85a6a1421aa4",
+ "signature": "113-3",
+ "parish": "Nová Paka",
+ "records": {
+  "N": "1771–1784",
+  "iN": "1771–1784"
+ },
+ "points": [
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1771,
+   "months": "VI",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1773,
+   "months": "VII",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1774,
+   "months": "IV",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1776,
+   "months": "II",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1778,
+   "months": "VIII",
+   "by": "mpeterka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mpeterka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 275,
+ "places": [
+  "Brdo",
+  "Krsmol",
+  "Roškopov",
+  "Stará Paka",
+  "Ústí"
+ ]
+}

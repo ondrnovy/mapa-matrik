@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "7a201d1f-ba3f-4785-a196-f72ac5f2eb7c",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7a201d1f-ba3f-4785-a196-f72ac5f2eb7c",
+ "signature": "5200",
+ "parish": "Semily",
+ "records": {
+  "O": "1682–1738",
+  "Z": "1682–1738"
+ },
+ "points": [
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1733,
+   "months": "VI",
+   "by": "mpeterka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mpeterka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 265,
+ "places": [
+  "Benešov u Semil",
+  "Bítouchov",
+  "Blaživky",
+  "Bořkov",
+  "Chuchelna",
+  "Komárov",
+  "Lhota",
+  "Nedvězí",
+  "Pipice",
+  "Podmoklice",
+  "Podolí",
+  "Poříčí",
+  "Proseč",
+  "Příkrý",
+  "Semily",
+  "Slaná",
+  "Spálov",
+  "Záhoří",
+  "Zákoutí",
+  "Bohuňovsko",
+  "Bozkov",
+  "Jesenný"
+ ]
+}

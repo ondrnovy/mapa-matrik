@@ -1,0 +1,73 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "5b6cf899-3d16-4ea3-bac3-edfcb321510b",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5b6cf899-3d16-4ea3-bac3-edfcb321510b",
+ "signature": "113-18",
+ "parish": "Nová Paka",
+ "records": {
+  "Z": "1771–1784"
+ },
+ "points": [
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1772,
+   "months": "I",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1772,
+   "months": "V",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1782,
+   "months": "VII",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1771,
+   "months": "IV",
+   "by": "mpeterka"
+  },
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1784,
+   "months": "I",
+   "by": "mpeterka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mpeterka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 131,
+ "places": [
+  "Nová Paka",
+  "Štikov",
+  "Vidochov",
+  "Vrchovina",
+  "Brdo",
+  "Krsmol",
+  "Roškopov",
+  "Stará Paka",
+  "Ústí",
+  "Česká Proseč",
+  "Chloumek",
+  "Štěpanice",
+  "Úbislavice",
+  "Zboží",
+  "obvod"
+ ]
+}
