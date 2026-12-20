@@ -19,12 +19,113 @@
    "scan": 15,
    "type": "Z",
    "year": 1858
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1892,
+   "year_to": 1893
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1893,
+   "year_to": 1894
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1896
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1902
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1902,
+   "year_to": 1903
+  },
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1903,
+   "year_to": 1904
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1905,
+   "year_to": 1907
+  },
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1907,
+   "year_to": 1910
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1910,
+   "year_to": 1912
+  },
+  {
+   "scan": 129,
+   "type": "Z",
+   "year": 1921,
+   "year_to": 1922
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1922,
+   "year_to": 1924
+  },
+  {
+   "scan": 131,
+   "type": "Z",
+   "year": 1925,
+   "year_to": 1928
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1929,
+   "year_to": 1932
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1932,
+   "year_to": 1935
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1935,
+   "year_to": 1940
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1940,
+   "year_to": 1942
   }
  ],
  "sources": [
   {
    "by": "michal-source",
    "date": "2026-11-24"
+  },
+  {
+   "by": "walterX12",
+   "date": "2026-12-20"
   }
+ ],
+ "places": [
+  "Kozlov"
  ]
 }

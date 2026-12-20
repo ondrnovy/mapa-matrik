@@ -1,0 +1,97 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "979",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/979",
+ "signature": "O Vysoké Studnice 1812–1920, kniha č. 7173",
+ "parish": "Vysoké Studnice",
+ "records": {
+  "O": "1812–1920"
+ },
+ "points": [
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1814,
+   "year_to": 1820
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1847
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1848,
+   "year_to": 1850
+  },
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1857,
+   "year_to": 1859
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1860,
+   "year_to": 1862
+  },
+  {
+   "scan": 79,
+   "type": "O",
+   "year": 1862
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1863,
+   "year_to": 1864
+  },
+  {
+   "scan": 81,
+   "type": "O",
+   "year": 1864,
+   "year_to": 1865
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1866,
+   "year_to": 1867
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1867
+  },
+  {
+   "scan": 98,
+   "type": "O",
+   "year": 1885,
+   "year_to": 1889
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1865
+  },
+  {
+   "scan": 161,
+   "type": "O",
+   "year": 1867
+  }
+ ],
+ "sources": [
+  {
+   "by": "walterX12",
+   "date": "2026-12-20"
+  }
+ ],
+ "places": [
+  "Kozlov",
+  "Věžnice"
+ ]
+}

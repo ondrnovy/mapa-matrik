@@ -11,15 +11,61 @@
  },
  "points": [
   {
+   "scan": 1,
+   "type": "N",
+   "year": 1784,
+   "year_to": 1785
+  },
+  {
    "scan": 2,
    "type": "N",
    "year": 1785
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1786
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1786
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1787,
+   "year_to": 1788
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1789
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1789,
+   "year_to": 1790
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1790
   }
  ],
  "sources": [
   {
    "by": "michal-source",
    "date": "2026-11-24"
+  },
+  {
+   "by": "walterX12",
+   "date": "2026-12-20"
   }
+ ],
+ "places": [
+  "Kozlov",
+  "Vysoké Studnice"
  ]
 }

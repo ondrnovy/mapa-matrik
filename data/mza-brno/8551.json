@@ -14,12 +14,117 @@
    "scan": 12,
    "type": "N",
    "year": 1831
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1823,
+   "year_to": 1825
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1825,
+   "year_to": 1826
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1826,
+   "year_to": 1828
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1828,
+   "year_to": 1829
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1829,
+   "year_to": 1831
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1831,
+   "year_to": 1832
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1833,
+   "year_to": 1834
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1835,
+   "year_to": 1837
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1858,
+   "year_to": 1859
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1859,
+   "year_to": 1860
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1860
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1863
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1863,
+   "year_to": 1864
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1867
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1867
+  },
+  {
+   "scan": 191,
+   "type": "N",
+   "year": 1813,
+   "year_to": 1819
+  },
+  {
+   "scan": 205,
+   "type": "N",
+   "year": 1844
   }
  ],
  "sources": [
   {
    "by": "michal-source",
    "date": "2026-11-24"
+  },
+  {
+   "by": "walterX12",
+   "date": "2026-12-20"
   }
+ ],
+ "places": [
+  "Kozlov",
+  "Věžnice"
  ]
 }
