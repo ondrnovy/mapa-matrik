@@ -1,0 +1,96 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7540",
+ "url": "https://digi.ceskearchivy.cz/7540",
+ "signature": "Strmilov, kniha 6",
+ "parish": "Strmilov",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Strmilov"
+ ],
+ "records": {
+  "N": "1807–1832",
+  "O": "1807–1832",
+  "Z": "1807–1832"
+ },
+ "order": "chronological",
+ "index": {
+  "volume": "soa-trebon/7565"
+ },
+ "points": [
+  {
+   "scan": 247,
+   "type": "Z",
+   "year": 1807,
+   "months": "I",
+   "by": "Hendy-79"
+  },
+  {
+   "scan": 248,
+   "type": "Z",
+   "year": 1808,
+   "months": "I",
+   "by": "Hendy-79"
+  },
+  {
+   "scan": 250,
+   "type": "Z",
+   "year": 1809,
+   "months": "I",
+   "by": "Hendy-79"
+  },
+  {
+   "scan": 252,
+   "type": "Z",
+   "year": 1810,
+   "months": "I",
+   "by": "Hendy-79"
+  },
+  {
+   "scan": 255,
+   "type": "Z",
+   "year": 1811,
+   "months": "I",
+   "by": "Hendy-79"
+  },
+  {
+   "scan": 258,
+   "type": "Z",
+   "year": 1812,
+   "months": "I",
+   "by": "Hendy-79"
+  },
+  {
+   "scan": 262,
+   "type": "Z",
+   "year": 1813,
+   "months": "I",
+   "by": "Hendy-79"
+  },
+  {
+   "scan": 275,
+   "type": "Z",
+   "year": 1818,
+   "months": "I",
+   "by": "Hendy-79"
+  }
+ ],
+ "sections": [
+  {
+   "scans": "247–275",
+   "type": "Z",
+   "years": "1807–1818"
+  }
+ ],
+ "notes": [
+  "Číslování snímků: čísla z panelu „Snímek“."
+ ],
+ "sources": [
+  {
+   "by": "Hendy-79",
+   "date": "2026-12-17"
+  }
+ ]
+}

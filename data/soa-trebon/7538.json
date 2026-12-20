@@ -1,0 +1,192 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7538",
+ "url": "https://digi.ceskearchivy.cz/7538",
+ "signature": "Strmilov, kniha 4",
+ "parish": "Strmilov",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Strmilov"
+ ],
+ "records": {
+  "N": "1763–1793",
+  "O": "1763–1793",
+  "Z": "1763–1793"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1764,
+   "months": "VI",
+   "by": "Hendy-79"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1766,
+   "months": "I",
+   "by": "Hendy-79"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1767,
+   "months": "I",
+   "by": "Hendy-79"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1768,
+   "months": "I",
+   "by": "Hendy-79"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1769,
+   "months": "I",
+   "by": "Hendy-79"
+  },
+  {
+   "scan": 144,
+   "type": "O",
+   "year": 1767,
+   "months": "II",
+   "by": "Hendy-79"
+  },
+  {
+   "scan": 146,
+   "type": "O",
+   "year": 1768,
+   "by": "Hendy-79"
+  },
+  {
+   "scan": 148,
+   "type": "O",
+   "year": 1769,
+   "by": "Hendy-79"
+  },
+  {
+   "scan": 149,
+   "type": "O",
+   "year": 1770,
+   "by": "Hendy-79"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1771,
+   "by": "Hendy-79"
+  },
+  {
+   "scan": 152,
+   "type": "O",
+   "year": 1772,
+   "by": "Hendy-79"
+  },
+  {
+   "scan": 153,
+   "type": "O",
+   "year": 1773,
+   "by": "Hendy-79"
+  },
+  {
+   "scan": 155,
+   "type": "O",
+   "year": 1774,
+   "by": "Hendy-79"
+  },
+  {
+   "scan": 157,
+   "type": "O",
+   "year": 1775,
+   "by": "Hendy-79"
+  },
+  {
+   "scan": 159,
+   "type": "O",
+   "year": 1776,
+   "by": "Hendy-79"
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1777,
+   "by": "Hendy-79"
+  },
+  {
+   "scan": 162,
+   "type": "O",
+   "year": 1778,
+   "by": "Hendy-79"
+  },
+  {
+   "scan": 163,
+   "type": "O",
+   "year": 1779,
+   "by": "Hendy-79"
+  },
+  {
+   "scan": 165,
+   "type": "O",
+   "year": 1780,
+   "by": "Hendy-79"
+  },
+  {
+   "scan": 166,
+   "type": "O",
+   "year": 1781,
+   "by": "Hendy-79"
+  },
+  {
+   "scan": 168,
+   "type": "O",
+   "year": 1782,
+   "by": "Hendy-79"
+  },
+  {
+   "scan": 169,
+   "type": "O",
+   "year": 1783,
+   "by": "Hendy-79"
+  },
+  {
+   "scan": 185,
+   "type": "Z",
+   "year": 1771,
+   "months": "IV",
+   "by": "Hendy-79"
+  }
+ ],
+ "sections": [
+  {
+   "scans": "8–38",
+   "type": "N",
+   "years": "1763–1769"
+  },
+  {
+   "scans": "144–169",
+   "type": "O",
+   "years": "1767–1783"
+  },
+  {
+   "scans": "185–253",
+   "type": "Z",
+   "years": "1771–1793"
+  }
+ ],
+ "notes": [
+  "Číslování snímků: čísla z panelu „Snímek“."
+ ],
+ "sources": [
+  {
+   "by": "Hendy-79",
+   "date": "2026-12-16"
+  }
+ ]
+}

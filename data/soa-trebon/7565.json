@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7565",
+ "url": "https://digi.ceskearchivy.cz/7565",
+ "signature": "Strmilov, kniha 31",
+ "parish": "Strmilov",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Strmilov"
+ ],
+ "records": {
+  "iZ": "1784–1844"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 2,
+   "type": "iZ",
+   "note": "začátek rejstříku",
+   "by": "Hendy-79"
+  }
+ ],
+ "sections": [
+  {
+   "scans": "2–61",
+   "type": "iZ",
+   "years": "1784–1844"
+  }
+ ],
+ "notes": [
+  "Číslování snímků: čísla z panelu „Snímek“."
+ ],
+ "sources": [
+  {
+   "by": "Hendy-79",
+   "date": "2026-12-16"
+  }
+ ]
+}

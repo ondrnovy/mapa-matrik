@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7539",
+ "url": "https://digi.ceskearchivy.cz/7539",
+ "signature": "Strmilov, kniha 5",
+ "parish": "Strmilov",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Strmilov"
+ ],
+ "records": {
+  "N": "1784–1806",
+  "O": "1784–1806",
+  "Z": "1784–1806"
+ },
+ "order": "chronological",
+ "index": {
+  "volume": "soa-trebon/7565"
+ },
+ "points": [
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1791,
+   "months": "I",
+   "by": "Hendy-79"
+  }
+ ],
+ "sections": [
+  {
+   "scans": "148–199",
+   "type": "Z",
+   "years": "1791–1806"
+  }
+ ],
+ "notes": [
+  "Číslování snímků: čísla z panelu „Snímek“."
+ ],
+ "sources": [
+  {
+   "by": "Hendy-79",
+   "date": "2026-12-17"
+  }
+ ]
+}
