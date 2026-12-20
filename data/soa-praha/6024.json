@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6024",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6024",
+ "signature": "Chraštice 05 – N 1827–1864",
+ "parish": "Chraštice",
+ "records": {
+  "N": "1827–1864"
+ },
+ "points": [
+  {
+   "scan": 295,
+   "type": "N",
+   "year": 1839,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 296,
+   "type": "N",
+   "year": 1840,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 299,
+   "type": "N",
+   "year": 1845,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 300,
+   "type": "N",
+   "year": 1847,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}
