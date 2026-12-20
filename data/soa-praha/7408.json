@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7408",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7408",
+ "signature": "Kutná Hora 16",
+ "parish": "Kutná Hora",
+ "records": {
+  "O": "1784–1827"
+ },
+ "points": [
+  {
+   "scan": 208,
+   "type": "O",
+   "year": 1824,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

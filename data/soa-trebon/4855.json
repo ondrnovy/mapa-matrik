@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4855",
+ "url": "https://digi.ceskearchivy.cz/4855",
+ "signature": "Kostelní Radouň 2",
+ "parish": "Kostelní Radouň",
+ "records": {
+  "O": "1750–1775",
+  "Z": "1750–1775"
+ },
+ "points": [
+  {
+   "scan": 129,
+   "type": "Z",
+   "year": 1757,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1758,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 131,
+   "type": "Z",
+   "year": 1759,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 154,
+   "type": "Z",
+   "year": 1772,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 183,
+   "type": "O",
+   "year": 1763,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

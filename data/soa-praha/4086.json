@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4086",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4086",
+ "signature": "Borek 17",
+ "parish": "Borek",
+ "records": {
+  "N": "1882–1900"
+ },
+ "points": [
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1897,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

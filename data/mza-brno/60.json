@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "60",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/60",
+ "signature": "O Svitávka 1886–1912, kniha č. 829",
+ "parish": "Svitávka",
+ "records": {
+  "O": "1886–1912"
+ },
+ "points": [
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1900,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

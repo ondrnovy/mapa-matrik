@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5266",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5266",
+ "signature": "Drahenice 06",
+ "parish": "Drahenice",
+ "records": {
+  "Z": "1839–1915"
+ },
+ "points": [
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1886,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1890,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 139,
+   "type": "Z",
+   "year": 1899,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 144,
+   "type": "Z",
+   "year": 1900,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

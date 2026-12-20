@@ -7,7 +7,9 @@
  "signature": "4980",
  "parish": "4980",
  "records": {
-  "N": "1716–1718"
+  "N": "1716–1718",
+  "O": "1734–1743",
+  "Z": "1734"
  },
  "points": [
   {
@@ -66,12 +68,37 @@
    "year": 1718,
    "months": "X–XII",
    "by": "schranka"
+  },
+  {
+   "scan": 314,
+   "type": "O",
+   "year": 1734,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 333,
+   "type": "O",
+   "year": 1743,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 456,
+   "type": "Z",
+   "year": 1734,
+   "months": "IV",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-11-28"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
   }
  ]
 }

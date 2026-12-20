@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3334",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3334",
+ "signature": "NOZ Letovice 1729–1762, kniha č. 470",
+ "parish": "NOZ Letovice",
+ "records": {
+  "N": "1729–1762",
+  "O": "1729–1762"
+ },
+ "points": [
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1750,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 264,
+   "type": "O",
+   "year": 1733,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

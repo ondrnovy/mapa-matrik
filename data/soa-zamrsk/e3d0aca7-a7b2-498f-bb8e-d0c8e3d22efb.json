@@ -8,7 +8,8 @@
  "parish": "Sobčice",
  "records": {
   "N": "1746–1789",
-  "O": "1746–1789"
+  "O": "1746–1789",
+  "Z": "1762–1772"
  },
  "points": [
   {
@@ -30,6 +31,34 @@
    "year": 1785,
    "months": "I",
    "by": "pe-pan"
+  },
+  {
+   "scan": 234,
+   "type": "N",
+   "year": 1752,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 242,
+   "type": "N",
+   "year": 1759,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 331,
+   "type": "Z",
+   "year": 1762,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 339,
+   "type": "Z",
+   "year": 1772,
+   "months": "II",
+   "by": "matriky-index"
   }
  ],
  "sources": [

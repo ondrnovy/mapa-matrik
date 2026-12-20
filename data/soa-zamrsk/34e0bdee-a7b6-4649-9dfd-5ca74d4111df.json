@@ -7,7 +7,8 @@
  "signature": "136-1",
  "parish": "Přepychy",
  "records": {
-  "O": "1636–1678"
+  "O": "1636–1678",
+  "N": "1669–1677"
  },
  "points": [
   {
@@ -23,6 +24,34 @@
    "year": 1644,
    "months": "VIII",
    "by": "pe-pan"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1669,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1671,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1674,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1677,
+   "months": "IX",
+   "by": "matriky-index"
   }
  ],
  "sources": [

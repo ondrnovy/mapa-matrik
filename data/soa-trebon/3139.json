@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3139",
+ "url": "https://digi.ceskearchivy.cz/3139",
+ "signature": "Deštná 16",
+ "parish": "Deštná",
+ "records": {
+  "Z": "1784–1806"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1785,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1789,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1790,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1791,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1794,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1794,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1795,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1797,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

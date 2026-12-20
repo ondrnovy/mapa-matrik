@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2025",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2025",
+ "signature": "O Šaratice 1784–1824, kniha č. 13197",
+ "parish": "Šaratice",
+ "records": {
+  "O": "1824"
+ },
+ "points": [
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1786,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1785,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1789,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

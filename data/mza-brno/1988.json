@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1988",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1988",
+ "signature": "N O Z Oleksovice 1771–1789, kniha č. 14356",
+ "parish": "Oleksovice",
+ "records": {
+  "O": "1789"
+ },
+ "points": [
+  {
+   "scan": 159,
+   "type": "O",
+   "year": 1779,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4719",
+ "url": "https://digi.ceskearchivy.cz/4719",
+ "signature": "Kardašova Řečice 1",
+ "parish": "Kardašova Řečice",
+ "records": {
+  "O": "1660–1691"
+ },
+ "points": [
+  {
+   "scan": 360,
+   "type": "O",
+   "year": 1685,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 379,
+   "type": "O",
+   "year": 1689,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 381,
+   "type": "O",
+   "year": 1690,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7478",
+ "url": "https://digi.ceskearchivy.cz/7478",
+ "signature": "Stráž nad Nežárkou 10",
+ "parish": "Stráž nad Nežárkou",
+ "records": {
+  "O": "1746–1802",
+  "Z": "1746–1802"
+ },
+ "points": [
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1754,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1763,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 175,
+   "type": "O",
+   "year": 1783,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 373,
+   "type": "Z",
+   "year": 1767,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 411,
+   "type": "Z",
+   "year": 1773,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

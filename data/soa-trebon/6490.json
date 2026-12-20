@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6490",
+ "url": "https://digi.ceskearchivy.cz/6490",
+ "signature": "Pluhův Žďár 4",
+ "parish": "Pluhův Žďár",
+ "records": {
+  "N": "1787–1847",
+  "Z": "1787–1847"
+ },
+ "points": [
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1807,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1842,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1812,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1846,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

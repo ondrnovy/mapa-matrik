@@ -1,0 +1,106 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4854",
+ "url": "https://digi.ceskearchivy.cz/4854",
+ "signature": "Kostelní Radouň 1",
+ "parish": "Kostelní Radouň",
+ "records": {
+  "N": "1679–1749",
+  "O": "1679–1749",
+  "Z": "1679–1749"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1681,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1703,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1705,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1711,
+   "months": "VI–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1715,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1736,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1741,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1743,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 174,
+   "type": "Z",
+   "year": 1740,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 202,
+   "type": "O",
+   "year": 1712,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 209,
+   "type": "O",
+   "year": 1727,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 225,
+   "type": "O",
+   "year": 1739,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

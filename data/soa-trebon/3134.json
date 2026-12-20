@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3134",
+ "url": "https://digi.ceskearchivy.cz/3134",
+ "signature": "Deštná 11",
+ "parish": "Deštná",
+ "records": {
+  "O": "1817–1850"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1819,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1819,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1829,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

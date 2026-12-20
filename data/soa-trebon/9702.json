@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "9702",
+ "url": "https://digi.ceskearchivy.cz/9702",
+ "signature": "Deštná 14A",
+ "parish": "Deštná",
+ "records": {
+  "O": "1924–1949"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1924,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3316",
+ "url": "https://digi.ceskearchivy.cz/3316",
+ "signature": "Drahov 4",
+ "parish": "Drahov",
+ "records": {
+  "O": "1785–1846"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1790,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

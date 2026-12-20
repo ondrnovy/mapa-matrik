@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7392",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7392",
+ "signature": "Kutná Hora 09",
+ "parish": "Kutná Hora",
+ "records": {
+  "N": "1803–1825"
+ },
+ "points": [
+  {
+   "scan": 475,
+   "type": "N",
+   "year": 1824,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

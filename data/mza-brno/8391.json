@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8391",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8391",
+ "signature": "Z Tuřany 1784–1828, kniha č. 17740",
+ "parish": "Tuřany",
+ "records": {
+  "Z": "1774–1828"
+ },
+ "points": [
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1792,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1795,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1801,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 165,
+   "type": "Z",
+   "year": 1809,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 166,
+   "type": "Z",
+   "year": 1810,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8110",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8110",
+ "signature": "N Brno-Zábrdovice 1801–1831, kniha č. 17266",
+ "parish": "Brno-Zábrdovice",
+ "records": {
+  "N": "1726–1831"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1804,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

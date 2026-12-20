@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6496",
+ "url": "https://digi.ceskearchivy.cz/6496",
+ "signature": "Pluhův Žďár 10",
+ "parish": "Pluhův Žďár",
+ "records": {
+  "Z": "1847–1893"
+ },
+ "points": [
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1863,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1868,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1887,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

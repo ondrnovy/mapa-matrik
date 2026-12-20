@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3337",
+ "url": "https://digi.ceskearchivy.cz/3337",
+ "signature": "Dráchov 12",
+ "parish": "Dráchov",
+ "records": {
+  "O": "1785–1799"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1786,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

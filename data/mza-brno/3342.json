@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3342",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3342",
+ "signature": "N Letovice 1790–1796, kniha č. 473",
+ "parish": "Letovice",
+ "records": {
+  "N": "1790–1796"
+ },
+ "points": [
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1794,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

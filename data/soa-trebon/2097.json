@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2097",
+ "url": "https://digi.ceskearchivy.cz/2097",
+ "signature": "O Bělčice 1784–1846, kniha 10",
+ "parish": "O Bělčice",
+ "records": {
+  "O": "1784–1846"
+ },
+ "points": [
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1796,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1785,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1814,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1833,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

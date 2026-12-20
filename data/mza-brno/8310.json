@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8310",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8310",
+ "signature": "O Brno-Líšeň 1784–1826, kniha č. 17618",
+ "parish": "Brno-Líšeň",
+ "records": {
+  "O": "1761–1826"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1795,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

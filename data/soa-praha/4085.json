@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4085",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4085",
+ "signature": "Borek 16",
+ "parish": "Borek",
+ "records": {
+  "N": "1862–1882"
+ },
+ "points": [
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1872,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

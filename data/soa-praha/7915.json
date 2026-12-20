@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7915",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7915",
+ "signature": "Liteň 06",
+ "parish": "Liteň",
+ "records": {
+  "N": "1784–1798",
+  "O": "1784–1798"
+ },
+ "points": [
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1793,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1784,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 95,
+   "type": "O",
+   "year": 1793,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

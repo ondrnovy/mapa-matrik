@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8248",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8248",
+ "signature": "O Brno-Komárov 1747–1784, kniha č. 17509",
+ "parish": "Brno-Komárov",
+ "records": {
+  "O": "1747–1784"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1749,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1764,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1765,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1766,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1768,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1772,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1776,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

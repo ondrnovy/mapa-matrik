@@ -43,6 +43,13 @@
  ],
  "points": [
   {
+   "scan": 85,
+   "type": "N",
+   "year": 1773,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 195,
    "type": "N",
    "year": 1783,
@@ -73,6 +80,13 @@
    "months": "IV",
    "place": "Letovice",
    "by": "theczechr"
+  },
+  {
+   "scan": 249,
+   "type": "O",
+   "year": 1772,
+   "months": "X",
+   "by": "matriky-index"
   },
   {
    "scan": 278,
@@ -111,6 +125,10 @@
   {
    "by": "theczechr",
    "date": "2026-12-02"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
   }
  ]
 }

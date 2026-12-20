@@ -7,9 +7,46 @@
  "signature": "Újezd Brna",
  "parish": "Újezd Brna",
  "records": {
-  "O": "1763–1778"
+  "O": "1736–1778",
+  "N": "1724–1766",
+  "Z": "1732"
  },
  "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1724,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1759,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1766,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 156,
+   "type": "O",
+   "year": 1736,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 167,
+   "type": "O",
+   "year": 1748,
+   "months": "XI",
+   "by": "matriky-index"
+  },
   {
    "scan": 182,
    "type": "O",
@@ -17,15 +54,33 @@
    "by": "schranka"
   },
   {
+   "scan": 195,
+   "type": "O",
+   "year": 1778,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
    "scan": 196,
    "type": "O",
    "year": 1778,
    "by": "schranka"
+  },
+  {
+   "scan": 216,
+   "type": "Z",
+   "year": 1732,
+   "months": "III",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "schranka",
+   "date": "2026-12-20"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-20"
   }
  ]

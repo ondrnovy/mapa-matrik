@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8241",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8241",
+ "signature": "N Brno-Komárov 1784–1797, kniha č. 17499",
+ "parish": "Brno-Komárov",
+ "records": {
+  "N": "1749–1797"
+ },
+ "points": [
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1788,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1792,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1795,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1796,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1787,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1793,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

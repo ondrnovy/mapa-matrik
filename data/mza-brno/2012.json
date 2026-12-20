@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2012",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2012",
+ "signature": "Z Oleksovice 1790–1886, kniha č. 14387",
+ "parish": "Oleksovice",
+ "records": {
+  "Z": "1886"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1796,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3910",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3910",
+ "signature": "Beroun 08",
+ "parish": "Beroun",
+ "records": {
+  "N": "1761–1784"
+ },
+ "points": [
+  {
+   "scan": 223,
+   "type": "N",
+   "year": 1773,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

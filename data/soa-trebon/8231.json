@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8231",
+ "url": "https://digi.ceskearchivy.cz/8231",
+ "signature": "Veselí nad Lužnicí 14",
+ "parish": "Veselí nad Lužnicí",
+ "records": {
+  "O": "1785–1801"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1797,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

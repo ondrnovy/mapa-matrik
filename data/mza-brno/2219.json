@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2219",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2219",
+ "signature": "O Trstěnice 1693–1785, kniha č. 14738",
+ "parish": "Trstěnice",
+ "records": {
+  "O": "1785"
+ },
+ "points": [
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1757,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1773,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 75,
+   "type": "O",
+   "year": 1774,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

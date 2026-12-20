@@ -7,7 +7,8 @@
  "signature": "57-8323",
  "parish": "Chomutice",
  "records": {
-  "N": "1735–1760"
+  "N": "1735–1760",
+  "Z": "1740–1758"
  },
  "points": [
   {
@@ -15,6 +16,34 @@
    "type": "N",
    "year": 1753,
    "year_to": 1755,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 326,
+   "type": "Z",
+   "year": 1740,
+   "year_to": 1742,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 328,
+   "type": "Z",
+   "year": 1750,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 329,
+   "type": "Z",
+   "year": 1752,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 331,
+   "type": "Z",
+   "year": 1757,
+   "year_to": 1758,
    "by": "matriky-index"
   }
  ],

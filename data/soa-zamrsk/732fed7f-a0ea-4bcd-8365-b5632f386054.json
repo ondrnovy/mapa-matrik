@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "732fed7f-a0ea-4bcd-8365-b5632f386054",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/732fed7f-a0ea-4bcd-8365-b5632f386054",
+ "signature": "51-5",
+ "parish": "Hradec Králové",
+ "records": {
+  "Z": "1715–1733"
+ },
+ "points": [
+  {
+   "scan": 378,
+   "type": "Z",
+   "year": 1723,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

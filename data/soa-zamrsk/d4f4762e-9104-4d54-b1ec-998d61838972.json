@@ -8,14 +8,43 @@
  "parish": "Ohnišťany",
  "records": {
   "O": "1760–1789",
-  "Z": "1760–1789"
+  "Z": "1760–1789",
+  "N": "1764–1766"
  },
  "points": [
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1764,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1766,
+   "months": "XII",
+   "by": "matriky-index"
+  },
   {
    "scan": 135,
    "type": "O",
    "year": 1779,
    "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 169,
+   "type": "Z",
+   "year": 1764,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1765,
+   "months": "IV",
    "by": "matriky-index"
   },
   {
@@ -30,6 +59,13 @@
    "type": "Z",
    "year": 1769,
    "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 181,
+   "type": "Z",
+   "year": 1771,
+   "months": "IV",
    "by": "matriky-index"
   },
   {

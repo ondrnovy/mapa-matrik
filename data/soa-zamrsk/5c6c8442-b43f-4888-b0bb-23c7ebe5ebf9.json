@@ -8,7 +8,8 @@
  "parish": "Nový Bydžov",
  "records": {
   "N": "1728–1751",
-  "Z": "1728–1751"
+  "Z": "1728–1751",
+  "O": "1742–1743"
  },
  "points": [
   {
@@ -96,6 +97,20 @@
    "by": "matriky-index"
   },
   {
+   "scan": 283,
+   "type": "O",
+   "year": 1742,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 288,
+   "type": "O",
+   "year": 1743,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 321,
    "type": "Z",
    "year": 1728,
@@ -121,6 +136,13 @@
    "type": "Z",
    "year": 1741,
    "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 399,
+   "type": "Z",
+   "year": 1746,
+   "months": "II",
    "by": "matriky-index"
   },
   {

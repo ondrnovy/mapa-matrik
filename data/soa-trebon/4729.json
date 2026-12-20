@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4729",
+ "url": "https://digi.ceskearchivy.cz/4729",
+ "signature": "Kardašova Řečice 11",
+ "parish": "Kardašova Řečice",
+ "records": {
+  "O": "1785–1814",
+  "Z": "1785–1814"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1805,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1787,
+   "year_to": 1788,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1804,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1809,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

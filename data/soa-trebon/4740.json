@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4740",
+ "url": "https://digi.ceskearchivy.cz/4740",
+ "signature": "Kardašova Řečice 22",
+ "parish": "Kardašova Řečice",
+ "records": {
+  "O": "1845–1880"
+ },
+ "points": [
+  {
+   "scan": 144,
+   "type": "O",
+   "year": 1872,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

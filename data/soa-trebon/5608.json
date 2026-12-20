@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5608",
+ "url": "https://digi.ceskearchivy.cz/5608",
+ "signature": "Mirovice 5",
+ "parish": "Mirovice",
+ "records": {
+  "N": "1784–1804"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1802,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

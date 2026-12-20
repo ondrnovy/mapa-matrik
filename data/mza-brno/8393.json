@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8393",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8393",
+ "signature": "Z Tuřany 1865–1905, kniha č. 17742",
+ "parish": "Tuřany",
+ "records": {
+  "Z": "1774–1905"
+ },
+ "points": [
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1877,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1886,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 202,
+   "type": "Z",
+   "year": 1866,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 210,
+   "type": "Z",
+   "year": 1871,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 223,
+   "type": "Z",
+   "year": 1880,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

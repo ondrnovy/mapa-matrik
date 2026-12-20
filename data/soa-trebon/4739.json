@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4739",
+ "url": "https://digi.ceskearchivy.cz/4739",
+ "signature": "Kardašova Řečice 21",
+ "parish": "Kardašova Řečice",
+ "records": {
+  "O": "1815–1845"
+ },
+ "points": [
+  {
+   "scan": 109,
+   "type": "O",
+   "year": 1844,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

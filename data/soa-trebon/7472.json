@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7472",
+ "url": "https://digi.ceskearchivy.cz/7472",
+ "signature": "Stráž nad Nežárkou 4",
+ "parish": "Stráž nad Nežárkou",
+ "records": {
+  "O": "1669–1683",
+  "Z": "1669–1683"
+ },
+ "points": [
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1681,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1673,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

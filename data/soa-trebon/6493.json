@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6493",
+ "url": "https://digi.ceskearchivy.cz/6493",
+ "signature": "Pluhův Žďár 7",
+ "parish": "Pluhův Žďár",
+ "records": {
+  "N": "1847–1873"
+ },
+ "points": [
+  {
+   "scan": 199,
+   "type": "N",
+   "year": 1873,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11687",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11687",
+ "signature": "Počaply 02",
+ "parish": "Počaply",
+ "records": {
+  "N": "1790–1801"
+ },
+ "points": [
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1795,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

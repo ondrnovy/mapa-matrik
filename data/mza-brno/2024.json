@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2024",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2024",
+ "signature": "NOZ Řešov 1805–1824, kniha č. 13196",
+ "parish": "NOZ Řešov",
+ "records": {
+  "N": "1824"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1807,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

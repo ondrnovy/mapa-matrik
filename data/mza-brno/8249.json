@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8249",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8249",
+ "signature": "O Brno-Komárov 1784–1840, kniha č. 17510",
+ "parish": "Brno-Komárov",
+ "records": {
+  "O": "1751–1840"
+ },
+ "points": [
+  {
+   "scan": 95,
+   "type": "O",
+   "year": 1795,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1815,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 192,
+   "type": "O",
+   "year": 1793,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 205,
+   "type": "O",
+   "year": 1817,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

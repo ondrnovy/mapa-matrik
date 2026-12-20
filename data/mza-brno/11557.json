@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "11557",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/11557",
+ "signature": "Z 1906–1944 fara Tuřany",
+ "parish": "Tuřany",
+ "records": {
+  "Z": "1774–1944"
+ },
+ "points": [
+  {
+   "scan": 227,
+   "type": "Z",
+   "year": 1918,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 229,
+   "type": "Z",
+   "year": 1919,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 258,
+   "type": "Z",
+   "year": 1933,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 261,
+   "type": "Z",
+   "year": 1936,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

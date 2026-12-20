@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "9698",
+ "url": "https://digi.ceskearchivy.cz/9698",
+ "signature": "Deštná 8A",
+ "parish": "Deštná",
+ "records": {
+  "N": "1898–1908"
+ },
+ "points": [
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1902,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6495",
+ "url": "https://digi.ceskearchivy.cz/6495",
+ "signature": "Pluhův Žďár 9",
+ "parish": "Pluhův Žďár",
+ "records": {
+  "O": "1847–1913"
+ },
+ "points": [
+  {
+   "scan": 157,
+   "type": "O",
+   "year": 1899,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

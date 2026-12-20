@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3127",
+ "url": "https://digi.ceskearchivy.cz/3127",
+ "signature": "Deštná 4",
+ "parish": "Deštná",
+ "records": {
+  "N": "1832–1841"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1832,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1833,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

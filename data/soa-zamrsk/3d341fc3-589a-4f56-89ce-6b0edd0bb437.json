@@ -8,9 +8,17 @@
  "parish": "Žumberk",
  "records": {
   "N": "1683–1707",
-  "O": "1683–1707"
+  "O": "1683–1707",
+  "Z": "1685"
  },
  "points": [
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1701,
+   "months": "VII",
+   "by": "matriky-index"
+  },
   {
    "scan": 158,
    "type": "N",
@@ -30,6 +38,13 @@
    "type": "O",
    "year": 1707,
    "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 225,
+   "type": "Z",
+   "year": 1685,
+   "months": "III",
    "by": "matriky-index"
   }
  ],

@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4309",
+ "url": "https://digi.ceskearchivy.cz/4309",
+ "signature": "Jarošov nad Nežárkou 2",
+ "parish": "Jarošov nad Nežárkou",
+ "records": {
+  "N": "1687–1735",
+  "O": "1687–1735"
+ },
+ "points": [
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1711,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1712,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 392,
+   "type": "O",
+   "year": 1732,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

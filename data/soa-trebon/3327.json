@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3327",
+ "url": "https://digi.ceskearchivy.cz/3327",
+ "signature": "Dráchov 2",
+ "parish": "Dráchov",
+ "records": {
+  "N": "1663–1781",
+  "Z": "1663–1781"
+ },
+ "points": [
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1729,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 245,
+   "type": "N",
+   "year": 1758,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 592,
+   "type": "Z",
+   "year": 1781,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3156",
+ "url": "https://digi.ceskearchivy.cz/3156",
+ "signature": "Dírná 7",
+ "parish": "Dírná",
+ "records": {
+  "N": "1787–1874",
+  "O": "1787–1874",
+  "Z": "1787–1874"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1789,
+   "year_to": 1790,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1792,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1802,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1830,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1816,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 87,
+   "type": "O",
+   "year": 1824,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1847,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1796,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1807,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1808,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1817,
+   "year_to": 1819,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1821,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1824,
+   "months": "XI–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 129,
+   "type": "Z",
+   "year": 1840,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1843,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 139,
+   "type": "Z",
+   "year": 1862,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8239",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8239",
+ "signature": "N 1730–1748, O a Z 1730–1747 Brno-Komárov, kniha č. 17497",
+ "parish": "1730–1748",
+ "records": {
+  "N": "1730–1749",
+  "O": "1730–1749"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1734,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1742,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1742,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1743,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 96,
+   "type": "O",
+   "year": 1741,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 97,
+   "type": "O",
+   "year": 1742,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

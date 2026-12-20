@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7479",
+ "url": "https://digi.ceskearchivy.cz/7479",
+ "signature": "Stráž nad Nežárkou 11",
+ "parish": "Stráž nad Nežárkou",
+ "records": {
+  "Z": "1780–1823"
+ },
+ "points": [
+  {
+   "scan": 167,
+   "type": "Z",
+   "year": 1793,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

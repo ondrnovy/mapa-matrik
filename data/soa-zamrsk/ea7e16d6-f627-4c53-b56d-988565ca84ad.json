@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "ea7e16d6-f627-4c53-b56d-988565ca84ad",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ea7e16d6-f627-4c53-b56d-988565ca84ad",
+ "signature": "15-18",
+ "parish": "Častolovice",
+ "records": {
+  "Z": "1784–1809"
+ },
+ "points": [
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1785,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8237",
+ "url": "https://digi.ceskearchivy.cz/8237",
+ "signature": "Veselí nad Lužnicí 20",
+ "parish": "Veselí nad Lužnicí",
+ "records": {
+  "Z": "1793–1887"
+ },
+ "points": [
+  {
+   "scan": 276,
+   "type": "Z",
+   "year": 1804,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -7,13 +7,42 @@
  "signature": "Křemže 3, N/Z 1736–1777, O 1752–1778",
  "parish": "Křemže",
  "records": {
-  "N": "1736–1778"
+  "N": "1736–1778",
+  "Z": "1747"
  },
  "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1738,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1744,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1762,
+   "months": "III",
+   "by": "matriky-index"
+  },
   {
    "scan": 177,
    "type": "N",
    "year": 1769,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 267,
+   "type": "Z",
+   "year": 1747,
    "months": "III",
    "by": "matriky-index"
   }

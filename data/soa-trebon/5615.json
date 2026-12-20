@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5615",
+ "url": "https://digi.ceskearchivy.cz/5615",
+ "signature": "O Mirovice 1836–1879, kniha 12",
+ "parish": "O Mirovice",
+ "records": {
+  "O": "1836–1879"
+ },
+ "points": [
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1851,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

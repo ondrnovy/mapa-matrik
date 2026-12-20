@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2100",
+ "url": "https://digi.ceskearchivy.cz/2100",
+ "signature": "Z Bělčice 1784–1840, kniha 13",
+ "parish": "Z Bělčice",
+ "records": {
+  "Z": "1784–1840"
+ },
+ "points": [
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1814,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1820,
+   "months": "XI–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1839,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

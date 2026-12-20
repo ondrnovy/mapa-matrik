@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4616",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4616",
+ "signature": "N Vysoké Popovice 1859–1873, kniha č. 2102",
+ "parish": "Vysoké Popovice",
+ "records": {
+  "N": "1859–1873"
+ },
+ "points": [
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1867,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

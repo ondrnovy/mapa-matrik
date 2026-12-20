@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7919",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7919",
+ "signature": "Liteň 07",
+ "parish": "Liteň",
+ "records": {
+  "N": "1798–1808"
+ },
+ "points": [
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1800,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

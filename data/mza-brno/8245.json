@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8245",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8245",
+ "signature": "N Brno-Komárov 1877–1892, kniha č. 17503",
+ "parish": "Brno-Komárov",
+ "records": {
+  "N": "1750–1892"
+ },
+ "points": [
+  {
+   "scan": 198,
+   "type": "N",
+   "year": 1882,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5301",
+ "url": "https://digi.ceskearchivy.cz/5301",
+ "signature": "Lodhéřov 12",
+ "parish": "Lodhéřov",
+ "records": {
+  "O": "1760–1800"
+ },
+ "points": [
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1770,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1772,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

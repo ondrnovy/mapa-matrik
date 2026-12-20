@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7473",
+ "url": "https://digi.ceskearchivy.cz/7473",
+ "signature": "Stráž nad Nežárkou 5",
+ "parish": "Stráž nad Nežárkou",
+ "records": {
+  "N": "1685–1716",
+  "O": "1685–1716",
+  "Z": "1685–1716"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1690,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1692,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1694,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1698,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1701,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1702,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 168,
+   "type": "O",
+   "year": 1696,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 272,
+   "type": "Z",
+   "year": 1692,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 274,
+   "type": "Z",
+   "year": 1692,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

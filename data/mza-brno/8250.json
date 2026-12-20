@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8250",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8250",
+ "signature": "O Brno-Komárov 1841–1896, kniha č. 17511",
+ "parish": "Brno-Komárov",
+ "records": {
+  "O": "1751–1896"
+ },
+ "points": [
+  {
+   "scan": 214,
+   "type": "O",
+   "year": 1846,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 225,
+   "type": "O",
+   "year": 1872,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

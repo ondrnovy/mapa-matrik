@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2092",
+ "url": "https://digi.ceskearchivy.cz/2092",
+ "signature": "N Bělčice 1801–1824, kniha 5",
+ "parish": "N Bělčice",
+ "records": {
+  "N": "1801–1824"
+ },
+ "points": [
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1806,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

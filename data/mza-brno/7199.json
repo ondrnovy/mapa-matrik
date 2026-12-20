@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7199",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7199",
+ "signature": "N 1721–1758, O a Z 1721–1754 Velká Losenice, kniha č. 16389",
+ "parish": "1721–1758",
+ "records": {
+  "O": "1638–1758"
+ },
+ "points": [
+  {
+   "scan": 182,
+   "type": "O",
+   "year": 1723,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 223,
+   "type": "O",
+   "year": 1747,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

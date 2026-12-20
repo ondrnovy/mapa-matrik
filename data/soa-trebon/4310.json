@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4310",
+ "url": "https://digi.ceskearchivy.cz/4310",
+ "signature": "Jarošov nad Nežárkou 3",
+ "parish": "Jarošov nad Nežárkou",
+ "records": {
+  "N": "1734–1758"
+ },
+ "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1735,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1738,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1740,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

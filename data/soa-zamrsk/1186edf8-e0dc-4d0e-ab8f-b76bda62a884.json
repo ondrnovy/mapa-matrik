@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "1186edf8-e0dc-4d0e-ab8f-b76bda62a884",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/1186edf8-e0dc-4d0e-ab8f-b76bda62a884",
+ "signature": "2326",
+ "parish": "Havlíčkův Brod",
+ "records": {
+  "N": "1777–1818"
+ },
+ "points": [
+  {
+   "scan": 363,
+   "type": "N",
+   "year": 1804,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

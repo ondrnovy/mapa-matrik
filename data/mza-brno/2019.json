@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2019",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2019",
+ "signature": "N O Z Šaratice 1752–1784, kniha č. 13183",
+ "parish": "Šaratice",
+ "records": {
+  "N": "1784",
+  "O": "1784",
+  "Z": "1784"
+ },
+ "points": [
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1757,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1765,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1766,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1771,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1759,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 189,
+   "type": "Z",
+   "year": 1771,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 199,
+   "type": "Z",
+   "year": 1772,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2090",
+ "url": "https://digi.ceskearchivy.cz/2090",
+ "signature": "N Bělčice 1736–1784, kniha 3",
+ "parish": "N Bělčice",
+ "records": {
+  "N": "1736–1784"
+ },
+ "points": [
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1741,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 185,
+   "type": "N",
+   "year": 1761,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 211,
+   "type": "N",
+   "year": 1764,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 219,
+   "type": "N",
+   "year": 1765,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 276,
+   "type": "N",
+   "year": 1773,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

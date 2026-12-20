@@ -7,9 +7,17 @@
  "signature": "Soběslav 3 – narození, oddaní, zemřelí 1739–1770",
  "parish": "Soběslav",
  "records": {
-  "Z": "1739–1770"
+  "Z": "1739–1770",
+  "N": "1763"
  },
  "points": [
+  {
+   "scan": 240,
+   "type": "N",
+   "year": 1763,
+   "months": "XI",
+   "by": "matriky-index"
+  },
   {
    "scan": 506,
    "type": "Z",

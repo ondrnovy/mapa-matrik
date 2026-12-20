@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4050",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4050",
+ "signature": "N O Z Modřice 1771–1807, kniha č. 1357",
+ "parish": "Modřice",
+ "records": {
+  "N": "1807",
+  "O": "1807"
+ },
+ "points": [
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1789,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 93,
+   "type": "O",
+   "year": 1774,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

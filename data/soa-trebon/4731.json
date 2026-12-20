@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4731",
+ "url": "https://digi.ceskearchivy.cz/4731",
+ "signature": "Kardašova Řečice 13",
+ "parish": "Kardašova Řečice",
+ "records": {
+  "N": "1785–1814",
+  "O": "1785–1814",
+  "Z": "1785–1814"
+ },
+ "points": [
+  {
+   "scan": 1,
+   "type": "O",
+   "year": 1785,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1801,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1813,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1785,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1796,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1801,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1809,
+   "year_to": 1814,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

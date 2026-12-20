@@ -8,8 +8,8 @@
  "parish": "Týniště nad",
  "records": {
   "O": "1754–1768",
-  "N": "1754–1767",
-  "Z": "1758–1765"
+  "N": "1754–1768",
+  "Z": "1758–1767"
  },
  "points": [
   {
@@ -41,6 +41,20 @@
    "by": "matriky-index"
   },
   {
+   "scan": 26,
+   "type": "N",
+   "year": 1756,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1757,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
    "scan": 33,
    "type": "N",
    "year": 1757,
@@ -52,6 +66,13 @@
    "type": "N",
    "year": 1758,
    "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1759,
+   "months": "II",
    "by": "matriky-index"
   },
   {
@@ -76,6 +97,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 59,
+   "type": "N",
+   "year": 1760,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
    "scan": 62,
    "type": "N",
    "year": 1760,
@@ -87,6 +115,13 @@
    "type": "N",
    "year": 1760,
    "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1760,
+   "months": "XII",
    "by": "matriky-index"
   },
   {
@@ -127,6 +162,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 91,
+   "type": "N",
+   "year": 1763,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
    "scan": 92,
    "type": "N",
    "year": 1763,
@@ -141,6 +183,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 98,
+   "type": "N",
+   "year": 1763,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 100,
    "type": "N",
    "year": 1763,
@@ -152,6 +201,13 @@
    "type": "N",
    "year": 1764,
    "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1764,
+   "months": "VIII",
    "by": "matriky-index"
   },
   {
@@ -179,6 +235,13 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 124,
+   "type": "N",
+   "year": 1766,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
    "scan": 125,
    "type": "N",
    "year": 1766,
@@ -193,10 +256,24 @@
    "by": "matriky-index"
   },
   {
+   "scan": 134,
+   "type": "N",
+   "year": 1767,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
    "scan": 135,
    "type": "N",
    "year": 1767,
    "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1768,
+   "months": "III",
    "by": "matriky-index"
   },
   {
@@ -216,10 +293,24 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 152,
+   "type": "O",
+   "year": 1756,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
    "scan": 154,
    "type": "O",
    "year": 1757,
    "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 162,
+   "type": "O",
+   "year": 1758,
+   "months": "X",
    "by": "matriky-index"
   },
   {
@@ -230,10 +321,31 @@
    "by": "matriky-index"
   },
   {
+   "scan": 170,
+   "type": "O",
+   "year": 1759,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 171,
+   "type": "O",
+   "year": 1759,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 179,
    "type": "O",
    "year": 1762,
    "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 182,
+   "type": "O",
+   "year": 1763,
+   "months": "V",
    "by": "matriky-index"
   },
   {
@@ -250,6 +362,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 193,
+   "type": "O",
+   "year": 1765,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
    "scan": 195,
    "type": "O",
    "year": 1765,
@@ -260,6 +379,20 @@
    "scan": 204,
    "type": "O",
    "year": 1767,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 205,
+   "type": "O",
+   "year": 1767,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 212,
+   "type": "O",
+   "year": 1768,
    "months": "VII",
    "by": "matriky-index"
   },
@@ -278,6 +411,20 @@
    "by": "matriky-index"
   },
   {
+   "scan": 244,
+   "type": "Z",
+   "year": 1759,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 247,
+   "type": "Z",
+   "year": 1760,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
    "scan": 254,
    "type": "Z",
    "year": 1761,
@@ -289,6 +436,12 @@
    "type": "Z",
    "year": 1762,
    "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 261,
+   "type": "Z",
+   "year": 1762,
    "by": "matriky-index"
   },
   {
@@ -306,6 +459,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 271,
+   "type": "Z",
+   "year": 1764,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
    "scan": 272,
    "type": "Z",
    "year": 1764,
@@ -320,10 +480,23 @@
    "by": "matriky-index"
   },
   {
+   "scan": 277,
+   "type": "Z",
+   "year": 1765,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
    "scan": 278,
    "type": "Z",
    "year": 1765,
    "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 292,
+   "type": "Z",
+   "year": 1767,
    "by": "matriky-index"
   }
  ],

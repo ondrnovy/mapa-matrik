@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4188",
+ "url": "https://digi.ceskearchivy.cz/4188",
+ "signature": "O Chvalšiny 1749–1802, kniha 6",
+ "parish": "O Chvalšiny",
+ "records": {
+  "O": "1749–1802"
+ },
+ "points": [
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1778,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

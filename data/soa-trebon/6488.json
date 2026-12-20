@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6488",
+ "url": "https://digi.ceskearchivy.cz/6488",
+ "signature": "Pluhův Žďár 2",
+ "parish": "Pluhův Žďár",
+ "records": {
+  "N": "1756–1788",
+  "O": "1756–1788"
+ },
+ "points": [
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1780,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1769,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

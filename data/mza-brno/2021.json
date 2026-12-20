@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2021",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2021",
+ "signature": "N Šaratice 1825–1856, kniha č. 13185",
+ "parish": "Šaratice",
+ "records": {
+  "N": "1856"
+ },
+ "points": [
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1833,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 248,
+   "type": "N",
+   "year": 1841,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

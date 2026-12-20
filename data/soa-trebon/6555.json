@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6555",
+ "url": "https://digi.ceskearchivy.cz/6555",
+ "signature": "O Pohoří 1808–1858, kniha 10",
+ "parish": "O Pohoří",
+ "records": {
+  "O": "1808–1858"
+ },
+ "points": [
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1823,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

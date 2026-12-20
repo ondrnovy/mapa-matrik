@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4491",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4491",
+ "signature": "N O Z Újezd u Brna 1695–1723, kniha č. 2009",
+ "parish": "Újezd u Brna",
+ "records": {
+  "N": "1695–1723",
+  "O": "1695–1723"
+ },
+ "points": [
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1719,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1711,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1715,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1720,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

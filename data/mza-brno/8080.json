@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8080",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8080",
+ "signature": "N O Z Brno-Zábrdovice 1730–1770, kniha č. 17238",
+ "parish": "Brno-Zábrdovice",
+ "records": {
+  "O": "1723–1770"
+ },
+ "points": [
+  {
+   "scan": 147,
+   "type": "O",
+   "year": 1746,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 161,
+   "type": "O",
+   "year": 1758,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 165,
+   "type": "O",
+   "year": 1761,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 171,
+   "type": "O",
+   "year": 1766,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4049",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4049",
+ "signature": "N O Z Modřice 1731–1770, kniha č. 1356",
+ "parish": "Modřice",
+ "records": {
+  "N": "1770",
+  "O": "1770"
+ },
+ "points": [
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1756,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 170,
+   "type": "O",
+   "year": 1741,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

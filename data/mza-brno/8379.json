@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8379",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8379",
+ "signature": "N Tuřany 1844–1856, kniha č. 17722",
+ "parish": "Tuřany",
+ "records": {
+  "N": "1772–1856"
+ },
+ "points": [
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1846,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1851,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1852,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1854,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

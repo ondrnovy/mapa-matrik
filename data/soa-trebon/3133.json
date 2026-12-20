@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3133",
+ "url": "https://digi.ceskearchivy.cz/3133",
+ "signature": "Deštná 10",
+ "parish": "Deštná",
+ "records": {
+  "O": "1784–1817"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1788,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1790,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1809,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1796,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3136",
+ "url": "https://digi.ceskearchivy.cz/3136",
+ "signature": "Deštná 13",
+ "parish": "Deštná",
+ "records": {
+  "O": "1882–1901"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1882,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1892,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 126,
+   "type": "O",
+   "year": 1897,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

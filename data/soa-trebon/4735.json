@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4735",
+ "url": "https://digi.ceskearchivy.cz/4735",
+ "signature": "Kardašova Řečice 17",
+ "parish": "Kardašova Řečice",
+ "records": {
+  "N": "1839–1850"
+ },
+ "points": [
+  {
+   "scan": 212,
+   "type": "N",
+   "year": 1847,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2466",
+ "url": "https://digi.ceskearchivy.cz/2466",
+ "signature": "N 1687–1740, O 1691–1739, Z 1687–1740 Brloh, kniha 3",
+ "parish": "N",
+ "records": {
+  "N": "1687–1740",
+  "O": "1687–1740"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1688,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1717,
+   "months": "X–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1727,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1728,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1730,
+   "months": "XI–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1732,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1734,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1736,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 151,
+   "type": "N",
+   "year": 1737,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 185,
+   "type": "O",
+   "year": 1722,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 186,
+   "type": "O",
+   "year": 1723,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 190,
+   "type": "O",
+   "year": 1725,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 196,
+   "type": "O",
+   "year": 1727,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 197,
+   "type": "O",
+   "year": 1728,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 205,
+   "type": "O",
+   "year": 1734,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

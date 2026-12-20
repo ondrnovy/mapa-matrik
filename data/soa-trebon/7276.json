@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7276",
+ "url": "https://digi.ceskearchivy.cz/7276",
+ "signature": "Soběslav 5",
+ "parish": "Soběslav",
+ "records": {
+  "O": "1770–1789"
+ },
+ "points": [
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1782,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

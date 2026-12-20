@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2089",
+ "url": "https://digi.ceskearchivy.cz/2089",
+ "signature": "N, O, Z Bělčice 1715–1735, kniha 2",
+ "parish": "N",
+ "records": {
+  "N": "1715–1735",
+  "O": "1715–1735",
+  "Z": "1715–1735"
+ },
+ "points": [
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1732,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1729,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 182,
+   "type": "Z",
+   "year": 1734,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

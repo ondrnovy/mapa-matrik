@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4328",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4328",
+ "signature": "Bubovice 01",
+ "parish": "Bubovice",
+ "records": {
+  "N": "1639–1688"
+ },
+ "points": [
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1680,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

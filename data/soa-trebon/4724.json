@@ -1,0 +1,154 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4724",
+ "url": "https://digi.ceskearchivy.cz/4724",
+ "signature": "Kardašova Řečice 6",
+ "parish": "Kardašova Řečice",
+ "records": {
+  "N": "1750–1769",
+  "O": "1750–1769",
+  "Z": "1750–1769"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1750,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1751,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1751,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1753,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1761,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1762,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 203,
+   "type": "O",
+   "year": 1757,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 209,
+   "type": "O",
+   "year": 1759,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 217,
+   "type": "O",
+   "year": 1762,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 228,
+   "type": "O",
+   "year": 1766,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 245,
+   "type": "Z",
+   "year": 1753,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 266,
+   "type": "Z",
+   "year": 1761,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 267,
+   "type": "Z",
+   "year": 1761,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 275,
+   "type": "Z",
+   "year": 1763,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 276,
+   "type": "Z",
+   "year": 1763,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 282,
+   "type": "Z",
+   "year": 1764,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 289,
+   "type": "Z",
+   "year": 1765,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 304,
+   "type": "Z",
+   "year": 1768,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 309,
+   "type": "Z",
+   "year": 1769,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

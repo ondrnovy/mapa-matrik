@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2216",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2216",
+ "signature": "N Trstěnice 1784–1828, kniha č. 14733",
+ "parish": "Trstěnice",
+ "records": {
+  "N": "1828"
+ },
+ "points": [
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1795,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1809,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1819,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1820,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1786,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

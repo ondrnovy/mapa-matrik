@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4872",
+ "url": "https://digi.ceskearchivy.cz/4872",
+ "signature": "Kostelní Radouň 19",
+ "parish": "Kostelní Radouň",
+ "records": {
+  "N": "1679–1901"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1703,
+   "year_to": 1705,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1711,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1715,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1736,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1741,
+   "year_to": 1743,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1770,
+   "year_to": 1773,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

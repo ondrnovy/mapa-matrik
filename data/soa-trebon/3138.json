@@ -1,0 +1,152 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3138",
+ "url": "https://digi.ceskearchivy.cz/3138",
+ "signature": "Deštná 15",
+ "parish": "Deštná",
+ "records": {
+  "Z": "1774–1846"
+ },
+ "points": [
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1781,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1802,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1812,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1812,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1812,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1815,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1815,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1817,
+   "months": "IV–V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1818,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 129,
+   "type": "Z",
+   "year": 1823,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1824,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 157,
+   "type": "Z",
+   "year": 1829,
+   "months": "VII–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1830,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 161,
+   "type": "Z",
+   "year": 1830,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 168,
+   "type": "Z",
+   "year": 1832,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 203,
+   "type": "Z",
+   "year": 1841,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 207,
+   "type": "Z",
+   "year": 1842,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 210,
+   "type": "Z",
+   "year": 1843,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 211,
+   "type": "Z",
+   "year": 1844,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

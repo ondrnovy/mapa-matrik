@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3131",
+ "url": "https://digi.ceskearchivy.cz/3131",
+ "signature": "Deštná 8",
+ "parish": "Deštná",
+ "records": {
+  "N": "1885–1898"
+ },
+ "points": [
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1886,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 191,
+   "type": "N",
+   "year": 1893,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

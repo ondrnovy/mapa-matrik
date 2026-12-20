@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7475",
+ "url": "https://digi.ceskearchivy.cz/7475",
+ "signature": "Stráž nad Nežárkou 7",
+ "parish": "Stráž nad Nežárkou",
+ "records": {
+  "N": "1740–1773"
+ },
+ "points": [
+  {
+   "scan": 196,
+   "type": "N",
+   "year": 1758,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 332,
+   "type": "N",
+   "year": 1765,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 335,
+   "type": "N",
+   "year": 1765,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

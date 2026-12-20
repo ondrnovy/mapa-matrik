@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3596",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3596",
+ "signature": "N Sebranice 1784–1835, kniha č. 761",
+ "parish": "Sebranice",
+ "records": {
+  "N": "1784–1835"
+ },
+ "points": [
+  {
+   "scan": 213,
+   "type": "N",
+   "year": 1800,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 234,
+   "type": "N",
+   "year": 1828,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 243,
+   "type": "N",
+   "year": 1794,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

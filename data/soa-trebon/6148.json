@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6148",
+ "url": "https://digi.ceskearchivy.cz/6148",
+ "signature": "NOZ Ondřejov",
+ "parish": "NOZ",
+ "records": {
+  "N": "1728–1786",
+  "O": "1728–1786",
+  "Z": "1728–1786"
+ },
+ "points": [
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1763,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 209,
+   "type": "O",
+   "year": 1762,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 230,
+   "type": "O",
+   "year": 1784,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 273,
+   "type": "Z",
+   "year": 1765,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 303,
+   "type": "Z",
+   "year": 1784,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

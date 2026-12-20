@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8388",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8388",
+ "signature": "O Tuřany 1853–1871, kniha č. 17735",
+ "parish": "Tuřany",
+ "records": {
+  "O": "1773–1871"
+ },
+ "points": [
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1861,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 107,
+   "type": "O",
+   "year": 1857,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

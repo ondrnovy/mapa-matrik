@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4103",
+ "url": "https://digi.ceskearchivy.cz/4103",
+ "signature": "Choustník 9",
+ "parish": "Choustník",
+ "records": {
+  "Z": "1804–1821"
+ },
+ "points": [
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1810,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

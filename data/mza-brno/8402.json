@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8402",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8402",
+ "signature": "N Brno-Žebětín 1784–1828, kniha č. 17757",
+ "parish": "Brno-Žebětín",
+ "records": {
+  "N": "1775–1828"
+ },
+ "points": [
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1817,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

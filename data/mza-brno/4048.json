@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4048",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4048",
+ "signature": "N O Z Modřice 1647–1730",
+ "parish": "Modřice",
+ "records": {
+  "N": "1730",
+  "O": "1730"
+ },
+ "points": [
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1683,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1717,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1718,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 253,
+   "type": "O",
+   "year": 1679,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 255,
+   "type": "O",
+   "year": 1701,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 256,
+   "type": "O",
+   "year": 1714,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

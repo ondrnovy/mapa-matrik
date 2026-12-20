@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8385",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8385",
+ "signature": "N Tuřany 1900–1908, kniha č. 17727",
+ "parish": "Tuřany",
+ "records": {
+  "N": "1772–1908"
+ },
+ "points": [
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1906,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 248,
+   "type": "N",
+   "year": 1907,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

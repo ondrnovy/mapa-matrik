@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4078",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4078",
+ "signature": "Borek 09",
+ "parish": "Borek",
+ "records": {
+  "N": "1845–1853"
+ },
+ "points": [
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1849,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

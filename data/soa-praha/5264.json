@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5264",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5264",
+ "signature": "Drahenice 04",
+ "parish": "Drahenice",
+ "records": {
+  "N": "1830–1904"
+ },
+ "points": [
+  {
+   "scan": 219,
+   "type": "N",
+   "year": 1850,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 229,
+   "type": "N",
+   "year": 1871,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 243,
+   "type": "N",
+   "year": 1891,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 244,
+   "type": "N",
+   "year": 1892,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 251,
+   "type": "N",
+   "year": 1900,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

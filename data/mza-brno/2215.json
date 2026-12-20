@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2215",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2215",
+ "signature": "N Trstěnice 1779–1788, kniha č. 14732",
+ "parish": "Trstěnice",
+ "records": {
+  "N": "1788"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1780,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

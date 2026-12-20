@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3143",
+ "url": "https://digi.ceskearchivy.cz/3143",
+ "signature": "Deštná 20",
+ "parish": "Deštná",
+ "records": {
+  "Z": "1904–1927"
+ },
+ "points": [
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1907,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1908,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1910,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1919,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

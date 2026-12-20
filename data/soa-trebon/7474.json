@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7474",
+ "url": "https://digi.ceskearchivy.cz/7474",
+ "signature": "Stráž nad Nežárkou 6",
+ "parish": "Stráž nad Nežárkou",
+ "records": {
+  "N": "1716–1745",
+  "O": "1716–1745",
+  "Z": "1716–1745"
+ },
+ "points": [
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1720,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1723,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1723,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1724,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1725,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1728,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 239,
+   "type": "O",
+   "year": 1717,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 240,
+   "type": "O",
+   "year": 1718,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 243,
+   "type": "O",
+   "year": 1719,
+   "months": "X–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 275,
+   "type": "O",
+   "year": 1730,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 335,
+   "type": "O",
+   "year": 1744,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 362,
+   "type": "Z",
+   "year": 1730,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 367,
+   "type": "Z",
+   "year": 1732,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

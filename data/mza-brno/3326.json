@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3326",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3326",
+ "signature": "NOZ Letovice 1699–1728, kniha č. 469",
+ "parish": "NOZ Letovice",
+ "records": {
+  "N": "1699–1728",
+  "O": "1699–1728"
+ },
+ "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1701,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1709,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 214,
+   "type": "O",
+   "year": 1706,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5609",
+ "url": "https://digi.ceskearchivy.cz/5609",
+ "signature": "Mirovice 6",
+ "parish": "Mirovice",
+ "records": {
+  "N": "1803–1825"
+ },
+ "points": [
+  {
+   "scan": 256,
+   "type": "N",
+   "year": 1824,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4856",
+ "url": "https://digi.ceskearchivy.cz/4856",
+ "signature": "Kostelní Radouň 3",
+ "parish": "Kostelní Radouň",
+ "records": {
+  "Z": "1776–1785"
+ },
+ "points": [
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1781,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

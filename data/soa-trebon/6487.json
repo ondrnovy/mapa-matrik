@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6487",
+ "url": "https://digi.ceskearchivy.cz/6487",
+ "signature": "Pluhův Žďár 1",
+ "parish": "Pluhův Žďár",
+ "records": {
+  "N": "1697–1755",
+  "O": "1697–1755"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1698,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1723,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1748,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1722,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

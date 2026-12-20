@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4340",
+ "url": "https://digi.ceskearchivy.cz/4340",
+ "signature": "Jindřichův Hradec 3",
+ "parish": "Jindřichův Hradec",
+ "records": {
+  "N": "1743–1754"
+ },
+ "points": [
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1745,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

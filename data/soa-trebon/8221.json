@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8221",
+ "url": "https://digi.ceskearchivy.cz/8221",
+ "signature": "Veselí nad Lužnicí 4",
+ "parish": "Veselí nad Lužnicí",
+ "records": {
+  "N": "1733–1772"
+ },
+ "points": [
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1739,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

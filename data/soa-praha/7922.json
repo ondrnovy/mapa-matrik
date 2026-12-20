@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7922",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7922",
+ "signature": "Liteň 10",
+ "parish": "Liteň",
+ "records": {
+  "N": "1834–1845"
+ },
+ "points": [
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1834,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

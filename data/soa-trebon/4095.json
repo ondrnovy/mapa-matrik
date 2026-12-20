@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4095",
+ "url": "https://digi.ceskearchivy.cz/4095",
+ "signature": "Choustník 1",
+ "parish": "Choustník",
+ "records": {
+  "N": "1755–1775"
+ },
+ "points": [
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1764,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1766,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1768,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

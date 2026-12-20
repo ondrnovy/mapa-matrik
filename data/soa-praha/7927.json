@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7927",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7927",
+ "signature": "Liteň 15",
+ "parish": "Liteň",
+ "records": {
+  "O": "1821–1837"
+ },
+ "points": [
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1826,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}

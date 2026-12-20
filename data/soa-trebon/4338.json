@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4338",
+ "url": "https://digi.ceskearchivy.cz/4338",
+ "signature": "Jindřichův Hradec 1",
+ "parish": "Jindřichův Hradec",
+ "records": {
+  "N": "1705–1724"
+ },
+ "points": [
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1714,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-20"
+  }
+ ]
+}
