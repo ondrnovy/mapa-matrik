@@ -33,20 +33,6 @@
    "by": "matriky-index"
   },
   {
-   "scan": 126,
-   "type": "O",
-   "year": 1748,
-   "months": "II",
-   "by": "matriky-index"
-  },
-  {
-   "scan": 151,
-   "type": "O",
-   "year": 1762,
-   "months": "XI",
-   "by": "matriky-index"
-  },
-  {
    "scan": 115,
    "type": "N",
    "year": 1768,
@@ -54,11 +40,25 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 126,
+   "type": "O",
+   "year": 1748,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
    "scan": 143,
    "type": "O",
    "year": 1759,
    "months": "XI",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 151,
+   "type": "O",
+   "year": 1762,
+   "months": "XI",
+   "by": "matriky-index"
   }
  ],
  "sources": [
