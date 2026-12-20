@@ -7,7 +7,9 @@
  "signature": "Letiny 08",
  "parish": "Letiny",
  "records": {
-  "N": "1690–1763"
+  "N": "1690–1764",
+  "O": "1759–1765",
+  "Z": "1731–1759"
  },
  "points": [
   {
@@ -281,6 +283,76 @@
    "type": "N",
    "year": 1763,
    "months": "VI–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1763,
+   "months": "IX–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1763,
+   "year_to": 1764,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1749,
+   "year_to": 1753,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 197,
+   "type": "O",
+   "year": 1759,
+   "year_to": 1760,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 203,
+   "type": "O",
+   "year": 1764,
+   "year_to": 1765,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 216,
+   "type": "Z",
+   "year": 1731,
+   "year_to": 1732,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 247,
+   "type": "Z",
+   "year": 1756,
+   "year_to": 1757,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 248,
+   "type": "Z",
+   "year": 1757,
+   "months": "VI–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 249,
+   "type": "Z",
+   "year": 1758,
+   "months": "I–VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 250,
+   "type": "Z",
+   "year": 1758,
+   "year_to": 1759,
    "by": "matriky-index"
   }
  ],
