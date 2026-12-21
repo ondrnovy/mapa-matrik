@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "district": "Blansko",
+ "order": "mixed",
+ "parish": "Sebranice",
+ "places": [
+  "Sebranice",
+  "Voděrady",
+  "Újezd u Kunštátu",
+  "Nýrov",
+  "Klevetov",
+  "Sasina"
+ ],
+ "place_codes": {
+  "Sebranice": 146404,
+  "Voděrady": 184241,
+  "Nýrov": 108413,
+  "Klevetov": 80705,
+  "Sasina": 160938
+ },
+ "portal": "actapublica",
+ "portal_id": "15411",
+ "records": {
+  "iO": "1784–1943"
+ },
+ "signature": "777",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/15411",
+ "points": [
+  {
+   "scan": 51,
+   "type": "iO",
+   "year": 1784,
+   "year_to": 1835,
+   "letters": "T",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 52,
+   "type": "iO",
+   "year": 1835,
+   "year_to": 1942,
+   "letters": "T",
+   "note": "konec písmene T; sloupec nevěst končí 1818, 1819–1942 jen ženichové",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 53,
+   "type": "iO",
+   "year": 1787,
+   "year_to": 1929,
+   "letters": "U",
+   "note": "vlevo prázdno, vpravo písmeno U",
+   "by": "zajdliklukas"
+  }
+ ],
+ "sources": [
+  {
+   "by": "zajdliklukas",
+   "date": "2026-12-21"
+  }
+ ]
+}
