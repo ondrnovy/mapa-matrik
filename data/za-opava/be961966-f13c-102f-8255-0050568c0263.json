@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be961966-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be961966-f13c-102f-8255-0050568c0263",
+ "signature": "Ch VII 2",
+ "parish": "Měrotín",
+ "district": "Olomouc",
+ "places": [
+  "Měrotín",
+  "Hradečná",
+  "Kovářov",
+  "Měník",
+  "Mladeč",
+  "Nová Ves",
+  "Pateřín",
+  "Savín",
+  "Slavětín",
+  "Střemeníčko"
+ ],
+ "place_codes": {
+  "Měrotín": 96849,
+  "Hradečná": 3972,
+  "Kovářov": 71480,
+  "Měník": 145602,
+  "Mladeč": 96857,
+  "Nová Ves": 37184,
+  "Pateřín": 3981,
+  "Savín": 146145,
+  "Slavětín": 150011,
+  "Střemeníčko": 157503
+ },
+ "records": {
+  "N": "1743–1784",
+  "Z": "1743–1784",
+  "O": "1743–1784"
+ },
+ "sources": [
+  {
+   "by": "santicz88",
+   "date": "2026-12-21"
+  }
+ ],
+ "points": [
+  {
+   "scan": 261,
+   "type": "N",
+   "year": 1776,
+   "by": "santicz88"
+  },
+  {
+   "scan": 373,
+   "type": "O",
+   "year": 1766,
+   "by": "santicz88"
+  },
+  {
+   "scan": 381,
+   "type": "O",
+   "year": 1769,
+   "by": "santicz88"
+  }
+ ]
+}

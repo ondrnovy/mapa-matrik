@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be893c1e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be893c1e-f13c-102f-8255-0050568c0263",
+ "signature": "Ka VI 1",
+ "parish": "Stonava",
+ "district": "Karviná",
+ "places": [
+  "Stonava"
+ ],
+ "place_codes": {
+  "Stonava": 155632
+ },
+ "records": {
+  "N": "1855–1867",
+  "Z": "1855–1867",
+  "O": "1855–1867"
+ },
+ "scans": 87,
+ "sources": [
+  {
+   "by": "santicz88",
+   "date": "2026-12-21"
+  }
+ ],
+ "points": [
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1862,
+   "by": "santicz88"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1864,
+   "by": "santicz88"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1861,
+   "by": "santicz88"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1863,
+   "by": "santicz88"
+  }
+ ]
+}

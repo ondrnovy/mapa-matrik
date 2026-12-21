@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be9374f4-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be9374f4-f13c-102f-8255-0050568c0263",
+ "signature": "Ší VII 4",
+ "parish": "Jedlí",
+ "district": "Šumperk",
+ "places": [
+  "Drozdov",
+  "Jedlí",
+  "Svébohov",
+  "Václavov"
+ ],
+ "place_codes": {
+  "Drozdov": 32611,
+  "Jedlí": 58076,
+  "Svébohov": 160288,
+  "Václavov": 176001
+ },
+ "records": {
+  "N": "1785–1828",
+  "iN": "1785–1828"
+ },
+ "scans": 329,
+ "sources": [
+  {
+   "by": "santicz88",
+   "date": "2026-12-21"
+  }
+ ],
+ "points": [
+  {
+   "scan": 177,
+   "type": "N",
+   "year": 1785,
+   "by": "santicz88"
+  },
+  {
+   "scan": 213,
+   "type": "N",
+   "year": 1825,
+   "by": "santicz88"
+  }
+ ]
+}

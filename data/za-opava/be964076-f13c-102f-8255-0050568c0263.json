@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be964076-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be964076-f13c-102f-8255-0050568c0263",
+ "signature": "Ch IV 2",
+ "parish": "Chudobín",
+ "district": "Olomouc",
+ "places": [
+  "Chudobín",
+  "Nasobůrky",
+  "Nová Ves",
+  "Sobáčov",
+  "Víska"
+ ],
+ "place_codes": {
+  "Chudobín": 37150,
+  "Nasobůrky": 37176,
+  "Nová Ves": 37184,
+  "Sobáčov": 96865,
+  "Víska": 37192
+ },
+ "records": {
+  "N": "1790–1824"
+ },
+ "sources": [
+  {
+   "by": "santicz88",
+   "date": "2026-12-21"
+  }
+ ],
+ "points": [
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1815,
+   "by": "santicz88"
+  }
+ ]
+}

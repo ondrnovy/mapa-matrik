@@ -34,6 +34,50 @@
    "type": "O",
    "year": 1758,
    "by": "xerus"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1720,
+   "place": "Myslechovice",
+   "by": "santicz88"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1724,
+   "place": "Myslechovice",
+   "by": "santicz88"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1735,
+   "year_to": 1739,
+   "place": "Myslechovice",
+   "by": "santicz88"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1746,
+   "place": "Myslechovice",
+   "by": "santicz88"
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1751,
+   "year_to": 1753,
+   "place": "Myslechovice",
+   "by": "santicz88"
+  },
+  {
+   "scan": 92,
+   "type": "O",
+   "year": 1739,
+   "place": "Chudobín",
+   "by": "santicz88"
   }
  ],
  "sources": [
@@ -44,6 +88,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "santicz88",
+   "date": "2026-12-21"
   }
  ]
 }

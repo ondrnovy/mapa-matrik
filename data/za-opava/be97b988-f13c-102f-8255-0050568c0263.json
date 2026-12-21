@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be97b988-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be97b988-f13c-102f-8255-0050568c0263",
+ "signature": "Zá VIII 6",
+ "parish": "Rohle",
+ "district": "Šumperk",
+ "places": [
+  "Benkov",
+  "Dlouhomilov",
+  "Dolní Olešná",
+  "Horní Olešná",
+  "Janoslavice",
+  "Kamenná",
+  "Nedvězí",
+  "Obědné",
+  "Rohle"
+ ],
+ "place_codes": {
+  "Benkov": 26638,
+  "Dlouhomilov": 26646,
+  "Janoslavice": 56855,
+  "Kamenná": 62782,
+  "Nedvězí": 102369,
+  "Obědné": 82856,
+  "Rohle": 140422
+ },
+ "records": {
+  "O": "1721–1785",
+  "iO": "1721–1785"
+ },
+ "scans": 156,
+ "sources": [
+  {
+   "by": "santicz88",
+   "date": "2026-12-21"
+  }
+ ],
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1723,
+   "by": "santicz88"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1744,
+   "by": "santicz88"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1778,
+   "by": "santicz88"
+  }
+ ]
+}

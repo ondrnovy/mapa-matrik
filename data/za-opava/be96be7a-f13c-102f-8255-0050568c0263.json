@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be96be7a-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be96be7a-f13c-102f-8255-0050568c0263",
+ "signature": "D XII 18",
+ "parish": "Tovačov",
+ "district": "Olomouc",
+ "places": [
+  "Věrovany"
+ ],
+ "place_codes": {
+  "Věrovany": 180262
+ },
+ "records": {
+  "N": "1784–1841",
+  "iN": "1784–1841"
+ },
+ "scans": 289,
+ "sources": [
+  {
+   "by": "santicz88",
+   "date": "2026-12-21"
+  }
+ ],
+ "points": [
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1805,
+   "by": "santicz88"
+  },
+  {
+   "scan": 183,
+   "type": "N",
+   "year": 1827,
+   "by": "santicz88"
+  }
+ ]
+}

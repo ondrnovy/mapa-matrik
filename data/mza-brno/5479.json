@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5479",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5479",
+ "signature": "N, O, Z Bohuslavice u Konice 1745–1803, kniha 8739",
+ "parish": "Bohuslavice",
+ "district": "Prostějov",
+ "places": [
+  "Bohuslavice"
+ ],
+ "place_codes": {
+  "Bohuslavice": 6491
+ },
+ "records": {
+  "N": "1745–1803",
+  "O": "1745–1803",
+  "Z": "1745–1803"
+ },
+ "scans": 404,
+ "sources": [
+  {
+   "by": "santicz88",
+   "date": "2026-12-21"
+  }
+ ],
+ "points": [
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1766,
+   "by": "santicz88"
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1781,
+   "by": "santicz88"
+  },
+  {
+   "scan": 253,
+   "type": "O",
+   "year": 1765,
+   "by": "santicz88"
+  },
+  {
+   "scan": 302,
+   "type": "Z",
+   "year": 1747,
+   "by": "santicz88"
+  },
+  {
+   "scan": 364,
+   "type": "Z",
+   "year": 1777,
+   "by": "santicz88"
+  }
+ ]
+}

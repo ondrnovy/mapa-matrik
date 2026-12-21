@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5781",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5781",
+ "signature": "N, O, Z Biskupice, Otonovice, Vítonice 1825–1874, kniha 9183",
+ "parish": "Kralice na Hané",
+ "district": "Prostějov",
+ "places": [
+  "Biskupice",
+  "Otonovice",
+  "Vítonice"
+ ],
+ "place_codes": {
+  "Biskupice": 4804,
+  "Otonovice": 48623
+ },
+ "records": {
+  "N": "1825–1874",
+  "O": "1825–1874",
+  "Z": "1825–1874"
+ },
+ "scans": 274,
+ "order": "by_village",
+ "sources": [
+  {
+   "by": "santicz88",
+   "date": "2026-12-21"
+  }
+ ],
+ "points": [
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1852,
+   "place": "Biskupice",
+   "by": "santicz88"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1826,
+   "place": "Biskupice",
+   "by": "santicz88"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1837,
+   "place": "Biskupice",
+   "by": "santicz88"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1854,
+   "place": "Biskupice",
+   "by": "santicz88"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1854,
+   "place": "Biskupice",
+   "by": "santicz88"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1865,
+   "place": "Biskupice",
+   "by": "santicz88"
+  }
+ ]
+}

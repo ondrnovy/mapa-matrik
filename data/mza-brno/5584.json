@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5584",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5584",
+ "signature": "N Dubany, Margelíkov, Vrbátky, Štětovice 1831–1900, kniha 8895",
+ "parish": "Dubany",
+ "district": "Prostějov",
+ "places": [
+  "Dubany",
+  "Margelíkov",
+  "Vrbátky",
+  "Štětovice"
+ ],
+ "place_codes": {
+  "Dubany": 185809,
+  "Vrbátky": 185825,
+  "Štětovice": 185817
+ },
+ "records": {
+  "N": "1831–1900"
+ },
+ "scans": 597,
+ "order": "by_village",
+ "sources": [
+  {
+   "by": "santicz88",
+   "date": "2026-12-21"
+  }
+ ],
+ "points": [
+  {
+   "scan": 172,
+   "type": "N",
+   "year": 1836,
+   "place": "Vrbátky",
+   "by": "santicz88"
+  }
+ ]
+}

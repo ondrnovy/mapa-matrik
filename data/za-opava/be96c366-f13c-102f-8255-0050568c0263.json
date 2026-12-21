@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be96c366-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be96c366-f13c-102f-8255-0050568c0263",
+ "signature": "D XII 15",
+ "parish": "Tovačov",
+ "district": "Prostějov",
+ "places": [
+  "Klopotovice"
+ ],
+ "place_codes": {
+  "Klopotovice": 66567
+ },
+ "records": {
+  "N": "1784–1848",
+  "iN": "1784–1848"
+ },
+ "scans": 157,
+ "sources": [
+  {
+   "by": "santicz88",
+   "date": "2026-12-21"
+  }
+ ],
+ "points": [
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1802,
+   "by": "santicz88"
+  }
+ ]
+}

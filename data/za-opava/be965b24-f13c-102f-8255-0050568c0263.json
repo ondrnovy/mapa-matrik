@@ -1,0 +1,89 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be965b24-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be965b24-f13c-102f-8255-0050568c0263",
+ "signature": "Ch I 4",
+ "parish": "Cholina",
+ "district": "Olomouc",
+ "places": [
+  "Cholina",
+  "Dubčany",
+  "Odrlice",
+  "Bílsko",
+  "Loučka",
+  "Myslechovice",
+  "Haňovice",
+  "Kluzov",
+  "Chudobín",
+  "Sobáčov",
+  "Nasobůrky",
+  "Víska",
+  "Chořelice",
+  "Rozvadovice"
+ ],
+ "place_codes": {
+  "Cholina": 52353,
+  "Dubčany": 52345,
+  "Odrlice": 147460,
+  "Bílsko": 4588,
+  "Loučka": 4600,
+  "Myslechovice": 37168,
+  "Haňovice": 37133,
+  "Kluzov": 413763,
+  "Chudobín": 37150,
+  "Sobáčov": 96865,
+  "Nasobůrky": 37176,
+  "Víska": 37192,
+  "Rozvadovice": 174335
+ },
+ "records": {
+  "N": "1720–1758"
+ },
+ "order": "by_village",
+ "sources": [
+  {
+   "by": "santicz88",
+   "date": "2026-12-21"
+  }
+ ],
+ "points": [
+  {
+   "scan": 157,
+   "type": "N",
+   "year": 1722,
+   "year_to": 1723,
+   "place": "Myslechovice",
+   "by": "santicz88"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1727,
+   "place": "Myslechovice",
+   "by": "santicz88"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1738,
+   "place": "Myslechovice",
+   "by": "santicz88"
+  },
+  {
+   "scan": 176,
+   "type": "N",
+   "year": 1753,
+   "place": "Myslechovice",
+   "by": "santicz88"
+  },
+  {
+   "scan": 241,
+   "type": "N",
+   "year": 1745,
+   "place": "Chudobín",
+   "by": "santicz88"
+  }
+ ]
+}

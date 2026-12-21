@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be94dd44-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be94dd44-f13c-102f-8255-0050568c0263",
+ "signature": "Mh III 7",
+ "parish": "Bouzov",
+ "district": "Olomouc",
+ "places": [
+  "Bouzov",
+  "Bezděkov",
+  "Blažov",
+  "Březina",
+  "Doly",
+  "Hvozdečko",
+  "Jeřmaň",
+  "Kadeřín",
+  "Kozov",
+  "Olešnice",
+  "Podolí",
+  "Střemeníčko",
+  "Svojanov"
+ ],
+ "place_codes": {
+  "Bouzov": 8699,
+  "Bezděkov": 8681,
+  "Blažov": 72010,
+  "Březina": 88668,
+  "Doly": 8702,
+  "Hvozdečko": 8711,
+  "Jeřmaň": 8729,
+  "Kadeřín": 72028,
+  "Kozov": 72036,
+  "Olešnice": 124290,
+  "Podolí": 124303,
+  "Střemeníčko": 157503,
+  "Svojanov": 72044
+ },
+ "records": {
+  "N": "1877–1904"
+ },
+ "scans": 484,
+ "order": "by_village",
+ "sources": [
+  {
+   "by": "santicz88",
+   "date": "2026-12-21"
+  }
+ ],
+ "points": [
+  {
+   "scan": 382,
+   "type": "N",
+   "year": 1883,
+   "place": "Olešnice",
+   "by": "santicz88"
+  }
+ ]
+}

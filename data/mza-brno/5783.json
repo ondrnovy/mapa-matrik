@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5783",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5783",
+ "signature": "N, O, Z farnost Kralice na Hané 1875–1878, kniha 9185",
+ "parish": "Kralice na Hané",
+ "district": "Prostějov",
+ "places": [
+  "Kralice na Hané",
+  "Biskupice"
+ ],
+ "place_codes": {
+  "Kralice na Hané": 72443,
+  "Biskupice": 4804
+ },
+ "records": {
+  "N": "1875–1878",
+  "O": "1875–1878",
+  "Z": "1875–1878"
+ },
+ "scans": 203,
+ "sources": [
+  {
+   "by": "santicz88",
+   "date": "2026-12-21"
+  }
+ ],
+ "points": [
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1878,
+   "by": "santicz88"
+  }
+ ]
+}

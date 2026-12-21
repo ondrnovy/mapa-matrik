@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be89295e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be89295e-f13c-102f-8255-0050568c0263",
+ "signature": "Ka II 19",
+ "parish": "Karviná",
+ "district": "Karviná",
+ "places": [
+  "Karviná",
+  "Albrechtice",
+  "Solca",
+  "Stonava"
+ ],
+ "place_codes": {
+  "Albrechtice": 124,
+  "Stonava": 155632
+ },
+ "records": {
+  "O": "1814–1852"
+ },
+ "scans": 105,
+ "order": "by_village",
+ "sources": [
+  {
+   "by": "santicz88",
+   "date": "2026-12-21"
+  }
+ ],
+ "points": [
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1829,
+   "place": "Stonava",
+   "by": "santicz88"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1834,
+   "place": "Stonava",
+   "by": "santicz88"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1835,
+   "place": "Stonava",
+   "by": "santicz88"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1844,
+   "place": "Stonava",
+   "by": "santicz88"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1828,
+   "place": "Albrechtice",
+   "by": "santicz88"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1836,
+   "place": "Albrechtice",
+   "by": "santicz88"
+  }
+ ]
+}

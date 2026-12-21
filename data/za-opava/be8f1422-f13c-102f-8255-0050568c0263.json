@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8f1422-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8f1422-f13c-102f-8255-0050568c0263",
+ "signature": "Ka VI 3",
+ "parish": "Stonava",
+ "district": "Karviná",
+ "places": [
+  "Stonava"
+ ],
+ "place_codes": {
+  "Stonava": 155632
+ },
+ "records": {
+  "N": "1893–1900",
+  "iN": "1893–1900"
+ },
+ "scans": 122,
+ "sources": [
+  {
+   "by": "santicz88",
+   "date": "2026-12-21"
+  }
+ ],
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1893,
+   "by": "santicz88"
+  }
+ ]
+}

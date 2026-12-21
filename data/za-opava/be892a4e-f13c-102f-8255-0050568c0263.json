@@ -11,6 +11,20 @@
  },
  "points": [
   {
+   "scan": 136,
+   "type": "Z",
+   "year": 1799,
+   "place": "Stonava",
+   "by": "santicz88"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1799,
+   "place": "Stonava",
+   "by": "santicz88"
+  },
+  {
    "scan": 167,
    "type": "Z",
    "year": 1834,
@@ -23,12 +37,38 @@
    "year": 1836,
    "months": "VII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 181,
+   "type": "Z",
+   "year": 1847,
+   "year_to": 1848,
+   "place": "Stonava",
+   "by": "santicz88"
+  },
+  {
+   "scan": 223,
+   "type": "Z",
+   "year": 1837,
+   "place": "Albrechtice",
+   "by": "santicz88"
+  },
+  {
+   "scan": 228,
+   "type": "Z",
+   "year": 1843,
+   "place": "Albrechtice",
+   "by": "santicz88"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "santicz88",
+   "date": "2026-12-21"
   }
  ]
 }

@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be88b280-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be88b280-f13c-102f-8255-0050568c0263",
+ "signature": "F VIII 4",
+ "parish": "Petrovice u Karviné",
+ "district": "Karviná",
+ "places": [
+  "Petrovice u Karviné",
+  "Prstná",
+  "Závada"
+ ],
+ "place_codes": {
+  "Petrovice u Karviné": 120359,
+  "Prstná": 120367,
+  "Závada": 120375
+ },
+ "records": {
+  "N": "1797–1852"
+ },
+ "scans": 216,
+ "sources": [
+  {
+   "by": "santicz88",
+   "date": "2026-12-21"
+  }
+ ],
+ "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1807,
+   "by": "santicz88"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1810,
+   "by": "santicz88"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1811,
+   "by": "santicz88"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1813,
+   "by": "santicz88"
+  }
+ ]
+}

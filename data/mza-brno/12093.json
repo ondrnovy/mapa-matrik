@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "12093",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/12093",
+ "signature": "O Plumlov 1907–1947, kniha 9488",
+ "parish": "Plumlov",
+ "district": "Prostějov",
+ "places": [
+  "Plumlov"
+ ],
+ "place_codes": {
+  "Plumlov": 121967
+ },
+ "records": {
+  "O": "1907–1947"
+ },
+ "sources": [
+  {
+   "by": "santicz88",
+   "date": "2026-12-21"
+  }
+ ],
+ "points": [
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1938,
+   "by": "santicz88"
+  }
+ ]
+}

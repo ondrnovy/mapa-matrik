@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5484",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5484",
+ "signature": "N Bohuslavice u Konice 1856–1887, kniha 8744",
+ "parish": "Bohuslavice",
+ "district": "Prostějov",
+ "places": [
+  "Bohuslavice",
+  "Hvozd"
+ ],
+ "place_codes": {
+  "Bohuslavice": 6491,
+  "Hvozd": 50245
+ },
+ "records": {
+  "N": "1856–1887"
+ },
+ "scans": 251,
+ "order": "by_village",
+ "sources": [
+  {
+   "by": "santicz88",
+   "date": "2026-12-21"
+  }
+ ],
+ "points": [
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1856,
+   "place": "Hvozd",
+   "by": "santicz88"
+  }
+ ]
+}

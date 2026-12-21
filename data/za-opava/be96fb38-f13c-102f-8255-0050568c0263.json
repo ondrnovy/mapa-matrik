@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be96fb38-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be96fb38-f13c-102f-8255-0050568c0263",
+ "signature": "Č IX 1",
+ "parish": "Luká",
+ "district": "Olomouc",
+ "places": [
+  "Javoříčko",
+  "Luká",
+  "Veselíčko",
+  "Vojtěchov"
+ ],
+ "place_codes": {
+  "Javoříčko": 88676,
+  "Luká": 88684,
+  "Veselíčko": 88692
+ },
+ "records": {
+  "N": "1786–1806"
+ },
+ "scans": 60,
+ "sources": [
+  {
+   "by": "santicz88",
+   "date": "2026-12-21"
+  }
+ ],
+ "points": [
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1797,
+   "by": "santicz88"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1802,
+   "year_to": 1803,
+   "by": "santicz88"
+  }
+ ]
+}

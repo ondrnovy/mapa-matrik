@@ -13,6 +13,20 @@
  "order": "by_village",
  "points": [
   {
+   "scan": 111,
+   "type": "O",
+   "year": 1849,
+   "place": "Březina",
+   "by": "santicz88"
+  },
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1879,
+   "place": "Březina",
+   "by": "santicz88"
+  },
+  {
    "scan": 272,
    "type": "O",
    "year": 1849,
@@ -88,6 +102,10 @@
   {
    "by": "bammalus",
    "date": "2026-12-17"
+  },
+  {
+   "by": "santicz88",
+   "date": "2026-12-21"
   }
  ]
 }

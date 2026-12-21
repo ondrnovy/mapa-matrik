@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be97a704-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be97a704-f13c-102f-8255-0050568c0263",
+ "signature": "Zá IV 4",
+ "parish": "Dubicko",
+ "district": "Šumperk",
+ "places": [
+  "Bohuslavice",
+  "Brníčko",
+  "Dubicko",
+  "Hrabová",
+  "Lesnice",
+  "Strupšín",
+  "Třeština"
+ ],
+ "place_codes": {
+  "Bohuslavice": 6530,
+  "Brníčko": 9938,
+  "Dubicko": 33529,
+  "Hrabová": 46540,
+  "Lesnice": 80217,
+  "Strupšín": 157201,
+  "Třeština": 170798
+ },
+ "records": {
+  "N": "1784–1809",
+  "iN": "1784–1809"
+ },
+ "scans": 173,
+ "sources": [
+  {
+   "by": "santicz88",
+   "date": "2026-12-21"
+  }
+ ],
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1790,
+   "by": "santicz88"
+  }
+ ]
+}

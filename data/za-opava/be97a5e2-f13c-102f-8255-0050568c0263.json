@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be97a5e2-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be97a5e2-f13c-102f-8255-0050568c0263",
+ "signature": "Zá IV 2",
+ "parish": "Dubicko",
+ "district": "Šumperk",
+ "places": [
+  "Dubicko"
+ ],
+ "place_codes": {
+  "Dubicko": 33529
+ },
+ "records": {
+  "Z": "1695–1762",
+  "O": "1695–1762",
+  "N": "1695–1762"
+ },
+ "scans": 537,
+ "sources": [
+  {
+   "by": "santicz88",
+   "date": "2026-12-21"
+  }
+ ],
+ "points": [
+  {
+   "scan": 286,
+   "type": "O",
+   "year": 1748,
+   "by": "santicz88"
+  },
+  {
+   "scan": 478,
+   "type": "N",
+   "year": 1753,
+   "by": "santicz88"
+  }
+ ]
+}
