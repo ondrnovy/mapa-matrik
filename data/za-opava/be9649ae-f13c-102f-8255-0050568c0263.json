@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be9649ae-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be9649ae-f13c-102f-8255-0050568c0263",
+ "signature": "Ch II 12",
+ "records": {
+  "N": "1868–1910",
+  "Z": "1868–1910",
+  "O": "1868–1910"
+ },
+ "places": [
+  "Topolany"
+ ],
+ "parish": "Hněvotín pro",
+ "points": [
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1882,
+   "by": "atomioweb"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1884,
+   "by": "atomioweb"
+  },
+  {
+   "scan": 228,
+   "type": "Z",
+   "year": 1882,
+   "by": "atomioweb"
+  },
+  {
+   "scan": 241,
+   "type": "Z",
+   "year": 1894,
+   "by": "atomioweb"
+  }
+ ],
+ "sources": [
+  {
+   "by": "atomioweb",
+   "date": "2026-12-21"
+  }
+ ]
+}

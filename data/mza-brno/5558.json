@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5558",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5558",
+ "signature": "8860",
+ "records": {
+  "N": "1847–1875"
+ },
+ "places": [
+  "Drahany"
+ ],
+ "place_codes": {
+  "Drahany": 31526
+ },
+ "parish": "Drahany",
+ "points": [
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1868,
+   "by": "atomioweb"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1870,
+   "by": "atomioweb"
+  }
+ ],
+ "sources": [
+  {
+   "by": "atomioweb",
+   "date": "2026-12-21"
+  }
+ ]
+}

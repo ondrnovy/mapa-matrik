@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1814",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1814",
+ "signature": "13012",
+ "records": {
+  "N": "1845–1871"
+ },
+ "places": [
+  "Pustiměř"
+ ],
+ "place_codes": {
+  "Pustiměř": 136913
+ },
+ "parish": "Pustiměř po",
+ "points": [
+  {
+   "scan": 189,
+   "type": "N",
+   "year": 1856,
+   "by": "atomioweb"
+  },
+  {
+   "scan": 189,
+   "type": "N",
+   "year": 1857,
+   "by": "atomioweb"
+  }
+ ],
+ "sources": [
+  {
+   "by": "atomioweb",
+   "date": "2026-12-21"
+  }
+ ]
+}

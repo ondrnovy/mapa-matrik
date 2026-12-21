@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6144",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6144",
+ "signature": "9862",
+ "records": {
+  "O": "1784–1880"
+ },
+ "places": [
+  "Vrahovice"
+ ],
+ "place_codes": {
+  "Vrahovice": 185230
+ },
+ "parish": "Vrahovice bez",
+ "points": [
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1811,
+   "by": "atomioweb"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1849,
+   "by": "atomioweb"
+  }
+ ],
+ "sources": [
+  {
+   "by": "atomioweb",
+   "date": "2026-12-21"
+  }
+ ]
+}

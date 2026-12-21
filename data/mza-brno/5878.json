@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5878",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5878",
+ "signature": "9417",
+ "records": {
+  "N": "1845–1886",
+  "O": "1845–1886",
+  "Z": "1845–1886"
+ },
+ "places": [
+  "Karlov"
+ ],
+ "parish": "Olšany",
+ "points": [
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1886,
+   "by": "atomioweb"
+  }
+ ],
+ "sources": [
+  {
+   "by": "atomioweb",
+   "date": "2026-12-21"
+  }
+ ]
+}

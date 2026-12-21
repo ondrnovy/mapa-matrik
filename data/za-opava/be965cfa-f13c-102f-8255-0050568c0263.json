@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be965cfa-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be965cfa-f13c-102f-8255-0050568c0263",
+ "signature": "Ch I 1",
+ "records": {
+  "N": "1614–1666"
+ },
+ "places": [
+  "Bílsko",
+  "Cakov",
+  "Dubčany",
+  "Haňovice",
+  "Cholina",
+  "Chořelice",
+  "Chudobín",
+  "Kluzov",
+  "Loučka",
+  "Myslechovice",
+  "Náklo",
+  "Nasobůrky",
+  "Nová Ves",
+  "Odrlice",
+  "Rozvadovice",
+  "Senice na Hané",
+  "Sobáčov",
+  "Vilémov",
+  "Víska"
+ ],
+ "place_codes": {
+  "Bílsko": 4588,
+  "Cakov": 4596,
+  "Dubčany": 52345,
+  "Haňovice": 37133,
+  "Cholina": 52353,
+  "Chudobín": 37150,
+  "Kluzov": 413763,
+  "Loučka": 4600,
+  "Myslechovice": 37168,
+  "Náklo": 101401,
+  "Nasobůrky": 37176,
+  "Nová Ves": 37184,
+  "Odrlice": 147460,
+  "Rozvadovice": 174335,
+  "Senice na Hané": 147451,
+  "Sobáčov": 96865,
+  "Vilémov": 182001,
+  "Víska": 37192
+ },
+ "parish": "Cholina",
+ "points": [
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1628,
+   "by": "atomioweb"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1642,
+   "by": "atomioweb"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1644,
+   "by": "atomioweb"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1617,
+   "by": "atomioweb"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1654,
+   "by": "atomioweb"
+  }
+ ],
+ "sources": [
+  {
+   "by": "atomioweb",
+   "date": "2026-12-21"
+  }
+ ]
+}

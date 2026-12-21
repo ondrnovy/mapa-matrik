@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6091",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6091",
+ "signature": "9755",
+ "records": {
+  "N": "1858–1873"
+ },
+ "places": [
+  "Stražisko"
+ ],
+ "place_codes": {
+  "Stražisko": 412490
+ },
+ "parish": "Stražisko",
+ "points": [
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1861,
+   "by": "atomioweb"
+  }
+ ],
+ "sources": [
+  {
+   "by": "atomioweb",
+   "date": "2026-12-21"
+  }
+ ]
+}

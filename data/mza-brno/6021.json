@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6021",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6021",
+ "signature": "9646",
+ "records": {
+  "N": "1829–1850"
+ },
+ "places": [
+  "Protivanov"
+ ],
+ "place_codes": {
+  "Protivanov": 133825
+ },
+ "parish": "Protivanov",
+ "points": [
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1835,
+   "by": "atomioweb"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1840,
+   "by": "atomioweb"
+  }
+ ],
+ "sources": [
+  {
+   "by": "atomioweb",
+   "date": "2026-12-21"
+  }
+ ]
+}

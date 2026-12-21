@@ -23,9 +23,31 @@
   {
    "by": "santicz88",
    "date": "2026-12-21"
+  },
+  {
+   "by": "atomioweb",
+   "date": "2026-12-21"
   }
  ],
  "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1659,
+   "by": "atomioweb"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1662,
+   "by": "atomioweb"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1664,
+   "by": "atomioweb"
+  },
   {
    "scan": 44,
    "type": "N",
@@ -51,10 +73,28 @@
    "by": "santicz88"
   },
   {
+   "scan": 147,
+   "type": "O",
+   "year": 1682,
+   "by": "atomioweb"
+  },
+  {
    "scan": 216,
    "type": "Z",
    "year": 1705,
    "by": "santicz88"
+  },
+  {
+   "scan": 244,
+   "type": "Z",
+   "year": 1679,
+   "by": "atomioweb"
+  },
+  {
+   "scan": 246,
+   "type": "Z",
+   "year": 1680,
+   "by": "atomioweb"
   }
  ]
 }

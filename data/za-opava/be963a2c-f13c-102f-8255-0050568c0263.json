@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be963a2c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be963a2c-f13c-102f-8255-0050568c0263",
+ "signature": "Ch V 6",
+ "records": {
+  "N": "1813–1844"
+ },
+ "places": [
+  "Břuchotín",
+  "Křelov",
+  "Řepčín",
+  "Skrbeň"
+ ],
+ "place_codes": {
+  "Břuchotín": 75621,
+  "Křelov": 75639,
+  "Řepčín": 110949,
+  "Skrbeň": 148610
+ },
+ "parish": "Křelov",
+ "points": [
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1814,
+   "by": "atomioweb"
+  }
+ ],
+ "sources": [
+  {
+   "by": "atomioweb",
+   "date": "2026-12-21"
+  }
+ ]
+}

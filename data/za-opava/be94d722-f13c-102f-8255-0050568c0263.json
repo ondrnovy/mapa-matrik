@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be94d722-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be94d722-f13c-102f-8255-0050568c0263",
+ "signature": "Mh V 9",
+ "records": {
+  "O": "1799–1832",
+  "iO": "1799–1832"
+ },
+ "places": [
+  "Moravičany",
+  "Doubravice",
+  "Mitrovice",
+  "Nové Mlýny",
+  "Palonín"
+ ],
+ "place_codes": {
+  "Moravičany": 98612,
+  "Doubravice": 31305,
+  "Mitrovice": 31313,
+  "Palonín": 117471
+ },
+ "parish": "Moravičany",
+ "points": [
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1819,
+   "by": "atomioweb"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1800,
+   "by": "atomioweb"
+  }
+ ],
+ "sources": [
+  {
+   "by": "atomioweb",
+   "date": "2026-12-21"
+  }
+ ]
+}

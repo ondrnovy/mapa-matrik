@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5639",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5639",
+ "signature": "8977",
+ "records": {
+  "O": "1800–1867"
+ },
+ "places": [
+  "Jesenec"
+ ],
+ "place_codes": {
+  "Jesenec": 58599
+ },
+ "parish": "Jesenec po",
+ "points": [
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1810,
+   "by": "atomioweb"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1846,
+   "by": "atomioweb"
+  }
+ ],
+ "sources": [
+  {
+   "by": "atomioweb",
+   "date": "2026-12-21"
+  }
+ ]
+}

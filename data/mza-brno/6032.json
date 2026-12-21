@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6032",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6032",
+ "signature": "9665",
+ "records": {
+  "Z": "1844–1883"
+ },
+ "places": [
+  "Protivanov"
+ ],
+ "place_codes": {
+  "Protivanov": 133825
+ },
+ "parish": "Protivanov",
+ "points": [
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1882,
+   "by": "atomioweb"
+  }
+ ],
+ "sources": [
+  {
+   "by": "atomioweb",
+   "date": "2026-12-21"
+  }
+ ]
+}

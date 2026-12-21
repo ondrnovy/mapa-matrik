@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "720",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/720",
+ "signature": "9006",
+ "records": {
+  "O": "1884–1922"
+ },
+ "places": [
+  "Kladky"
+ ],
+ "place_codes": {
+  "Kladky": 64921
+ },
+ "parish": "Kladky po",
+ "points": [
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1891,
+   "by": "atomioweb"
+  }
+ ],
+ "sources": [
+  {
+   "by": "atomioweb",
+   "date": "2026-12-21"
+  }
+ ]
+}

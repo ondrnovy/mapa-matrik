@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9942",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9942",
+ "signature": "8745",
+ "records": {
+  "N": "1888–1908"
+ },
+ "places": [
+  "Bohuslavice u Konice"
+ ],
+ "parish": "Bohuslavice u Konice",
+ "points": [
+  {
+   "scan": 238,
+   "type": "N",
+   "year": 1892,
+   "by": "atomioweb"
+  },
+  {
+   "scan": 239,
+   "type": "N",
+   "year": 1892,
+   "by": "atomioweb"
+  }
+ ],
+ "sources": [
+  {
+   "by": "atomioweb",
+   "date": "2026-12-21"
+  }
+ ]
+}

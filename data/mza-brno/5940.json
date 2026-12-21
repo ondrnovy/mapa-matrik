@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5940",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5940",
+ "signature": "9521",
+ "records": {
+  "N": "1888–1892"
+ },
+ "places": [
+  "Prostějov u sv. Kříže"
+ ],
+ "parish": "Prostějov u sv. Kříže",
+ "points": [
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1888,
+   "by": "atomioweb"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1889,
+   "by": "atomioweb"
+  }
+ ],
+ "sources": [
+  {
+   "by": "atomioweb",
+   "date": "2026-12-21"
+  }
+ ]
+}

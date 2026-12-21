@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5512",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5512",
+ "signature": "8786",
+ "records": {
+  "N": "1849–1875"
+ },
+ "places": [
+  "Brodek u Prostějova"
+ ],
+ "place_codes": {
+  "Brodek u Prostějova": 12734
+ },
+ "parish": "Brodek u Prostějova",
+ "points": [
+  {
+   "scan": 202,
+   "type": "N",
+   "year": 1872,
+   "by": "atomioweb"
+  }
+ ],
+ "sources": [
+  {
+   "by": "atomioweb",
+   "date": "2026-12-21"
+  }
+ ]
+}

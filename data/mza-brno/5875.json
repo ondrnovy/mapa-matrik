@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5875",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5875",
+ "signature": "9412",
+ "records": {
+  "N": "1845–1864"
+ },
+ "places": [
+  "Olšany u Prostějova"
+ ],
+ "place_codes": {
+  "Olšany u Prostějova": 111112
+ },
+ "parish": "Olšany",
+ "points": [
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1851,
+   "by": "atomioweb"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1855,
+   "by": "atomioweb"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1857,
+   "by": "atomioweb"
+  }
+ ],
+ "sources": [
+  {
+   "by": "atomioweb",
+   "date": "2026-12-21"
+  }
+ ]
+}

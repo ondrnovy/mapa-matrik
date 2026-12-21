@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "412",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/412",
+ "signature": "9576",
+ "records": {
+  "Z": "1919–1930"
+ },
+ "places": [
+  "Prostějov u sv. Kříže"
+ ],
+ "parish": "Prostějov",
+ "points": [
+  {
+   "scan": 416,
+   "type": "Z",
+   "year": 1930,
+   "by": "atomioweb"
+  }
+ ],
+ "sources": [
+  {
+   "by": "atomioweb",
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be98490c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be98490c-f13c-102f-8255-0050568c0263",
+ "signature": "Ch VI 27",
+ "records": {
+  "N": "1864–1902"
+ },
+ "places": [
+  "Červenka",
+  "Chořelice",
+  "Nové Zámky",
+  "Nový Dvůr",
+  "Tři Dvory"
+ ],
+ "place_codes": {
+  "Červenka": 21032,
+  "Nové Zámky": 413721,
+  "Tři Dvory": 21059
+ },
+ "parish": "Litovel",
+ "points": [
+  {
+   "scan": 330,
+   "type": "N",
+   "year": 1883,
+   "by": "atomioweb"
+  }
+ ],
+ "sources": [
+  {
+   "by": "atomioweb",
+   "date": "2026-12-21"
+  }
+ ]
+}

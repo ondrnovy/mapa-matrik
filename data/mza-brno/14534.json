@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "14534",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/14534",
+ "signature": "8752",
+ "records": {
+  "O": "1924–1949"
+ },
+ "places": [
+  "Bohuslavice u Konice"
+ ],
+ "parish": "Bohuslavice u Konice",
+ "points": [
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1948,
+   "by": "atomioweb"
+  },
+  {
+   "scan": 180,
+   "type": "O",
+   "year": 1942,
+   "by": "atomioweb"
+  }
+ ],
+ "sources": [
+  {
+   "by": "atomioweb",
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be9654d0-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be9654d0-f13c-102f-8255-0050568c0263",
+ "signature": "Ch I 16",
+ "records": {
+  "Z": "1641–1645"
+ },
+ "places": [
+  "1677–1719",
+  "O"
+ ],
+ "parish": "Cholina",
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1643,
+   "by": "atomioweb"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1682,
+   "by": "atomioweb"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1687,
+   "by": "atomioweb"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1690,
+   "by": "atomioweb"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1698,
+   "by": "atomioweb"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1704,
+   "by": "atomioweb"
+  }
+ ],
+ "sources": [
+  {
+   "by": "atomioweb",
+   "date": "2026-12-21"
+  }
+ ]
+}

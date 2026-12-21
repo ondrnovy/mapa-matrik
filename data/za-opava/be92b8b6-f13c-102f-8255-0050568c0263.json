@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be92b8b6-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be92b8b6-f13c-102f-8255-0050568c0263",
+ "signature": "U VIII 4",
+ "records": {
+  "N": "1790–1853"
+ },
+ "places": [
+  "Dětřichov",
+  "Renoty",
+  "Střelice"
+ ],
+ "place_codes": {
+  "Dětřichov": 140139,
+  "Renoty": 140147,
+  "Střelice": 157465
+ },
+ "parish": "Uničov",
+ "points": [
+  {
+   "scan": 182,
+   "type": "N",
+   "year": 1812,
+   "by": "atomioweb"
+  },
+  {
+   "scan": 251,
+   "type": "N",
+   "year": 1849,
+   "by": "atomioweb"
+  }
+ ],
+ "sources": [
+  {
+   "by": "atomioweb",
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5487",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5487",
+ "signature": "8750",
+ "records": {
+  "O": "1854–1887"
+ },
+ "places": [
+  "Bohuslavice u Konice"
+ ],
+ "parish": "Bohuslavice u Konice",
+ "points": [
+  {
+   "scan": 98,
+   "type": "O",
+   "year": 1869,
+   "by": "atomioweb"
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1875,
+   "by": "atomioweb"
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1885,
+   "by": "atomioweb"
+  }
+ ],
+ "sources": [
+  {
+   "by": "atomioweb",
+   "date": "2026-12-21"
+  }
+ ]
+}

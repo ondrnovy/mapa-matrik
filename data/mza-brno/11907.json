@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "11907",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/11907",
+ "signature": "9660",
+ "records": {
+  "O": "1921–1946"
+ },
+ "places": [
+  "Protivanov"
+ ],
+ "place_codes": {
+  "Protivanov": 133825
+ },
+ "parish": "Protivanov",
+ "points": [
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1931,
+   "by": "atomioweb"
+  },
+  {
+   "scan": 111,
+   "type": "O",
+   "year": 1932,
+   "by": "atomioweb"
+  }
+ ],
+ "sources": [
+  {
+   "by": "atomioweb",
+   "date": "2026-12-21"
+  }
+ ]
+}
