@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7337",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7337",
+ "signature": "Křinec 14",
+ "parish": "Křinec",
+ "records": {
+  "N": "1799",
+  "O": "1794",
+  "Z": "1805"
+ },
+ "points": [
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1799,
+   "by": "schranka"
+  },
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1794,
+   "by": "schranka"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1805,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

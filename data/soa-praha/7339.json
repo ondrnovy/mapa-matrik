@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7339",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7339",
+ "signature": "Křinec 16",
+ "parish": "Křinec",
+ "records": {
+  "N": "1862–1874"
+ },
+ "points": [
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1869,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

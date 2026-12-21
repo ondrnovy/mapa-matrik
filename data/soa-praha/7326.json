@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7326",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7326",
+ "signature": "Křinec 03",
+ "parish": "Křinec",
+ "records": {
+  "N": "1747–1788"
+ },
+ "points": [
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1765,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

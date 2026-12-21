@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7329",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7329",
+ "signature": "Křinec 06",
+ "parish": "Křinec",
+ "records": {
+  "O": "1826"
+ },
+ "points": [
+  {
+   "scan": 172,
+   "type": "O",
+   "year": 1826,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}
