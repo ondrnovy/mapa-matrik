@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:-5526fd0b:142b88f077c:-7f94",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:-5526fd0b:142b88f077c:-7f94",
+ "signature": "F IV 49",
+ "parish": "Fryštát",
+ "district": "Karviná",
+ "places": [
+  "Staré Město"
+ ],
+ "place_codes": {
+  "Staré Město": 64190
+ },
+ "records": {
+  "Z": "1936–1949"
+ },
+ "scans": 21,
+ "sources": [
+  {
+   "by": "santicz88",
+   "date": "2026-12-21"
+  }
+ ],
+ "points": [
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1937,
+   "year_to": 1938,
+   "months": "VIII–V",
+   "page": "6–7",
+   "by": "santicz88"
+  }
+ ]
+}

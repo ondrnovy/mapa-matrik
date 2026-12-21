@@ -1,0 +1,93 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:-2f6a35b5:1416dd44d60:-7f97",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:-2f6a35b5:1416dd44d60:-7f97",
+ "signature": "Ka VI 12",
+ "parish": "Stonava",
+ "district": "Karviná",
+ "places": [
+  "Stonava"
+ ],
+ "place_codes": {
+  "Stonava": 155632
+ },
+ "records": {
+  "Z": "1917–1949",
+  "iZ": "1917–1949"
+ },
+ "scans": 102,
+ "language": "polština",
+ "sources": [
+  {
+   "by": "santicz88",
+   "date": "2026-12-21"
+  }
+ ],
+ "points": [
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1928,
+   "year_to": 1929,
+   "months": "XII–VI",
+   "page": "40–41",
+   "by": "santicz88"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1932,
+   "year_to": 1933,
+   "months": "VII–III",
+   "page": "52–53",
+   "by": "santicz88"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1938,
+   "months": "III–VIII",
+   "page": "70–71",
+   "by": "santicz88"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1938,
+   "year_to": 1939,
+   "months": "IX–I",
+   "page": "72–73",
+   "by": "santicz88"
+  },
+  {
+   "scan": 83,
+   "type": "iZ",
+   "year": 1917,
+   "year_to": 1935,
+   "letters": "K",
+   "by": "santicz88"
+  },
+  {
+   "scan": 84,
+   "type": "iZ",
+   "year": 1935,
+   "year_to": 1949,
+   "letters": "K",
+   "by": "santicz88"
+  },
+  {
+   "scan": 90,
+   "type": "iZ",
+   "letters": "P",
+   "by": "santicz88"
+  },
+  {
+   "scan": 95,
+   "type": "iZ",
+   "letters": "S",
+   "by": "santicz88"
+  }
+ ]
+}
