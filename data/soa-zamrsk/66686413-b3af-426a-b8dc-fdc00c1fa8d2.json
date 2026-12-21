@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "66686413-b3af-426a-b8dc-fdc00c1fa8d2",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/66686413-b3af-426a-b8dc-fdc00c1fa8d2",
+ "signature": "60-8",
+ "parish": "Chotěvice",
+ "records": {
+  "iN": "1700–1784",
+  "iZ": "1700–1784",
+  "iO": "1700–1784"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "iN",
+   "letters": "M–R",
+   "by": "vmachek"
+  },
+  {
+   "scan": 10,
+   "type": "iN",
+   "letters": "S–Z",
+   "note": "S až od 1752 (pag. 255)",
+   "by": "vmachek"
+  },
+  {
+   "scan": 12,
+   "type": "iZ",
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-12-21"
+  }
+ ]
+}

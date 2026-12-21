@@ -1,0 +1,772 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "aa076a72-67a6-4afb-b1ca-a9ffbc179c84",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/aa076a72-67a6-4afb-b1ca-a9ffbc179c84",
+ "signature": "43-1",
+ "parish": "Horní Brusnice",
+ "records": {
+  "N": "1668–1743",
+  "Z": "1668–1743",
+  "O": "1668–1743"
+ },
+ "scans": 372,
+ "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1675,
+   "by": "vmachek"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1677,
+   "by": "vmachek"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1678,
+   "by": "vmachek"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1680,
+   "by": "vmachek"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1699,
+   "by": "vmachek"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1702,
+   "by": "vmachek"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1707,
+   "by": "vmachek"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1712,
+   "by": "vmachek"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1719,
+   "by": "vmachek"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1720,
+   "by": "vmachek"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1721,
+   "by": "vmachek"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1722,
+   "by": "vmachek"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1723,
+   "by": "vmachek"
+  },
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1727,
+   "by": "vmachek"
+  },
+  {
+   "scan": 175,
+   "type": "N",
+   "year": 1729,
+   "months": "IV",
+   "by": "vmachek"
+  },
+  {
+   "scan": 179,
+   "type": "N",
+   "year": 1730,
+   "by": "vmachek"
+  },
+  {
+   "scan": 185,
+   "type": "N",
+   "year": 1731,
+   "by": "vmachek"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1732,
+   "by": "vmachek"
+  },
+  {
+   "scan": 191,
+   "type": "N",
+   "year": 1732,
+   "by": "vmachek"
+  },
+  {
+   "scan": 195,
+   "type": "N",
+   "year": 1733,
+   "by": "vmachek"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1734,
+   "by": "vmachek"
+  },
+  {
+   "scan": 205,
+   "type": "N",
+   "year": 1735,
+   "by": "vmachek"
+  },
+  {
+   "scan": 209,
+   "type": "N",
+   "year": 1736,
+   "by": "vmachek"
+  },
+  {
+   "scan": 210,
+   "type": "N",
+   "year": 1736,
+   "by": "vmachek"
+  },
+  {
+   "scan": 214,
+   "type": "N",
+   "year": 1737,
+   "by": "vmachek"
+  },
+  {
+   "scan": 218,
+   "type": "N",
+   "year": 1738,
+   "by": "vmachek"
+  },
+  {
+   "scan": 224,
+   "type": "N",
+   "year": 1739,
+   "by": "vmachek"
+  },
+  {
+   "scan": 233,
+   "type": "N",
+   "year": 1741,
+   "by": "vmachek"
+  },
+  {
+   "scan": 234,
+   "type": "N",
+   "year": 1741,
+   "by": "vmachek"
+  },
+  {
+   "scan": 248,
+   "type": "Z",
+   "year": 1668,
+   "by": "vmachek"
+  },
+  {
+   "scan": 249,
+   "type": "Z",
+   "year": 1669,
+   "by": "vmachek"
+  },
+  {
+   "scan": 250,
+   "type": "Z",
+   "year": 1671,
+   "by": "vmachek"
+  },
+  {
+   "scan": 251,
+   "type": "Z",
+   "year": 1672,
+   "by": "vmachek"
+  },
+  {
+   "scan": 253,
+   "type": "Z",
+   "year": 1675,
+   "by": "vmachek"
+  },
+  {
+   "scan": 255,
+   "type": "Z",
+   "year": 1678,
+   "by": "vmachek"
+  },
+  {
+   "scan": 256,
+   "type": "Z",
+   "year": 1679,
+   "by": "vmachek"
+  },
+  {
+   "scan": 257,
+   "type": "Z",
+   "year": 1681,
+   "by": "vmachek"
+  },
+  {
+   "scan": 258,
+   "type": "Z",
+   "year": 1682,
+   "by": "vmachek"
+  },
+  {
+   "scan": 259,
+   "type": "Z",
+   "year": 1683,
+   "by": "vmachek"
+  },
+  {
+   "scan": 260,
+   "type": "Z",
+   "year": 1684,
+   "by": "vmachek"
+  },
+  {
+   "scan": 261,
+   "type": "Z",
+   "year": 1685,
+   "by": "vmachek"
+  },
+  {
+   "scan": 262,
+   "type": "Z",
+   "year": 1686,
+   "by": "vmachek"
+  },
+  {
+   "scan": 263,
+   "type": "Z",
+   "year": 1688,
+   "by": "vmachek"
+  },
+  {
+   "scan": 264,
+   "type": "Z",
+   "year": 1690,
+   "by": "vmachek"
+  },
+  {
+   "scan": 265,
+   "type": "Z",
+   "year": 1691,
+   "by": "vmachek"
+  },
+  {
+   "scan": 266,
+   "type": "Z",
+   "year": 1693,
+   "by": "vmachek"
+  },
+  {
+   "scan": 267,
+   "type": "Z",
+   "year": 1694,
+   "by": "vmachek"
+  },
+  {
+   "scan": 268,
+   "type": "Z",
+   "year": 1694,
+   "by": "vmachek"
+  },
+  {
+   "scan": 269,
+   "type": "Z",
+   "year": 1696,
+   "by": "vmachek"
+  },
+  {
+   "scan": 270,
+   "type": "Z",
+   "year": 1697,
+   "by": "vmachek"
+  },
+  {
+   "scan": 271,
+   "type": "Z",
+   "year": 1699,
+   "by": "vmachek"
+  },
+  {
+   "scan": 272,
+   "type": "Z",
+   "year": 1700,
+   "by": "vmachek"
+  },
+  {
+   "scan": 273,
+   "type": "Z",
+   "year": 1701,
+   "by": "vmachek"
+  },
+  {
+   "scan": 274,
+   "type": "Z",
+   "year": 1701,
+   "by": "vmachek"
+  },
+  {
+   "scan": 275,
+   "type": "Z",
+   "year": 1702,
+   "by": "vmachek"
+  },
+  {
+   "scan": 276,
+   "type": "Z",
+   "year": 1704,
+   "by": "vmachek"
+  },
+  {
+   "scan": 277,
+   "type": "Z",
+   "year": 1706,
+   "by": "vmachek"
+  },
+  {
+   "scan": 278,
+   "type": "Z",
+   "year": 1707,
+   "by": "vmachek"
+  },
+  {
+   "scan": 279,
+   "type": "Z",
+   "year": 1708,
+   "by": "vmachek"
+  },
+  {
+   "scan": 280,
+   "type": "Z",
+   "year": 1710,
+   "by": "vmachek"
+  },
+  {
+   "scan": 281,
+   "type": "Z",
+   "year": 1711,
+   "by": "vmachek"
+  },
+  {
+   "scan": 282,
+   "type": "Z",
+   "year": 1712,
+   "by": "vmachek"
+  },
+  {
+   "scan": 283,
+   "type": "Z",
+   "year": 1713,
+   "by": "vmachek"
+  },
+  {
+   "scan": 284,
+   "type": "Z",
+   "year": 1715,
+   "by": "vmachek"
+  },
+  {
+   "scan": 285,
+   "type": "Z",
+   "year": 1718,
+   "by": "vmachek"
+  },
+  {
+   "scan": 286,
+   "type": "Z",
+   "year": 1719,
+   "by": "vmachek"
+  },
+  {
+   "scan": 287,
+   "type": "Z",
+   "year": 1721,
+   "by": "vmachek"
+  },
+  {
+   "scan": 288,
+   "type": "Z",
+   "year": 1722,
+   "by": "vmachek"
+  },
+  {
+   "scan": 289,
+   "type": "Z",
+   "year": 1725,
+   "by": "vmachek"
+  },
+  {
+   "scan": 290,
+   "type": "Z",
+   "year": 1726,
+   "by": "vmachek"
+  },
+  {
+   "scan": 291,
+   "type": "Z",
+   "year": 1727,
+   "by": "vmachek"
+  },
+  {
+   "scan": 293,
+   "type": "Z",
+   "year": 1728,
+   "by": "vmachek"
+  },
+  {
+   "scan": 295,
+   "type": "Z",
+   "year": 1729,
+   "by": "vmachek"
+  },
+  {
+   "scan": 297,
+   "type": "Z",
+   "year": 1730,
+   "by": "vmachek"
+  },
+  {
+   "scan": 299,
+   "type": "Z",
+   "year": 1731,
+   "by": "vmachek"
+  },
+  {
+   "scan": 300,
+   "type": "Z",
+   "year": 1731,
+   "by": "vmachek"
+  },
+  {
+   "scan": 301,
+   "type": "Z",
+   "year": 1732,
+   "by": "vmachek"
+  },
+  {
+   "scan": 304,
+   "type": "Z",
+   "year": 1733,
+   "by": "vmachek"
+  },
+  {
+   "scan": 305,
+   "type": "Z",
+   "year": 1734,
+   "by": "vmachek"
+  },
+  {
+   "scan": 307,
+   "type": "Z",
+   "year": 1735,
+   "by": "vmachek"
+  },
+  {
+   "scan": 309,
+   "type": "Z",
+   "year": 1736,
+   "by": "vmachek"
+  },
+  {
+   "scan": 311,
+   "type": "Z",
+   "year": 1736,
+   "by": "vmachek"
+  },
+  {
+   "scan": 312,
+   "type": "Z",
+   "year": 1736,
+   "by": "vmachek"
+  },
+  {
+   "scan": 313,
+   "type": "Z",
+   "year": 1737,
+   "by": "vmachek"
+  },
+  {
+   "scan": 314,
+   "type": "Z",
+   "year": 1737,
+   "by": "vmachek"
+  },
+  {
+   "scan": 315,
+   "type": "Z",
+   "year": 1737,
+   "by": "vmachek"
+  },
+  {
+   "scan": 316,
+   "type": "Z",
+   "year": 1738,
+   "by": "vmachek"
+  },
+  {
+   "scan": 317,
+   "type": "Z",
+   "year": 1738,
+   "by": "vmachek"
+  },
+  {
+   "scan": 318,
+   "type": "Z",
+   "year": 1739,
+   "by": "vmachek"
+  },
+  {
+   "scan": 319,
+   "type": "Z",
+   "year": 1740,
+   "by": "vmachek"
+  },
+  {
+   "scan": 320,
+   "type": "Z",
+   "year": 1740,
+   "by": "vmachek"
+  },
+  {
+   "scan": 321,
+   "type": "Z",
+   "year": 1740,
+   "by": "vmachek"
+  },
+  {
+   "scan": 322,
+   "type": "Z",
+   "year": 1741,
+   "by": "vmachek"
+  },
+  {
+   "scan": 323,
+   "type": "Z",
+   "year": 1741,
+   "by": "vmachek"
+  },
+  {
+   "scan": 324,
+   "type": "Z",
+   "year": 1741,
+   "by": "vmachek"
+  },
+  {
+   "scan": 325,
+   "type": "Z",
+   "year": 1742,
+   "by": "vmachek"
+  },
+  {
+   "scan": 326,
+   "type": "Z",
+   "year": 1742,
+   "by": "vmachek"
+  },
+  {
+   "scan": 327,
+   "type": "Z",
+   "year": 1743,
+   "by": "vmachek"
+  },
+  {
+   "scan": 328,
+   "type": "O",
+   "year": 1668,
+   "by": "vmachek"
+  },
+  {
+   "scan": 332,
+   "type": "O",
+   "year": 1680,
+   "by": "vmachek"
+  },
+  {
+   "scan": 333,
+   "type": "O",
+   "year": 1684,
+   "by": "vmachek"
+  },
+  {
+   "scan": 334,
+   "type": "O",
+   "year": 1686,
+   "by": "vmachek"
+  },
+  {
+   "scan": 335,
+   "type": "O",
+   "year": 1689,
+   "by": "vmachek"
+  },
+  {
+   "scan": 336,
+   "type": "O",
+   "year": 1692,
+   "by": "vmachek"
+  },
+  {
+   "scan": 337,
+   "type": "O",
+   "year": 1694,
+   "by": "vmachek"
+  },
+  {
+   "scan": 338,
+   "type": "O",
+   "year": 1698,
+   "by": "vmachek"
+  },
+  {
+   "scan": 340,
+   "type": "O",
+   "year": 1704,
+   "by": "vmachek"
+  },
+  {
+   "scan": 343,
+   "type": "O",
+   "year": 1711,
+   "by": "vmachek"
+  },
+  {
+   "scan": 344,
+   "type": "O",
+   "year": 1713,
+   "by": "vmachek"
+  },
+  {
+   "scan": 345,
+   "type": "O",
+   "year": 1716,
+   "by": "vmachek"
+  },
+  {
+   "scan": 346,
+   "type": "O",
+   "year": 1718,
+   "by": "vmachek"
+  },
+  {
+   "scan": 347,
+   "type": "O",
+   "year": 1720,
+   "by": "vmachek"
+  },
+  {
+   "scan": 348,
+   "type": "O",
+   "year": 1722,
+   "by": "vmachek"
+  },
+  {
+   "scan": 349,
+   "type": "O",
+   "year": 1723,
+   "by": "vmachek"
+  },
+  {
+   "scan": 350,
+   "type": "O",
+   "year": 1724,
+   "by": "vmachek"
+  },
+  {
+   "scan": 351,
+   "type": "O",
+   "year": 1725,
+   "by": "vmachek"
+  },
+  {
+   "scan": 353,
+   "type": "O",
+   "year": 1728,
+   "by": "vmachek"
+  },
+  {
+   "scan": 354,
+   "type": "O",
+   "year": 1729,
+   "by": "vmachek"
+  },
+  {
+   "scan": 355,
+   "type": "O",
+   "year": 1730,
+   "by": "vmachek"
+  },
+  {
+   "scan": 356,
+   "type": "O",
+   "year": 1731,
+   "by": "vmachek"
+  },
+  {
+   "scan": 357,
+   "type": "O",
+   "year": 1733,
+   "by": "vmachek"
+  },
+  {
+   "scan": 358,
+   "type": "O",
+   "year": 1734,
+   "by": "vmachek"
+  },
+  {
+   "scan": 359,
+   "type": "O",
+   "year": 1736,
+   "by": "vmachek"
+  },
+  {
+   "scan": 361,
+   "type": "O",
+   "year": 1737,
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-12-18"
+  },
+  {
+   "by": "vmachek",
+   "date": "2026-12-20"
+  }
+ ]
+}

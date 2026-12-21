@@ -12,9 +12,23 @@
  "scans": 389,
  "points": [
   {
+   "scan": 9,
+   "type": "N",
+   "year": 1784,
+   "place": "Horní Brusnice",
+   "by": "vmachek"
+  },
+  {
    "scan": 19,
    "type": "N",
    "year": 1787,
+   "place": "Horní Brusnice",
+   "by": "vmachek"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1790,
    "place": "Horní Brusnice",
    "by": "vmachek"
   },
@@ -31,6 +45,13 @@
    "year": 1792,
    "place": "Horní Brusnice",
    "by": "vmachek"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1794,
+   "place": "Horní Brusnice",
+   "by": "vmachek"
   }
  ],
  "sources": [
@@ -41,6 +62,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "vmachek",
+   "date": "2026-12-18"
   }
  ]
 }

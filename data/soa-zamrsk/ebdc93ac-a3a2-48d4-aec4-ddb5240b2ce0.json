@@ -15,6 +15,21 @@
  "scans": 508,
  "points": [
   {
+   "scan": 18,
+   "type": "N",
+   "year": 1747,
+   "months": "I",
+   "page": "16",
+   "by": "vmachek"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1750,
+   "page": "41",
+   "by": "vmachek"
+  },
+  {
    "scan": 59,
    "type": "N",
    "year": 1753,
@@ -56,6 +71,44 @@
    "by": "vmachek"
   },
   {
+   "scan": 79,
+   "type": "N",
+   "year": 1757,
+   "months": "II",
+   "page": "77",
+   "by": "vmachek"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1757,
+   "months": "II–III",
+   "by": "vmachek"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1760,
+   "months": "IV",
+   "page": "93",
+   "by": "vmachek"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1760,
+   "months": "VIII–IX",
+   "page": "95",
+   "by": "vmachek"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1760,
+   "months": "IX–X",
+   "by": "vmachek"
+  },
+  {
    "scan": 145,
    "type": "N",
    "year": 1768,
@@ -94,15 +147,62 @@
    "by": "vmachek"
   },
   {
+   "scan": 298,
+   "type": "Z",
+   "year": 1744,
+   "note": "začátek oddílu Z (pravá strana)",
+   "by": "vmachek"
+  },
+  {
    "scan": 300,
    "type": "Z",
    "year": 1746,
    "by": "vmachek"
   },
   {
+   "scan": 307,
+   "type": "Z",
+   "year": 1750,
+   "note": "od 27. 7. 1750 latinsky",
+   "by": "vmachek"
+  },
+  {
+   "scan": 335,
+   "type": "Z",
+   "year": 1762,
+   "by": "vmachek"
+  },
+  {
+   "scan": 342,
+   "type": "Z",
+   "year": 1765,
+   "by": "vmachek"
+  },
+  {
+   "scan": 345,
+   "type": "Z",
+   "year": 1767,
+   "note": "levá 1766, pravá 1767",
+   "by": "vmachek"
+  },
+  {
+   "scan": 353,
+   "type": "Z",
+   "year": 1771,
+   "note": "od 16. 1. 1771 tabulka s čísly domů",
+   "by": "vmachek"
+  },
+  {
    "scan": 360,
    "type": "Z",
    "year": 1772,
+   "by": "vmachek"
+  },
+  {
+   "scan": 362,
+   "type": "Z",
+   "year": 1772,
+   "months": "III–V",
    "by": "vmachek"
   },
   {
@@ -158,6 +258,18 @@
    "by": "vmachek"
   },
   {
+   "scan": 408,
+   "type": "O",
+   "year": 1744,
+   "by": "vmachek"
+  },
+  {
+   "scan": 409,
+   "type": "O",
+   "year": 1746,
+   "by": "vmachek"
+  },
+  {
    "scan": 410,
    "type": "O",
    "year": 1747,
@@ -178,10 +290,22 @@
    "by": "vmachek"
   },
   {
+   "scan": 413,
+   "type": "O",
+   "year": 1750,
+   "by": "vmachek"
+  },
+  {
    "scan": 414,
    "type": "O",
    "year": 1750,
    "year_to": 1751,
+   "by": "vmachek"
+  },
+  {
+   "scan": 415,
+   "type": "O",
+   "year": 1751,
    "by": "vmachek"
   },
   {
@@ -195,6 +319,12 @@
    "type": "O",
    "year": 1752,
    "year_to": 1753,
+   "by": "vmachek"
+  },
+  {
+   "scan": 419,
+   "type": "O",
+   "year": 1753,
    "by": "vmachek"
   },
   {
@@ -223,6 +353,12 @@
    "by": "vmachek"
   },
   {
+   "scan": 426,
+   "type": "O",
+   "year": 1757,
+   "by": "vmachek"
+  },
+  {
    "scan": 428,
    "type": "O",
    "year": 1757,
@@ -243,6 +379,12 @@
    "by": "vmachek"
   },
   {
+   "scan": 432,
+   "type": "O",
+   "year": 1759,
+   "by": "vmachek"
+  },
+  {
    "scan": 433,
    "type": "O",
    "year": 1759,
@@ -254,6 +396,12 @@
    "type": "O",
    "year": 1760,
    "year_to": 1761,
+   "by": "vmachek"
+  },
+  {
+   "scan": 436,
+   "type": "O",
+   "year": 1761,
    "by": "vmachek"
   },
   {
@@ -275,6 +423,12 @@
    "type": "O",
    "year": 1763,
    "year_to": 1764,
+   "by": "vmachek"
+  },
+  {
+   "scan": 441,
+   "type": "O",
+   "year": 1764,
    "by": "vmachek"
   },
   {
@@ -310,6 +464,12 @@
    "by": "vmachek"
   },
   {
+   "scan": 451,
+   "type": "O",
+   "year": 1769,
+   "by": "vmachek"
+  },
+  {
    "scan": 452,
    "type": "O",
    "year": 1769,
@@ -317,9 +477,76 @@
    "by": "vmachek"
   },
   {
+   "scan": 455,
+   "type": "O",
+   "year": 1771,
+   "by": "vmachek"
+  },
+  {
+   "scan": 459,
+   "type": "O",
+   "year": 1773,
+   "by": "vmachek"
+  },
+  {
+   "scan": 464,
+   "type": "O",
+   "year": 1775,
+   "by": "vmachek"
+  },
+  {
+   "scan": 467,
+   "type": "O",
+   "year": 1776,
+   "by": "vmachek"
+  },
+  {
    "scan": 470,
    "type": "O",
    "year": 1777,
+   "by": "vmachek"
+  },
+  {
+   "scan": 474,
+   "type": "O",
+   "year": 1778,
+   "by": "vmachek"
+  },
+  {
+   "scan": 475,
+   "type": "O",
+   "year": 1778,
+   "months": "X–XI",
+   "by": "vmachek"
+  },
+  {
+   "scan": 476,
+   "type": "O",
+   "year": 1778,
+   "year_to": 1779,
+   "months": "XI–VII",
+   "by": "vmachek"
+  },
+  {
+   "scan": 477,
+   "type": "O",
+   "year": 1779,
+   "months": "VIII–X",
+   "by": "vmachek"
+  },
+  {
+   "scan": 478,
+   "type": "O",
+   "year": 1779,
+   "year_to": 1780,
+   "months": "XI–I",
+   "by": "vmachek"
+  },
+  {
+   "scan": 479,
+   "type": "O",
+   "year": 1780,
+   "months": "I–VIII",
    "by": "vmachek"
   },
   {
@@ -335,6 +562,13 @@
    "by": "vmachek"
   },
   {
+   "scan": 482,
+   "type": "O",
+   "year": 1781,
+   "months": "VII–XI",
+   "by": "vmachek"
+  },
+  {
    "scan": 483,
    "type": "O",
    "year": 1782,
@@ -347,9 +581,24 @@
    "by": "vmachek"
   },
   {
+   "scan": 485,
+   "type": "O",
+   "year": 1783,
+   "months": "II–X",
+   "by": "vmachek"
+  },
+  {
    "scan": 486,
    "type": "O",
    "year": 1787,
+   "by": "vmachek"
+  },
+  {
+   "scan": 486,
+   "type": "O",
+   "year": 1783,
+   "year_to": 1784,
+   "months": "X–II",
    "by": "vmachek"
   },
   {
@@ -357,6 +606,20 @@
    "type": "iN",
    "year": 1744,
    "letters": "H–K",
+   "by": "vmachek"
+  },
+  {
+   "scan": 499,
+   "type": "iN",
+   "year": 1744,
+   "letters": "P",
+   "by": "vmachek"
+  },
+  {
+   "scan": 501,
+   "type": "iN",
+   "year": 1744,
+   "letters": "R",
    "by": "vmachek"
   },
   {
@@ -407,6 +670,14 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "vmachek",
+   "date": "2026-12-18"
+  },
+  {
+   "by": "vmachek",
+   "date": "2026-12-21"
   }
  ]
 }

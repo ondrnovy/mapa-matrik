@@ -11,6 +11,82 @@
  },
  "points": [
   {
+   "scan": 20,
+   "type": "O",
+   "year": 1776,
+   "months": "V–X",
+   "by": "vmachek"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1776,
+   "year_to": 1777,
+   "note": "levá 11–12/1776, pravá 1/1777",
+   "by": "vmachek"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1777,
+   "months": "I–VIII",
+   "by": "vmachek"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1777,
+   "year_to": 1778,
+   "note": "levá 10–11/1777, pravá 1–2/1778",
+   "by": "vmachek"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1778,
+   "year_to": 1779,
+   "note": "levá 1778, pravá dole 2/1779",
+   "by": "vmachek"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1779,
+   "year_to": 1780,
+   "note": "4–11/1779, pravá dole 1/1780",
+   "by": "vmachek"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1780,
+   "months": "II–XI",
+   "by": "vmachek"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1781,
+   "months": "I–VIII",
+   "by": "vmachek"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1781,
+   "year_to": 1782,
+   "note": "8–12/1781, pravá 1–2/1782",
+   "by": "vmachek"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1782,
+   "months": "II–VIII",
+   "page": "54–55",
+   "by": "vmachek"
+  },
+  {
    "scan": 126,
    "type": "O",
    "year": 1797,
@@ -21,17 +97,17 @@
   {
    "scan": 127,
    "type": "O",
-   "year": 1802,
-   "year_to": 1804,
-   "place": "Jiříkovice",
-   "by": "vmachek"
+   "year": 1804,
+   "months": "VII",
+   "by": "matriky-index"
   },
   {
    "scan": 127,
    "type": "O",
-   "year": 1804,
-   "months": "VII",
-   "by": "matriky-index"
+   "year": 1802,
+   "year_to": 1804,
+   "place": "Jiříkovice",
+   "by": "vmachek"
   },
   {
    "scan": 132,
@@ -50,6 +126,10 @@
   {
    "by": "vmachek",
    "date": "2026-11-04"
+  },
+  {
+   "by": "vmachek",
+   "date": "2026-12-16"
   }
  ]
 }

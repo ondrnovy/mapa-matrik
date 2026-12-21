@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "ac728387-2b25-4375-8aa4-368125d76c50",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ac728387-2b25-4375-8aa4-368125d76c50",
+ "signature": "43-16",
+ "parish": "Horní Brusnice",
+ "records": {
+  "iN": "1668–1743",
+  "iO": "1668–1743"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "iN",
+   "by": "vmachek"
+  },
+  {
+   "scan": 16,
+   "type": "iO",
+   "by": "vmachek"
+  },
+  {
+   "scan": 19,
+   "type": "iO",
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-12-18"
+  }
+ ]
+}

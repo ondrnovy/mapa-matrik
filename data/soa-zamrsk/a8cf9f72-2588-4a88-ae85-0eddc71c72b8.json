@@ -12,6 +12,46 @@
  "scans": 203,
  "points": [
   {
+   "scan": 5,
+   "type": "O",
+   "year": 1676,
+   "months": "VI–IX",
+   "page": "2",
+   "by": "vmachek"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1676,
+   "months": "IX–X",
+   "note": "levá strana; tužkou: zápisy 1676–1680 chybí",
+   "by": "vmachek"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1681,
+   "months": "I",
+   "note": "pravá strana",
+   "by": "vmachek"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1681,
+   "months": "I–II",
+   "page": "4",
+   "by": "vmachek"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1681,
+   "months": "V–VIII",
+   "page": "5",
+   "by": "vmachek"
+  },
+  {
    "scan": 22,
    "type": "O",
    "year": 1684,
@@ -192,6 +232,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "vmachek",
+   "date": "2026-12-16"
   }
  ]
 }

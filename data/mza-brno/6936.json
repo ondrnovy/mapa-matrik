@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6936",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6936",
+ "signature": "Radostín, kn. 16121, N 1666–1759, O 1666–1786, Z 1665–1769",
+ "parish": "Radostín",
+ "records": {
+  "N": "1666–1759",
+  "O": "1666–1786",
+  "Z": "1665–1769"
+ },
+ "scans": 342,
+ "points": [
+  {
+   "scan": 236,
+   "type": "O",
+   "year": 1767,
+   "year_to": 1768,
+   "by": "vmachek"
+  },
+  {
+   "scan": 255,
+   "type": "O",
+   "year": 1777,
+   "year_to": 1778,
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-12-20"
+  }
+ ]
+}

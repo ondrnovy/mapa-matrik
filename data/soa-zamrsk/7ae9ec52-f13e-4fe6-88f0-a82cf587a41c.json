@@ -1,0 +1,123 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "7ae9ec52-f13e-4fe6-88f0-a82cf587a41c",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7ae9ec52-f13e-4fe6-88f0-a82cf587a41c",
+ "signature": "43-15",
+ "parish": "Horní Brusnice",
+ "records": {
+  "Z": "1784–1840"
+ },
+ "scans": 252,
+ "points": [
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1784,
+   "by": "vmachek"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1785,
+   "by": "vmachek"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1787,
+   "by": "vmachek"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1788,
+   "by": "vmachek"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1789,
+   "by": "vmachek"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1790,
+   "by": "vmachek"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1790,
+   "by": "vmachek"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1791,
+   "by": "vmachek"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1792,
+   "by": "vmachek"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1793,
+   "by": "vmachek"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1798,
+   "by": "vmachek"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1800,
+   "by": "vmachek"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1801,
+   "by": "vmachek"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1803,
+   "by": "vmachek"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1805,
+   "by": "vmachek"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1811,
+   "by": "vmachek"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1811,
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-12-18"
+  }
+ ]
+}

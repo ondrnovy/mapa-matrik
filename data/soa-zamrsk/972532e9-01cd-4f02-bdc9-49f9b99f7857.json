@@ -12,6 +12,22 @@
  "scans": 226,
  "points": [
   {
+   "scan": 8,
+   "type": "O",
+   "year": 1789,
+   "year_to": 1790,
+   "place": "Horní Brusnice",
+   "by": "vmachek"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1790,
+   "year_to": 1791,
+   "place": "Horní Brusnice",
+   "by": "vmachek"
+  },
+  {
    "scan": 25,
    "type": "O",
    "year": 1812,
@@ -27,6 +43,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "vmachek",
+   "date": "2026-12-18"
   }
  ]
 }
