@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9720",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9720",
+ "signature": "Velenice-ev 09",
+ "parish": "Velenice-ev",
+ "records": {
+  "Z": "1804–1850"
+ },
+ "points": [
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1815,
+   "by": "schranka"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1823,
+   "by": "schranka"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1830,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ],
+ "scans": 187
+}

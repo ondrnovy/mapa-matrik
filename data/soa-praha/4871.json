@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4871",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4871",
+ "signature": "Činěves 11",
+ "parish": "Činěves",
+ "records": {
+  "O": "1785–1845"
+ },
+ "points": [
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1797,
+   "by": "schranka"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1838,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ],
+ "scans": 168
+}

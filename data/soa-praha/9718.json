@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9718",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9718",
+ "signature": "Velenice-ev 07",
+ "parish": "Velenice-ev",
+ "records": {
+  "O": "1805–1850"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1807,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ],
+ "scans": 235
+}

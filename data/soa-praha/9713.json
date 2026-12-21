@@ -7,7 +7,7 @@
  "signature": "Velenice-ev 02",
  "parish": "Velenice-ev",
  "records": {
-  "N": "1806–1812"
+  "N": "1804–1835"
  },
  "points": [
   {
@@ -28,6 +28,12 @@
    "type": "N",
    "year": 1812,
    "by": "schranka"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1813,
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -38,6 +44,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
   }
  ]
 }

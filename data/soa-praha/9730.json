@@ -7,7 +7,9 @@
  "signature": "Neveklov 11",
  "parish": "Neveklov",
  "records": {
-  "N": "1773"
+  "N": "1772–1787",
+  "Z": "1772–1787",
+  "O": "1772–1787"
  },
  "points": [
   {
@@ -15,12 +17,22 @@
    "type": "N",
    "year": 1773,
    "by": "schranka"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1774,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
   }
  ]
 }

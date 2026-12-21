@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4863",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4863",
+ "signature": "Činěves 03",
+ "parish": "Činěves",
+ "records": {
+  "N": "1766–1784",
+  "Z": "1766–1784",
+  "O": "1766–1784"
+ },
+ "points": [
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1770,
+   "by": "schranka"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1771,
+   "by": "schranka"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1776,
+   "by": "schranka"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1780,
+   "by": "schranka"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1781,
+   "by": "schranka"
+  },
+  {
+   "scan": 184,
+   "type": "Z",
+   "year": 1782,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ],
+ "scans": 193
+}

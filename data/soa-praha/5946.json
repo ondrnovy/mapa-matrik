@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5946",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5946",
+ "signature": "Chotěšice 05",
+ "parish": "Chotěšice",
+ "records": {
+  "N": "1864",
+  "O": "1867"
+ },
+ "points": [
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1864,
+   "by": "schranka"
+  },
+  {
+   "scan": 229,
+   "type": "O",
+   "year": 1867,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5943",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5943",
+ "signature": "Chotěšice 02",
+ "parish": "Chotěšice",
+ "records": {
+  "O": "1787–1873"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1788,
+   "by": "schranka"
+  },
+  {
+   "scan": 68,
+   "type": "O",
+   "year": 1808,
+   "by": "schranka"
+  },
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1831,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}
