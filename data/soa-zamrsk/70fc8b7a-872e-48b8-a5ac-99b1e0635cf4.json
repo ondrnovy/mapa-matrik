@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "70fc8b7a-872e-48b8-a5ac-99b1e0635cf4",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/70fc8b7a-872e-48b8-a5ac-99b1e0635cf4",
+ "signature": "50-3",
+ "parish": "Hostinné",
+ "records": {
+  "N": "1698–1713"
+ },
+ "points": [
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1704,
+   "by": "vmachek"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1704,
+   "by": "vmachek"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1704,
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-12-21"
+  }
+ ]
+}

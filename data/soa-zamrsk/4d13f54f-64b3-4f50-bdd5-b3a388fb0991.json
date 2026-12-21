@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "4d13f54f-64b3-4f50-bdd5-b3a388fb0991",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/4d13f54f-64b3-4f50-bdd5-b3a388fb0991",
+ "signature": "60-1",
+ "parish": "Chotěvice",
+ "records": {
+  "N": "1664–1766",
+  "Z": "1664–1766",
+  "O": "1664–1766"
+ },
+ "points": [
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1690,
+   "by": "vmachek"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1695,
+   "by": "vmachek"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1696,
+   "by": "vmachek"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1697,
+   "by": "vmachek"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1698,
+   "by": "vmachek"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1699,
+   "by": "vmachek"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1700,
+   "by": "vmachek"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1701,
+   "by": "vmachek"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1702,
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-12-21"
+  }
+ ]
+}

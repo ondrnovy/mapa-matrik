@@ -52,6 +52,34 @@
    "year": 1794,
    "place": "Horní Brusnice",
    "by": "vmachek"
+  },
+  {
+   "scan": 329,
+   "type": "N",
+   "year": 1786,
+   "place": "Anseith",
+   "by": "vmachek"
+  },
+  {
+   "scan": 331,
+   "type": "N",
+   "year": 1791,
+   "place": "Anseith",
+   "by": "vmachek"
+  },
+  {
+   "scan": 333,
+   "type": "N",
+   "year": 1796,
+   "place": "Anseith",
+   "by": "vmachek"
+  },
+  {
+   "scan": 335,
+   "type": "N",
+   "year": 1799,
+   "place": "Anseith",
+   "by": "vmachek"
   }
  ],
  "sources": [
@@ -66,6 +94,10 @@
   {
    "by": "vmachek",
    "date": "2026-12-18"
+  },
+  {
+   "by": "vmachek",
+   "date": "2026-12-21"
   }
  ]
 }

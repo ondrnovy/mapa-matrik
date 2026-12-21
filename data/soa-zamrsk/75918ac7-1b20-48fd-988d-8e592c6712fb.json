@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "75918ac7-1b20-48fd-988d-8e592c6712fb",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/75918ac7-1b20-48fd-988d-8e592c6712fb",
+ "signature": "35-4",
+ "parish": "Dvůr Králové nad Labem",
+ "records": {
+  "N": "1693–1730",
+  "Z": "1693–1730",
+  "O": "1693–1730"
+ },
+ "points": [
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1698,
+   "by": "vmachek"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1699,
+   "by": "vmachek"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1700,
+   "by": "vmachek"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1701,
+   "by": "vmachek"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1702,
+   "by": "vmachek"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1704,
+   "by": "vmachek"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1708,
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-12-21"
+  }
+ ]
+}

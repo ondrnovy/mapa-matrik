@@ -60,6 +60,13 @@
    "by": "vmachek"
   },
   {
+   "scan": 12,
+   "type": "Z",
+   "year": 1791,
+   "year_to": 1792,
+   "by": "vmachek"
+  },
+  {
    "scan": 13,
    "type": "Z",
    "year": 1792,
@@ -69,6 +76,65 @@
    "scan": 14,
    "type": "Z",
    "year": 1793,
+   "by": "vmachek"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1792,
+   "year_to": 1793,
+   "place": "Horní Brusnice",
+   "by": "vmachek"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1793,
+   "place": "Horní Brusnice",
+   "by": "vmachek"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1793,
+   "year_to": 1794,
+   "place": "Horní Brusnice",
+   "by": "vmachek"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1794,
+   "place": "Horní Brusnice",
+   "by": "vmachek"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1794,
+   "year_to": 1795,
+   "place": "Horní Brusnice",
+   "by": "vmachek"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1795,
+   "place": "Horní Brusnice",
+   "by": "vmachek"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1795,
+   "place": "Horní Brusnice",
+   "by": "vmachek"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1796,
+   "place": "Horní Brusnice",
    "by": "vmachek"
   },
   {
@@ -112,12 +178,87 @@
    "type": "Z",
    "year": 1811,
    "by": "vmachek"
+  },
+  {
+   "scan": 201,
+   "type": "Z",
+   "year": 1807,
+   "year_to": 1809,
+   "place": "Mastiger Bad",
+   "by": "vmachek"
+  },
+  {
+   "scan": 202,
+   "type": "Z",
+   "year": 1809,
+   "year_to": 1812,
+   "place": "Mastiger Bad",
+   "by": "vmachek"
+  },
+  {
+   "scan": 210,
+   "type": "Z",
+   "year": 1790,
+   "year_to": 1793,
+   "place": "Anseith",
+   "by": "vmachek"
+  },
+  {
+   "scan": 211,
+   "type": "Z",
+   "year": 1793,
+   "year_to": 1797,
+   "place": "Anseith",
+   "by": "vmachek"
+  },
+  {
+   "scan": 213,
+   "type": "Z",
+   "year": 1804,
+   "year_to": 1806,
+   "place": "Anseith",
+   "by": "vmachek"
+  },
+  {
+   "scan": 214,
+   "type": "Z",
+   "year": 1806,
+   "place": "Anseith",
+   "by": "vmachek"
+  },
+  {
+   "scan": 232,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1787,
+   "place": "Burghöfel",
+   "by": "vmachek"
+  },
+  {
+   "scan": 233,
+   "type": "Z",
+   "year": 1788,
+   "year_to": 1792,
+   "place": "Burghöfel",
+   "by": "vmachek"
+  },
+  {
+   "scan": 236,
+   "type": "Z",
+   "year": 1800,
+   "year_to": 1804,
+   "place": "Burghöfel",
+   "by": "vmachek"
   }
  ],
  "sources": [
   {
    "by": "vmachek",
    "date": "2026-12-18"
+  },
+  {
+   "by": "vmachek",
+   "date": "2026-12-21"
   }
  ]
 }
