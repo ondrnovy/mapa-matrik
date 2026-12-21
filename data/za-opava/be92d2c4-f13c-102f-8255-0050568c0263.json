@@ -1,0 +1,181 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be92d2c4-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be92d2c4-f13c-102f-8255-0050568c0263",
+ "signature": "U II 2",
+ "parish": "Dlouhá Loučka",
+ "district": "Olomouc",
+ "places": [
+  "Dlouhá Loučka",
+  "Dolní Sukolom",
+  "Křivá",
+  "Plinkout",
+  "Ruda"
+ ],
+ "place_codes": {
+  "Dlouhá Loučka": 26441,
+  "Dolní Sukolom": 30228,
+  "Křivá": 26468,
+  "Plinkout": 26476
+ },
+ "records": {
+  "N": "1692–1764",
+  "iN": "1730–1764"
+ },
+ "scans": 523,
+ "language": "latina",
+ "order": "chronological",
+ "notes": [
+  "Rejstřík 1730–1764 začíná na pravé straně sn. 499 a odkazuje na folia psaná inkoustem."
+ ],
+ "index": {
+  "scans": "499–522",
+  "refers_to": "folio"
+ },
+ "aliases": {
+  "Dlouhá Loučka": [
+   "Dolní Dlouhá Loučka",
+   "Horní Dlouhá Loučka",
+   "Unterlangendorf",
+   "Oberlangendorf"
+  ]
+ },
+ "points": [
+  {
+   "scan": 443,
+   "type": "N",
+   "year": 1759,
+   "months": "VI",
+   "page": "fol. 838–839",
+   "by": "flaiming"
+  },
+  {
+   "scan": 444,
+   "type": "N",
+   "year": 1759,
+   "months": "VI–VII",
+   "page": "fol. 840–841",
+   "by": "flaiming"
+  },
+  {
+   "scan": 447,
+   "type": "N",
+   "year": 1759,
+   "months": "IX–X",
+   "page": "fol. 846–847",
+   "note": "první zápisy jsou z dřívějšího měsíce",
+   "by": "flaiming"
+  },
+  {
+   "scan": 449,
+   "type": "N",
+   "year": 1759,
+   "months": "XII",
+   "page": "fol. 850–851",
+   "note": "první zápisy jsou z dřívějšího měsíce",
+   "by": "flaiming"
+  },
+  {
+   "scan": 497,
+   "type": "N",
+   "year": 1764,
+   "months": "IX–X",
+   "page": "fol. 946–947",
+   "by": "flaiming"
+  },
+  {
+   "scan": 498,
+   "type": "N",
+   "year": 1764,
+   "months": "XI–XII",
+   "page": "fol. 948–949",
+   "by": "flaiming"
+  },
+  {
+   "scan": 499,
+   "type": "N",
+   "year": 1764,
+   "months": "XII",
+   "page": "fol. 950",
+   "note": "levá strana, konec křtů (součet 113); vizitace 15. 4. 1765",
+   "by": "flaiming"
+  },
+  {
+   "scan": 499,
+   "type": "iN",
+   "year": 1730,
+   "year_to": 1764,
+   "page": "997",
+   "letters": "A–B",
+   "note": "pravá strana, začátek rejstříku",
+   "by": "flaiming"
+  },
+  {
+   "scan": 500,
+   "type": "iN",
+   "year": 1730,
+   "year_to": 1764,
+   "page": "998–999",
+   "letters": "B",
+   "by": "flaiming"
+  },
+  {
+   "scan": 505,
+   "type": "iN",
+   "year": 1730,
+   "year_to": 1764,
+   "page": "1008–1009",
+   "letters": "G–H",
+   "by": "flaiming"
+  },
+  {
+   "scan": 512,
+   "type": "iN",
+   "year": 1730,
+   "year_to": 1764,
+   "page": "1022–1023",
+   "letters": "L–M",
+   "by": "flaiming"
+  },
+  {
+   "scan": 513,
+   "type": "iN",
+   "year": 1730,
+   "year_to": 1764,
+   "page": "1024–1025",
+   "letters": "M–O",
+   "by": "flaiming"
+  },
+  {
+   "scan": 514,
+   "type": "iN",
+   "year": 1730,
+   "year_to": 1764,
+   "page": "1026–1027",
+   "letters": "P",
+   "by": "flaiming"
+  },
+  {
+   "scan": 515,
+   "type": "iN",
+   "year": 1730,
+   "year_to": 1764,
+   "page": "1028–1029",
+   "letters": "P–R",
+   "by": "flaiming"
+  },
+  {
+   "scan": 523,
+   "type": "blank",
+   "by": "flaiming"
+  }
+ ],
+ "sources": [
+  {
+   "by": "flaiming",
+   "date": "2026-12-21"
+  }
+ ]
+}

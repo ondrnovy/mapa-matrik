@@ -1,0 +1,244 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be92e5d4-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be92e5d4-f13c-102f-8255-0050568c0263",
+ "signature": "U II 12",
+ "parish": "Dlouhá Loučka",
+ "district": "Olomouc",
+ "places": [
+  "Dlouhá Loučka",
+  "Dolní Sukolom",
+  "Křivá",
+  "Plinkout",
+  "Ruda"
+ ],
+ "place_codes": {
+  "Dlouhá Loučka": 26441,
+  "Dolní Sukolom": 30228,
+  "Křivá": 26468,
+  "Plinkout": 26476
+ },
+ "records": {
+  "Z": "1708–1770"
+ },
+ "scans": 264,
+ "language": "latina",
+ "order": "chronological",
+ "notes": [
+  "Kniha nemá rejstřík.",
+  "Zemřelí z Rudy (v knize „Eysenberg“) mají na konci roku 1759 vlastní stránky (sn. 201)."
+ ],
+ "aliases": {
+  "Dlouhá Loučka": [
+   "Dolní Dlouhá Loučka",
+   "Horní Dlouhá Loučka",
+   "Unterlangendorf",
+   "Oberlangendorf"
+  ]
+ },
+ "points": [
+  {
+   "scan": 197,
+   "type": "Z",
+   "year": 1759,
+   "months": "III–IV",
+   "page": "395",
+   "note": "první zápisy jsou z dřívějšího měsíce",
+   "by": "flaiming"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1759,
+   "months": "IV–VI",
+   "page": "397",
+   "by": "flaiming"
+  },
+  {
+   "scan": 199,
+   "type": "Z",
+   "year": 1759,
+   "months": "VI–IX",
+   "page": "399",
+   "by": "flaiming"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1759,
+   "months": "X–XII",
+   "page": "401",
+   "note": "konec roku, součet 105; vizitace 4. 2. 1760",
+   "by": "flaiming"
+  },
+  {
+   "scan": 201,
+   "type": "Z",
+   "year": 1759,
+   "months": "II–X",
+   "page": "403",
+   "place": "Ruda",
+   "note": "samostatný oddíl vsi, součet 15; horní část obou stran zakrývá tmavá skvrna",
+   "by": "flaiming"
+  },
+  {
+   "scan": 202,
+   "type": "Z",
+   "year": 1760,
+   "months": "I–II",
+   "page": "405",
+   "note": "levá strana prázdná",
+   "by": "flaiming"
+  },
+  {
+   "scan": 203,
+   "type": "Z",
+   "year": 1760,
+   "months": "II–IV",
+   "page": "407",
+   "by": "flaiming"
+  },
+  {
+   "scan": 204,
+   "type": "Z",
+   "year": 1760,
+   "months": "IV–VI",
+   "page": "409",
+   "by": "flaiming"
+  },
+  {
+   "scan": 205,
+   "type": "Z",
+   "year": 1760,
+   "months": "VI–VIII",
+   "page": "411",
+   "by": "flaiming"
+  },
+  {
+   "scan": 206,
+   "type": "Z",
+   "year": 1760,
+   "months": "VIII–X",
+   "page": "413",
+   "by": "flaiming"
+  },
+  {
+   "scan": 207,
+   "type": "Z",
+   "year": 1760,
+   "months": "X–XII",
+   "page": "415",
+   "by": "flaiming"
+  },
+  {
+   "scan": 208,
+   "type": "Z",
+   "year": 1760,
+   "months": "XII",
+   "page": "417",
+   "note": "konec roku, součet 111; vizitace v lednu 1761",
+   "by": "flaiming"
+  },
+  {
+   "scan": 209,
+   "type": "Z",
+   "year": 1761,
+   "months": "I–II",
+   "page": "419",
+   "note": "levá strana prázdná",
+   "by": "flaiming"
+  },
+  {
+   "scan": 210,
+   "type": "Z",
+   "year": 1761,
+   "months": "II–V",
+   "page": "421",
+   "by": "flaiming"
+  },
+  {
+   "scan": 211,
+   "type": "Z",
+   "year": 1761,
+   "months": "VI–VIII",
+   "page": "423",
+   "by": "flaiming"
+  },
+  {
+   "scan": 212,
+   "type": "Z",
+   "year": 1761,
+   "months": "IX–XI",
+   "page": "425",
+   "by": "flaiming"
+  },
+  {
+   "scan": 213,
+   "type": "Z",
+   "year": 1761,
+   "months": "XI–XII",
+   "page": "427",
+   "note": "konec roku, součet 73; vizitace v lednu 1762",
+   "by": "flaiming"
+  },
+  {
+   "scan": 214,
+   "type": "Z",
+   "year": 1762,
+   "months": "I",
+   "page": "429",
+   "note": "levá strana prázdná",
+   "by": "flaiming"
+  },
+  {
+   "scan": 215,
+   "type": "Z",
+   "year": 1762,
+   "months": "II–V",
+   "page": "431",
+   "by": "flaiming"
+  },
+  {
+   "scan": 216,
+   "type": "Z",
+   "year": 1762,
+   "months": "V–VIII",
+   "page": "433",
+   "by": "flaiming"
+  },
+  {
+   "scan": 217,
+   "type": "Z",
+   "year": 1762,
+   "months": "VIII–XI",
+   "page": "435",
+   "by": "flaiming"
+  },
+  {
+   "scan": 218,
+   "type": "Z",
+   "year": 1762,
+   "months": "XI–XII",
+   "page": "437",
+   "by": "flaiming"
+  },
+  {
+   "scan": 240,
+   "type": "Z",
+   "year": 1766,
+   "year_to": 1767,
+   "months": "XII 1766 – I 1767",
+   "page": "481",
+   "note": "první zápis je z dřívějšího měsíce; konec roku 1766, součet 101; vizitace 21. 1. 1767",
+   "by": "flaiming"
+  }
+ ],
+ "sources": [
+  {
+   "by": "flaiming",
+   "date": "2026-12-21"
+  }
+ ]
+}

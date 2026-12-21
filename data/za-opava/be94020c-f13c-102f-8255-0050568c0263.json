@@ -1,0 +1,249 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be94020c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be94020c-f13c-102f-8255-0050568c0263",
+ "signature": "R VII 3",
+ "parish": "Jiříkov",
+ "district": "Bruntál",
+ "places": [
+  "Jiříkov",
+  "Kněžpole",
+  "Křížov",
+  "Sovinec",
+  "Těchanov",
+  "Veveří"
+ ],
+ "place_codes": {
+  "Jiříkov": 61085,
+  "Kněžpole": 67113,
+  "Křížov": 152650,
+  "Sovinec": 152668,
+  "Těchanov": 165336
+ },
+ "records": {
+  "N": "1772–1784",
+  "O": "1772–1784",
+  "Z": "1740–1784",
+  "iN": "1772–1784",
+  "iO": "1772–1784",
+  "iZ": "1741–1784"
+ },
+ "scans": 390,
+ "language": "němčina, latina",
+ "order": "mixed",
+ "notes": [
+  "Na snímku je vždy jedna strana.",
+  "Pořadí v knize: oddaní, rejstřík oddaných, narození, rejstřík narozených, zemřelí, rejstřík zemřelých; každý oddíl má vlastní stránkování.",
+  "Zemřelí začínají 28. 11. 1740, i když katalog uvádí knihu od roku 1741."
+ ],
+ "points": [
+  {
+   "scan": 2,
+   "type": "title",
+   "note": "titul oddaných 1772–1784",
+   "by": "flaiming"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1776,
+   "months": "IV–IX",
+   "page": "17",
+   "by": "flaiming"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1781,
+   "months": "I–II",
+   "page": "36",
+   "by": "flaiming"
+  },
+  {
+   "scan": 51,
+   "type": "iO",
+   "year": 1772,
+   "year_to": 1784,
+   "page": "49",
+   "letters": "A–G",
+   "note": "začátek rejstříku oddaných",
+   "by": "flaiming"
+  },
+  {
+   "scan": 54,
+   "type": "iO",
+   "year": 1772,
+   "year_to": 1784,
+   "letters": "R–V",
+   "by": "flaiming"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1781,
+   "months": "VI",
+   "page": "86",
+   "by": "flaiming"
+  },
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1782,
+   "months": "XI–XII",
+   "page": "99",
+   "by": "flaiming"
+  },
+  {
+   "scan": 171,
+   "type": "N",
+   "year": 1784,
+   "months": "VII",
+   "page": "114",
+   "by": "flaiming"
+  },
+  {
+   "scan": 172,
+   "type": "N",
+   "year": 1784,
+   "months": "VIII–IX",
+   "page": "115",
+   "by": "flaiming"
+  },
+  {
+   "scan": 176,
+   "type": "iN",
+   "year": 1772,
+   "year_to": 1784,
+   "page": "tužkou 175",
+   "letters": "A–D",
+   "note": "začátek rejstříku narozených",
+   "by": "flaiming"
+  },
+  {
+   "scan": 177,
+   "type": "iN",
+   "year": 1772,
+   "year_to": 1784,
+   "letters": "E–J",
+   "by": "flaiming"
+  },
+  {
+   "scan": 180,
+   "type": "iN",
+   "year": 1772,
+   "year_to": 1784,
+   "page": "tužkou 179",
+   "letters": "M–P",
+   "by": "flaiming"
+  },
+  {
+   "scan": 188,
+   "type": "Z",
+   "year": 1740,
+   "year_to": 1741,
+   "months": "XI 1740 – I 1741",
+   "page": "1",
+   "note": "začátek zemřelých",
+   "by": "flaiming"
+  },
+  {
+   "scan": 189,
+   "type": "Z",
+   "year": 1741,
+   "months": "III–V",
+   "page": "2",
+   "by": "flaiming"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1741,
+   "months": "VIII–XII",
+   "page": "3",
+   "note": "strany 3 a 4 jsou špatně svázané",
+   "by": "flaiming"
+  },
+  {
+   "scan": 212,
+   "type": "Z",
+   "year": 1748,
+   "months": "IV–VIII",
+   "page": "27",
+   "by": "flaiming"
+  },
+  {
+   "scan": 213,
+   "type": "Z",
+   "year": 1748,
+   "months": "VIII–XI",
+   "page": "28",
+   "by": "flaiming"
+  },
+  {
+   "scan": 250,
+   "type": "Z",
+   "year": 1759,
+   "months": "II–III",
+   "page": "65",
+   "by": "flaiming"
+  },
+  {
+   "scan": 251,
+   "type": "Z",
+   "year": 1759,
+   "months": "IV",
+   "page": "66",
+   "by": "flaiming"
+  },
+  {
+   "scan": 368,
+   "type": "Z",
+   "year": 1784,
+   "months": "X–XII",
+   "page": "184",
+   "note": "konec zemřelých, součet 46",
+   "by": "flaiming"
+  },
+  {
+   "scan": 369,
+   "type": "blank",
+   "page": "185",
+   "note": "jen potvrzení faráře",
+   "by": "flaiming"
+  },
+  {
+   "scan": 370,
+   "type": "iZ",
+   "year": 1741,
+   "year_to": 1784,
+   "letters": "A–B",
+   "note": "začátek rejstříku zemřelých",
+   "by": "flaiming"
+  },
+  {
+   "scan": 371,
+   "type": "iZ",
+   "year": 1741,
+   "year_to": 1784,
+   "letters": "B–E",
+   "by": "flaiming"
+  },
+  {
+   "scan": 381,
+   "type": "iZ",
+   "year": 1741,
+   "year_to": 1784,
+   "page": "tužkou 387",
+   "letters": "O–P",
+   "by": "flaiming"
+  }
+ ],
+ "sources": [
+  {
+   "by": "flaiming",
+   "date": "2026-12-21"
+  }
+ ]
+}

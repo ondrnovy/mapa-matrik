@@ -1,0 +1,292 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be940298-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be940298-f13c-102f-8255-0050568c0263",
+ "signature": "R VII 2",
+ "parish": "Jiříkov",
+ "district": "Bruntál",
+ "places": [
+  "Jiříkov",
+  "Kněžpole",
+  "Křížov",
+  "Sovinec",
+  "Veveří"
+ ],
+ "place_codes": {
+  "Jiříkov": 61085,
+  "Kněžpole": 67113,
+  "Křížov": 152650,
+  "Sovinec": 152668
+ },
+ "records": {
+  "N": "1693–1771",
+  "O": "1694–1771",
+  "Z": "1694–1740",
+  "iN": "1693–1771",
+  "iO": "1694–1771",
+  "iZ": "1694–1740"
+ },
+ "scans": 828,
+ "language": "němčina, latina",
+ "order": "mixed",
+ "notes": [
+  "Na snímku je vždy jedna strana.",
+  "Pořadí v knize: oddaní, rejstřík oddaných, narození, rejstřík narozených, zemřelí, rejstřík zemřelých.",
+  "Každý oddíl má vlastní stránkování a rejstříky odkazují na ně; tužkou je připsané průběžné stránkování celé knihy."
+ ],
+ "points": [
+  {
+   "scan": 2,
+   "type": "title",
+   "note": "titul celé knihy: oddaní, křty, zemřelí",
+   "by": "flaiming"
+  },
+  {
+   "scan": 177,
+   "type": "O",
+   "year": 1768,
+   "months": "VIII–X",
+   "page": "175",
+   "by": "flaiming"
+  },
+  {
+   "scan": 190,
+   "type": "iO",
+   "year": 1694,
+   "year_to": 1771,
+   "letters": "A–B",
+   "note": "začátek rejstříku oddaných",
+   "by": "flaiming"
+  },
+  {
+   "scan": 191,
+   "type": "iO",
+   "year": 1694,
+   "year_to": 1771,
+   "letters": "B–F",
+   "by": "flaiming"
+  },
+  {
+   "scan": 365,
+   "type": "N",
+   "year": 1729,
+   "page": "159",
+   "by": "flaiming"
+  },
+  {
+   "scan": 371,
+   "type": "N",
+   "year": 1730,
+   "months": "IX–X",
+   "page": "165",
+   "note": "první zápis je z dřívějšího měsíce; konec roku",
+   "by": "flaiming"
+  },
+  {
+   "scan": 409,
+   "type": "N",
+   "year": 1735,
+   "months": "I",
+   "page": "203",
+   "note": "začátek roku",
+   "by": "flaiming"
+  },
+  {
+   "scan": 421,
+   "type": "N",
+   "year": 1736,
+   "months": "XI",
+   "page": "215",
+   "note": "první zápisy jsou z dřívějšího měsíce",
+   "by": "flaiming"
+  },
+  {
+   "scan": 425,
+   "type": "N",
+   "year": 1737,
+   "months": "IV–V",
+   "page": "219",
+   "note": "první zápisy jsou z dřívějšího měsíce",
+   "by": "flaiming"
+  },
+  {
+   "scan": 426,
+   "type": "N",
+   "year": 1737,
+   "months": "VI–VIII",
+   "page": "220",
+   "by": "flaiming"
+  },
+  {
+   "scan": 436,
+   "type": "N",
+   "year": 1739,
+   "months": "IV–V",
+   "page": "230",
+   "note": "první zápisy jsou z dřívějšího měsíce",
+   "by": "flaiming"
+  },
+  {
+   "scan": 457,
+   "type": "N",
+   "year": 1742,
+   "months": "VIII–IX",
+   "page": "251",
+   "note": "v červenci žádné křty; první zápis je z dřívějšího měsíce",
+   "by": "flaiming"
+  },
+  {
+   "scan": 477,
+   "type": "N",
+   "year": 1745,
+   "months": "XI–XII",
+   "page": "271",
+   "note": "konec roku, 43 křtů",
+   "by": "flaiming"
+  },
+  {
+   "scan": 574,
+   "type": "N",
+   "year": 1761,
+   "months": "IV–VII",
+   "page": "368",
+   "by": "flaiming"
+  },
+  {
+   "scan": 609,
+   "type": "N",
+   "year": 1767,
+   "months": "VI–VII",
+   "page": "403",
+   "by": "flaiming"
+  },
+  {
+   "scan": 626,
+   "type": "N",
+   "year": 1768,
+   "year_to": 1769,
+   "months": "XII 1768 – I 1769",
+   "page": "420",
+   "note": "přelom roku",
+   "by": "flaiming"
+  },
+  {
+   "scan": 645,
+   "type": "N",
+   "year": 1770,
+   "months": "IX–X",
+   "page": "439",
+   "by": "flaiming"
+  },
+  {
+   "scan": 650,
+   "type": "N",
+   "year": 1771,
+   "months": "I–III",
+   "page": "444",
+   "by": "flaiming"
+  },
+  {
+   "scan": 652,
+   "type": "N",
+   "year": 1771,
+   "months": "IV–VI",
+   "page": "446",
+   "by": "flaiming"
+  },
+  {
+   "scan": 657,
+   "type": "iN",
+   "year": 1693,
+   "year_to": 1771,
+   "page": "tužkou 669",
+   "letters": "A",
+   "note": "začátek rejstříku narozených",
+   "by": "flaiming"
+  },
+  {
+   "scan": 660,
+   "type": "iN",
+   "year": 1693,
+   "year_to": 1771,
+   "letters": "E–F",
+   "by": "flaiming"
+  },
+  {
+   "scan": 675,
+   "type": "iN",
+   "year": 1693,
+   "year_to": 1771,
+   "page": "tužkou 687",
+   "letters": "N–O",
+   "by": "flaiming"
+  },
+  {
+   "scan": 676,
+   "type": "iN",
+   "year": 1693,
+   "year_to": 1771,
+   "letters": "O–P",
+   "by": "flaiming"
+  },
+  {
+   "scan": 793,
+   "type": "Z",
+   "year": 1735,
+   "months": "I–VIII",
+   "page": "101",
+   "by": "flaiming"
+  },
+  {
+   "scan": 801,
+   "type": "Z",
+   "year": 1737,
+   "months": "IV–VI",
+   "page": "109",
+   "by": "flaiming"
+  },
+  {
+   "scan": 802,
+   "type": "Z",
+   "year": 1737,
+   "months": "VII–X",
+   "page": "110",
+   "note": "zápisy na konci strany nejsou podle data (říjen před zářím)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 810,
+   "type": "Z",
+   "year": 1739,
+   "months": "III–VI",
+   "page": "118",
+   "by": "flaiming"
+  },
+  {
+   "scan": 815,
+   "type": "iZ",
+   "year": 1694,
+   "year_to": 1740,
+   "letters": "A–E",
+   "note": "začátek rejstříku zemřelých",
+   "by": "flaiming"
+  },
+  {
+   "scan": 828,
+   "type": "iZ",
+   "year": 1694,
+   "year_to": 1740,
+   "letters": "Z",
+   "note": "poslední strana; za písmenem Z oddíl „Ungenannte“ (bez jména)",
+   "by": "flaiming"
+  }
+ ],
+ "sources": [
+  {
+   "by": "flaiming",
+   "date": "2026-12-21"
+  }
+ ]
+}

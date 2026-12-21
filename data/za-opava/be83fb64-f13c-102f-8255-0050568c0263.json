@@ -1,0 +1,183 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be83fb64-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be83fb64-f13c-102f-8255-0050568c0263",
+ "signature": "Br I 2",
+ "parish": "Bruntál",
+ "district": "Bruntál",
+ "places": [
+  "Bruntál",
+  "Dlouhá Stráň",
+  "Nová Véska",
+  "Mezina",
+  "Oborná",
+  "Skrbovice",
+  "Staré Město"
+ ],
+ "place_codes": {
+  "Bruntál": 413046,
+  "Dlouhá Stráň": 26492,
+  "Nová Véska": 13323,
+  "Mezina": 93734,
+  "Oborná": 13234,
+  "Skrbovice": 162639,
+  "Staré Město": 13315
+ },
+ "records": {
+  "N": "1764–1776",
+  "O": "1764–1776",
+  "Z": "1764–1776",
+  "iN": "1764–1776"
+ },
+ "scans": 333,
+ "language": "němčina, latina",
+ "order": "mixed",
+ "notes": [
+  "Křty od konce srpna 1775 pokračují až za oddanými (od sn. 210), protože v oddílu křtů došel papír.",
+  "Rejstřík narozených (2. 11. 1764 – 27. 8. 1776) začíná na sn. 227 a uvádí ves a stranu.",
+  "Seznam obcí je neúplný, katalog archivu jich uvádí víc."
+ ],
+ "points": [
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1775,
+   "months": "VIII",
+   "page": "316",
+   "note": "levá strana; poznámka, že křty pokračují za oddanými",
+   "by": "flaiming"
+  },
+  {
+   "scan": 161,
+   "type": "O",
+   "year": 1764,
+   "months": "XI",
+   "page": "317",
+   "note": "pravá strana, začátek oddaných",
+   "by": "flaiming"
+  },
+  {
+   "scan": 187,
+   "type": "O",
+   "year": 1771,
+   "months": "II–VI",
+   "page": "366–367",
+   "by": "flaiming"
+  },
+  {
+   "scan": 203,
+   "type": "O",
+   "year": 1775,
+   "months": "I–II",
+   "page": "398–399",
+   "by": "flaiming"
+  },
+  {
+   "scan": 204,
+   "type": "O",
+   "year": 1775,
+   "months": "V–VIII",
+   "page": "400–401",
+   "note": "v březnu a dubnu žádné sňatky",
+   "by": "flaiming"
+  },
+  {
+   "scan": 205,
+   "type": "O",
+   "year": 1775,
+   "months": "VIII–XI",
+   "page": "402–403",
+   "note": "v říjnu žádné sňatky",
+   "by": "flaiming"
+  },
+  {
+   "scan": 206,
+   "type": "O",
+   "year": 1775,
+   "year_to": 1776,
+   "months": "XI 1775 – II 1776",
+   "page": "404–405",
+   "note": "rok 1775 má 31 sňatků",
+   "by": "flaiming"
+  },
+  {
+   "scan": 207,
+   "type": "O",
+   "year": 1776,
+   "months": "II–VII",
+   "page": "406–407",
+   "by": "flaiming"
+  },
+  {
+   "scan": 208,
+   "type": "O",
+   "year": 1776,
+   "months": "VII–IX",
+   "page": "408–409",
+   "by": "flaiming"
+  },
+  {
+   "scan": 209,
+   "type": "O",
+   "year": 1776,
+   "months": "IX–XI",
+   "page": "410–411",
+   "note": "konec oddaných, součet 35",
+   "by": "flaiming"
+  },
+  {
+   "scan": 210,
+   "type": "N",
+   "year": 1775,
+   "months": "VIII–IX",
+   "note": "pravá strana, pokračování křtů za oddanými; levá prázdná",
+   "by": "flaiming"
+  },
+  {
+   "scan": 227,
+   "type": "iN",
+   "year": 1764,
+   "year_to": 1776,
+   "page": "446",
+   "letters": "A",
+   "note": "pravá strana; vlevo titul rejstříku",
+   "by": "flaiming"
+  },
+  {
+   "scan": 228,
+   "type": "iN",
+   "year": 1764,
+   "year_to": 1776,
+   "page": "447–448",
+   "letters": "A–B",
+   "by": "flaiming"
+  },
+  {
+   "scan": 240,
+   "type": "iN",
+   "year": 1764,
+   "year_to": 1776,
+   "page": "471–472",
+   "letters": "N–P",
+   "by": "flaiming"
+  },
+  {
+   "scan": 325,
+   "type": "Z",
+   "year": 1775,
+   "year_to": 1776,
+   "months": "XI 1775 – II 1776",
+   "page": "643–644",
+   "note": "rok 1775 má 145 zemřelých",
+   "by": "flaiming"
+  }
+ ],
+ "sources": [
+  {
+   "by": "flaiming",
+   "date": "2026-12-21"
+  }
+ ]
+}

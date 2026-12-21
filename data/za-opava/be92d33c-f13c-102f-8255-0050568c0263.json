@@ -1,0 +1,780 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be92d33c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be92d33c-f13c-102f-8255-0050568c0263",
+ "signature": "U II 3",
+ "parish": "Dlouhá Loučka",
+ "district": "Olomouc",
+ "places": [
+  "Dlouhá Loučka",
+  "Dolní Sukolom",
+  "Křivá",
+  "Plinkout"
+ ],
+ "place_codes": {
+  "Dlouhá Loučka": 26441,
+  "Dolní Sukolom": 30228,
+  "Křivá": 26468,
+  "Plinkout": 26476
+ },
+ "records": {
+  "N": "1765–1793",
+  "iN": "1765–1793"
+ },
+ "scans": 317,
+ "language": "latina, němčina",
+ "order": "mixed",
+ "notes": [
+  "Snímky začínají až fol. 60 (rok 1768); fol. 1–59 na začátku skenu nejsou.",
+  "Po sn. 187 chronologicky za celou farnost, pak německé tiskopisy v oddílech s vlastním stránkováním.",
+  "První rejstřík (1765–1783) odkazuje na folia psaná inkoustem, ne na tužkové stránky.",
+  "Druhý rejstřík (1784–1793) začíná na pravé straně sn. 310 a uvádí u jmen ves."
+ ],
+ "aliases": {
+  "Dlouhá Loučka": [
+   "Dolní Dlouhá Loučka",
+   "Horní Dlouhá Loučka",
+   "Unterlangendorf",
+   "Oberlangendorf"
+  ]
+ },
+ "points": [
+  {
+   "scan": 1,
+   "type": "N",
+   "year": 1768,
+   "months": "IX",
+   "page": "fol. 60–61",
+   "note": "první snímek; první zápis je z dřívějšího měsíce",
+   "by": "flaiming"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1774,
+   "months": "X–XII",
+   "page": "170–171 (fol. 138)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1774,
+   "months": "XII",
+   "page": "172–173 (fol. 139)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1775,
+   "months": "I–III",
+   "page": "174–175 (fol. 140)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1775,
+   "months": "III–IV",
+   "page": "176–177 (fol. 141)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1775,
+   "months": "IV–V",
+   "page": "178–179 (fol. 142)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1775,
+   "months": "V–VII",
+   "page": "180–181 (fol. 143)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1775,
+   "months": "VII–VIII",
+   "page": "182–183 (fol. 144)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1775,
+   "months": "VIII–IX",
+   "page": "184–185 (fol. 145)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1775,
+   "months": "X–XI",
+   "page": "186–187 (fol. 146)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1775,
+   "months": "XI–XII",
+   "page": "188–189 (fol. 147)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1775,
+   "months": "XII",
+   "page": "190–191 (fol. 148)",
+   "note": "konec roku, součet 100",
+   "by": "flaiming"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1776,
+   "months": "I–II",
+   "page": "192–193 (fol. 149)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1776,
+   "months": "II–III",
+   "page": "194–195 (fol. 150)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1776,
+   "months": "III–IV",
+   "page": "196–197 (fol. 151)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1776,
+   "months": "IV–VI",
+   "page": "198–199 (fol. 152)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1776,
+   "months": "VI–VII",
+   "page": "200–201 (fol. 153)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1776,
+   "months": "VII–VIII",
+   "page": "202–203 (fol. 154)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1776,
+   "months": "IX–X",
+   "page": "204–205 (fol. 155)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1776,
+   "months": "X–XI",
+   "page": "206–207 (fol. 156)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1776,
+   "months": "XI–XII",
+   "page": "208–209 (fol. 157)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1776,
+   "months": "XII",
+   "page": "210–211 (fol. 158)",
+   "note": "konec roku, 107 křtů; vizitace 13. 2. 1777",
+   "by": "flaiming"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1777,
+   "months": "I–II",
+   "page": "212–213 (fol. 159)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1777,
+   "months": "II–III",
+   "page": "214–215 (fol. 160)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1777,
+   "months": "III–IV",
+   "page": "216–217 (fol. 161)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1777,
+   "months": "IV–VI",
+   "page": "218–219 (fol. 162)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1777,
+   "months": "VI–VII",
+   "page": "220–221 (fol. 163)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1777,
+   "months": "VII–VIII",
+   "page": "222–223 (fol. 164)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1777,
+   "months": "VIII–IX",
+   "page": "224–225 (fol. 165)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1777,
+   "months": "IX–X",
+   "page": "226–227 (fol. 166)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1777,
+   "months": "XI",
+   "page": "228–229 (fol. 167)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1777,
+   "months": "XII",
+   "page": "230–231 (fol. 168)",
+   "note": "konec roku, 113 křtů",
+   "by": "flaiming"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1778,
+   "months": "I",
+   "page": "232–233 (fol. 169)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1778,
+   "months": "I–III",
+   "page": "234–235 (fol. 170)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1778,
+   "months": "III–IV",
+   "page": "236–237 (fol. 171)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1778,
+   "months": "IV–V",
+   "page": "238–239 (fol. 172)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1778,
+   "months": "V–VII",
+   "page": "240–241 (fol. 173)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1778,
+   "months": "VII–VIII",
+   "page": "242–243 (fol. 174)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1778,
+   "months": "VIII–IX",
+   "page": "244–245 (fol. 175)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1778,
+   "months": "IX–X",
+   "page": "246–247 (fol. 176)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1778,
+   "months": "X–XII",
+   "page": "248–249 (fol. 177)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1778,
+   "months": "XII",
+   "page": "250–251 (fol. 178)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1779,
+   "months": "I",
+   "page": "252–253 (fol. 179)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1779,
+   "months": "II",
+   "page": "254–255 (fol. 180)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1779,
+   "months": "III–IV",
+   "page": "256–257 (fol. 181)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1779,
+   "months": "IV–V",
+   "page": "258–259 (fol. 182)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1779,
+   "months": "V–VI",
+   "page": "260–261 (fol. 183)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1779,
+   "months": "VI–VII",
+   "page": "262–263 (fol. 184)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1779,
+   "months": "VIII",
+   "page": "264–265 (fol. 185)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1779,
+   "months": "VIII–X",
+   "page": "266–267 (fol. 186)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1779,
+   "months": "X–XII",
+   "page": "268–269 (fol. 187)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1779,
+   "months": "XII",
+   "page": "270–271 (fol. 188)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1780,
+   "months": "I",
+   "page": "272–273 (fol. 189)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1780,
+   "months": "I–II",
+   "page": "274–275 (fol. 190)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1780,
+   "months": "II–III",
+   "page": "276–277 (fol. 191)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1780,
+   "months": "III–IV",
+   "page": "278–279 (fol. 192)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1780,
+   "months": "IV–V",
+   "page": "280–281 (fol. 193)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1780,
+   "months": "V–VI",
+   "page": "282–283 (fol. 194)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1780,
+   "months": "VI–VII",
+   "page": "284–285 (fol. 195)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1780,
+   "months": "VII–VIII",
+   "page": "286–287 (fol. 196)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1780,
+   "months": "VIII–IX",
+   "page": "288–289 (fol. 197)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1780,
+   "months": "IX–X",
+   "page": "290–291 (fol. 198)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1780,
+   "months": "X–XI",
+   "page": "292–293 (fol. 199)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1780,
+   "months": "XI–XII",
+   "page": "294–295 (fol. 200)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 150,
+   "year": 1780,
+   "page": "296–297 (fol. 201)",
+   "note": "bez křtů; záznam o vyznání víry z XII. 1780 a vizitace z I. 1781",
+   "by": "flaiming"
+  },
+  {
+   "scan": 151,
+   "type": "N",
+   "year": 1781,
+   "months": "I",
+   "page": "298–299 (fol. 202)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1781,
+   "months": "I–III",
+   "page": "300–301 (fol. 203)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1781,
+   "months": "III",
+   "page": "302–303 (fol. 204)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1781,
+   "months": "III–IV",
+   "page": "304–305 (fol. 205)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1781,
+   "months": "IV–V",
+   "page": "306–307 (fol. 206)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1781,
+   "months": "V",
+   "page": "308–309 (fol. 207)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 157,
+   "type": "N",
+   "year": 1781,
+   "months": "V–VI",
+   "page": "310–311 (fol. 208)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1781,
+   "months": "VI–VII",
+   "page": "312–313 (fol. 209)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1781,
+   "months": "VIII–IX",
+   "page": "314–315 (fol. 210)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1781,
+   "months": "IX–X",
+   "page": "316–317 (fol. 211)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1781,
+   "months": "X–XI",
+   "page": "318–319 (fol. 212)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1781,
+   "months": "XI–XII",
+   "page": "320–321 (fol. 213)",
+   "note": "nadpis strany „Mense Decembri“, první dva zápisy jsou ještě z listopadu",
+   "by": "flaiming"
+  },
+  {
+   "scan": 176,
+   "type": "N",
+   "year": 1783,
+   "months": "I–II",
+   "page": "348–349 (fol. 227)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 187,
+   "type": "iN",
+   "year": 1765,
+   "year_to": 1783,
+   "page": "371",
+   "letters": "A–B",
+   "note": "pravá strana, začátek prvního rejstříku; vlevo poslední dva lednové křty (rok na straně neuveden)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 188,
+   "type": "iN",
+   "year": 1765,
+   "year_to": 1783,
+   "page": "372–373",
+   "letters": "B–F",
+   "by": "flaiming"
+  },
+  {
+   "scan": 193,
+   "type": "iN",
+   "year": 1765,
+   "year_to": 1783,
+   "page": "382–383",
+   "letters": "K–M",
+   "by": "flaiming"
+  },
+  {
+   "scan": 194,
+   "type": "iN",
+   "year": 1765,
+   "year_to": 1783,
+   "page": "384–385",
+   "letters": "M–O",
+   "by": "flaiming"
+  },
+  {
+   "scan": 195,
+   "type": "iN",
+   "year": 1765,
+   "year_to": 1783,
+   "page": "386–387",
+   "letters": "P–R",
+   "by": "flaiming"
+  },
+  {
+   "scan": 290,
+   "type": "N",
+   "year": 1789,
+   "months": "IV–XII",
+   "page": "568–569 (v oddílu 16–17)",
+   "note": "ves na snímku neuvedena",
+   "by": "flaiming"
+  },
+  {
+   "scan": 300,
+   "type": "N",
+   "year": 1786,
+   "months": "I–XI",
+   "page": "588–589 (v oddílu 6–7)",
+   "note": "ves na snímku neuvedena",
+   "by": "flaiming"
+  },
+  {
+   "scan": 306,
+   "type": "N",
+   "year": 1791,
+   "months": "I–VII",
+   "page": "600–601 (v oddílu 18–19)",
+   "note": "ves na snímku neuvedena",
+   "by": "flaiming"
+  },
+  {
+   "scan": 310,
+   "type": "N",
+   "year": 1793,
+   "months": "IX–XII",
+   "page": "608 (v oddílu 26)",
+   "note": "levá strana, konec posledního oddílu; první zápis je z dřívějšího měsíce; vizitace 5. 5. 1794",
+   "by": "flaiming"
+  },
+  {
+   "scan": 310,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1793,
+   "page": "609",
+   "letters": "A–B",
+   "note": "pravá strana, začátek druhého rejstříku",
+   "by": "flaiming"
+  },
+  {
+   "scan": 312,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1793,
+   "page": "612–613",
+   "letters": "H–K",
+   "by": "flaiming"
+  }
+ ],
+ "sources": [
+  {
+   "by": "flaiming",
+   "date": "2026-12-21"
+  }
+ ]
+}

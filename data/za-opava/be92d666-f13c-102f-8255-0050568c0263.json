@@ -1,0 +1,477 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be92d666-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be92d666-f13c-102f-8255-0050568c0263",
+ "signature": "U II 8",
+ "parish": "Dlouhá Loučka",
+ "district": "Olomouc",
+ "places": [
+  "Dlouhá Loučka",
+  "Dolní Sukolom",
+  "Křivá",
+  "Plinkout",
+  "Ruda"
+ ],
+ "place_codes": {
+  "Dlouhá Loučka": 26441,
+  "Dolní Sukolom": 30228,
+  "Křivá": 26468,
+  "Plinkout": 26476
+ },
+ "records": {
+  "O": "1744–1793",
+  "iO": "1784–1793"
+ },
+ "scans": 153,
+ "language": "latina, němčina",
+ "order": "mixed",
+ "notes": [
+  "Dvojí stránkování: původní inkoustem a pozdější tužkou v pravém horním rohu.",
+  "Na konci knihy německé tiskopisy v oddílech s vlastním stránkováním.",
+  "Rejstřík začíná na pravé straně sn. 151, řadí podle ženicha a v každém písmenu podle vsí."
+ ],
+ "index": {
+  "scans": "151–153",
+  "by": "groom"
+ },
+ "aliases": {
+  "Dlouhá Loučka": [
+   "Dolní Dlouhá Loučka",
+   "Horní Dlouhá Loučka",
+   "Unterlangendorf",
+   "Oberlangendorf"
+  ]
+ },
+ "points": [
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1763,
+   "year_to": 1764,
+   "months": "I–II 1764",
+   "page": "103–104 (tužkou 105)",
+   "note": "vlevo konec roku 1763 (součet 26, měsíc neuveden), vpravo leden a únor 1764; vizitace 30. 1. 1764",
+   "by": "flaiming"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1764,
+   "months": "V–XI",
+   "page": "105–106 (tužkou 107)",
+   "note": "konec roku, součet 21; vizitace 15. 4. 1765",
+   "by": "flaiming"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1765,
+   "months": "I–X",
+   "page": "107–108 (tužkou 109)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1765,
+   "year_to": 1766,
+   "months": "XI 1765 – II 1766",
+   "page": "109–110 (tužkou 111)",
+   "note": "vizitace 22. 1. 1766",
+   "by": "flaiming"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1766,
+   "months": "II–VI",
+   "page": "111–112 (tužkou 113)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1766,
+   "months": "VIII–XI",
+   "page": "113–114 (tužkou 115)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1766,
+   "year_to": 1767,
+   "months": "XI 1766 – II 1767",
+   "page": "115–116 (tužkou 117)",
+   "note": "rok 1766 má 22 sňatků; vizitace 21. 1. 1767",
+   "by": "flaiming"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1767,
+   "months": "V–XI",
+   "page": "117–118 (tužkou 119)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1767,
+   "year_to": 1768,
+   "months": "XI 1767 – I 1768",
+   "page": "119–120 (tužkou 121)",
+   "note": "rok 1767 má 23 sňatků",
+   "by": "flaiming"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1768,
+   "months": "II–X",
+   "page": "121–122 (tužkou 123)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1768,
+   "months": "XI",
+   "page": "123–124 (tužkou 125)",
+   "note": "konec roku, součet 21",
+   "by": "flaiming"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1769,
+   "months": "I–IV",
+   "page": "125–126 (tužkou 127)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1769,
+   "months": "VII–XI",
+   "page": "127–128 (tužkou 129)",
+   "note": "konec roku, součet 22; vizitace 29. 1. 1770",
+   "by": "flaiming"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1770,
+   "months": "II–VI",
+   "page": "129–130 (tužkou 131)",
+   "note": "v lednu žádné sňatky",
+   "by": "flaiming"
+  },
+  {
+   "scan": 68,
+   "type": "O",
+   "year": 1770,
+   "months": "VII–XI",
+   "page": "131–132 (tužkou 133)",
+   "note": "konec roku, součet 16; vizitace 12. 3. 1771",
+   "by": "flaiming"
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1771,
+   "months": "I–VII",
+   "page": "133 (tužkou 135)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1771,
+   "months": "IX–XI",
+   "page": "134 (tužkou 137)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1772,
+   "months": "I–V",
+   "page": "135 (tužkou 139)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1772,
+   "months": "V–IX",
+   "page": "136 (tužkou 141)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1772,
+   "months": "X–XI",
+   "page": "137 (tužkou 143)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1773,
+   "months": "II–VII",
+   "page": "138 (tužkou 145)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 75,
+   "type": "O",
+   "year": 1773,
+   "months": "VIII–XI",
+   "page": "139 (tužkou 147)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 76,
+   "type": "O",
+   "year": 1774,
+   "months": "I–V",
+   "page": "140 (tužkou 149)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1774,
+   "months": "V–X",
+   "page": "141 (tužkou 151)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1774,
+   "months": "X–XI",
+   "page": "142 (tužkou 153)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 79,
+   "type": "O",
+   "year": 1775,
+   "months": "I–II",
+   "page": "143 (tužkou 155)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1775,
+   "months": "II–VIII",
+   "page": "144 (tužkou 157)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 81,
+   "type": "O",
+   "year": 1775,
+   "months": "IX–XI",
+   "page": "145 (tužkou 159)",
+   "note": "konec roku, součet 32",
+   "by": "flaiming"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1776,
+   "months": "I–IV",
+   "page": "146 (tužkou 161)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1776,
+   "months": "V–XI",
+   "page": "147 (tužkou 163)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1776,
+   "months": "XI",
+   "page": "148 (tužkou 165)",
+   "note": "konec roku, 26 sňatků; vizitace 13. 2. 1777",
+   "by": "flaiming"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1777,
+   "months": "I–IV",
+   "page": "149 (tužkou 167)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1777,
+   "months": "IV–VI",
+   "page": "150 (tužkou 169)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 87,
+   "type": "O",
+   "year": 1777,
+   "months": "VIII–XI",
+   "page": "151 (tužkou 171)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1777,
+   "months": "XI",
+   "page": "152 (tužkou 173)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1778,
+   "months": "I–II",
+   "page": "153 (tužkou 175)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1778,
+   "months": "II–VI",
+   "page": "154 (tužkou 177)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 91,
+   "type": "O",
+   "year": 1778,
+   "months": "VII–XI",
+   "page": "155 (tužkou 179)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 92,
+   "type": "O",
+   "year": 1779,
+   "months": "II–IV",
+   "page": "156 (tužkou 181)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 93,
+   "type": "O",
+   "year": 1779,
+   "months": "IV–VI",
+   "page": "157 (tužkou 183)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1779,
+   "months": "VI–VII",
+   "page": "158 (tužkou 185)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 95,
+   "type": "O",
+   "year": 1779,
+   "months": "VIII–X",
+   "page": "159 (tužkou 187)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 96,
+   "type": "O",
+   "year": 1779,
+   "months": "XI",
+   "page": "160 (tužkou 189)",
+   "note": "konec roku, součet 30",
+   "by": "flaiming"
+  },
+  {
+   "scan": 97,
+   "type": "O",
+   "year": 1780,
+   "months": "I–II",
+   "page": "161 (tužkou 191)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 98,
+   "type": "O",
+   "year": 1780,
+   "months": "II–V",
+   "page": "162 (tužkou 193)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 99,
+   "type": "O",
+   "year": 1780,
+   "months": "V–X",
+   "page": "163 (tužkou 195)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1780,
+   "months": "X–XI",
+   "page": "164 (tužkou 197)",
+   "by": "flaiming"
+  },
+  {
+   "scan": 144,
+   "type": "O",
+   "year": 1788,
+   "year_to": 1789,
+   "months": "I 1788 – XI 1789",
+   "page": "6–7 v oddílu (tužkou 285)",
+   "note": "vlevo celý rok 1788, vpravo celý rok 1789; ves na snímku neuvedena",
+   "by": "flaiming"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1792,
+   "year_to": 1793,
+   "months": "II 1792 – XI 1793",
+   "page": "8–9 v oddílu (tužkou 297)",
+   "note": "vlevo celý rok 1792, vpravo celý rok 1793; ves na snímku neuvedena",
+   "by": "flaiming"
+  },
+  {
+   "scan": 151,
+   "type": "iO",
+   "year": 1784,
+   "year_to": 1793,
+   "page": "tužkou 299",
+   "letters": "A–G",
+   "note": "pravá strana, začátek rejstříku",
+   "by": "flaiming"
+  }
+ ],
+ "sources": [
+  {
+   "by": "flaiming",
+   "date": "2026-12-21"
+  }
+ ]
+}
