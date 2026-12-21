@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "district": "Blansko",
+ "kind": "register",
+ "order": "by_village",
+ "parish": "Sebranice",
+ "portal": "actapublica",
+ "portal_id": "3599",
+ "records": {
+  "O": "1837–1904"
+ },
+ "signature": "769",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3599",
+ "points": [
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1837,
+   "year_to": 1838,
+   "months": "II–V",
+   "page": "1",
+   "place": "Voděrady",
+   "note": "začátek oddílu; levá strana prázdná",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1844,
+   "year_to": 1846,
+   "months": "XI–XI",
+   "page": "8",
+   "place": "Voděrady",
+   "by": "zajdliklukas"
+  }
+ ],
+ "sources": [
+  {
+   "by": "zajdliklukas",
+   "date": "2026-12-20"
+  }
+ ]
+}

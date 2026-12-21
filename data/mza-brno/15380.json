@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "district": "Blansko",
+ "kind": "register",
+ "order": "mixed",
+ "parish": "Sebranice",
+ "portal": "actapublica",
+ "portal_id": "15380",
+ "records": {
+  "iZ": "1784–1943"
+ },
+ "signature": "778",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/15380",
+ "points": [
+  {
+   "scan": 4,
+   "type": "iZ",
+   "year": 1807,
+   "year_to": 1879,
+   "letters": "B",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 5,
+   "type": "iZ",
+   "year": 1867,
+   "year_to": 1929,
+   "letters": "B",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 6,
+   "type": "iZ",
+   "year": 1927,
+   "year_to": 1943,
+   "letters": "B",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 64,
+   "type": "iZ",
+   "year": 1785,
+   "year_to": 1835,
+   "letters": "T",
+   "by": "zajdliklukas"
+  }
+ ],
+ "sources": [
+  {
+   "by": "zajdliklukas",
+   "date": "2026-12-18"
+  },
+  {
+   "by": "zajdliklukas",
+   "date": "2026-12-20"
+  }
+ ]
+}

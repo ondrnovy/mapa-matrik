@@ -11,6 +11,114 @@
  },
  "points": [
   {
+   "scan": 42,
+   "type": "O",
+   "year": 1784,
+   "months": "VIII–X",
+   "page": "fol. 1",
+   "place": "Voděrady",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1785,
+   "year_to": 1789,
+   "months": "V–XI",
+   "page": "fol. 2–2v",
+   "place": "Voděrady",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1823,
+   "year_to": 1824,
+   "months": "II–V",
+   "page": "24–25",
+   "place": "Voděrady",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1824,
+   "year_to": 1825,
+   "months": "VII–II",
+   "page": "26–27",
+   "place": "Voděrady",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1825,
+   "year_to": 1826,
+   "months": "IV–I",
+   "page": "28–29",
+   "place": "Voděrady",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1826,
+   "year_to": 1827,
+   "months": "II–II",
+   "page": "30–31",
+   "place": "Voděrady",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1828,
+   "year_to": 1830,
+   "months": "IX–III",
+   "page": "32–33",
+   "place": "Voděrady",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1830,
+   "year_to": 1831,
+   "months": "VIII–II",
+   "page": "34–35",
+   "place": "Voděrady",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1832,
+   "year_to": 1833,
+   "months": "II–XI",
+   "page": "36–37",
+   "place": "Voděrady",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1834,
+   "year_to": 1835,
+   "months": "XI–XI",
+   "page": "38–39",
+   "place": "Voděrady",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1836,
+   "months": "II–XI",
+   "page": "40–41",
+   "place": "Voděrady",
+   "by": "zajdliklukas"
+  },
+  {
    "scan": 74,
    "type": "O",
    "year": 1791,
@@ -29,6 +137,35 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "zajdliklukas",
+   "date": "2026-12-17"
+  },
+  {
+   "by": "zajdliklukas",
+   "date": "2026-12-18"
+  },
+  {
+   "by": "zajdliklukas",
+   "date": "2026-12-21"
   }
- ]
+ ],
+ "district": "Blansko",
+ "order": "by_village",
+ "places": [
+  "Újezd u Kunštátu",
+  "Klevetov",
+  "Nýrov",
+  "Sebranice",
+  "Sasina",
+  "Voděrady"
+ ],
+ "place_codes": {
+  "Klevetov": 80705,
+  "Nýrov": 108413,
+  "Sebranice": 146404,
+  "Sasina": 160938,
+  "Voděrady": 184241
+ }
 }

@@ -11,11 +11,36 @@
  },
  "points": [
   {
+   "scan": 85,
+   "type": "Z",
+   "year": 1849,
+   "page": "13",
+   "place": "Voděrady",
+   "by": "zajdliklukas"
+  },
+  {
    "scan": 86,
    "type": "Z",
    "year": 1850,
    "months": "XI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1850,
+   "months": "XI",
+   "page": "14",
+   "place": "Voděrady",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1867,
+   "page": "36",
+   "place": "Voděrady",
+   "by": "zajdliklukas"
   },
   {
    "scan": 158,
@@ -29,6 +54,13 @@
   {
    "by": "matriky-index",
    "date": "2026-12-18"
+  },
+  {
+   "by": "zajdliklukas",
+   "date": "2026-12-20"
   }
- ]
+ ],
+ "district": "Blansko",
+ "kind": "register",
+ "order": "by_village"
 }

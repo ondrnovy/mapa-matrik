@@ -1,0 +1,202 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "district": "Blansko",
+ "order": "by_village",
+ "parish": "Sebranice",
+ "places": [
+  "Sebranice",
+  "Voděrady",
+  "Újezd u Kunštátu",
+  "Nýrov",
+  "Klevetov",
+  "Sasina"
+ ],
+ "place_codes": {
+  "Sebranice": 146404,
+  "Voděrady": 184241,
+  "Nýrov": 108413,
+  "Klevetov": 80705,
+  "Sasina": 160938
+ },
+ "portal": "actapublica",
+ "portal_id": "3600",
+ "records": {
+  "Z": "1784–1835"
+ },
+ "scans": 140,
+ "signature": "772",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3600",
+ "points": [
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1787,
+   "months": "X",
+   "page": "fol. 5",
+   "place": "Voděrady",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1788,
+   "year_to": 1790,
+   "months": "XII–IV",
+   "page": "fol. 6–7",
+   "place": "Voděrady",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1791,
+   "months": "IV",
+   "page": "fol. 9",
+   "place": "Voděrady",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1792,
+   "year_to": 1793,
+   "months": "III–VIII",
+   "page": "10–11",
+   "place": "Voděrady",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1793,
+   "year_to": 1795,
+   "months": "VIII–XII",
+   "page": "12–13",
+   "place": "Voděrady",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1796,
+   "year_to": 1798,
+   "months": "V–XII",
+   "page": "fol. 14–15",
+   "place": "Voděrady",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1798,
+   "year_to": 1800,
+   "months": "XII–IV",
+   "page": "fol. 16–17",
+   "place": "Voděrady",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1802,
+   "page": "fol. 20",
+   "place": "Voděrady",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1804,
+   "year_to": 1806,
+   "months": "IV–VI",
+   "page": "fol. 22–23",
+   "place": "Voděrady",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1806,
+   "year_to": 1808,
+   "months": "VI–III",
+   "page": "24–25",
+   "place": "Voděrady",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1808,
+   "year_to": 1809,
+   "months": "III–XI",
+   "page": "fol. 26–27",
+   "place": "Voděrady",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1809,
+   "year_to": 1810,
+   "months": "XI–XII",
+   "page": "28–29",
+   "place": "Voděrady",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1811,
+   "year_to": 1812,
+   "months": "I–VII",
+   "page": "30–31",
+   "place": "Voděrady",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1814,
+   "year_to": 1817,
+   "months": "XII–VIII",
+   "page": "fol. 34–35",
+   "place": "Voděrady",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1821,
+   "year_to": 1822,
+   "months": "III–XI",
+   "page": "fol. 40–41",
+   "place": "Voděrady",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1822,
+   "year_to": 1823,
+   "months": "XII–XII",
+   "page": "fol. 42–43",
+   "place": "Voděrady",
+   "by": "zajdliklukas"
+  }
+ ],
+ "sources": [
+  {
+   "by": "zajdliklukas",
+   "date": "2026-12-17"
+  },
+  {
+   "by": "zajdliklukas",
+   "date": "2026-12-18"
+  },
+  {
+   "by": "zajdliklukas",
+   "date": "2026-12-21"
+  }
+ ]
+}

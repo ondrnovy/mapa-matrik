@@ -1,0 +1,369 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "district": "Blansko",
+ "language": "latina",
+ "order": "chronological",
+ "parish": "Sebranice",
+ "places": [
+  "Újezd u Kunštátu",
+  "Klevetov",
+  "Nýrov",
+  "Sebranice",
+  "Sasina",
+  "Voděrady"
+ ],
+ "place_codes": {
+  "Klevetov": 80705,
+  "Nýrov": 108413,
+  "Sebranice": 146404,
+  "Sasina": 160938,
+  "Voděrady": 184241
+ },
+ "portal": "actapublica",
+ "portal_id": "3595",
+ "records": {
+  "N": "1734–1784",
+  "O": "1734–1784",
+  "Z": "1734–1784"
+ },
+ "scans": 249,
+ "signature": "760",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3595",
+ "points": [
+  {
+   "scan": 1,
+   "type": "title",
+   "year": 1734,
+   "note": "titulní list matriky",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1734,
+   "months": "VI–XI",
+   "page": "pag. 8–9",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1734,
+   "year_to": 1735,
+   "months": "XI–II",
+   "page": "pag. 10–11",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1735,
+   "months": "II–VIII",
+   "page": "pag. 12–13",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1735,
+   "year_to": 1737,
+   "months": "IX–IV",
+   "page": "pag. 14–15",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1755,
+   "year_to": 1756,
+   "months": "VII–I",
+   "page": "pag. 88–89",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1759,
+   "year_to": 1760,
+   "months": "XI–II",
+   "page": "pag. 104–105",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1760,
+   "months": "V–VIII",
+   "page": "pag. 108–109",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 143,
+   "type": "O",
+   "year": 1759,
+   "year_to": 1760,
+   "months": "X–VI",
+   "page": "str. 30–31",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 144,
+   "type": "O",
+   "year": 1760,
+   "year_to": 1761,
+   "months": "VI–IV",
+   "page": "str. 32–33",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 145,
+   "type": "O",
+   "year": 1761,
+   "year_to": 1762,
+   "months": "V–V",
+   "page": "str. 34–35",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 146,
+   "type": "O",
+   "year": 1762,
+   "year_to": 1763,
+   "months": "V–II",
+   "page": "str. 36–37",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 147,
+   "type": "O",
+   "year": 1763,
+   "year_to": 1764,
+   "months": "II–XI",
+   "page": "str. 38–39",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 148,
+   "type": "O",
+   "year": 1765,
+   "months": "I–XI",
+   "page": "str. 40–41",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 149,
+   "type": "O",
+   "year": 1766,
+   "year_to": 1767,
+   "months": "I–XI",
+   "page": "str. 42–43",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1767,
+   "year_to": 1769,
+   "months": "XI–V",
+   "page": "str. 44–45",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 151,
+   "type": "O",
+   "year": 1769,
+   "year_to": 1770,
+   "months": "V–X",
+   "page": "str. 46–47",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 152,
+   "type": "O",
+   "year": 1770,
+   "months": "X–XI",
+   "page": "str. 48",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 153,
+   "type": "O",
+   "year": 1771,
+   "months": "I–X",
+   "page": "fol. 49",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 154,
+   "type": "O",
+   "year": 1771,
+   "year_to": 1772,
+   "months": "X–IX",
+   "page": "fol. 50",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 155,
+   "type": "O",
+   "year": 1772,
+   "year_to": 1773,
+   "months": "X–VI",
+   "page": "fol. 51",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 156,
+   "type": "O",
+   "year": 1773,
+   "year_to": 1774,
+   "months": "VI–V",
+   "page": "fol. 52",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 157,
+   "type": "O",
+   "year": 1774,
+   "year_to": 1775,
+   "months": "VI–II",
+   "page": "fol. 53",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 158,
+   "type": "O",
+   "year": 1775,
+   "months": "II–XI",
+   "page": "str. 54",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 159,
+   "type": "O",
+   "year": 1775,
+   "year_to": 1776,
+   "months": "XI–VI",
+   "page": "str. 55",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1776,
+   "year_to": 1777,
+   "months": "VII–IV",
+   "page": "str. 56",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 161,
+   "type": "O",
+   "year": 1777,
+   "year_to": 1778,
+   "months": "VI–V",
+   "page": "str. 57",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 162,
+   "type": "O",
+   "year": 1778,
+   "year_to": 1779,
+   "months": "VI–II",
+   "page": "str. 58",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 163,
+   "type": "O",
+   "year": 1779,
+   "year_to": 1780,
+   "months": "II–VI",
+   "page": "str. 59",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 164,
+   "type": "O",
+   "year": 1780,
+   "months": "IX–XII",
+   "page": "str. 60",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 165,
+   "type": "O",
+   "year": 1781,
+   "months": "I–XI",
+   "page": "str. 61",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 166,
+   "type": "O",
+   "year": 1782,
+   "months": "I–VI",
+   "page": "str. 62",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 167,
+   "type": "O",
+   "year": 1782,
+   "months": "VI–XI",
+   "page": "str. 63",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 168,
+   "type": "O",
+   "year": 1782,
+   "months": "XI",
+   "page": "str. 64",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 169,
+   "type": "O",
+   "year": 1783,
+   "months": "I–V",
+   "page": "str. 65",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 170,
+   "type": "O",
+   "year": 1783,
+   "months": "V–XI",
+   "page": "str. 66",
+   "by": "zajdliklukas"
+  },
+  {
+   "scan": 171,
+   "type": "O",
+   "year": 1784,
+   "months": "II",
+   "page": "str. 67",
+   "by": "zajdliklukas"
+  }
+ ],
+ "sources": [
+  {
+   "by": "zajdliklukas",
+   "date": "2026-12-17"
+  },
+  {
+   "by": "zajdliklukas",
+   "date": "2026-12-18"
+  },
+  {
+   "by": "zajdliklukas",
+   "date": "2026-12-19"
+  },
+  {
+   "by": "zajdliklukas",
+   "date": "2026-12-21"
+  }
+ ]
+}
