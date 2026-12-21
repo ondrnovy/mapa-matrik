@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12141",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12141",
+ "signature": "Poříčí nad Sázavou 09",
+ "parish": "Poříčí nad Sázavou",
+ "records": {
+  "N": "1800–1825"
+ },
+ "points": [
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1818,
+   "by": "schranka"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1820,
+   "by": "schranka"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1824,
+   "by": "schranka"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1813,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "c36d15e3-e4d6-4d0f-b1ea-3087211c972a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c36d15e3-e4d6-4d0f-b1ea-3087211c972a",
+ "signature": "Sbírka Východočeského",
+ "parish": "Sbírka Východočeského",
+ "records": {
+  "N": "1771–1780",
+  "O": "1770–1775"
+ },
+ "points": [
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1771,
+   "by": "schranka"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1773,
+   "by": "schranka"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1774,
+   "by": "schranka"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1776,
+   "by": "schranka"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1779,
+   "by": "schranka"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1780,
+   "by": "schranka"
+  },
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1770,
+   "by": "schranka"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1775,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ],
+ "scans": 137
+}

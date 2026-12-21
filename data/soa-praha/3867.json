@@ -7,13 +7,32 @@
  "signature": "Benešov 27",
  "parish": "Benešov",
  "records": {
-  "N": "1777"
+  "N": "1768–1777",
+  "O": "1779"
  },
  "points": [
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1768,
+   "by": "schranka"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1769,
+   "by": "schranka"
+  },
   {
    "scan": 141,
    "type": "N",
    "year": 1777,
+   "by": "schranka"
+  },
+  {
+   "scan": 220,
+   "type": "O",
+   "year": 1779,
    "by": "schranka"
   }
  ],
