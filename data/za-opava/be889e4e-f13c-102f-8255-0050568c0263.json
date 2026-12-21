@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be889e4e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be889e4e-f13c-102f-8255-0050568c0263",
+ "signature": "F IV 27",
+ "parish": "Fryštát",
+ "district": "Karviná",
+ "places": [
+  "Fryštát",
+  "Bonkov",
+  "Darkov",
+  "Nové Město",
+  "Ráj",
+  "Staré Město",
+  "Špluchov",
+  "Vydmuchov"
+ ],
+ "place_codes": {
+  "Fryštát": 413381,
+  "Nové Město": 413411,
+  "Ráj": 413429,
+  "Staré Město": 64190
+ },
+ "records": {
+  "iN": "1774–1906"
+ },
+ "scans": 314,
+ "sources": [
+  {
+   "by": "santicz88",
+   "date": "2026-12-21"
+  }
+ ],
+ "points": [
+  {
+   "scan": 120,
+   "type": "iN",
+   "year": 1851,
+   "year_to": 1861,
+   "letters": "K",
+   "by": "santicz88"
+  },
+  {
+   "scan": 121,
+   "type": "iN",
+   "year": 1861,
+   "year_to": 1864,
+   "letters": "K",
+   "by": "santicz88"
+  }
+ ]
+}

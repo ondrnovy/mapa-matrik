@@ -1,0 +1,89 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:-5526fd0b:142b88f077c:-7f92",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:-5526fd0b:142b88f077c:-7f92",
+ "signature": "F IV 51",
+ "parish": "Fryštát",
+ "district": "Karviná",
+ "places": [
+  "Darkov",
+  "Fryštát",
+  "Ráj",
+  "Staré Město"
+ ],
+ "place_codes": {
+  "Fryštát": 413381,
+  "Ráj": 413429,
+  "Staré Město": 64190
+ },
+ "records": {
+  "iZ": "1907–1949"
+ },
+ "scans": 120,
+ "sources": [
+  {
+   "by": "santicz88",
+   "date": "2026-12-21"
+  }
+ ],
+ "points": [
+  {
+   "scan": 49,
+   "type": "iZ",
+   "year": 1921,
+   "year_to": 1924,
+   "letters": "K",
+   "by": "santicz88"
+  },
+  {
+   "scan": 50,
+   "type": "iZ",
+   "year": 1924,
+   "year_to": 1927,
+   "letters": "K",
+   "by": "santicz88"
+  },
+  {
+   "scan": 51,
+   "type": "iZ",
+   "year": 1927,
+   "year_to": 1932,
+   "letters": "K",
+   "by": "santicz88"
+  },
+  {
+   "scan": 52,
+   "type": "iZ",
+   "year": 1932,
+   "year_to": 1936,
+   "letters": "K",
+   "by": "santicz88"
+  },
+  {
+   "scan": 53,
+   "type": "iZ",
+   "year": 1936,
+   "year_to": 1940,
+   "letters": "K",
+   "by": "santicz88"
+  },
+  {
+   "scan": 54,
+   "type": "iZ",
+   "year": 1940,
+   "year_to": 1945,
+   "letters": "K",
+   "by": "santicz88"
+  },
+  {
+   "scan": 55,
+   "type": "iZ",
+   "year": 1946,
+   "year_to": 1949,
+   "letters": "K",
+   "by": "santicz88"
+  }
+ ]
+}

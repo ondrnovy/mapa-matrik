@@ -1,0 +1,117 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be89361a-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be89361a-f13c-102f-8255-0050568c0263",
+ "signature": "Ka V 6",
+ "parish": "Orlová",
+ "district": "Karviná",
+ "places": [
+  "Orlová",
+  "Doubrava",
+  "Lazy",
+  "Poruba"
+ ],
+ "place_codes": {
+  "Doubrava": 31160,
+  "Lazy": 413461,
+  "Poruba": 413488
+ },
+ "records": {
+  "N": "1845–1869",
+  "iN": "1845–1869"
+ },
+ "scans": 268,
+ "order": "by_village",
+ "sources": [
+  {
+   "by": "santicz88",
+   "date": "2026-12-21"
+  }
+ ],
+ "points": [
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1860,
+   "year_to": 1861,
+   "months": "VI–I",
+   "page": "fol. 32",
+   "place": "Orlová",
+   "by": "santicz88"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1861,
+   "months": "I–VII",
+   "page": "fol. 33",
+   "place": "Orlová",
+   "by": "santicz88"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1861,
+   "months": "VII–VIII",
+   "page": "fol. 34",
+   "place": "Orlová",
+   "by": "santicz88"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1860,
+   "months": "VI–VIII",
+   "page": "fol. 56",
+   "place": "Doubrava",
+   "by": "santicz88"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1861,
+   "months": "IV–VII",
+   "page": "fol. 59",
+   "place": "Doubrava",
+   "by": "santicz88"
+  },
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1861,
+   "months": "VII–XII",
+   "page": "fol. 60",
+   "place": "Doubrava",
+   "by": "santicz88"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1862,
+   "months": "XI",
+   "page": "fol. 64",
+   "place": "Doubrava",
+   "by": "santicz88"
+  },
+  {
+   "scan": 245,
+   "type": "iN",
+   "letters": "B",
+   "by": "santicz88"
+  },
+  {
+   "scan": 253,
+   "type": "iN",
+   "letters": "K",
+   "by": "santicz88"
+  },
+  {
+   "scan": 254,
+   "type": "iN",
+   "letters": "K",
+   "by": "santicz88"
+  }
+ ]
+}
