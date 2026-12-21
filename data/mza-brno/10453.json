@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10453",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10453",
+ "signature": "Opis matrik N O Z fary Dambořice 1860–1879 (opis11)",
+ "parish": "Dambořice",
+ "records": {
+  "N": "1860–1879",
+  "O": "1860–1879",
+  "Z": "1860–1879"
+ },
+ "scans": 429,
+ "points": [
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1860,
+   "months": "V",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

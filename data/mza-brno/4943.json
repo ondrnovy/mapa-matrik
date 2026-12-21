@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4943",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4943",
+ "signature": "N Dambořice",
+ "parish": "Dambořice",
+ "records": {
+  "N": "1846–1885"
+ },
+ "scans": 288,
+ "points": [
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1869,
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1872,
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 175,
+   "type": "N",
+   "year": 1873,
+   "months": "IV",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

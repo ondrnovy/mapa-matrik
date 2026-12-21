@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5520",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5520",
+ "signature": "O Čehovice 1784–1869",
+ "parish": "Čehovice",
+ "records": {
+  "O": "1784–1869"
+ },
+ "scans": 79,
+ "points": [
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1834,
+   "months": "I",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1869,
+   "months": "IV",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

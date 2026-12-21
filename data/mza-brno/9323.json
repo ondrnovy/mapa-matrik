@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9323",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9323",
+ "signature": "O Čejkovice 1843–1932, kniha č. 5192a",
+ "parish": "Čejkovice",
+ "records": {
+  "O": "1843–1932"
+ },
+ "points": [
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1851,
+   "months": "XI",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1869,
+   "months": "XI",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1881,
+   "months": "XI",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 215,
+   "type": "O",
+   "year": 1906,
+   "months": "XI",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "11463",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/11463",
+ "signature": "O Bojkovice 1926–1942, kniha č. 11321",
+ "parish": "Bojkovice",
+ "records": {
+  "O": "1926–1942"
+ },
+ "scans": 125,
+ "points": [
+  {
+   "scan": 98,
+   "type": "O",
+   "year": 1942,
+   "months": "V",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

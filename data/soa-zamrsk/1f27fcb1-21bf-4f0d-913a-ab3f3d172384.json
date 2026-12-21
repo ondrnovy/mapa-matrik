@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "1f27fcb1-21bf-4f0d-913a-ab3f3d172384",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/1f27fcb1-21bf-4f0d-913a-ab3f3d172384",
+ "signature": "2062",
+ "parish": "ZEMŘELÝCH",
+ "records": {
+  "N": "1700–1717",
+  "O": "1700–1717",
+  "Z": "1700–1717"
+ },
+ "scans": 183,
+ "points": [
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1700,
+   "months": "VI",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1708,
+   "months": "VIII",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1714,
+   "months": "I",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

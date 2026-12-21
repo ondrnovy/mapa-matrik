@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9405",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9405",
+ "signature": "O Krhov 1787–1883, kniha č. 11325",
+ "parish": "Bojkovice",
+ "records": {
+  "O": "1787–1883"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1806,
+   "months": "VIII",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1816,
+   "months": "I",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1844,
+   "months": "XI",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1879,
+   "months": "XI",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

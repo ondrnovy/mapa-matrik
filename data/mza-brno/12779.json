@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "12779",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/12779",
+ "signature": "Z Hovorany 1920–1949, kniha č. 5353",
+ "parish": "Hovorany",
+ "records": {
+  "Z": "1920–1949"
+ },
+ "scans": 107,
+ "points": [
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1921,
+   "months": "VI",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1929,
+   "months": "XI",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

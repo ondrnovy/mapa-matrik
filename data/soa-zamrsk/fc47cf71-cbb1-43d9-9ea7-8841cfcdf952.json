@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "fc47cf71-cbb1-43d9-9ea7-8841cfcdf952",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/fc47cf71-cbb1-43d9-9ea7-8841cfcdf952",
+ "signature": "2064",
+ "parish": "Ústí nad Orlicí",
+ "records": {
+  "N": "1737–1755"
+ },
+ "scans": 235,
+ "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1737,
+   "months": "X",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1752,
+   "months": "VIII",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 201,
+   "type": "N",
+   "year": 1753,
+   "months": "XI",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

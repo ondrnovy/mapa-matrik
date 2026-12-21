@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "5d9b5d91-3869-49ec-a84e-d433f72ae8e9",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5d9b5d91-3869-49ec-a84e-d433f72ae8e9",
+ "signature": "53-63",
+ "parish": "Hronov",
+ "records": {
+  "Z": "1784–1807"
+ },
+ "scans": 48,
+ "points": [
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1804,
+   "months": "II",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1806,
+   "months": "IV",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4887",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4887",
+ "signature": "O Archlebov 1784–1828, kniha č. 5103",
+ "parish": "Archlebov",
+ "records": {
+  "O": "1784–1828"
+ },
+ "scans": 55,
+ "points": [
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1812,
+   "months": "I",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1821,
+   "months": "XI",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5002",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5002",
+ "signature": "Hovorany N O Z 1752–1804, kniha č. 5339",
+ "parish": "Hovorany",
+ "records": {
+  "N": "1752–1804",
+  "O": "1752–1804",
+  "Z": "1752–1804"
+ },
+ "scans": 295,
+ "points": [
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1765,
+   "months": "III",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1797,
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1804,
+   "months": "I",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 143,
+   "type": "O",
+   "year": 1759,
+   "months": "VI",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 264,
+   "type": "Z",
+   "year": 1797,
+   "months": "I",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

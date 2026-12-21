@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1789",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1789",
+ "signature": "O Kobylí 1784–1863",
+ "parish": "Kobylí",
+ "records": {
+  "O": "1784–1863"
+ },
+ "points": [
+  {
+   "scan": 191,
+   "type": "O",
+   "year": 1806,
+   "months": "XI",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 200,
+   "type": "O",
+   "year": 1820,
+   "months": "IV",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 255,
+   "type": "O",
+   "year": 1857,
+   "months": "IX",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

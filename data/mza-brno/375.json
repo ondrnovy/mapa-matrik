@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "375",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/375",
+ "signature": "O Dambořice 1861–1909",
+ "parish": "Dambořice",
+ "records": {
+  "O": "1861–1909"
+ },
+ "scans": 141,
+ "points": [
+  {
+   "scan": 75,
+   "type": "O",
+   "year": 1892,
+   "months": "II",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

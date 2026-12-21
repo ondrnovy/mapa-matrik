@@ -53,11 +53,25 @@
    "by": "matriky-index"
   },
   {
+   "scan": 7,
+   "type": "O",
+   "year": 1763,
+   "year_to": 1764,
+   "by": "lukinslezak"
+  },
+  {
    "scan": 8,
    "type": "O",
    "year": 1764,
    "year_to": 1765,
    "by": "matriky-index"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1764,
+   "year_to": 1765,
+   "by": "lukinslezak"
   },
   {
    "scan": 9,
@@ -67,11 +81,24 @@
    "by": "matriky-index"
   },
   {
+   "scan": 9,
+   "type": "O",
+   "year": 1765,
+   "year_to": 1766,
+   "by": "lukinslezak"
+  },
+  {
    "scan": 10,
    "type": "O",
    "year": 1766,
    "months": "II–XI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1766,
+   "by": "lukinslezak"
   },
   {
    "scan": 11,
@@ -177,6 +204,13 @@
    "year": 1778,
    "year_to": 1779,
    "by": "matriky-index"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1778,
+   "months": "I",
+   "by": "lukinslezak"
   },
   {
    "scan": 26,
@@ -319,6 +353,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 46,
+   "type": "O",
+   "year": 1803,
+   "months": "II",
+   "by": "lukinslezak"
+  },
+  {
    "scan": 47,
    "type": "O",
    "year": 1804,
@@ -429,6 +470,13 @@
    "year": 1825,
    "months": "V–XI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1825,
+   "months": "XI",
+   "by": "lukinslezak"
   },
   {
    "scan": 63,
@@ -2143,6 +2191,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
   }
  ]
 }

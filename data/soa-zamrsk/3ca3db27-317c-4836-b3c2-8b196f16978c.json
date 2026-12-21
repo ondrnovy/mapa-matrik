@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "3ca3db27-317c-4836-b3c2-8b196f16978c",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/3ca3db27-317c-4836-b3c2-8b196f16978c",
+ "signature": "2014",
+ "parish": "ZEMŘELÝCH",
+ "records": {
+  "N": "1784–1857",
+  "O": "1784–1857",
+  "Z": "1784–1857"
+ },
+ "scans": 379,
+ "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1790,
+   "months": "II",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1817,
+   "months": "IX",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 149,
+   "type": "O",
+   "year": 1787,
+   "months": "XI",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 161,
+   "type": "O",
+   "year": 1812,
+   "months": "IX",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 265,
+   "type": "Z",
+   "year": 1804,
+   "months": "IV",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 281,
+   "type": "Z",
+   "year": 1818,
+   "months": "XII",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 317,
+   "type": "Z",
+   "year": 1838,
+   "months": "V",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

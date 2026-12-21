@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4978",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4978",
+ "signature": "Dubňany O 1754–1827, Z 1754–1801, kniha č. 5290",
+ "parish": "Dubňany",
+ "records": {
+  "O": "1754–1827",
+  "Z": "1754–1801"
+ },
+ "scans": 285,
+ "points": [
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1780,
+   "months": "I",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

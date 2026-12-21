@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "11081",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/11081",
+ "signature": "Z Čejkovice 1843–1939, kniha č. 5194a",
+ "parish": "Čejkovice",
+ "records": {
+  "Z": "1843–1939"
+ },
+ "scans": 325,
+ "points": [
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1853,
+   "months": "X",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 149,
+   "type": "Z",
+   "year": 1878,
+   "months": "XII",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -328,6 +328,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 45,
+   "type": "N",
+   "year": 1703,
+   "months": "II",
+   "by": "lukinslezak"
+  },
+  {
    "scan": 46,
    "type": "N",
    "year": 1703,
@@ -445,6 +452,13 @@
    "year": 1707,
    "year_to": 1708,
    "by": "matriky-index"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1708,
+   "months": "X",
+   "by": "lukinslezak"
   },
   {
    "scan": 63,
@@ -1259,6 +1273,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 178,
+   "type": "N",
+   "year": 1739,
+   "months": "X",
+   "by": "lukinslezak"
+  },
+  {
    "scan": 179,
    "type": "N",
    "year": 1740,
@@ -1341,6 +1362,13 @@
    "year": 1742,
    "months": "I–III",
    "by": "matriky-index"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1742,
+   "months": "II",
+   "by": "lukinslezak"
   },
   {
    "scan": 191,
@@ -2470,6 +2498,12 @@
    "by": "matriky-index"
   },
   {
+   "scan": 351,
+   "type": "O",
+   "year": 1754,
+   "by": "lukinslezak"
+  },
+  {
    "scan": 352,
    "type": "O",
    "year": 1754,
@@ -2498,6 +2532,12 @@
    "by": "matriky-index"
   },
   {
+   "scan": 355,
+   "type": "O",
+   "year": 1756,
+   "by": "lukinslezak"
+  },
+  {
    "scan": 356,
    "type": "O",
    "year": 1757,
@@ -2512,11 +2552,23 @@
    "by": "matriky-index"
   },
   {
+   "scan": 357,
+   "type": "O",
+   "year": 1757,
+   "by": "lukinslezak"
+  },
+  {
    "scan": 358,
    "type": "O",
    "year": 1758,
    "months": "I–VIII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 358,
+   "type": "O",
+   "year": 1758,
+   "by": "lukinslezak"
   },
   {
    "scan": 359,
@@ -2538,6 +2590,12 @@
    "year": 1759,
    "months": "II–XI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 361,
+   "type": "O",
+   "year": 1759,
+   "by": "lukinslezak"
   },
   {
    "scan": 362,
@@ -3321,6 +3379,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
   }
  ]
 }

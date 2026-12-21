@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "14429",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/14429",
+ "signature": "O Uhřice 1878–1949",
+ "parish": "Dambořice",
+ "records": {
+  "O": "1878–1949"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1880,
+   "months": "I",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1920,
+   "months": "VII",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 114,
+   "type": "O",
+   "year": 1939,
+   "months": "II",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1941,
+   "months": "V",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

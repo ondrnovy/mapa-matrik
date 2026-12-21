@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "DEC54130F6B04529A3993E0175AA5465",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=DEC54130F6B04529A3993E0175AA5465",
+ "signature": "VO N4O4",
+ "parish": "Praha – sv. Vojtěch",
+ "records": {
+  "N": "1747–1768",
+  "O": "1747–1768"
+ },
+ "points": [
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1752,
+   "months": "V",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 342,
+   "type": "N",
+   "year": 1758,
+   "months": "XII",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 359,
+   "type": "N",
+   "year": 1759,
+   "months": "VIII",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

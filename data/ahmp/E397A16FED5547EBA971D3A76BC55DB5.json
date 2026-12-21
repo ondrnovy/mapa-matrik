@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "E397A16FED5547EBA971D3A76BC55DB5",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=E397A16FED5547EBA971D3A76BC55DB5",
+ "signature": "HŠ O9",
+ "parish": "Praha – sv. Haštal",
+ "records": {
+  "O": "1852–1863"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1852,
+   "months": "II",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1852,
+   "months": "XI",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

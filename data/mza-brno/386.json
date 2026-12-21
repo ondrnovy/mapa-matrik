@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "386",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/386",
+ "signature": "Z Hovorany 1850–1919",
+ "parish": "Hovorany",
+ "records": {
+  "Z": "1850–1919"
+ },
+ "scans": 249,
+ "points": [
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1865,
+   "months": "VIII",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

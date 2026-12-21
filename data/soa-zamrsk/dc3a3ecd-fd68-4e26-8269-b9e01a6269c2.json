@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "dc3a3ecd-fd68-4e26-8269-b9e01a6269c2",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/dc3a3ecd-fd68-4e26-8269-b9e01a6269c2",
+ "signature": "186-15",
+ "parish": "Žamberk",
+ "records": {
+  "Z": "1838–1866"
+ },
+ "scans": 289,
+ "points": [
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1838,
+   "months": "IX",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

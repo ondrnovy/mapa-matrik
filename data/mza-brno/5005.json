@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5005",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5005",
+ "signature": "N, O, Z Čejč 1783–1858",
+ "parish": "Hovorany",
+ "records": {
+  "N": "1783–1858",
+  "O": "1783–1858",
+  "Z": "1783–1858"
+ },
+ "scans": 295,
+ "points": [
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1790,
+   "months": "VI",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "bcac1a71-348c-41ab-8952-e4964a2776e2",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/bcac1a71-348c-41ab-8952-e4964a2776e2",
+ "signature": "1939",
+ "parish": "Brandýs nad Orlicí",
+ "records": {
+  "O": "1831–1855"
+ },
+ "scans": 233,
+ "points": [
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1842,
+   "months": "IX",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 142,
+   "type": "O",
+   "year": 1853,
+   "months": "XI",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

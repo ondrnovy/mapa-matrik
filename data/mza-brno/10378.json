@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10378",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10378",
+ "signature": "Opis matrik N O Z fary Dambořice 1783–1829 (opis9)",
+ "parish": "Dambořice",
+ "records": {
+  "N": "1783–1829",
+  "O": "1783–1829",
+  "Z": "1783–1829"
+ },
+ "scans": 389,
+ "points": [
+  {
+   "scan": 376,
+   "type": "N",
+   "year": 1828,
+   "months": "II",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

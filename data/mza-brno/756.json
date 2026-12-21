@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "756",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/756",
+ "signature": "Z Bojkovice 1891–1921, kniha č. 11331",
+ "parish": "Bojkovice",
+ "records": {
+  "Z": "1891–1921"
+ },
+ "scans": 216,
+ "points": [
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1903,
+   "months": "IX",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

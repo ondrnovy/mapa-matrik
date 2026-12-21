@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9399",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9399",
+ "signature": "N Krhov 1787–1873, kniha č. 11313",
+ "parish": "Bojkovice",
+ "records": {
+  "N": "1787–1873"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1792,
+   "months": "II",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1822,
+   "months": "X",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1861,
+   "months": "VII",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

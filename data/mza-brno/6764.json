@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6764",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6764",
+ "signature": "N/O/Z Brtnice 1741–1760, kniha č. 6275",
+ "parish": "Brtnice",
+ "records": {
+  "N": "1741–1760",
+  "O": "1741–1760",
+  "Z": "1741–1760"
+ },
+ "scans": 155,
+ "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1743,
+   "months": "X",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1746,
+   "months": "IV",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1748,
+   "months": "II",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1755,
+   "months": "IV",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1742,
+   "months": "X",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

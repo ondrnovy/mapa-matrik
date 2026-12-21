@@ -11,17 +11,35 @@
  },
  "points": [
   {
+   "scan": 71,
+   "type": "N",
+   "year": 1809,
+   "months": "XI",
+   "by": "lukinslezak"
+  },
+  {
    "scan": 95,
    "type": "O",
    "year": 1803,
    "months": "VI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 95,
+   "type": "O",
+   "year": 1803,
+   "months": "VI",
+   "by": "lukinslezak"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-24"
+  },
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
   }
  ]
 }

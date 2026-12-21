@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6825",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6825",
+ "signature": "N/O/Z Brtnice 1760–1784, kniha č. 6276",
+ "parish": "Brtnice",
+ "records": {
+  "N": "1760–1784",
+  "O": "1760–1784",
+  "Z": "1760–1784"
+ },
+ "scans": 304,
+ "points": [
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1776,
+   "months": "VII",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 181,
+   "type": "O",
+   "year": 1769,
+   "months": "X",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 182,
+   "type": "O",
+   "year": 1770,
+   "months": "VII",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 201,
+   "type": "O",
+   "year": 1779,
+   "months": "IX",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 239,
+   "type": "Z",
+   "year": 1767,
+   "months": "I",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 244,
+   "type": "Z",
+   "year": 1768,
+   "months": "XI",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 252,
+   "type": "Z",
+   "year": 1771,
+   "months": "VI",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 274,
+   "type": "Z",
+   "year": 1777,
+   "months": "I",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 281,
+   "type": "Z",
+   "year": 1779,
+   "months": "V",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -11,21 +11,32 @@
  },
  "points": [
   {
-   "scan": 62,
-   "type": "Z",
-   "year": 1801
-  },
-  {
    "scan": 58,
    "type": "Z",
    "year": 1788,
    "by": "michal-source"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1793,
+   "months": "VIII",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1801
   }
  ],
  "sources": [
   {
    "by": "michal-source",
    "date": "2026-12-02"
+  },
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
   }
  ]
 }

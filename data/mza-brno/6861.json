@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6861",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6861",
+ "signature": "O Brtnice 1784–1803, kniha č. 6290",
+ "parish": "Brtnice",
+ "records": {
+  "O": "1784–1803"
+ },
+ "scans": 46,
+ "points": [
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1797,
+   "months": "VI",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

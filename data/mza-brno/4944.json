@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4944",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4944",
+ "signature": "N Uhřice",
+ "parish": "Dambořice",
+ "records": {
+  "N": "1847–1883"
+ },
+ "scans": 142,
+ "points": [
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1856,
+   "months": "X",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1857,
+   "months": "XII",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1867,
+   "months": "IV",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

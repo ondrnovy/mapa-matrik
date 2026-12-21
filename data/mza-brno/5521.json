@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5521",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5521",
+ "signature": "Z Čehovice 1784–1884",
+ "parish": "Čehovice",
+ "records": {
+  "Z": "1784–1884"
+ },
+ "scans": 123,
+ "points": [
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1822,
+   "months": "VII",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1836,
+   "months": "X",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1849,
+   "months": "X",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1868,
+   "months": "II",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

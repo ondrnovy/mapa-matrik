@@ -1,0 +1,103 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5003",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5003",
+ "signature": "Hovorany N O Z 1805–1849, kniha č. 5340",
+ "parish": "Hovorany",
+ "records": {
+  "N": "1805–1849",
+  "O": "1805–1844",
+  "Z": "1805–1849",
+  "iN": "1805–1849",
+  "iO": "1805–1844",
+  "iZ": "1805–1849"
+ },
+ "scans": 1844,
+ "points": [
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1818,
+   "months": "I",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1824,
+   "months": "XII",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1832,
+   "months": "V",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1811,
+   "months": "I",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 171,
+   "type": "N",
+   "year": 1831,
+   "months": "VII",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 193,
+   "type": "N",
+   "year": 1838,
+   "months": "I",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 197,
+   "type": "N",
+   "year": 1839,
+   "months": "IV",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 303,
+   "type": "Z",
+   "year": 1816,
+   "months": "VI",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 325,
+   "type": "Z",
+   "year": 1828,
+   "months": "VIII",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 332,
+   "type": "Z",
+   "year": 1831,
+   "months": "VIII",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 333,
+   "type": "Z",
+   "year": 1832,
+   "months": "III",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "044afdf3-8720-4153-abe8-6a25637a6929",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/044afdf3-8720-4153-abe8-6a25637a6929",
+ "signature": "53-21",
+ "parish": "Velké Poříčí",
+ "records": {
+  "N": "1784–1804"
+ },
+ "scans": 83,
+ "points": [
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1788,
+   "months": "III",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4885",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4885",
+ "signature": "N Archlebov 1805–1861, kniha č. 5099",
+ "parish": "Archlebov",
+ "records": {
+  "N": "1805–1861"
+ },
+ "scans": 217,
+ "points": [
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1813,
+   "months": "I",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1823,
+   "months": "II",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

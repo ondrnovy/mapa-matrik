@@ -1,0 +1,77 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "385",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/385",
+ "signature": "O Hovorany 1845–1911",
+ "parish": "Hovorany",
+ "records": {
+  "O": "1845–1911"
+ },
+ "scans": 190,
+ "points": [
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1852,
+   "months": "XI",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1856,
+   "months": "V",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1857,
+   "months": "II",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1861,
+   "months": "XI",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1864,
+   "months": "XI",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 91,
+   "type": "O",
+   "year": 1879,
+   "months": "VII",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1884,
+   "months": "I",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 145,
+   "type": "O",
+   "year": 1906,
+   "months": "XI",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

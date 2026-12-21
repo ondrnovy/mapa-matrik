@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "cc2451d1-6f32-49cc-ac28-4f3d4ad599fc",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/cc2451d1-6f32-49cc-ac28-4f3d4ad599fc",
+ "signature": "2015",
+ "parish": "Malý Přívrat",
+ "records": {
+  "N": "1833–1865"
+ },
+ "scans": 204,
+ "points": [
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1835,
+   "months": "III",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

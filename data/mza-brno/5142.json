@@ -53,6 +53,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 7,
+   "type": "N",
+   "year": 1790,
+   "months": "XI",
+   "by": "lukinslezak"
+  },
+  {
    "scan": 8,
    "type": "N",
    "year": 1791,
@@ -130,6 +137,12 @@
    "by": "matriky-index"
   },
   {
+   "scan": 18,
+   "type": "N",
+   "year": 1796,
+   "by": "lukinslezak"
+  },
+  {
    "scan": 19,
    "type": "N",
    "year": 1797,
@@ -149,6 +162,13 @@
    "year": 1797,
    "year_to": 1798,
    "by": "matriky-index"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1797,
+   "months": "XII",
+   "by": "lukinslezak"
   },
   {
    "scan": 22,
@@ -289,6 +309,12 @@
    "year": 1807,
    "months": "III–VII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1807,
+   "by": "lukinslezak"
   },
   {
    "scan": 42,
@@ -701,6 +727,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
   }
  ]
 }

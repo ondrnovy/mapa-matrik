@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "95928d03-5632-4f8e-91b4-b8547b028c75",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/95928d03-5632-4f8e-91b4-b8547b028c75",
+ "signature": "2010",
+ "parish": "ZEMŘELÝCH",
+ "records": {
+  "N": "1784–1842",
+  "O": "1784–1842",
+  "Z": "1784–1842"
+ },
+ "scans": 430,
+ "points": [
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1792,
+   "months": "VIII",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 329,
+   "type": "Z",
+   "year": 1804,
+   "months": "IX",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 339,
+   "type": "Z",
+   "year": 1809,
+   "months": "VI",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

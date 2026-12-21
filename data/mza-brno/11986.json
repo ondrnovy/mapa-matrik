@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "11986",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/11986",
+ "signature": "Z Hovorany 1922–1946",
+ "parish": "Hovorany",
+ "records": {
+  "Z": "1922–1946"
+ },
+ "scans": 36,
+ "points": [
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1931,
+   "months": "IX",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1946,
+   "months": "I",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}

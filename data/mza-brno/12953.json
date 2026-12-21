@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "12953",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/12953",
+ "signature": "Z Uhřice 1865–1949, kniha č. 5220",
+ "parish": "Dambořice",
+ "records": {
+  "Z": "1865–1949"
+ },
+ "scans": 151,
+ "points": [
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1885,
+   "months": "V",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1899,
+   "months": "IV",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1912,
+   "months": "VII",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1913,
+   "months": "II",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1929,
+   "months": "III",
+   "by": "lukinslezak"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1942,
+   "months": "IX",
+   "by": "lukinslezak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "lukinslezak",
+   "date": "2026-12-21"
+  }
+ ]
+}
