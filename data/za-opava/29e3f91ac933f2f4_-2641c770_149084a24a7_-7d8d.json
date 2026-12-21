@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:-2641c770:149084a24a7:-7d8d",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:-2641c770:149084a24a7:-7d8d",
+ "signature": "Ch V 18",
+ "parish": "Křelov",
+ "places": [
+  "Řepčín"
+ ],
+ "records": {
+  "O": "1884–1949",
+  "iO": "1884–1949"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1897
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1905,
+   "months": "XI",
+   "page": "76"
+  },
+  {
+   "scan": 98,
+   "type": "O",
+   "year": 1909,
+   "months": "I–II",
+   "page": "96"
+  },
+  {
+   "scan": 103,
+   "type": "O",
+   "year": 1910,
+   "months": "VI–VIII",
+   "page": "101"
+  },
+  {
+   "scan": 104,
+   "type": "O",
+   "year": 1911,
+   "page": "102"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rodokmen",
+   "date": "2026-12-21"
+  }
+ ]
+}

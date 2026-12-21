@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be96366c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be96366c-f13c-102f-8255-0050568c0263",
+ "signature": "Ch V 11",
+ "parish": "Křelov",
+ "places": [
+  "Křelov",
+  "Skrbeň",
+  "Břuchotín",
+  "Řepčín"
+ ],
+ "records": {
+  "O": "1793–1828"
+ },
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1803,
+   "months": "X",
+   "page": "fol. 11",
+   "place": "Křelov"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rodokmen",
+   "date": "2026-12-21"
+  }
+ ]
+}

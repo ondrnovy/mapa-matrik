@@ -7,9 +7,32 @@
  "signature": "Chomoutov Ch V",
  "parish": "Chomoutov Ch V",
  "records": {
-  "O": "1855–1883"
+  "O": "1855–1883",
+  "iO": "1855–1883"
  },
  "points": [
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1868,
+   "months": "XII–I",
+   "place": "Křelov",
+   "year_to": 1869
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1869,
+   "months": "I–II",
+   "place": "Křelov"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1869,
+   "months": "VI–VII",
+   "place": "Křelov"
+  },
   {
    "scan": 56,
    "type": "O",
@@ -21,12 +44,64 @@
    "type": "O",
    "year": 1880,
    "by": "schranka"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1882,
+   "place": "Křelov"
+  },
+  {
+   "scan": 155,
+   "type": "O",
+   "year": 1864,
+   "months": "V",
+   "place": "Břuchotín"
+  },
+  {
+   "scan": 200,
+   "type": "O",
+   "year": 1863,
+   "place": "Řepčín"
+  },
+  {
+   "scan": 240,
+   "type": "O",
+   "year": 1877,
+   "place": "Řepčín"
+  },
+  {
+   "scan": 242,
+   "type": "O",
+   "year": 1877,
+   "months": "XI",
+   "page": "248",
+   "place": "Řepčín"
+  },
+  {
+   "scan": 260,
+   "type": "iO",
+   "page": "267",
+   "letters": "N"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "rodokmen",
+   "date": "2026-12-21"
   }
+ ],
+ "places": [
+  "Křelov",
+  "Břuchotín",
+  "Řepčín"
+ ],
+ "order": "by_village",
+ "notes": [
+  "Katalog archivu uvádí signaturu Ch V 13 a původce fara Křelov; kniha má oddíly Křelov, Břuchotín, Řepčín a rejstřík na konci."
  ]
 }

@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:-2641c770:149084a24a7:-7d85",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:-2641c770:149084a24a7:-7d85",
+ "signature": "Ch V 21",
+ "parish": "Křelov",
+ "places": [
+  "Břuchotín"
+ ],
+ "records": {
+  "O": "1884–1949"
+ },
+ "scans": 87,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1909,
+   "page": "22"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1910,
+   "page": "23",
+   "year_to": 1911,
+   "note": "rok 1910 bez sňatků"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1912,
+   "months": "I–II",
+   "page": "24"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1915,
+   "page": "28",
+   "year_to": 1916,
+   "note": "roky 1915 a 1916 bez sňatků"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rodokmen",
+   "date": "2026-12-21"
+  }
+ ]
+}

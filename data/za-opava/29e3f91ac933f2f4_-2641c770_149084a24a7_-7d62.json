@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:-2641c770:149084a24a7:-7d62",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:-2641c770:149084a24a7:-7d62",
+ "signature": "Ch V 26",
+ "parish": "Křelov",
+ "places": [
+  "Křelov"
+ ],
+ "records": {
+  "O": "1884–1945"
+ },
+ "scans": 259,
+ "order": "chronological",
+ "index": {
+  "volume": "za-opava/29e3f91ac933f2f4:-2641c770:149084a24a7:-7d60"
+ },
+ "points": [
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1910,
+   "months": "VIII–IX",
+   "page": "76"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1910,
+   "months": "IX",
+   "page": "77"
+  },
+  {
+   "scan": 79,
+   "type": "O",
+   "year": 1910,
+   "months": "X",
+   "page": "78"
+  },
+  {
+   "scan": 81,
+   "type": "O",
+   "year": 1911,
+   "months": "VI",
+   "page": "80"
+  },
+  {
+   "scan": 105,
+   "type": "O",
+   "year": 1918,
+   "page": "104"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rodokmen",
+   "date": "2026-12-21"
+  }
+ ]
+}

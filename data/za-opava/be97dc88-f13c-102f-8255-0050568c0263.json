@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be97dc88-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be97dc88-f13c-102f-8255-0050568c0263",
+ "signature": "O IV 5",
+ "parish": "Olomouc – P. Marie na Předhradí",
+ "records": {
+  "N": "1760–1779"
+ },
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 220,
+   "type": "N",
+   "year": 1771,
+   "months": "XI–XII",
+   "page": "fol. 797"
+  },
+  {
+   "scan": 226,
+   "type": "N",
+   "year": 1772,
+   "months": "VII–VIII",
+   "page": "fol. 803"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rodokmen",
+   "date": "2026-12-21"
+  }
+ ]
+}

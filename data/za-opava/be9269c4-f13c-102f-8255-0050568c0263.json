@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be9269c4-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be9269c4-f13c-102f-8255-0050568c0263",
+ "signature": "VB IX 8",
+ "parish": "Chválkovice",
+ "records": {
+  "Z": "1784–1816"
+ },
+ "language": "němčina",
+ "points": [
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1786,
+   "months": "III",
+   "page": "89",
+   "place": "Týneček"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1806,
+   "months": "I",
+   "place": "Týneček"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rodokmen",
+   "date": "2026-12-21"
+  }
+ ]
+}

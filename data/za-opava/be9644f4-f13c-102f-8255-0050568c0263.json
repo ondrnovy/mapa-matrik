@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be9644f4-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be9644f4-f13c-102f-8255-0050568c0263",
+ "signature": "Ch III 7",
+ "parish": "Horka nad Moravou",
+ "places": [
+  "Horka nad Moravou"
+ ],
+ "records": {
+  "N": "1864–1881",
+  "iN": "1864–1881"
+ },
+ "points": [
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1871,
+   "months": "X"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1877,
+   "months": "VI",
+   "page": "fol. 74"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rodokmen",
+   "date": "2026-12-21"
+  }
+ ]
+}

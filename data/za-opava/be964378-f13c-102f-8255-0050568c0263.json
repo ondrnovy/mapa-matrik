@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be964378-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be964378-f13c-102f-8255-0050568c0263",
+ "signature": "Ch III 10",
+ "parish": "Horka nad Moravou",
+ "places": [
+  "Horka nad Moravou"
+ ],
+ "records": {
+  "O": "1853–1880",
+  "iO": "1853–1880"
+ },
+ "index": {
+  "scans": "106–128"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1857,
+   "months": "IX",
+   "page": "11"
+  },
+  {
+   "scan": 107,
+   "type": "iO",
+   "letters": "B"
+  },
+  {
+   "scan": 108,
+   "type": "iO",
+   "letters": "C"
+  },
+  {
+   "scan": 113,
+   "type": "iO",
+   "letters": "H"
+  },
+  {
+   "scan": 120,
+   "type": "iO",
+   "letters": "P"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rodokmen",
+   "date": "2026-12-21"
+  }
+ ]
+}

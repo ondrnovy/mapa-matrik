@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:2c7af293:146ec53500c:-7ed6",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:2c7af293:146ec53500c:-7ed6",
+ "signature": "Ch III 15",
+ "parish": "Horka nad Moravou",
+ "places": [
+  "Horka nad Moravou",
+  "Chomoutov",
+  "Sedlisko"
+ ],
+ "records": {
+  "O": "1881–1938",
+  "iO": "1881–1938"
+ },
+ "points": [
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1900,
+   "months": "VI",
+   "page": "69"
+  },
+  {
+   "scan": 400,
+   "type": "O",
+   "year": 1937,
+   "place": "Sedlisko"
+  },
+  {
+   "scan": 410,
+   "type": "iO",
+   "letters": "J"
+  },
+  {
+   "scan": 414,
+   "type": "iO",
+   "letters": "N"
+  },
+  {
+   "scan": 419,
+   "type": "iO",
+   "letters": "S–T"
+  },
+  {
+   "scan": 420,
+   "type": "iO",
+   "letters": "U"
+  }
+ ],
+ "sources": [
+  {
+   "by": "rodokmen",
+   "date": "2026-12-21"
+  }
+ ]
+}
