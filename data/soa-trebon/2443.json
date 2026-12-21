@@ -1,0 +1,300 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2443",
+ "url": "https://digi.ceskearchivy.cz/2443",
+ "signature": "Božejov 3 1727-1784",
+ "parish": "Božejov",
+ "district": "Pelhřimov",
+ "places": [
+  "Božejov",
+  "Čelistná",
+  "Holákov",
+  "Krumvald",
+  "Libkova Voda",
+  "Mezná",
+  "Myslov",
+  "Proseč-Obořiště",
+  "Střítež",
+  "Vlásenice"
+ ],
+ "place_codes": {
+  "Božejov": 8770,
+  "Čelistná": 19381,
+  "Krumvald": 158003,
+  "Libkova Voda": 82953,
+  "Mezná": 93777,
+  "Myslov": 51900,
+  "Proseč-Obořiště": 133205,
+  "Střítež": 158011
+ },
+ "records": {
+  "N": "1754–1784",
+  "O": "1727–1784",
+  "Z": "1733–1784",
+  "iN": "1754–1784",
+  "iO": "1727–1784"
+ },
+ "scans": 364,
+ "language": "latina",
+ "notes": [
+  "Oddíly za sebou: oddaní (str. 1–116, konec na sn. 60 vlevo), rejstřík oddaných podle ženicha (sn. 60 vpravo – 62 vlevo), narození od 1754 (sn. 62 vpravo – 169), rejstřík narozených manželských 1754–1784 a nemanželských (sn. 170–184); oddíl zemřelých nezmapován.",
+  "Narození: číslo strany = 2 × (snímek − 63) + 1 na levé straně (ověřeno u sn. 70–169).",
+  "Rejstříky po písmenech, uvnitř podle roku; odkazují na strany.",
+  "Krátká adresa /2443/n otevřela obrázek n (ověřeno u n = 88 a 101)."
+ ],
+ "points": [
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1770,
+   "months": "VII–XI",
+   "page": "90–91",
+   "by": "beckavac"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1774,
+   "page": "98–99",
+   "by": "beckavac"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1784,
+   "page": "116",
+   "note": "levá strana; konec oddílu oddaných",
+   "by": "beckavac"
+  },
+  {
+   "scan": 60,
+   "type": "iO",
+   "year": 1727,
+   "letters": "A–H",
+   "note": "pravá strana; začátek rejstříku oddaných (podle ženicha)",
+   "by": "beckavac"
+  },
+  {
+   "scan": 61,
+   "type": "iO",
+   "letters": "K–W",
+   "note": "vlevo K, L, M; vpravo N–W",
+   "by": "beckavac"
+  },
+  {
+   "scan": 62,
+   "type": "iO",
+   "year": 1739,
+   "year_to": 1784,
+   "letters": "W",
+   "note": "levá strana, pokračování W",
+   "by": "beckavac"
+  },
+  {
+   "scan": 62,
+   "type": "title",
+   "year": 1754,
+   "note": "pravá strana; začátek oddílu narozených",
+   "by": "beckavac"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1756,
+   "months": "III–VI",
+   "page": "15–16",
+   "by": "beckavac"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1758,
+   "months": "IV",
+   "page": "25–26",
+   "by": "beckavac"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1758,
+   "year_to": 1759,
+   "months": "XII–II",
+   "page": "29–30",
+   "by": "beckavac"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1759,
+   "months": "VII–IX",
+   "page": "35–36",
+   "note": "pod zápisy vizitace X 1759",
+   "by": "beckavac"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1760,
+   "months": "I–II",
+   "page": "37–38",
+   "note": "uživatelská poznámka DigiArchivu u snímku uvádí 1759",
+   "by": "beckavac"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1760,
+   "months": "V–VII",
+   "page": "39–40",
+   "by": "beckavac"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1761,
+   "months": "I–III",
+   "page": "43–44",
+   "by": "beckavac"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1761,
+   "year_to": 1762,
+   "months": "XII–II",
+   "page": "51–52",
+   "note": "vizitace 1761",
+   "by": "beckavac"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1765,
+   "months": "V–VII",
+   "page": "77–78",
+   "by": "beckavac"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1775,
+   "months": "VI–XII",
+   "page": "149–150",
+   "by": "beckavac"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1778,
+   "months": "XI",
+   "page": "167–168",
+   "by": "beckavac"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1779,
+   "year_to": 1780,
+   "months": "XII–I",
+   "page": "175–176",
+   "by": "beckavac"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1781,
+   "months": "III–V",
+   "page": "185–186",
+   "by": "beckavac"
+  },
+  {
+   "scan": 169,
+   "type": "N",
+   "year": 1784,
+   "months": "XII",
+   "page": "213–214",
+   "note": "konec oddílu narozených",
+   "by": "beckavac"
+  },
+  {
+   "scan": 170,
+   "type": "iN",
+   "year": 1754,
+   "note": "pravá strana; začátek rejstříku narozených manželských",
+   "by": "beckavac"
+  },
+  {
+   "scan": 173,
+   "type": "iN",
+   "year": 1754,
+   "year_to": 1770,
+   "letters": "H",
+   "by": "beckavac"
+  },
+  {
+   "scan": 174,
+   "type": "iN",
+   "year": 1771,
+   "year_to": 1781,
+   "letters": "H",
+   "note": "levá strana",
+   "by": "beckavac"
+  },
+  {
+   "scan": 175,
+   "type": "iN",
+   "year": 1761,
+   "year_to": 1775,
+   "letters": "K",
+   "by": "beckavac"
+  },
+  {
+   "scan": 176,
+   "type": "iN",
+   "year_to": 1784,
+   "letters": "K–L",
+   "note": "K do 1784, vpravo začíná L",
+   "by": "beckavac"
+  },
+  {
+   "scan": 177,
+   "type": "iN",
+   "letters": "L–M",
+   "note": "L od 1767, dole vpravo začíná M (od 1754)",
+   "by": "beckavac"
+  },
+  {
+   "scan": 178,
+   "type": "iN",
+   "year": 1757,
+   "year_to": 1781,
+   "letters": "M",
+   "by": "beckavac"
+  },
+  {
+   "scan": 183,
+   "type": "iN",
+   "year": 1773,
+   "year_to": 1784,
+   "letters": "W–Z",
+   "note": "levá strana",
+   "by": "beckavac"
+  },
+  {
+   "scan": 184,
+   "type": "iN",
+   "year": 1760,
+   "year_to": 1784,
+   "note": "pravá strana; rejstřík nemanželsky narozených",
+   "by": "beckavac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "beckavac",
+   "date": "2026-12-21"
+  }
+ ]
+}

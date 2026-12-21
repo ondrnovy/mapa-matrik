@@ -1,0 +1,323 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2462",
+ "url": "https://digi.ceskearchivy.cz/2462",
+ "signature": "Božejov 22 1817-1852",
+ "parish": "Božejov",
+ "district": "Pelhřimov",
+ "records": {
+  "iN": "1817–1852",
+  "iO": "1817–1852",
+  "iZ": "1817–1852"
+ },
+ "scans": 108,
+ "notes": [
+  "Rejstříky narozených, oddaných a zemřelých fary Božejov; po písmenech, uvnitř podle roku. Odkaz „5/…“, „6/…“ = svazek matriky a strana.",
+  "Krátká adresa /2462/n = obrázek n."
+ ],
+ "points": [
+  {
+   "scan": 13,
+   "type": "iN",
+   "year": 1817,
+   "letters": "H",
+   "by": "beckavac"
+  },
+  {
+   "scan": 14,
+   "type": "iN",
+   "letters": "H",
+   "by": "beckavac"
+  },
+  {
+   "scan": 15,
+   "type": "iN",
+   "year_to": 1834,
+   "letters": "H",
+   "by": "beckavac"
+  },
+  {
+   "scan": 16,
+   "type": "iN",
+   "year": 1834,
+   "by": "beckavac"
+  },
+  {
+   "scan": 27,
+   "type": "iN",
+   "year": 1817,
+   "year_to": 1819,
+   "letters": "M",
+   "note": "pravá strana",
+   "by": "beckavac"
+  },
+  {
+   "scan": 28,
+   "type": "iN",
+   "year": 1819,
+   "year_to": 1823,
+   "letters": "M",
+   "by": "beckavac"
+  },
+  {
+   "scan": 29,
+   "type": "iN",
+   "year": 1824,
+   "year_to": 1837,
+   "letters": "M",
+   "by": "beckavac"
+  },
+  {
+   "scan": 31,
+   "type": "iN",
+   "year": 1817,
+   "year_to": 1838,
+   "letters": "N",
+   "by": "beckavac"
+  },
+  {
+   "scan": 36,
+   "type": "iN",
+   "year": 1850,
+   "year_to": 1851,
+   "letters": "Š",
+   "note": "konec písmene",
+   "by": "beckavac"
+  },
+  {
+   "scan": 44,
+   "type": "iN",
+   "year": 1817,
+   "year_to": 1849,
+   "letters": "U–W",
+   "by": "beckavac"
+  },
+  {
+   "scan": 45,
+   "type": "iN",
+   "year": 1820,
+   "year_to": 1827,
+   "letters": "W",
+   "by": "beckavac"
+  },
+  {
+   "scan": 46,
+   "type": "iN",
+   "year": 1827,
+   "year_to": 1849,
+   "letters": "W",
+   "by": "beckavac"
+  },
+  {
+   "scan": 48,
+   "type": "iN",
+   "letters": "Z",
+   "by": "beckavac"
+  },
+  {
+   "scan": 55,
+   "type": "iO",
+   "year": 1817,
+   "year_to": 1825,
+   "letters": "H",
+   "note": "levá strana",
+   "by": "beckavac"
+  },
+  {
+   "scan": 56,
+   "type": "iO",
+   "year_to": 1846,
+   "letters": "H",
+   "note": "pravá strana",
+   "by": "beckavac"
+  },
+  {
+   "scan": 57,
+   "type": "iO",
+   "letters": "J–K",
+   "by": "beckavac"
+  },
+  {
+   "scan": 60,
+   "type": "iO",
+   "year": 1817,
+   "year_to": 1827,
+   "letters": "M",
+   "by": "beckavac"
+  },
+  {
+   "scan": 61,
+   "type": "iO",
+   "year": 1828,
+   "year_to": 1851,
+   "letters": "M",
+   "note": "levá strana",
+   "by": "beckavac"
+  },
+  {
+   "scan": 67,
+   "type": "iO",
+   "year": 1817,
+   "year_to": 1852,
+   "letters": "W",
+   "by": "beckavac"
+  },
+  {
+   "scan": 76,
+   "type": "iZ",
+   "letters": "E–F",
+   "by": "beckavac"
+  },
+  {
+   "scan": 78,
+   "type": "iZ",
+   "letters": "G, J",
+   "by": "beckavac"
+  },
+  {
+   "scan": 79,
+   "type": "iZ",
+   "year": 1817,
+   "year_to": 1820,
+   "letters": "H",
+   "note": "pravá strana",
+   "by": "beckavac"
+  },
+  {
+   "scan": 80,
+   "type": "iZ",
+   "year": 1820,
+   "year_to": 1827,
+   "letters": "H",
+   "by": "beckavac"
+  },
+  {
+   "scan": 81,
+   "type": "iZ",
+   "year": 1827,
+   "year_to": 1850,
+   "letters": "H",
+   "by": "beckavac"
+  },
+  {
+   "scan": 84,
+   "type": "iZ",
+   "year": 1819,
+   "year_to": 1825,
+   "letters": "K",
+   "by": "beckavac"
+  },
+  {
+   "scan": 85,
+   "type": "iZ",
+   "year": 1825,
+   "year_to": 1836,
+   "letters": "K",
+   "by": "beckavac"
+  },
+  {
+   "scan": 86,
+   "type": "iZ",
+   "year": 1836,
+   "year_to": 1850,
+   "letters": "K",
+   "by": "beckavac"
+  },
+  {
+   "scan": 87,
+   "type": "iZ",
+   "year": 1850,
+   "year_to": 1851,
+   "letters": "K",
+   "note": "levá strana",
+   "by": "beckavac"
+  },
+  {
+   "scan": 88,
+   "type": "iZ",
+   "letters": "L",
+   "by": "beckavac"
+  },
+  {
+   "scan": 90,
+   "type": "iZ",
+   "year": 1817,
+   "year_to": 1820,
+   "letters": "M",
+   "note": "pravá strana",
+   "by": "beckavac"
+  },
+  {
+   "scan": 91,
+   "type": "iZ",
+   "year": 1820,
+   "year_to": 1827,
+   "letters": "M",
+   "by": "beckavac"
+  },
+  {
+   "scan": 92,
+   "type": "iZ",
+   "year": 1827,
+   "year_to": 1849,
+   "letters": "M",
+   "by": "beckavac"
+  },
+  {
+   "scan": 93,
+   "type": "iZ",
+   "year": 1850,
+   "year_to": 1851,
+   "letters": "M",
+   "note": "levá strana",
+   "by": "beckavac"
+  },
+  {
+   "scan": 94,
+   "type": "iZ",
+   "year": 1817,
+   "year_to": 1843,
+   "letters": "N",
+   "by": "beckavac"
+  },
+  {
+   "scan": 95,
+   "type": "iZ",
+   "year": 1842,
+   "year_to": 1851,
+   "letters": "N",
+   "note": "levá strana",
+   "by": "beckavac"
+  },
+  {
+   "scan": 105,
+   "type": "iZ",
+   "letters": "U–W",
+   "note": "vlevo U, vpravo začátek W",
+   "by": "beckavac"
+  },
+  {
+   "scan": 107,
+   "type": "iZ",
+   "year": 1834,
+   "year_to": 1851,
+   "letters": "W",
+   "note": "poslední snímek rejstříku",
+   "by": "beckavac"
+  },
+  {
+   "scan": 108,
+   "type": "blank",
+   "note": "konec knihy",
+   "by": "beckavac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "beckavac",
+   "date": "2026-12-21"
+  }
+ ]
+}

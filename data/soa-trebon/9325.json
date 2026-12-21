@@ -1,0 +1,80 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "9325",
+ "url": "https://digi.ceskearchivy.cz/9325",
+ "signature": "Božejov 19A 1915-1949",
+ "parish": "Božejov",
+ "district": "Pelhřimov",
+ "records": {
+  "Z": "1915–1949"
+ },
+ "scans": 163,
+ "language": "čeština",
+ "order": "chronological",
+ "notes": [
+  "Zemřelí celé fary chronologicky, bez rejstříku; jeden snímek = dvoustrana.",
+  "Krátká adresa /9325/n otevřela obrázek n (ověřeno u n = 9 a 10)."
+ ],
+ "points": [
+  {
+   "scan": 3,
+   "type": "title",
+   "note": "titulní list (kniha ověřena 1916)",
+   "by": "beckavac"
+  },
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1915,
+   "months": "I",
+   "note": "první zápis roku",
+   "by": "beckavac"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1915,
+   "by": "beckavac"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1915,
+   "by": "beckavac"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1915,
+   "by": "beckavac"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1915,
+   "by": "beckavac"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1915,
+   "by": "beckavac"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1915,
+   "months": "XII",
+   "note": "poslední zápis roku",
+   "by": "beckavac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "beckavac",
+   "date": "2026-12-21"
+  }
+ ]
+}

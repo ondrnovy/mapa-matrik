@@ -1,0 +1,169 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6082",
+ "url": "https://digi.ceskearchivy.cz/6082",
+ "signature": "Nový Rychnov 22 1730-1813",
+ "parish": "Nový Rychnov",
+ "district": "Pelhřimov",
+ "records": {
+  "iN": "1730–1813"
+ },
+ "scans": 90,
+ "notes": [
+  "Rejstřík narozených po písmenech, uvnitř chronologicky (rok, den, dítě, otec, matka, obec, folio); matriky narozených před 1785, na které odkazuje, se nedochovaly.",
+  "Krátká adresa /6082/n otevře obrázek n + 1 (ověřeno u n = 17–86); čísla bodů jsou čísla obrázků."
+ ],
+ "points": [
+  {
+   "scan": 15,
+   "type": "iN",
+   "letters": "C",
+   "by": "beckavac"
+  },
+  {
+   "scan": 18,
+   "type": "iN",
+   "letters": "D",
+   "by": "beckavac"
+  },
+  {
+   "scan": 19,
+   "type": "iN",
+   "letters": "E–F",
+   "by": "beckavac"
+  },
+  {
+   "scan": 32,
+   "type": "iN",
+   "year": 1737,
+   "year_to": 1740,
+   "months": "V–VIII",
+   "letters": "K",
+   "note": "pravá strana",
+   "by": "beckavac"
+  },
+  {
+   "scan": 33,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1748,
+   "letters": "K",
+   "note": "vlevo IX 1740 – IX 1743, vpravo IX 1743 – 1748",
+   "by": "beckavac"
+  },
+  {
+   "scan": 36,
+   "type": "iN",
+   "year": 1765,
+   "year_to": 1775,
+   "letters": "K",
+   "note": "vlevo 1765 – XI 1769, vpravo od 1770",
+   "by": "beckavac"
+  },
+  {
+   "scan": 37,
+   "type": "iN",
+   "year": 1775,
+   "year_to": 1784,
+   "letters": "K",
+   "by": "beckavac"
+  },
+  {
+   "scan": 38,
+   "type": "iN",
+   "letters": "K",
+   "by": "beckavac"
+  },
+  {
+   "scan": 41,
+   "type": "iN",
+   "letters": "K",
+   "by": "beckavac"
+  },
+  {
+   "scan": 46,
+   "type": "iN",
+   "year": 1764,
+   "year_to": 1788,
+   "letters": "M",
+   "note": "vlevo 1764–1775, vpravo 1776–1788",
+   "by": "beckavac"
+  },
+  {
+   "scan": 48,
+   "type": "iN",
+   "letters": "M–N",
+   "note": "vlevo konec M (1807–1813), vpravo začátek N (od 1730)",
+   "by": "beckavac"
+  },
+  {
+   "scan": 51,
+   "type": "iN",
+   "year": 1760,
+   "year_to": 1783,
+   "letters": "N",
+   "by": "beckavac"
+  },
+  {
+   "scan": 56,
+   "type": "iN",
+   "year": 1753,
+   "year_to": 1766,
+   "letters": "P",
+   "by": "beckavac"
+  },
+  {
+   "scan": 57,
+   "type": "iN",
+   "year": 1767,
+   "year_to": 1782,
+   "letters": "P",
+   "by": "beckavac"
+  },
+  {
+   "scan": 58,
+   "type": "iN",
+   "year": 1783,
+   "year_to": 1792,
+   "letters": "P",
+   "by": "beckavac"
+  },
+  {
+   "scan": 59,
+   "type": "iN",
+   "year": 1792,
+   "year_to": 1801,
+   "letters": "P",
+   "by": "beckavac"
+  },
+  {
+   "scan": 81,
+   "type": "iN",
+   "letters": "W",
+   "by": "beckavac"
+  },
+  {
+   "scan": 84,
+   "type": "iN",
+   "year_to": 1784,
+   "letters": "W",
+   "by": "beckavac"
+  },
+  {
+   "scan": 87,
+   "type": "iN",
+   "year": 1807,
+   "year_to": 1813,
+   "letters": "W",
+   "by": "beckavac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "beckavac",
+   "date": "2026-12-21"
+  }
+ ]
+}
