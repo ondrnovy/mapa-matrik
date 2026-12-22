@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "kind": "census",
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "17413",
+ "url": "https://www.mza.cz/scitacioperaty/digisada/detail/17413",
+ "signature": "Sčítání lidu 1890, Náměšť nad Oslavou, čp. 1–150, sada TR0485",
+ "parish": "Sčítání lidu 1890, Náměšť nad Oslavou",
+ "places": [
+  "Náměšť nad Oslavou"
+ ],
+ "years": "1890",
+ "points": [
+  {
+   "scan": 256,
+   "house": "65",
+   "year": 1890,
+   "by": "gabbocz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gabbocz",
+   "date": "2026-12-22"
+  }
+ ]
+}

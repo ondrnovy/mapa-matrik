@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "kind": "census",
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "17357",
+ "url": "https://www.mza.cz/scitacioperaty/digisada/detail/17357",
+ "signature": "Sčítání lidu 1880, Jasenice, čp. 1–45, sada TR0606",
+ "parish": "Sčítání lidu 1880, Jasenice",
+ "places": [
+  "Jasenice"
+ ],
+ "years": "1880",
+ "points": [
+  {
+   "scan": 61,
+   "house": "20",
+   "year": 1880,
+   "by": "gabbocz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gabbocz",
+   "date": "2026-12-22"
+  }
+ ]
+}
