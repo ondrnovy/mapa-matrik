@@ -1,0 +1,93 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "44c3101d-d0c5-4dac-8ce5-35ccde031730",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/44c3101d-d0c5-4dac-8ce5-35ccde031730",
+ "district": "Rychnov nad Kněžnou",
+ "signature": "142-1",
+ "parish": "Rychnov nad Kněžnou",
+ "places": [
+  "Dlouhá Ves",
+  "Lipovka",
+  "Rychnov nad Kněžnou",
+  "Javornice",
+  "Liberk",
+  "Lukavice"
+ ],
+ "place_codes": {
+  "Dlouhá Ves": 26581,
+  "Lipovka": 84727,
+  "Rychnov nad Kněžnou": 410667,
+  "Javornice": 57819,
+  "Liberk": 82520,
+  "Lukavice": 88854
+ },
+ "records": {
+  "N": "1629–1652",
+  "O": "1629–1652"
+ },
+ "scans": 162,
+ "notes": [
+  "Křty 9. 5. 1639 – 22. 3. 1640 chybí (sn. 48 vlevo, str. 86).",
+  "Křty XII. 1647 – II. 1650 jsou na sn. 99–118 vlevo, pokračují na sn. 146 vpravo až 162 (II. 1650 – XII. 1652); mezi nimi oddaní 1647–1651 (sn. 118 vpravo až 126)."
+ ],
+ "points": [
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1639,
+   "year_to": 1640,
+   "months": "V–III",
+   "page": "86",
+   "note": "mezera v zápisech 9. 5. 1639 – 22. 3. 1640",
+   "by": "patekova"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1647,
+   "months": "XII",
+   "by": "patekova"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1650,
+   "months": "II",
+   "by": "patekova"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1647,
+   "by": "patekova"
+  },
+  {
+   "scan": 126,
+   "type": "O",
+   "year": 1651,
+   "by": "patekova"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1650,
+   "months": "II",
+   "by": "patekova"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1652,
+   "months": "XII",
+   "by": "patekova"
+  }
+ ],
+ "sources": [
+  {
+   "by": "patekova",
+   "date": "2026-12-22"
+  }
+ ]
+}

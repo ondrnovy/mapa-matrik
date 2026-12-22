@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "kind": "census",
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "9adc33f9-0d19-4ff4-866c-38b9048b86ea",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/9adc33f9-0d19-4ff4-866c-38b9048b86ea",
+ "district": "Rychnov nad Kněžnou",
+ "signature": "Okresní úřad Rychnov nad Kněžnou I, inv. č. 2281, Dlouhá Ves čp. 1–72",
+ "parish": "Dlouhá Ves",
+ "places": [
+  "Dlouhá Ves"
+ ],
+ "place_codes": {
+  "Dlouhá Ves": 26581
+ },
+ "years": "1890",
+ "scans": 200,
+ "points": [
+  {
+   "scan": 102,
+   "house": "35",
+   "by": "patekova"
+  },
+  {
+   "scan": 151,
+   "house": "52",
+   "by": "patekova"
+  },
+  {
+   "scan": 153,
+   "house": "53",
+   "by": "patekova"
+  },
+  {
+   "scan": 155,
+   "house": "54",
+   "by": "patekova"
+  },
+  {
+   "scan": 157,
+   "house": "55",
+   "by": "patekova"
+  },
+  {
+   "scan": 161,
+   "house": "56",
+   "by": "patekova"
+  },
+  {
+   "scan": 163,
+   "house": "57",
+   "by": "patekova"
+  }
+ ],
+ "sources": [
+  {
+   "by": "patekova",
+   "date": "2026-12-22"
+  }
+ ]
+}

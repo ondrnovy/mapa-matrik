@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "kind": "census",
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "d9956caa-62db-44b3-b2ed-4745deb8f064",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d9956caa-62db-44b3-b2ed-4745deb8f064",
+ "district": "Rychnov nad Kněžnou",
+ "signature": "Okresní úřad Rychnov nad Kněžnou I, inv. č. 2280, Roveň – Jahodov čp. 1–28",
+ "parish": "Jahodov",
+ "places": [
+  "Jahodov"
+ ],
+ "place_codes": {
+  "Jahodov": 142034
+ },
+ "years": "1880",
+ "scans": 86,
+ "points": [
+  {
+   "scan": 34,
+   "house": "9",
+   "by": "patekova"
+  },
+  {
+   "scan": 43,
+   "house": "12",
+   "by": "patekova"
+  }
+ ],
+ "sources": [
+  {
+   "by": "patekova",
+   "date": "2026-12-22"
+  }
+ ]
+}

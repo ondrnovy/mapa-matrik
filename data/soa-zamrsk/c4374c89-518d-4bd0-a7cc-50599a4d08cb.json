@@ -1,0 +1,264 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "c4374c89-518d-4bd0-a7cc-50599a4d08cb",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c4374c89-518d-4bd0-a7cc-50599a4d08cb",
+ "district": "Rychnov nad Kněžnou",
+ "signature": "168-3",
+ "parish": "Vamberk",
+ "places": [
+  "Jahodov",
+  "Lupenice",
+  "Merklovice",
+  "Peklo",
+  "Podřezov",
+  "Roveň",
+  "Vamberk",
+  "Zářečí"
+ ],
+ "place_codes": {
+  "Jahodov": 142034,
+  "Lupenice": 89095,
+  "Merklovice": 93203,
+  "Peklo": 118877,
+  "Roveň": 142042,
+  "Vamberk": 176788
+ },
+ "records": {
+  "N": "1677–1693",
+  "O": "1678–1693",
+  "Z": "1677–1693"
+ },
+ "scans": 106,
+ "notes": [
+  "Křty začínají na sn. 6 vpravo (XII. 1677)."
+ ],
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1677,
+   "year_to": 1678,
+   "months": "XII–I",
+   "by": "patekova"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1678,
+   "months": "I–IV",
+   "by": "patekova"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1678,
+   "months": "IX–XI",
+   "by": "patekova"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1678,
+   "year_to": 1679,
+   "months": "XI–I",
+   "by": "patekova"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1679,
+   "months": "II–IV",
+   "by": "patekova"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1679,
+   "months": "IV–VII",
+   "by": "patekova"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1679,
+   "months": "VIII–XI",
+   "by": "patekova"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1679,
+   "year_to": 1680,
+   "months": "XI–III",
+   "by": "patekova"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1680,
+   "months": "III–VI",
+   "by": "patekova"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1680,
+   "year_to": 1681,
+   "months": "XII–II",
+   "by": "patekova"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1681,
+   "months": "II–V",
+   "by": "patekova"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1681,
+   "months": "V–VII",
+   "by": "patekova"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1681,
+   "months": "VIII–X",
+   "by": "patekova"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1681,
+   "year_to": 1682,
+   "months": "XI–II",
+   "by": "patekova"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1682,
+   "months": "II–V",
+   "by": "patekova"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1682,
+   "months": "V–VIII",
+   "by": "patekova"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1682,
+   "months": "IX–XII",
+   "by": "patekova"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1682,
+   "year_to": 1683,
+   "months": "XII–I",
+   "by": "patekova"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1683,
+   "months": "I–III",
+   "by": "patekova"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1683,
+   "months": "IV–VIII",
+   "by": "patekova"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1683,
+   "months": "IX–XII",
+   "by": "patekova"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1683,
+   "year_to": 1684,
+   "months": "XII–II",
+   "by": "patekova"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1684,
+   "months": "II–V",
+   "by": "patekova"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1684,
+   "months": "V–VIII",
+   "by": "patekova"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1684,
+   "months": "VIII–XI",
+   "by": "patekova"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1684,
+   "year_to": 1685,
+   "months": "XI–II",
+   "by": "patekova"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1685,
+   "months": "II–IV",
+   "by": "patekova"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1685,
+   "months": "IV–VII",
+   "by": "patekova"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1685,
+   "months": "VII–X",
+   "by": "patekova"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1685,
+   "year_to": 1686,
+   "months": "X–I",
+   "by": "patekova"
+  }
+ ],
+ "sources": [
+  {
+   "by": "patekova",
+   "date": "2026-12-22"
+  }
+ ]
+}

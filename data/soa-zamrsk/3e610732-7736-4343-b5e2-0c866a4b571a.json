@@ -1,0 +1,174 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "3e610732-7736-4343-b5e2-0c866a4b571a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/3e610732-7736-4343-b5e2-0c866a4b571a",
+ "district": "Rychnov nad Kněžnou",
+ "signature": "168-2",
+ "parish": "Vamberk",
+ "places": [
+  "Jahodov",
+  "Lupenice",
+  "Merklovice",
+  "Peklo",
+  "Podřezov",
+  "Roveň",
+  "Vamberk"
+ ],
+ "place_codes": {
+  "Jahodov": 142034,
+  "Lupenice": 89095,
+  "Merklovice": 93203,
+  "Peklo": 118877,
+  "Roveň": 142042,
+  "Vamberk": 176788
+ },
+ "records": {
+  "N": "1665–1677",
+  "O": "1665–1677",
+  "Z": "1665–1677"
+ },
+ "scans": 152,
+ "sections": [
+  {
+   "scans": "10–72",
+   "type": "N",
+   "years": "1665–1677"
+  }
+ ],
+ "notes": [
+  "Křty končí na sn. 72 vlevo (XII. 1677), od sn. 73 vpravo jsou oddaní od r. 1665."
+ ],
+ "points": [
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1673,
+   "months": "I",
+   "by": "patekova"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1673,
+   "months": "II–IV",
+   "by": "patekova"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1673,
+   "months": "V–XI",
+   "by": "patekova"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1673,
+   "year_to": 1674,
+   "months": "X–I",
+   "by": "patekova"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1674,
+   "months": "I–IV",
+   "by": "patekova"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1674,
+   "months": "V–VII",
+   "by": "patekova"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1674,
+   "months": "VII–XI",
+   "by": "patekova"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1674,
+   "year_to": 1675,
+   "months": "XI–III",
+   "by": "patekova"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1675,
+   "months": "III–VI",
+   "by": "patekova"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1675,
+   "months": "VI–X",
+   "by": "patekova"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1675,
+   "year_to": 1676,
+   "months": "X–I",
+   "by": "patekova"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1676,
+   "months": "II–VI",
+   "by": "patekova"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1676,
+   "months": "VII–XII",
+   "by": "patekova"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1676,
+   "year_to": 1677,
+   "months": "IX–II",
+   "by": "patekova"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1677,
+   "months": "II–VI",
+   "by": "patekova"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1677,
+   "months": "VI–XII",
+   "by": "patekova"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1677,
+   "months": "X–XII",
+   "by": "patekova"
+  }
+ ],
+ "sources": [
+  {
+   "by": "patekova",
+   "date": "2026-12-22"
+  }
+ ]
+}

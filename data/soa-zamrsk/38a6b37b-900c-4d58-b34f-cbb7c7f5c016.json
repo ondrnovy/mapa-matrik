@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "38a6b37b-900c-4d58-b34f-cbb7c7f5c016",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/38a6b37b-900c-4d58-b34f-cbb7c7f5c016",
+ "district": "Rychnov nad Kněžnou",
+ "signature": "142-2",
+ "parish": "Rychnov nad Kněžnou",
+ "places": [
+  "Dlouhá Ves",
+  "Lipovka",
+  "Rychnov nad Kněžnou",
+  "Javornice",
+  "Liberk",
+  "Lukavice"
+ ],
+ "place_codes": {
+  "Dlouhá Ves": 26581,
+  "Lipovka": 84727,
+  "Rychnov nad Kněžnou": 410667,
+  "Javornice": 57819,
+  "Liberk": 82520,
+  "Lukavice": 88854
+ },
+ "records": {
+  "N": "1653–1666",
+  "O": "1653–1666",
+  "Z": "1653–1666"
+ },
+ "scans": 90,
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1653,
+   "months": "I",
+   "by": "patekova"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1655,
+   "months": "XII",
+   "by": "patekova"
+  }
+ ],
+ "sources": [
+  {
+   "by": "patekova",
+   "date": "2026-12-22"
+  }
+ ]
+}
