@@ -4,8 +4,29 @@
  "portal": "digi-ceskearchivy",
  "portal_id": "404222",
  "url": "https://digi.ceskearchivy.cz/404222",
- "signature": "Dačice",
- "parish": "Dačice včetně Hradišťka",
+ "signature": "Dačice 24",
+ "parish": "Dačice",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Dačice",
+  "Hradišťko",
+  "Hříšice",
+  "Bílkov",
+  "Toužín",
+  "Malý Pěčín"
+ ],
+ "place_codes": {
+  "Hradišťko": 51772,
+  "Hříšice": 49077,
+  "Bílkov": 4375,
+  "Toužín": 24457,
+  "Malý Pěčín": 91413
+ },
+ "aliases": {
+  "Hříšice": [
+   "Reispitz"
+  ]
+ },
  "records": {
   "iZ": "1864–1949"
  },

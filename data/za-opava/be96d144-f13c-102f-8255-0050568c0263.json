@@ -6,6 +6,15 @@
  "url": "https://digi.archives.cz/da/permalink?xid=be96d144-f13c-102f-8255-0050568c0263",
  "signature": "D V 20",
  "parish": "Charváty",
+ "district": "Olomouc",
+ "places": [
+  "Charváty",
+  "Blatec"
+ ],
+ "place_codes": {
+  "Charváty": 50717,
+  "Blatec": 5207
+ },
  "records": {
   "N": "1784–1840"
  },

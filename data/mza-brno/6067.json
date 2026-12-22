@@ -4,8 +4,15 @@
  "portal": "actapublica",
  "portal_id": "6067",
  "url": "https://www.mza.cz/actapublica/matrika/detail/6067",
- "signature": "E 67",
+ "signature": "9719",
  "parish": "Rozstání",
+ "district": "Prostějov",
+ "places": [
+  "Rozstání"
+ ],
+ "place_codes": {
+  "Rozstání": 142492
+ },
  "records": {
   "O": "1786–1815"
  },

@@ -6,6 +6,20 @@
  "url": "https://digi.archives.cz/da/permalink?xid=be98a104-f13c-102f-8255-0050568c0263",
  "signature": "Št VI 26",
  "parish": "Jívová",
+ "district": "Olomouc",
+ "places": [
+  "Jívová",
+  "Pohořany"
+ ],
+ "place_codes": {
+  "Jívová": 61409,
+  "Pohořany": 124851
+ },
+ "aliases": {
+  "Pohořany": [
+   "Pohorsch"
+  ]
+ },
  "records": {
   "iZ": "1827–1949"
  },

@@ -4,8 +4,20 @@
  "portal": "actapublica",
  "portal_id": "1855",
  "url": "https://www.mza.cz/actapublica/matrika/detail/1855",
- "signature": "E 67",
- "parish": "E 67",
+ "signature": "13083",
+ "parish": "Rousínovec",
+ "district": "Vyškov",
+ "places": [
+  "Rousínovec"
+ ],
+ "place_codes": {
+  "Rousínovec": 141933
+ },
+ "aliases": {
+  "Rousínovec": [
+   "Starý Rousínov"
+  ]
+ },
  "records": {
   "N": "1784–1816"
  },

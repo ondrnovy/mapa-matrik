@@ -4,8 +4,26 @@
  "portal": "actapublica",
  "portal_id": "1974",
  "url": "https://www.mza.cz/actapublica/matrika/detail/1974",
- "signature": "E 67",
- "parish": "E 67",
+ "signature": "13161",
+ "parish": "Slavkov u Brna",
+ "district": "Vyškov",
+ "places": [
+  "Slavkov u Brna",
+  "Heršpice",
+  "Hodějice",
+  "Hrušky",
+  "Křenovice",
+  "Němčany",
+  "Špitálka"
+ ],
+ "place_codes": {
+  "Slavkov u Brna": 412732,
+  "Heršpice": 104744,
+  "Hodějice": 40231,
+  "Hrušky": 48721,
+  "Křenovice": 75884,
+  "Němčany": 102903
+ },
  "records": {
   "iZ": "1784–1851"
  },

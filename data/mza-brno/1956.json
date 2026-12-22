@@ -4,8 +4,15 @@
  "portal": "actapublica",
  "portal_id": "1956",
  "url": "https://www.mza.cz/actapublica/matrika/detail/1956",
- "signature": "E 67",
+ "signature": "13131",
  "parish": "Slavkov u Brna",
+ "district": "Vyškov",
+ "places": [
+  "Hodějice"
+ ],
+ "place_codes": {
+  "Hodějice": 40231
+ },
  "records": {
   "N": "1846–1891"
  },

@@ -4,8 +4,15 @@
  "portal": "actapublica",
  "portal_id": "4508",
  "url": "https://www.mza.cz/actapublica/matrika/detail/4508",
- "signature": "E 67",
+ "signature": "4545",
  "parish": "Pozlovice",
+ "district": "Zlín",
+ "places": [
+  "Pozlovice"
+ ],
+ "place_codes": {
+  "Pozlovice": 126888
+ },
  "records": {
   "N": "1860–1885"
  },

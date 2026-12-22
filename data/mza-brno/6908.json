@@ -4,8 +4,15 @@
  "portal": "actapublica",
  "portal_id": "6908",
  "url": "https://www.mza.cz/actapublica/matrika/detail/6908",
- "signature": "Brtnice",
+ "signature": "6310",
  "parish": "Brtnice",
+ "district": "Jihlava",
+ "places": [
+  "Brtnice"
+ ],
+ "place_codes": {
+  "Brtnice": 12955
+ },
  "records": {
   "iN": "1804–1889"
  },

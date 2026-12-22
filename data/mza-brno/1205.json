@@ -4,8 +4,22 @@
  "portal": "actapublica",
  "portal_id": "1205",
  "url": "https://www.mza.cz/actapublica/matrika/detail/1205",
- "signature": "E 67",
+ "signature": "12437",
  "parish": "Bučovice",
+ "district": "Vyškov",
+ "places": [
+  "Mouřínov",
+  "Šardičky"
+ ],
+ "place_codes": {
+  "Mouřínov": 99970,
+  "Šardičky": 198447
+ },
+ "aliases": {
+  "Šardičky": [
+   "Žardičky"
+  ]
+ },
  "records": {
   "N": "1831–1854"
  },

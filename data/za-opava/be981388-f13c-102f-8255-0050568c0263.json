@@ -6,6 +6,21 @@
  "url": "https://digi.archives.cz/da/permalink?xid=be981388-f13c-102f-8255-0050568c0263",
  "signature": "Zá VIII 14",
  "parish": "Rohle",
+ "district": "Šumperk",
+ "places": [
+  "Rohle",
+  "Benkov",
+  "Janoslavice",
+  "Kamenná",
+  "Nedvězí"
+ ],
+ "place_codes": {
+  "Rohle": 140422,
+  "Benkov": 26638,
+  "Janoslavice": 56855,
+  "Kamenná": 62782,
+  "Nedvězí": 102369
+ },
  "records": {
   "iN": "1720–1787"
  },

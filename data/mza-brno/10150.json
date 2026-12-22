@@ -4,8 +4,15 @@
  "portal": "actapublica",
  "portal_id": "10150",
  "url": "https://www.mza.cz/actapublica/matrika/detail/10150",
- "signature": "E 67",
+ "signature": "9275",
  "parish": "Mostkovice",
+ "district": "Prostějov",
+ "places": [
+  "Mostkovice"
+ ],
+ "place_codes": {
+  "Mostkovice": 99872
+ },
  "records": {
   "iN": "1869–1910"
  },

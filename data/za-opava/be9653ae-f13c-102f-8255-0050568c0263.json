@@ -6,6 +6,15 @@
  "url": "https://digi.archives.cz/da/permalink?xid=be9653ae-f13c-102f-8255-0050568c0263",
  "signature": "Ch I 18",
  "parish": "Cholina",
+ "district": "Olomouc",
+ "places": [
+  "Cholina",
+  "Dubčany"
+ ],
+ "place_codes": {
+  "Cholina": 52353,
+  "Dubčany": 52345
+ },
  "records": {
   "O": "1759–1784"
  },

@@ -4,8 +4,22 @@
  "portal": "actapublica",
  "portal_id": "10401",
  "url": "https://www.mza.cz/actapublica/matrika/detail/10401",
- "signature": "Nová Říše",
+ "signature": "opis34",
  "parish": "Nová Říše",
+ "district": "Jihlava",
+ "places": [
+  "Nová Říše",
+  "Dolní Vilímeč"
+ ],
+ "place_codes": {
+  "Nová Říše": 105261,
+  "Dolní Vilímeč": 30350
+ },
+ "aliases": {
+  "Dolní Vilímeč": [
+   "Vilímeč"
+  ]
+ },
  "records": {
   "O": "1778–1799"
  },

@@ -4,8 +4,15 @@
  "portal": "actapublica",
  "portal_id": "2745",
  "url": "https://www.mza.cz/actapublica/matrika/detail/2745",
- "signature": "E 67",
+ "signature": "2735",
  "parish": "Klobouky u Brna",
+ "district": "Břeclav",
+ "places": [
+  "Klobouky u Brna"
+ ],
+ "place_codes": {
+  "Klobouky u Brna": 66401
+ },
  "records": {
   "N": "1859–1882"
  },

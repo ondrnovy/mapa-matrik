@@ -4,8 +4,15 @@
  "portal": "actapublica",
  "portal_id": "9200",
  "url": "https://www.mza.cz/actapublica/matrika/detail/9200",
- "signature": "E 67",
+ "signature": "8483",
  "parish": "Záhlinice",
+ "district": "Kroměříž",
+ "places": [
+  "Záhlinice"
+ ],
+ "place_codes": {
+  "Záhlinice": 189774
+ },
  "records": {
   "O": "1784–1865"
  },

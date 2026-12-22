@@ -6,6 +6,23 @@
  "url": "https://digi.archives.cz/da/permalink?xid=be925b00-f13c-102f-8255-0050568c0263",
  "signature": "VB XII 4",
  "parish": "Svatý Kopeček",
+ "district": "Olomouc",
+ "places": [
+  "Svatý Kopeček",
+  "Droždín",
+  "Lošov",
+  "Posluchov",
+  "Radíkov",
+  "Samotišky"
+ ],
+ "place_codes": {
+  "Svatý Kopeček": 69281,
+  "Droždín": 32638,
+  "Lošov": 86878,
+  "Posluchov": 126101,
+  "Radíkov": 137740,
+  "Samotišky": 146030
+ },
  "records": {
   "N": "1853–1864"
  },

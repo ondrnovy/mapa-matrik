@@ -5,7 +5,16 @@
  "portal_id": "be94ee24-f13c-102f-8255-0050568c0263",
  "url": "https://digi.archives.cz/da/permalink?xid=be94ee24-f13c-102f-8255-0050568c0263",
  "signature": "Mh I 49",
- "parish": "Mh I 49",
+ "parish": "Mohelnice",
+ "district": "Šumperk",
+ "places": [
+  "Mohelnice",
+  "Vlachov"
+ ],
+ "place_codes": {
+  "Mohelnice": 414689,
+  "Vlachov": 88897
+ },
  "records": {
   "iZ": "1641–1821"
  },

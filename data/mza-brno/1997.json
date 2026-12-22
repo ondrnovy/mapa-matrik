@@ -4,8 +4,15 @@
  "portal": "actapublica",
  "portal_id": "1997",
  "url": "https://www.mza.cz/actapublica/matrika/detail/1997",
- "signature": "mza_13180",
- "parish": "neznámá",
+ "signature": "13180",
+ "parish": "Studnice",
+ "district": "Vyškov",
+ "places": [
+  "Studnice"
+ ],
+ "place_codes": {
+  "Studnice": 158607
+ },
  "records": {
   "N": "1731–1785"
  },

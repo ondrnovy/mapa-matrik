@@ -6,6 +6,13 @@
  "url": "https://digi.ceskearchivy.cz/9968",
  "signature": "Horní Slatina 10A",
  "parish": "Horní Slatina",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Budíškovice"
+ ],
+ "place_codes": {
+  "Budíškovice": 15458
+ },
  "records": {
   "Z": "1865–1934"
  },

@@ -4,8 +4,15 @@
  "portal": "actapublica",
  "portal_id": "5789",
  "url": "https://www.mza.cz/actapublica/matrika/detail/5789",
- "signature": "E 67",
+ "signature": "9220",
  "parish": "Krumsín",
+ "district": "Prostějov",
+ "places": [
+  "Žárovice"
+ ],
+ "place_codes": {
+  "Žárovice": 194662
+ },
  "records": {
   "Z": "1825–1898",
   "N": "1874–1898",

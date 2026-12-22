@@ -6,6 +6,28 @@
  "url": "https://digi.ceskearchivy.cz/2487",
  "signature": "Budeč 10",
  "parish": "Budeč",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Budeč",
+  "Bohusoudov",
+  "Borová",
+  "Knínice",
+  "Lomy",
+  "Radkovice u Budče"
+ ],
+ "place_codes": {
+  "Budeč": 15211,
+  "Bohusoudov": 67121,
+  "Borová": 15202,
+  "Knínice": 67130,
+  "Lomy": 86819,
+  "Radkovice u Budče": 138037
+ },
+ "aliases": {
+  "Knínice": [
+   "Kinitz"
+  ]
+ },
  "records": {
   "Z": "1784–1824"
  },

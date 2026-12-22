@@ -4,8 +4,17 @@
  "portal": "actapublica",
  "portal_id": "1948",
  "url": "https://www.mza.cz/actapublica/matrika/detail/1948",
- "signature": "Slavkov Brna",
- "parish": "Slavkov Brna",
+ "signature": "13121",
+ "parish": "Slavkov u Brna",
+ "district": "Vyškov",
+ "places": [
+  "Slavkov u Brna",
+  "Hodějice"
+ ],
+ "place_codes": {
+  "Slavkov u Brna": 412732,
+  "Hodějice": 40231
+ },
  "records": {
   "O": "1754–1763",
   "N": "1738–1769",

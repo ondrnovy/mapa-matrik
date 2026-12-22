@@ -4,8 +4,15 @@
  "portal": "actapublica",
  "portal_id": "15414",
  "url": "https://www.mza.cz/actapublica/matrika/detail/15414",
- "signature": "E 67",
- "parish": "E 67",
+ "signature": "9988",
+ "parish": "Prostějov (okresní úřad, civilní matrika)",
+ "district": "Prostějov",
+ "places": [
+  "Prostějov"
+ ],
+ "place_codes": {
+  "Prostějov": 412473
+ },
  "records": {
   "iO": "1868–1942"
  },

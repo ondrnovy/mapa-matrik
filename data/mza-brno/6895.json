@@ -4,8 +4,25 @@
  "portal": "actapublica",
  "portal_id": "6895",
  "url": "https://www.mza.cz/actapublica/matrika/detail/6895",
- "signature": "Brtnice",
+ "signature": "6292",
  "parish": "Brtnice",
+ "district": "Jihlava",
+ "places": [
+  "Brtnice",
+  "Dolní Smrčné",
+  "Malé",
+  "Panská Lhota",
+  "Příseka",
+  "Uhřínovice"
+ ],
+ "place_codes": {
+  "Brtnice": 12955,
+  "Dolní Smrčné": 30180,
+  "Malé": 117609,
+  "Panská Lhota": 117617,
+  "Příseka": 136221,
+  "Uhřínovice": 173495
+ },
  "records": {
   "O": "1836–1871"
  },

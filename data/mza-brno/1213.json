@@ -4,8 +4,17 @@
  "portal": "actapublica",
  "portal_id": "1213",
  "url": "https://www.mza.cz/actapublica/matrika/detail/1213",
- "signature": "E 67",
+ "signature": "12449",
  "parish": "Bučovice",
+ "district": "Vyškov",
+ "places": [
+  "Kojátky",
+  "Mouřínov"
+ ],
+ "place_codes": {
+  "Kojátky": 67822,
+  "Mouřínov": 99970
+ },
  "records": {
   "O": "1833–1860"
  },

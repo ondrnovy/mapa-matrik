@@ -5,7 +5,14 @@
  "portal_id": "29e3f91ac933f2f4:-2641c770:149084a24a7:-7e08",
  "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:-2641c770:149084a24a7:-7e08",
  "signature": "VB XII 51",
- "parish": "Svatý Kopeček u Olomouce",
+ "parish": "Svatý Kopeček",
+ "district": "Olomouc",
+ "places": [
+  "Svatý Kopeček"
+ ],
+ "place_codes": {
+  "Svatý Kopeček": 69281
+ },
  "records": {
   "N": "1832–1908"
  },

@@ -4,8 +4,15 @@
  "portal": "digi-ceskearchivy",
  "portal_id": "9661",
  "url": "https://digi.ceskearchivy.cz/9661",
- "signature": "Dačice",
+ "signature": "Dačice 7A",
  "parish": "Dačice",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Borek"
+ ],
+ "place_codes": {
+  "Borek": 7536
+ },
  "records": {
   "Z": "1789–1925",
   "O": "1794"

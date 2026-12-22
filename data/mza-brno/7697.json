@@ -4,8 +4,18 @@
  "portal": "actapublica",
  "portal_id": "7697",
  "url": "https://www.mza.cz/actapublica/matrika/detail/7697",
- "signature": "Radkov",
+ "signature": "6829",
  "parish": "Radkov",
+ "district": "Jihlava",
+ "places": [
+  "Radkov",
+  "Strachoňovice",
+  "Slejboř"
+ ],
+ "place_codes": {
+  "Radkov": 137987,
+  "Strachoňovice": 155861
+ },
  "records": {
   "O": "1785–1908"
  },

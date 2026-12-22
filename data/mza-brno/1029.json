@@ -4,8 +4,15 @@
  "portal": "actapublica",
  "portal_id": "1029",
  "url": "https://www.mza.cz/actapublica/matrika/detail/1029",
- "signature": "Velké Meziříčí",
+ "signature": "16500",
  "parish": "Velké Meziříčí",
+ "district": "Žďár nad Sázavou",
+ "places": [
+  "Velké Meziříčí"
+ ],
+ "place_codes": {
+  "Velké Meziříčí": 413038
+ },
  "records": {
   "iO": "1886–1913"
  },

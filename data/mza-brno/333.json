@@ -4,8 +4,23 @@
  "portal": "actapublica",
  "portal_id": "333",
  "url": "https://www.mza.cz/actapublica/matrika/detail/333",
- "signature": "E 67",
+ "signature": "4558",
  "parish": "Pozlovice",
+ "district": "Zlín",
+ "places": [
+  "Pozlovice",
+  "Ludkovice",
+  "Podhradí",
+  "Pradlisko",
+  "Řetechov"
+ ],
+ "place_codes": {
+  "Pozlovice": 126888,
+  "Ludkovice": 88447,
+  "Podhradí": 126870,
+  "Pradlisko": 145335,
+  "Řetechov": 145343
+ },
  "records": {
   "O": "1874–1922"
  },

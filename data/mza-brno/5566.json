@@ -4,8 +4,30 @@
  "portal": "actapublica",
  "portal_id": "5566",
  "url": "https://www.mza.cz/actapublica/matrika/detail/5566",
- "signature": "E 67",
+ "signature": "8884",
  "parish": "Drahany",
+ "district": "Prostějov",
+ "places": [
+  "Drahany",
+  "Bousín",
+  "Březina",
+  "Niva",
+  "Nové Sady",
+  "Otinoves"
+ ],
+ "place_codes": {
+  "Drahany": 31526,
+  "Bousín": 8648,
+  "Březina": 106615,
+  "Niva": 104663,
+  "Nové Sady": 106623,
+  "Otinoves": 116556
+ },
+ "aliases": {
+  "Niva": [
+   "Hartmanice"
+  ]
+ },
  "records": {
   "iN": "1800–1884"
  },

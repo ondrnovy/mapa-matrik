@@ -6,6 +6,15 @@
  "url": "https://digi.archives.cz/da/permalink?xid=be989556-f13c-102f-8255-0050568c0263",
  "signature": "R VIII 8",
  "parish": "Moravský Kočov",
+ "district": "Bruntál",
+ "places": [
+  "Moravský Kočov",
+  "Valšov"
+ ],
+ "place_codes": {
+  "Moravský Kočov": 13307,
+  "Valšov": 176630
+ },
  "records": {
   "N": "1807"
  },

@@ -4,8 +4,17 @@
  "portal": "actapublica",
  "portal_id": "8495",
  "url": "https://www.mza.cz/actapublica/matrika/detail/8495",
- "signature": "Urbanov",
+ "signature": "7050",
  "parish": "Urbanov",
+ "district": "Jihlava",
+ "places": [
+  "Urbanov",
+  "Strachoňovice"
+ ],
+ "place_codes": {
+  "Urbanov": 174696,
+  "Strachoňovice": 155861
+ },
  "records": {
   "Z": "1723–1784",
   "N": "1758–1777",

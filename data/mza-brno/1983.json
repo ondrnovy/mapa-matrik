@@ -4,8 +4,23 @@
  "portal": "actapublica",
  "portal_id": "1983",
  "url": "https://www.mza.cz/actapublica/matrika/detail/1983",
- "signature": "mza_13164",
- "parish": "neznámá",
+ "signature": "13164",
+ "parish": "Studnice",
+ "district": "Vyškov",
+ "places": [
+  "Studnice",
+  "Krásensko",
+  "Podomí",
+  "Ruprechtov",
+  "Odrůvky"
+ ],
+ "place_codes": {
+  "Studnice": 158607,
+  "Krásensko": 73181,
+  "Podomí": 73199,
+  "Ruprechtov": 143642,
+  "Odrůvky": 158593
+ },
  "records": {
   "N": "1768–1776",
   "O": "1768–1776",

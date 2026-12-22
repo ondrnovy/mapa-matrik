@@ -4,8 +4,15 @@
  "portal": "actapublica",
  "portal_id": "11507",
  "url": "https://www.mza.cz/actapublica/matrika/detail/11507",
- "signature": "Slavkov Brna",
- "parish": "Slavkov Brna",
+ "signature": "13128",
+ "parish": "Slavkov u Brna",
+ "district": "Vyškov",
+ "places": [
+  "Slavkov u Brna"
+ ],
+ "place_codes": {
+  "Slavkov u Brna": 412732
+ },
  "records": {
   "N": "1891–1919"
  },

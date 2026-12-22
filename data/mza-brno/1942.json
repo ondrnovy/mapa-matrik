@@ -4,8 +4,25 @@
  "portal": "actapublica",
  "portal_id": "1942",
  "url": "https://www.mza.cz/actapublica/matrika/detail/1942",
- "signature": "E 67",
- "parish": "E 67",
+ "signature": "13119",
+ "parish": "Slavkov u Brna",
+ "district": "Vyškov",
+ "places": [
+  "Slavkov u Brna",
+  "Heršpice",
+  "Hodějice",
+  "Hrušky",
+  "Křenovice",
+  "Němčany"
+ ],
+ "place_codes": {
+  "Slavkov u Brna": 412732,
+  "Heršpice": 104744,
+  "Hodějice": 40231,
+  "Hrušky": 48721,
+  "Křenovice": 75884,
+  "Němčany": 102903
+ },
  "records": {
   "N": "1690–1707",
   "O": "1690–1707",

@@ -4,8 +4,15 @@
  "portal": "actapublica",
  "portal_id": "5784",
  "url": "https://www.mza.cz/actapublica/matrika/detail/5784",
- "signature": "E 67",
+ "signature": "9210",
  "parish": "Krumsín",
+ "district": "Prostějov",
+ "places": [
+  "Krumsín"
+ ],
+ "place_codes": {
+  "Krumsín": 75205
+ },
  "records": {
   "Z": "1785–1841",
   "N": "1818"

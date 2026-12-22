@@ -4,8 +4,15 @@
  "portal": "actapublica",
  "portal_id": "5795",
  "url": "https://www.mza.cz/actapublica/matrika/detail/5795",
- "signature": "E 67",
+ "signature": "9232",
  "parish": "Krumsín",
+ "district": "Prostějov",
+ "places": [
+  "Soběsuky"
+ ],
+ "place_codes": {
+  "Soběsuky": 151891
+ },
  "records": {
   "N": "1785–1817"
  },

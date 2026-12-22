@@ -4,8 +4,15 @@
  "portal": "actapublica",
  "portal_id": "853",
  "url": "https://www.mza.cz/actapublica/matrika/detail/853",
- "signature": "E 67",
+ "signature": "12795",
  "parish": "Letonice",
+ "district": "Vyškov",
+ "places": [
+  "Letonice"
+ ],
+ "place_codes": {
+  "Letonice": 80691
+ },
  "records": {
   "O": "1841–1921",
   "iO": "1841–1921"

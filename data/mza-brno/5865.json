@@ -4,8 +4,15 @@
  "portal": "actapublica",
  "portal_id": "5865",
  "url": "https://www.mza.cz/actapublica/matrika/detail/5865",
- "signature": "mza_9397",
- "parish": "neznámá",
+ "signature": "9397",
+ "parish": "Ohrozim",
+ "district": "Prostějov",
+ "places": [
+  "Ohrozim"
+ ],
+ "place_codes": {
+  "Ohrozim": 109363
+ },
  "records": {
   "O": "1785–1817",
   "iO": "1785–1817"

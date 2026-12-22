@@ -4,8 +4,15 @@
  "portal": "actapublica",
  "portal_id": "13027",
  "url": "https://www.mza.cz/actapublica/matrika/detail/13027",
- "signature": "E 67",
+ "signature": "13145",
  "parish": "Slavkov u Brna",
+ "district": "Vyškov",
+ "places": [
+  "Hodějice"
+ ],
+ "place_codes": {
+  "Hodějice": 40231
+ },
  "records": {
   "O": "1851–1944"
  },

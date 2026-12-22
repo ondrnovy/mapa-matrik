@@ -4,8 +4,15 @@
  "portal": "actapublica",
  "portal_id": "10151",
  "url": "https://www.mza.cz/actapublica/matrika/detail/10151",
- "signature": "E 67",
+ "signature": "9283",
  "parish": "Mostkovice",
+ "district": "Prostějov",
+ "places": [
+  "Domamyslice"
+ ],
+ "place_codes": {
+  "Domamyslice": 18864
+ },
  "records": {
   "iN": "1869–1911"
  },

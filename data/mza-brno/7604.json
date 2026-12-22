@@ -4,8 +4,27 @@
  "portal": "actapublica",
  "portal_id": "7604",
  "url": "https://www.mza.cz/actapublica/matrika/detail/7604",
- "signature": "Kostelní Myslová",
+ "signature": "6639",
  "parish": "Kostelní Myslová",
+ "district": "Jihlava",
+ "places": [
+  "Kostelní Myslová",
+  "Horní Myslová",
+  "Myslůvka",
+  "Mysletice",
+  "Zadní Vydří",
+  "Černíč",
+  "Olší"
+ ],
+ "place_codes": {
+  "Kostelní Myslová": 70530,
+  "Horní Myslová": 43583,
+  "Myslůvka": 20141,
+  "Mysletice": 100544,
+  "Zadní Vydří": 100561,
+  "Černíč": 20133,
+  "Olší": 100552
+ },
  "records": {
   "O": "1784–1860"
  },

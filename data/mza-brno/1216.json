@@ -4,8 +4,21 @@
  "portal": "actapublica",
  "portal_id": "1216",
  "url": "https://www.mza.cz/actapublica/matrika/detail/1216",
- "signature": "E 67",
+ "signature": "12453",
  "parish": "Bučovice",
+ "district": "Vyškov",
+ "places": [
+  "Černčín",
+  "Kojátky",
+  "Marefy",
+  "Mouřínov"
+ ],
+ "place_codes": {
+  "Černčín": 20079,
+  "Kojátky": 67822,
+  "Marefy": 91553,
+  "Mouřínov": 99970
+ },
  "records": {
   "O": "1861–1908"
  },

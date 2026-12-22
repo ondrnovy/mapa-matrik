@@ -5,7 +5,17 @@
  "portal_id": "be9815ae-f13c-102f-8255-0050568c0263",
  "url": "https://digi.archives.cz/da/permalink?xid=be9815ae-f13c-102f-8255-0050568c0263",
  "signature": "Zá IX 2",
- "parish": "Zá IX 2",
+ "parish": "Zvole",
+ "district": "Šumperk",
+ "places": [
+  "Zvole",
+  "Jestřebí",
+  "Ráječek"
+ ],
+ "place_codes": {
+  "Zvole": 194093,
+  "Jestřebí": 59111
+ },
  "records": {
   "N": "1707–1783"
  },

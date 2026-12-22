@@ -6,6 +6,23 @@
  "url": "https://digi.archives.cz/da/permalink?xid=be923e4a-f13c-102f-8255-0050568c0263",
  "signature": "VB XIV 22",
  "parish": "Velký Týnec",
+ "district": "Olomouc",
+ "places": [
+  "Velký Týnec",
+  "Čechovice",
+  "Grygov",
+  "Hostkovice",
+  "Krčmaň",
+  "Vsisko"
+ ],
+ "place_codes": {
+  "Velký Týnec": 179787,
+  "Čechovice": 18848,
+  "Grygov": 36269,
+  "Hostkovice": 159255,
+  "Krčmaň": 74331,
+  "Vsisko": 186970
+ },
  "records": {
   "N": "1694–1784",
   "O": "1694–1770",

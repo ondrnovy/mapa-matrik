@@ -4,8 +4,38 @@
  "portal": "digi-ceskearchivy",
  "portal_id": "3108",
  "url": "https://digi.ceskearchivy.cz/3108",
- "signature": "Dačice",
+ "signature": "Dačice 23",
  "parish": "Dačice",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Dačice",
+  "Bedřichov",
+  "Bílkov",
+  "Borek",
+  "Dobrohošť",
+  "Hradišťko",
+  "Hříšice",
+  "Chlumec",
+  "Malý Pěčín",
+  "Manešovice",
+  "Toužín"
+ ],
+ "place_codes": {
+  "Bílkov": 4375,
+  "Borek": 7536,
+  "Dobrohošť": 4383,
+  "Hradišťko": 51772,
+  "Hříšice": 49077,
+  "Chlumec": 51781,
+  "Malý Pěčín": 91413,
+  "Manešovice": 169684,
+  "Toužín": 24457
+ },
+ "aliases": {
+  "Hříšice": [
+   "Reispitz"
+  ]
+ },
  "records": {
   "iZ": "1784–1863"
  },

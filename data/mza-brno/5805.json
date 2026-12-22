@@ -4,8 +4,23 @@
  "portal": "actapublica",
  "portal_id": "5805",
  "url": "https://www.mza.cz/actapublica/matrika/detail/5805",
- "signature": "mza_9270",
- "parish": "neznámá",
+ "signature": "9270",
+ "parish": "Mostkovice",
+ "district": "Prostějov",
+ "places": [
+  "Mostkovice",
+  "Krumsín",
+  "Žárovice",
+  "Ohrozim",
+  "Lešany"
+ ],
+ "place_codes": {
+  "Mostkovice": 99872,
+  "Krumsín": 75205,
+  "Žárovice": 194662,
+  "Ohrozim": 109363,
+  "Lešany": 80420
+ },
  "records": {
   "N": "1744–1775",
   "iN": "1744–1775"

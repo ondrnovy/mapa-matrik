@@ -4,8 +4,15 @@
  "portal": "actapublica",
  "portal_id": "5908",
  "url": "https://www.mza.cz/actapublica/matrika/detail/5908",
- "signature": "E 67",
+ "signature": "9482",
  "parish": "Plumlov",
+ "district": "Prostějov",
+ "places": [
+  "Plumlov"
+ ],
+ "place_codes": {
+  "Plumlov": 121967
+ },
  "records": {
   "iN": "1880–1900",
   "N": "1899"

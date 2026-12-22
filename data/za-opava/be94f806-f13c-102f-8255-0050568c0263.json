@@ -6,6 +6,17 @@
  "url": "https://digi.archives.cz/da/permalink?xid=be94f806-f13c-102f-8255-0050568c0263",
  "signature": "Mh I 33",
  "parish": "Mohelnice",
+ "district": "Šumperk",
+ "places": [
+  "Mohelnice",
+  "Vlachov",
+  "Lukavice"
+ ],
+ "place_codes": {
+  "Mohelnice": 414689,
+  "Vlachov": 88897,
+  "Lukavice": 88871
+ },
  "records": {
   "Z": "1678–1720"
  },

@@ -4,8 +4,17 @@
  "portal": "actapublica",
  "portal_id": "5993",
  "url": "https://www.mza.cz/actapublica/matrika/detail/5993",
- "signature": "E 67",
- "parish": "Prostějov – u sv",
+ "signature": "9602",
+ "parish": "Prostějov – u sv. Kříže",
+ "district": "Prostějov",
+ "places": [
+  "Prostějov",
+  "Krasice"
+ ],
+ "place_codes": {
+  "Prostějov": 412473,
+  "Krasice": 133698
+ },
  "records": {
   "iN": "1892–1896"
  },

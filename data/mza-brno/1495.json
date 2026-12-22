@@ -4,8 +4,21 @@
  "portal": "actapublica",
  "portal_id": "1495",
  "url": "https://www.mza.cz/actapublica/matrika/detail/1495",
- "signature": "E 67",
- "parish": "E 67",
+ "signature": "12750",
+ "parish": "Křižanovice",
+ "district": "Vyškov",
+ "places": [
+  "Křižanovice",
+  "Kobeřice u Brna",
+  "Nížkovice",
+  "Rašovice"
+ ],
+ "place_codes": {
+  "Křižanovice": 76481,
+  "Kobeřice u Brna": 67334,
+  "Nížkovice": 104761,
+  "Rašovice": 139564
+ },
  "records": {
   "Z": "1690–1740"
  },

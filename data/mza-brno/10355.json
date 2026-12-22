@@ -4,8 +4,15 @@
  "portal": "actapublica",
  "portal_id": "10355",
  "url": "https://www.mza.cz/actapublica/matrika/detail/10355",
- "signature": "E 67",
+ "signature": "17174",
  "parish": "Brno–Staré Brno u Nanebevzetí Panny Marie",
+ "district": "Brno-město",
+ "places": [
+  "Staré Brno"
+ ],
+ "place_codes": {
+  "Staré Brno": 411591
+ },
  "records": {
   "O": "1932–1936"
  },

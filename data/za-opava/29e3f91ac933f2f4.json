@@ -5,7 +5,14 @@
  "portal_id": "29e3f91ac933f2f4",
  "url": "https://digi.archives.cz/da/permalink/29e3f91ac933f2f4",
  "signature": "VB XII 29",
- "parish": "Svatý Kopeček u Olomouce",
+ "parish": "Svatý Kopeček",
+ "district": "Olomouc",
+ "places": [
+  "Svatý Kopeček"
+ ],
+ "place_codes": {
+  "Svatý Kopeček": 69281
+ },
  "records": {
   "O": "1938–1947"
  },

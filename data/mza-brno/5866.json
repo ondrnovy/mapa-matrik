@@ -4,8 +4,15 @@
  "portal": "actapublica",
  "portal_id": "5866",
  "url": "https://www.mza.cz/actapublica/matrika/detail/5866",
- "signature": "mza_9398",
- "parish": "neznámá",
+ "signature": "9398",
+ "parish": "Ohrozim",
+ "district": "Prostějov",
+ "places": [
+  "Ohrozim"
+ ],
+ "place_codes": {
+  "Ohrozim": 109363
+ },
  "records": {
   "O": "1826–1828",
   "iO": "1826–1828"

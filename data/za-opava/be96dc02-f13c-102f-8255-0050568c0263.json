@@ -6,6 +6,21 @@
  "url": "https://digi.archives.cz/da/permalink?xid=be96dc02-f13c-102f-8255-0050568c0263",
  "signature": "D V 4",
  "parish": "Charváty",
+ "district": "Olomouc",
+ "places": [
+  "Charváty",
+  "Blatec",
+  "Čertoryje",
+  "Drahlov",
+  "Tážaly"
+ ],
+ "place_codes": {
+  "Charváty": 50717,
+  "Blatec": 5207,
+  "Čertoryje": 50695,
+  "Drahlov": 50709,
+  "Tážaly": 72117
+ },
  "records": {
   "Z": "1739–1784",
   "N": "1753–1778",

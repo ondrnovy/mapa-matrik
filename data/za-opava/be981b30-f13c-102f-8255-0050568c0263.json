@@ -5,7 +5,25 @@
  "portal_id": "be981b30-f13c-102f-8255-0050568c0263",
  "url": "https://digi.archives.cz/da/permalink?xid=be981b30-f13c-102f-8255-0050568c0263",
  "signature": "Zá IX 12",
- "parish": "Zá IX 12",
+ "parish": "Zvole",
+ "district": "Šumperk",
+ "places": [
+  "Zvole",
+  "Rájec",
+  "Ráječek",
+  "Jestřebí",
+  "Jestřebíčko",
+  "Skalička",
+  "Pobučí",
+  "Lupěné"
+ ],
+ "place_codes": {
+  "Zvole": 194093,
+  "Rájec": 138886,
+  "Jestřebí": 59111,
+  "Pobučí": 122912,
+  "Lupěné": 103110
+ },
  "records": {
   "Z": "1707–1783"
  },

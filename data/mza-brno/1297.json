@@ -4,8 +4,15 @@
  "portal": "actapublica",
  "portal_id": "1297",
  "url": "https://www.mza.cz/actapublica/matrika/detail/1297",
- "signature": "E 67",
+ "signature": "12531",
  "parish": "Dražovice",
+ "district": "Vyškov",
+ "places": [
+  "Dražovice"
+ ],
+ "place_codes": {
+  "Dražovice": 32352
+ },
  "records": {
   "N": "1841–1901"
  },

@@ -6,6 +6,13 @@
  "url": "https://digi.ceskearchivy.cz/3722",
  "signature": "Horní Slatina 12",
  "parish": "Horní Slatina",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Horní Slatina"
+ ],
+ "place_codes": {
+  "Horní Slatina": 44032
+ },
  "records": {
   "iO": "1784–1854"
  },

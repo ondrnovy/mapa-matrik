@@ -4,8 +4,28 @@
  "portal": "digi-ceskearchivy",
  "portal_id": "3105",
  "url": "https://digi.ceskearchivy.cz/3105",
- "signature": "Dačice",
+ "signature": "Dačice 20",
  "parish": "Dačice",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Dačice",
+  "Hříšice",
+  "Bedřichov",
+  "Bílkov",
+  "Malý Pěčín",
+  "Manešovice"
+ ],
+ "place_codes": {
+  "Hříšice": 49077,
+  "Bílkov": 4375,
+  "Malý Pěčín": 91413,
+  "Manešovice": 169684
+ },
+ "aliases": {
+  "Hříšice": [
+   "Reispitz"
+  ]
+ },
  "records": {
   "iN": "1784–1863"
  },

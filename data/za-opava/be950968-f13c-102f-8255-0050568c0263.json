@@ -6,6 +6,31 @@
  "url": "https://digi.archives.cz/da/permalink?xid=be950968-f13c-102f-8255-0050568c0263",
  "signature": "Mh I 1",
  "parish": "Mohelnice",
+ "district": "Šumperk",
+ "places": [
+  "Mohelnice",
+  "Mírov",
+  "Slavoňov",
+  "Řepová",
+  "Křemačov",
+  "Květín",
+  "Libivá",
+  "Vlachov",
+  "Lukavice",
+  "Stavenice"
+ ],
+ "place_codes": {
+  "Mohelnice": 414689,
+  "Mírov": 95524,
+  "Slavoňov": 88889,
+  "Řepová": 145297,
+  "Křemačov": 75728,
+  "Květín": 78247,
+  "Libivá": 82929,
+  "Vlachov": 88897,
+  "Lukavice": 88871,
+  "Stavenice": 155357
+ },
  "records": {
   "N": "1614–1671",
   "iN": "1614–1704"

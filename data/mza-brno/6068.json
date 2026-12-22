@@ -4,8 +4,17 @@
  "portal": "actapublica",
  "portal_id": "6068",
  "url": "https://www.mza.cz/actapublica/matrika/detail/6068",
- "signature": "E 67",
+ "signature": "9720",
  "parish": "Rozstání",
+ "district": "Prostějov",
+ "places": [
+  "Rozstání",
+  "Baldovec"
+ ],
+ "place_codes": {
+  "Rozstání": 142492,
+  "Baldovec": 142484
+ },
  "records": {
   "O": "1816–1842"
  },

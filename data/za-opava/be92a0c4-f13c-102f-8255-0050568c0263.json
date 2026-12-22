@@ -6,6 +6,15 @@
  "url": "https://digi.archives.cz/da/permalink?xid=be92a0c4-f13c-102f-8255-0050568c0263",
  "signature": "VB I 4",
  "parish": "Velká Bystřice",
+ "district": "Olomouc",
+ "places": [
+  "Velká Bystřice",
+  "Přáslavice"
+ ],
+ "place_codes": {
+  "Velká Bystřice": 178284,
+  "Přáslavice": 134112
+ },
  "records": {
   "Z": "1784–1788",
   "N": "1788",

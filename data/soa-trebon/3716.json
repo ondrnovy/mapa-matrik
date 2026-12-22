@@ -6,6 +6,22 @@
  "url": "https://digi.ceskearchivy.cz/3716",
  "signature": "Horní Slatina 6",
  "parish": "Horní Slatina",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Horní Slatina",
+  "Budíškovice",
+  "Chotěbudice",
+  "Jersice",
+  "Vesce",
+  "Zavadilka"
+ ],
+ "place_codes": {
+  "Horní Slatina": 44032,
+  "Budíškovice": 15458,
+  "Chotěbudice": 52949,
+  "Jersice": 21075,
+  "Vesce": 180394
+ },
  "records": {
   "N": "1855–1886"
  },

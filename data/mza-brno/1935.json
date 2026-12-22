@@ -4,8 +4,27 @@
  "portal": "actapublica",
  "portal_id": "1935",
  "url": "https://www.mza.cz/actapublica/matrika/detail/1935",
- "signature": "E 67",
- "parish": "E 67",
+ "signature": "13118",
+ "parish": "Slavkov u Brna",
+ "district": "Vyškov",
+ "places": [
+  "Slavkov u Brna",
+  "Heršpice",
+  "Hodějice",
+  "Hrušky",
+  "Křenovice",
+  "Němčany",
+  "Křižanovice"
+ ],
+ "place_codes": {
+  "Slavkov u Brna": 412732,
+  "Heršpice": 104744,
+  "Hodějice": 40231,
+  "Hrušky": 48721,
+  "Křenovice": 75884,
+  "Němčany": 102903,
+  "Křižanovice": 76481
+ },
  "records": {
   "N": "1659–1664",
   "O": "1659–1683",

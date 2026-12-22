@@ -4,8 +4,23 @@
  "portal": "actapublica",
  "portal_id": "5804",
  "url": "https://www.mza.cz/actapublica/matrika/detail/5804",
- "signature": "mza_9269",
- "parish": "neznámá",
+ "signature": "9269",
+ "parish": "Mostkovice",
+ "district": "Prostějov",
+ "places": [
+  "Mostkovice",
+  "Krumsín",
+  "Žárovice",
+  "Ohrozim",
+  "Domamyslice"
+ ],
+ "place_codes": {
+  "Mostkovice": 99872,
+  "Krumsín": 75205,
+  "Žárovice": 194662,
+  "Ohrozim": 109363,
+  "Domamyslice": 18864
+ },
  "records": {
   "N": "1742–1752",
   "O": "1742–1752"

@@ -6,6 +6,30 @@
  "url": "https://digi.archives.cz/da/permalink?xid=be94e97e-f13c-102f-8255-0050568c0263",
  "signature": "Mh IV 1",
  "parish": "Loštice",
+ "district": "Šumperk",
+ "places": [
+  "Loštice",
+  "Žádlovice",
+  "Radnice",
+  "Pavlov",
+  "Lechovice",
+  "Bezděkov",
+  "Veselí",
+  "Vranová",
+  "Roveň",
+  "Vranová Lhota",
+  "Obectov"
+ ],
+ "place_codes": {
+  "Loštice": 86886,
+  "Žádlovice": 86894,
+  "Radnice": 138134,
+  "Pavlov": 118460,
+  "Bezděkov": 8681,
+  "Veselí": 180661,
+  "Vranová Lhota": 185469,
+  "Obectov": 124281
+ },
  "records": {
   "N": "1647–1743",
   "O": "1653–1743",

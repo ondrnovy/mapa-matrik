@@ -6,6 +6,18 @@
  "url": "https://digi.archives.cz/da/permalink?xid=be928ecc-f13c-102f-8255-0050568c0263",
  "signature": "VB II 1",
  "parish": "Bohuňovice",
+ "district": "Olomouc",
+ "places": [
+  "Bohuňovice",
+  "Moravská Loděnice",
+  "Lašťany",
+  "Trusovice",
+  "Hlušovice"
+ ],
+ "place_codes": {
+  "Bohuňovice": 6432,
+  "Hlušovice": 39942
+ },
  "records": {
   "Z": "1654–1695",
   "N": "1667–1686",

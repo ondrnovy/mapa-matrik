@@ -4,8 +4,15 @@
  "portal": "actapublica",
  "portal_id": "11152",
  "url": "https://www.mza.cz/actapublica/matrika/detail/11152",
- "signature": "Velké Meziříčí",
+ "signature": "16472",
  "parish": "Velké Meziříčí",
+ "district": "Žďár nad Sázavou",
+ "places": [
+  "Velké Meziříčí"
+ ],
+ "place_codes": {
+  "Velké Meziříčí": 413038
+ },
  "records": {
   "O": "1914–1942"
  },

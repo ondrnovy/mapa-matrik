@@ -4,8 +4,15 @@
  "portal": "actapublica",
  "portal_id": "5812",
  "url": "https://www.mza.cz/actapublica/matrika/detail/5812",
- "signature": "E 67",
+ "signature": "9279",
  "parish": "Mostkovice",
+ "district": "Prostějov",
+ "places": [
+  "Čechovice"
+ ],
+ "place_codes": {
+  "Čechovice": 18856
+ },
  "records": {
   "N": "1869–1901"
  },

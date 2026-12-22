@@ -4,8 +4,15 @@
  "portal": "actapublica",
  "portal_id": "1955",
  "url": "https://www.mza.cz/actapublica/matrika/detail/1955",
- "signature": "E 67",
+ "signature": "13127",
  "parish": "Slavkov u Brna",
+ "district": "Vyškov",
+ "places": [
+  "Slavkov u Brna"
+ ],
+ "place_codes": {
+  "Slavkov u Brna": 412732
+ },
  "records": {
   "N": "1867–1890"
  },

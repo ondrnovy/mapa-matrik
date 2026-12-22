@@ -6,6 +6,26 @@
  "url": "https://digi.archives.cz/da/permalink?xid=be927fea-f13c-102f-8255-0050568c0263",
  "signature": "VB III 11",
  "parish": "Svatý Kopeček",
+ "district": "Olomouc",
+ "places": [
+  "Bělkovice",
+  "Dolany",
+  "Hlušovice",
+  "Radíkov",
+  "Samotišky",
+  "Svatý Kopeček",
+  "Tovéř",
+  "Véska"
+ ],
+ "place_codes": {
+  "Dolany": 28461,
+  "Hlušovice": 39942,
+  "Radíkov": 137740,
+  "Samotišky": 146030,
+  "Svatý Kopeček": 69281,
+  "Tovéř": 28487,
+  "Véska": 180980
+ },
  "records": {
   "O": "1642–1784",
   "iO": "1642–1784",

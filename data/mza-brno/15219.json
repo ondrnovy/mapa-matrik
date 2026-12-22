@@ -4,8 +4,15 @@
  "portal": "actapublica",
  "portal_id": "15219",
  "url": "https://www.mza.cz/actapublica/matrika/detail/15219",
- "signature": "E 67",
+ "signature": "4346",
  "parish": "Luhačovice",
+ "district": "Zlín",
+ "places": [
+  "Luhačovice"
+ ],
+ "place_codes": {
+  "Luhačovice": 88579
+ },
  "records": {
   "Z": "1906–1949"
  },

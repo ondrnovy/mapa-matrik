@@ -4,8 +4,15 @@
  "portal": "actapublica",
  "portal_id": "5864",
  "url": "https://www.mza.cz/actapublica/matrika/detail/5864",
- "signature": "mza_9395",
- "parish": "neznámá",
+ "signature": "9395",
+ "parish": "Ohrozim",
+ "district": "Prostějov",
+ "places": [
+  "Lešany"
+ ],
+ "place_codes": {
+  "Lešany": 80420
+ },
  "records": {
   "O": "1786–1862",
   "iO": "1786–1862"

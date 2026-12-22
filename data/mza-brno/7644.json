@@ -4,8 +4,32 @@
  "portal": "actapublica",
  "portal_id": "7644",
  "url": "https://www.mza.cz/actapublica/matrika/detail/7644",
- "signature": "Nová Říše",
+ "signature": "6709",
  "parish": "Nová Říše",
+ "district": "Jihlava",
+ "places": [
+  "Nová Říše",
+  "Bohuslavice",
+  "Rozseč",
+  "Červený Hrádek",
+  "Vápovice",
+  "Dolní Vilímeč",
+  "Vystrčenovice"
+ ],
+ "place_codes": {
+  "Nová Říše": 105261,
+  "Bohuslavice": 6483,
+  "Rozseč": 142298,
+  "Červený Hrádek": 21067,
+  "Vápovice": 176966,
+  "Dolní Vilímeč": 30350,
+  "Vystrčenovice": 188468
+ },
+ "aliases": {
+  "Dolní Vilímeč": [
+   "Vilímeč"
+  ]
+ },
  "records": {
   "N": "1786–1798"
  },

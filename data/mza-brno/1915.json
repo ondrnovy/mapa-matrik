@@ -4,8 +4,26 @@
  "portal": "actapublica",
  "portal_id": "1915",
  "url": "https://www.mza.cz/actapublica/matrika/detail/1915",
- "signature": "E 67",
- "parish": "E 67",
+ "signature": "13090",
+ "parish": "Rousínovec",
+ "district": "Vyškov",
+ "places": [
+  "Rousínovec",
+  "Slavíkovice",
+  "Čechyně",
+  "Velešovice"
+ ],
+ "place_codes": {
+  "Rousínovec": 141933,
+  "Slavíkovice": 141941,
+  "Čechyně": 18937,
+  "Velešovice": 177890
+ },
+ "aliases": {
+  "Rousínovec": [
+   "Starý Rousínov"
+  ]
+ },
  "records": {
   "O": "1784–1816"
  },

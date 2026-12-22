@@ -4,8 +4,18 @@
  "portal": "actapublica",
  "portal_id": "15189",
  "url": "https://www.mza.cz/actapublica/matrika/detail/15189",
- "signature": "E 67",
+ "signature": "2789",
  "parish": "Klobouky u Brna",
+ "district": "Břeclav",
+ "places": [
+  "Klobouky u Brna",
+  "Bohumilice",
+  "Hostěhrádky"
+ ],
+ "place_codes": {
+  "Klobouky u Brna": 66401,
+  "Bohumilice": 6386
+ },
  "records": {
   "iZ": "1872–1949"
  },

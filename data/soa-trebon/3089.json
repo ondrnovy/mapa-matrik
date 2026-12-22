@@ -4,8 +4,17 @@
  "portal": "digi-ceskearchivy",
  "portal_id": "3089",
  "url": "https://digi.ceskearchivy.cz/3089",
- "signature": "dacice_4",
- "parish": "neznámá",
+ "signature": "Dačice 4",
+ "parish": "Dačice",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Borek",
+  "Bílkov"
+ ],
+ "place_codes": {
+  "Borek": 7536,
+  "Bílkov": 4375
+ },
  "records": {
   "N": "1767"
  },

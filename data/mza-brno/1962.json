@@ -4,8 +4,17 @@
  "portal": "actapublica",
  "portal_id": "1962",
  "url": "https://www.mza.cz/actapublica/matrika/detail/1962",
- "signature": "E 67",
- "parish": "E 67",
+ "signature": "13148",
+ "parish": "Slavkov u Brna",
+ "district": "Vyškov",
+ "places": [
+  "Slavkov u Brna",
+  "Hodějice"
+ ],
+ "place_codes": {
+  "Slavkov u Brna": 412732,
+  "Hodějice": 40231
+ },
  "records": {
   "Z": "1779–1793"
  },

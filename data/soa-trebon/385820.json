@@ -5,7 +5,19 @@
  "portal_id": "385820",
  "url": "https://digi.ceskearchivy.cz/385820",
  "signature": "Budeč 14",
- "parish": "Budeč 14",
+ "parish": "Budeč",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Knínice"
+ ],
+ "place_codes": {
+  "Knínice": 67130
+ },
+ "aliases": {
+  "Knínice": [
+   "Kinitz"
+  ]
+ },
  "records": {
   "iN": "1784–1821"
  },

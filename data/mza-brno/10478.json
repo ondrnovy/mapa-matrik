@@ -4,8 +4,15 @@
  "portal": "actapublica",
  "portal_id": "10478",
  "url": "https://www.mza.cz/actapublica/matrika/detail/10478",
- "signature": "E 67",
+ "signature": "2759",
  "parish": "Klobouky u Brna",
+ "district": "Břeclav",
+ "places": [
+  "Bohumilice"
+ ],
+ "place_codes": {
+  "Bohumilice": 6386
+ },
  "records": {
   "O": "1850–1937"
  },

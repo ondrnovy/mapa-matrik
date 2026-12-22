@@ -4,8 +4,15 @@
  "portal": "actapublica",
  "portal_id": "1959",
  "url": "https://www.mza.cz/actapublica/matrika/detail/1959",
- "signature": "E 67",
- "parish": "E 67",
+ "signature": "13137",
+ "parish": "Slavkov u Brna",
+ "district": "Vyškov",
+ "places": [
+  "Hodějice"
+ ],
+ "place_codes": {
+  "Hodějice": 40231
+ },
  "records": {
   "O": "1794–1820"
  },
