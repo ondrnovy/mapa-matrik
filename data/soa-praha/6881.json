@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6881",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6881",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/6881/{scan}",
+ "signature": "Kostelec nad Černými lesy 09",
+ "parish": "Kostelec nad Černými lesy",
+ "district": "Praha-východ",
+ "places": [
+  "Kostelec nad Černými lesy"
+ ],
+ "place_codes": {
+  "Kostelec nad Černými lesy": 70165
+ },
+ "records": {
+  "N": "1770–1825"
+ },
+ "points": [
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1784,
+   "months": "IX",
+   "page": "fol. 141",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 446,
+   "type": "iN",
+   "letters": "S",
+   "note": "rejstřík od r. 1784",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-22"
+  }
+ ]
+}

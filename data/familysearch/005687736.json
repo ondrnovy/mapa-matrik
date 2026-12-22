@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005687736",
+ "url": "https://www.familysearch.org/search/film/005687736",
+ "signature": "FamilySearch DGS 005687736 (Šebířov 8)",
+ "parish": "Šebířov",
+ "district": "Tábor",
+ "places": [
+  "Křekovice"
+ ],
+ "place_codes": {
+  "Křekovice": 75582
+ },
+ "records": {
+  "N": "1784–1855"
+ },
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "83–116",
+   "type": "N",
+   "place": "Křekovice"
+  }
+ ],
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (originál SOA Třeboň)."
+ ],
+ "points": [
+  {
+   "scan": 83,
+   "type": "N",
+   "place": "Křekovice",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-22"
+  }
+ ]
+}

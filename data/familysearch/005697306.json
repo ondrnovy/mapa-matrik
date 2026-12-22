@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005697306",
+ "url": "https://www.familysearch.org/search/film/005697306",
+ "signature": "FamilySearch DGS 005697306 (Kovářov 8)",
+ "parish": "Kovářov",
+ "district": "Písek",
+ "places": [
+  "Vesec",
+  "Kotýřina"
+ ],
+ "place_codes": {
+  "Vesec": 70246,
+  "Kotýřina": 70211
+ },
+ "records": {
+  "N": "1785–1815"
+ },
+ "order": "by_village",
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (originál SOA Třeboň)."
+ ],
+ "points": [
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1815,
+   "months": "I",
+   "page": "28",
+   "place": "Vesec",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 169,
+   "type": "N",
+   "year": 1785,
+   "year_to": 1786,
+   "place": "Kotýřina",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 171,
+   "type": "N",
+   "year": 1789,
+   "months": "V",
+   "place": "Kotýřina",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-22"
+  }
+ ]
+}

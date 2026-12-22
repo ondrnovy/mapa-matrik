@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005687733",
+ "url": "https://www.familysearch.org/search/film/005687733",
+ "signature": "FamilySearch DGS 005687733 (Šebířov 5)",
+ "parish": "Šebířov",
+ "district": "Tábor",
+ "places": [
+  "Šebířov",
+  "Křekovice"
+ ],
+ "place_codes": {
+  "Šebířov": 162213,
+  "Křekovice": 75582
+ },
+ "records": {
+  "N": "1761–1784",
+  "O": "1761–1784",
+  "Z": "1761–1784"
+ },
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (originál SOA Třeboň)."
+ ],
+ "points": [
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1778,
+   "months": "IV",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1779,
+   "months": "X",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1782,
+   "months": "VIII",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1775,
+   "months": "XI",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-22"
+  }
+ ]
+}

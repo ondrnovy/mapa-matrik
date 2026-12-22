@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005695617",
+ "url": "https://www.familysearch.org/search/film/005695617",
+ "signature": "FamilySearch DGS 005695617 (Milevsko 9)",
+ "parish": "Milevsko",
+ "district": "Písek",
+ "places": [
+  "Milevsko"
+ ],
+ "place_codes": {
+  "Milevsko": 404705
+ },
+ "records": {
+  "N": "1809–1823"
+ },
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (originál SOA Třeboň)."
+ ],
+ "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1810,
+   "months": "I",
+   "page": "14",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-22"
+  }
+ ]
+}

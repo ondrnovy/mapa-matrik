@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005687729",
+ "url": "https://www.familysearch.org/search/film/005687729",
+ "signature": "FamilySearch DGS 005687729 (Šebířov 12)",
+ "parish": "Šebířov",
+ "district": "Tábor",
+ "places": [
+  "Křekovice"
+ ],
+ "place_codes": {
+  "Křekovice": 75582
+ },
+ "records": {
+  "Z": "1784–1887"
+ },
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "75–96",
+   "type": "Z",
+   "place": "Křekovice"
+  }
+ ],
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (originál SOA Třeboň)."
+ ],
+ "points": [
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1791,
+   "place": "Křekovice",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1794,
+   "year_to": 1795,
+   "place": "Křekovice",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1800,
+   "year_to": 1801,
+   "place": "Křekovice",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-22"
+  }
+ ]
+}
