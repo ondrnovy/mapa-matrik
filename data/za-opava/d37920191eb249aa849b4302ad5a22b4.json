@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "d37920191eb249aa849b4302ad5a22b4",
+ "url": "https://digi.archives.cz/da/permalink?xid=d37920191eb249aa849b4302ad5a22b4",
+ "signature": "Ja VII 13",
+ "parish": "Třinec",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Třinec"
+ ],
+ "records": {
+  "iZ": "1885–1949"
+ },
+ "scans": 43,
+ "notes": "jeden abecední rejstřík pro všechny obce fary, sloupec Ort",
+ "points": [
+  {
+   "scan": 15,
+   "type": "iZ",
+   "letters": "K",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 16,
+   "type": "iZ",
+   "letters": "K",
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-23"
+  }
+ ]
+}

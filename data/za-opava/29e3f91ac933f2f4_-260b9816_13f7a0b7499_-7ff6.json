@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:-260b9816:13f7a0b7499:-7ff6",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:-260b9816:13f7a0b7499:-7ff6",
+ "signature": "ET III 11",
+ "parish": "Komorní Lhotka (evang.)",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Komorní Lhotka",
+  "Dolní Tošanovice",
+  "Horní Tošanovice",
+  "Smilovice",
+  "Hnojník",
+  "Řeka",
+  "Guty",
+  "Lískovec"
+ ],
+ "place_codes": {
+  "Komorní Lhotka": 68811,
+  "Dolní Tošanovice": 30236,
+  "Horní Tošanovice": 44466,
+  "Smilovice": 151041,
+  "Hnojník": 40193,
+  "Řeka": 145050,
+  "Guty": 36293,
+  "Lískovec": 84891
+ },
+ "records": {
+  "N": "1900–1915"
+ },
+ "scans": 269,
+ "points": [
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1910,
+   "months": "V–VI",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 175,
+   "type": "N",
+   "year": 1910,
+   "months": "VIII–IX",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 176,
+   "type": "N",
+   "year": 1910,
+   "months": "IX–X",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 177,
+   "type": "N",
+   "year": 1910,
+   "months": "XI",
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-23"
+  }
+ ]
+}

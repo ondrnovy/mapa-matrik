@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:2c7af293:146ec53500c:-7f03",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:2c7af293:146ec53500c:-7f03",
+ "signature": "Ja II 16",
+ "parish": "Konská",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Konská"
+ ],
+ "place_codes": {
+  "Konská": 171018
+ },
+ "records": {
+  "iZ": "1840–1949"
+ },
+ "scans": 43,
+ "notes": "abecední rejstřík; u písmene K zápisy až od 1896",
+ "points": [
+  {
+   "scan": 16,
+   "type": "iZ",
+   "letters": "K",
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-23"
+  }
+ ]
+}

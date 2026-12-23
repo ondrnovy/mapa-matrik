@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be890046-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be890046-f13c-102f-8255-0050568c0263",
+ "signature": "Ja II 7",
+ "parish": "Konská",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Konská"
+ ],
+ "place_codes": {
+  "Konská": 171018
+ },
+ "records": {
+  "Z": "1785–1891"
+ },
+ "scans": 87,
+ "notes": "bez rejstříku",
+ "points": [
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1880,
+   "year_to": 1881,
+   "page": "fol. 98–99",
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-23"
+  }
+ ]
+}

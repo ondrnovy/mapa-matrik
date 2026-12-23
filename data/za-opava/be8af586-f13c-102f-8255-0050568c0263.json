@@ -32,16 +32,58 @@
  },
  "points": [
   {
+   "scan": 36,
+   "type": "N",
+   "year": 1860,
+   "months": "VIII",
+   "page": "71",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1861,
+   "page": "fol. 83",
+   "note": "začátek roku",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1861,
+   "months": "VII",
+   "page": "99",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1863,
+   "months": "X",
+   "page": "163",
+   "by": "jkasztur"
+  },
+  {
    "scan": 123,
    "type": "N",
    "year": 1866,
    "by": "mboron"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1866,
+   "by": "jkasztur"
   }
  ],
  "sources": [
   {
    "by": "mboron",
    "date": "2026-11-17"
+  },
+  {
+   "by": "jkasztur",
+   "date": "2026-12-23"
   }
  ]
 }

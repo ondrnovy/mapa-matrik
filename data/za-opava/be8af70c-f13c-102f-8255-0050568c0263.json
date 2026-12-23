@@ -32,10 +32,46 @@
  },
  "points": [
   {
+   "scan": 5,
+   "type": "O",
+   "year": 1859,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1863,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 96,
+   "type": "O",
+   "year": 1879,
+   "months": "XI",
+   "page": "191–192",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 102,
+   "type": "O",
+   "year": 1881,
+   "months": "V",
+   "page": "203",
+   "by": "jkasztur"
+  },
+  {
    "scan": 114,
    "type": "O",
    "year": 1884,
    "by": "mboron"
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1885,
+   "months": "XI",
+   "page": "243",
+   "by": "jkasztur"
   },
   {
    "scan": 158,
@@ -48,6 +84,10 @@
   {
    "by": "mboron",
    "date": "2026-11-17"
+  },
+  {
+   "by": "jkasztur",
+   "date": "2026-12-23"
   }
  ]
 }
