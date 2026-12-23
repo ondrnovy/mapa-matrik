@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6459",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6459",
+ "signature": "O Koněšín 1739–1784, kniha 10540",
+ "parish": "Koněšín",
+ "records": {
+  "O": "1739–1784"
+ },
+ "places": [
+  "Koněšín"
+ ],
+ "scans": 61,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1771,
+   "months": "VI",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

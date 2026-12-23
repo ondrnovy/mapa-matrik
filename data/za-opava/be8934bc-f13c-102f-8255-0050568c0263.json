@@ -331,6 +331,28 @@
    "place": "Lazy",
    "note": "konec oddílu Lazy",
    "by": "mboron"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1797,
+   "months": "V",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1800,
+   "months": "III",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 218,
+   "type": "N",
+   "year": 1799,
+   "months": "I",
+   "place": "Poruba",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
@@ -345,6 +367,10 @@
   {
    "by": "mboron",
    "date": "2026-12-09"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
   }
  ]
 }

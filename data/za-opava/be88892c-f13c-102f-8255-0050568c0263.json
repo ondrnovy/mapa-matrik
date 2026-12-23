@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be88892c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be88892c-f13c-102f-8255-0050568c0263",
+ "signature": "F I 19",
+ "parish": "Dolní Lutyně",
+ "records": {
+  "Z": "1824–1832"
+ },
+ "places": [
+  "Dětmarovice",
+  "Dolní Lutyně",
+  "Lutyně",
+  "Koukolná",
+  "Nová Ves",
+  "Skřečoň",
+  "Věřňovice"
+ ],
+ "scans": 122,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1828,
+   "months": "V",
+   "place": "Dětmarovice",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

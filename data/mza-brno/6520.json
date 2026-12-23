@@ -68,6 +68,84 @@
    "scan": 188,
    "type": "N",
    "year": 1782
+  },
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1730,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1730,
+   "months": "VII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1735,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1745,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1750,
+   "months": "IX",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1751,
+   "months": "I",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1754,
+   "months": "IX–X",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1756,
+   "months": "VI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1758,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1760,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1765,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1766,
+   "months": "I",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
@@ -82,6 +160,10 @@
   {
    "by": "agentperi1492-cell",
    "date": "2026-12-22"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
   }
  ]
 }

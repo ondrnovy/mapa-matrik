@@ -1,0 +1,80 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be87a980-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be87a980-f13c-102f-8255-0050568c0263",
+ "signature": "VM VII 4",
+ "parish": "Lešná",
+ "records": {
+  "N": "1794–1889",
+  "Z": "1794–1889"
+ },
+ "places": [
+  "Perná"
+ ],
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1799,
+   "months": "III",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1799,
+   "months": "VIII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1837,
+   "months": "III",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1809,
+   "months": "I",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1832,
+   "months": "VII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1837,
+   "months": "IV",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1839,
+   "months": "VI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1842,
+   "months": "IV",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

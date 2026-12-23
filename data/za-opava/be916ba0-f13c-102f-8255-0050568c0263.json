@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be916ba0-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be916ba0-f13c-102f-8255-0050568c0263",
+ "signature": "N Hrabůvka 1902–1908",
+ "parish": "Hrabová",
+ "records": {
+  "N": "1902–1908"
+ },
+ "places": [
+  "Hrabůvka"
+ ],
+ "points": [
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1903,
+   "months": "VI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1904,
+   "months": "I",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1904,
+   "months": "VI",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be87ab4c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be87ab4c-f13c-102f-8255-0050568c0263",
+ "signature": "VM VII 8",
+ "parish": "Lešná",
+ "records": {
+  "O": "1791–1889"
+ },
+ "places": [
+  "Lešná",
+  "Perná",
+  "Příluky",
+  "Vysoká"
+ ],
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1802,
+   "months": "XI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1828,
+   "months": "XI",
+   "place": "Perná",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1845,
+   "months": "IV",
+   "place": "Perná",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1858,
+   "months": "V",
+   "place": "Perná",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 68,
+   "type": "O",
+   "year": 1863,
+   "months": "V–IX",
+   "place": "Perná",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 96,
+   "type": "O",
+   "year": 1793,
+   "months": "X",
+   "place": "Příluky",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 98,
+   "type": "O",
+   "year": 1805,
+   "months": "II",
+   "place": "Příluky",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1830,
+   "months": "XI",
+   "place": "Příluky",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6529",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6529",
+ "signature": "Z Mohelno 1730–1784, kniha 10649",
+ "parish": "Mohelno",
+ "records": {
+  "Z": "1730–1784"
+ },
+ "places": [
+  "Mohelno"
+ ],
+ "scans": 143,
+ "points": [
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1745,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1748,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1753,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1754,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1757,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1760,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1762,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1763,
+   "year_to": 1764,
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

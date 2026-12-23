@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be83dab2-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be83dab2-f13c-102f-8255-0050568c0263",
+ "signature": "Bi XIII 4",
+ "parish": "Slatina",
+ "records": {
+  "N": "1779–1784",
+  "Z": "1779–1784",
+  "O": "1779–1784"
+ },
+ "places": [
+  "Slatina"
+ ],
+ "scans": 29,
+ "points": [
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1779,
+   "months": "III",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be918018-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be918018-f13c-102f-8255-0050568c0263",
+ "signature": "SO VII 37",
+ "parish": "Slezská Ostrava",
+ "records": {
+  "N": "1905–1908",
+  "iN": "1905–1908"
+ },
+ "places": [
+  "Hranečník",
+  "Jaklovec",
+  "Kamenec",
+  "Kunčičky",
+  "Radvanice",
+  "Slezská Ostrava",
+  "Muglinov"
+ ],
+ "scans": 337,
+ "points": [
+  {
+   "scan": 221,
+   "type": "N",
+   "year": 1908,
+   "months": "III–IV",
+   "page": "427–428",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

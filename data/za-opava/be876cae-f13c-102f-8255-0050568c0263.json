@@ -194,6 +194,118 @@
    "year": 1795,
    "place": "Křivé",
    "by": "O-Palda"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1770,
+   "months": "X",
+   "place": "Bynina",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1771,
+   "months": "III",
+   "place": "Mštěnovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1771,
+   "months": "IV",
+   "place": "Křivé",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1780,
+   "months": "II",
+   "place": "Mštěnovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1782,
+   "months": "VII",
+   "place": "Mštěnovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 351,
+   "type": "N",
+   "year": 1794,
+   "months": "VI",
+   "place": "Jasenice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 362,
+   "type": "N",
+   "year": 1790,
+   "months": "III",
+   "place": "Mštěnovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 376,
+   "type": "N",
+   "year": 1789,
+   "months": "V",
+   "place": "Bynina",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 387,
+   "type": "N",
+   "year": 1795,
+   "months": "IV",
+   "place": "Bynina",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 390,
+   "type": "N",
+   "year": 1797,
+   "months": "XI",
+   "place": "Bynina",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 391,
+   "type": "N",
+   "year": 1798,
+   "months": "X",
+   "place": "Bynina",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 403,
+   "type": "N",
+   "year": 1788,
+   "months": "X",
+   "place": "Krhová",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 423,
+   "type": "N",
+   "year": 1795,
+   "months": "VII",
+   "place": "Krhová",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 464,
+   "type": "N",
+   "year": 1790,
+   "months": "VI",
+   "place": "Křivé",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
@@ -204,6 +316,10 @@
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
   }
  ]
 }

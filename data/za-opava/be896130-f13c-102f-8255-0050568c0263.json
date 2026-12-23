@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be896130-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be896130-f13c-102f-8255-0050568c0263",
+ "signature": "SO VIII 4",
+ "parish": "Šenov",
+ "records": {
+  "N": "1772–1792"
+ },
+ "places": [
+  "Bartovice",
+  "Petřvald",
+  "Řepiště",
+  "Šenov",
+  "Václavovice"
+ ],
+ "scans": 135,
+ "points": [
+  {
+   "scan": 1,
+   "type": "N",
+   "year": 1772,
+   "months": "I",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1772,
+   "months": "X–XII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1773,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1773,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1774,
+   "months": "I–II",
+   "page": "30–31",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1774,
+   "months": "II–IV",
+   "page": "32–33",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

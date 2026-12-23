@@ -34,6 +34,20 @@
    "scan": 112,
    "type": "O",
    "year": 1880
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1844,
+   "months": "VII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1871,
+   "months": "X",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
@@ -48,6 +62,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-15"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
   }
  ]
 }

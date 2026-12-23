@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be88982c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be88982c-f13c-102f-8255-0050568c0263",
+ "signature": "O Fryštát 1792–1817",
+ "parish": "Fryštát",
+ "records": {
+  "O": "1792–1817"
+ },
+ "places": [
+  "Bonkov",
+  "Darkov",
+  "Fryštát",
+  "Nové Město",
+  "Ráj",
+  "Staré Město",
+  "Špluchov",
+  "Vydmuchov"
+ ],
+ "scans": 90,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1814,
+   "months": "I",
+   "place": "Ráj",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

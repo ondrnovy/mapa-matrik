@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6530",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6530",
+ "signature": "Z Mohelno 1784–1821, kniha 10650",
+ "parish": "Mohelno",
+ "records": {
+  "Z": "1784–1821"
+ },
+ "places": [
+  "Mohelno"
+ ],
+ "scans": 103,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1791,
+   "months": "VIII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1809,
+   "months": "X",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

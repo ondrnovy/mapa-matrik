@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:-10ce535a:1453af90ff7:-7f3e",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:-10ce535a:1453af90ff7:-7f3e",
+ "signature": "MO III 12",
+ "parish": "Hrabová",
+ "records": {
+  "O": "1922–1947"
+ },
+ "places": [
+  "Hrabůvka"
+ ],
+ "scans": 208,
+ "points": [
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1940,
+   "months": "VIII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 157,
+   "type": "O",
+   "year": 1941,
+   "months": "I",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 168,
+   "type": "O",
+   "year": 1942,
+   "months": "I",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 179,
+   "type": "O",
+   "year": 1943,
+   "months": "I",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 184,
+   "type": "O",
+   "year": 1944,
+   "months": "I",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 190,
+   "type": "O",
+   "year": 1944,
+   "months": "XI–XII",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

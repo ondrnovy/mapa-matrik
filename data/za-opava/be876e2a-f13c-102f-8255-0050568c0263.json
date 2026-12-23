@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be876e2a-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be876e2a-f13c-102f-8255-0050568c0263",
+ "signature": "Z Valašské Meziříčí 1786–1799",
+ "parish": "Valašské Meziříčí",
+ "records": {
+  "Z": "1786–1799"
+ },
+ "places": [
+  "Valašské Meziříčí"
+ ],
+ "scans": 141,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1795,
+   "months": "II",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1796,
+   "months": "XI",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

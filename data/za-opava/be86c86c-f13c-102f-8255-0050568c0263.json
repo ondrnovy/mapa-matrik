@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be86c86c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be86c86c-f13c-102f-8255-0050568c0263",
+ "signature": "N Hrabová 1867–1898",
+ "parish": "Hrabová",
+ "records": {
+  "N": "1867–1898"
+ },
+ "places": [
+  "Hrabová"
+ ],
+ "scans": 184,
+ "points": [
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1879,
+   "months": "V–VI",
+   "page": "115–116",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1879,
+   "months": "VII–IX",
+   "page": "117–118",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1882,
+   "months": "I–II",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be877d98-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be877d98-f13c-102f-8255-0050568c0263",
+ "signature": "Z Bynina 1800–1904",
+ "parish": "Valašské Meziříčí",
+ "records": {
+  "Z": "1800–1904"
+ },
+ "places": [
+  "Bynina"
+ ],
+ "points": [
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1829,
+   "months": "IV",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1837,
+   "months": "II",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1847,
+   "months": "VI–VII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1860,
+   "months": "V",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1862,
+   "months": "X",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1863,
+   "months": "VII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1864,
+   "months": "XI",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

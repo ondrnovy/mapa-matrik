@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "11086",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/11086",
+ "signature": "N Tasov 1865–1912, kniha č. 10917",
+ "parish": "Tasov",
+ "records": {
+  "N": "1865–1912"
+ },
+ "places": [
+  "Tasov"
+ ],
+ "scans": 413,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 338,
+   "type": "N",
+   "year": 1869,
+   "months": "VI",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be873ec8-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be873ec8-f13c-102f-8255-0050568c0263",
+ "signature": "NJ X 6",
+ "parish": "Starý Jičín",
+ "records": {
+  "N": "1784–1821"
+ },
+ "places": [
+  "Bernartice",
+  "Hůrka",
+  "Janovice",
+  "Jičina",
+  "Kojetín",
+  "Loučka",
+  "Palačov",
+  "Petřkovice",
+  "Starojická Lhota",
+  "Starý Jičín",
+  "Straník",
+  "Vlčnov"
+ ],
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1801,
+   "months": "IX",
+   "place": "Loučka",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 233,
+   "type": "N",
+   "year": 1798,
+   "months": "IV",
+   "place": "Kojetín",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 240,
+   "type": "N",
+   "year": 1821,
+   "months": "XI",
+   "place": "Kojetín",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

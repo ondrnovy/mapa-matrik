@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be892f44-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be892f44-f13c-102f-8255-0050568c0263",
+ "signature": "Ka III 4",
+ "parish": "Prostřední Suchá",
+ "records": {
+  "N": "1835–1881"
+ },
+ "places": [
+  "Dolní Suchá",
+  "Horní Suchá",
+  "Prostřední Suchá"
+ ],
+ "scans": 189,
+ "points": [
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1856,
+   "page": "183–184",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1857,
+   "page": "187–188",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

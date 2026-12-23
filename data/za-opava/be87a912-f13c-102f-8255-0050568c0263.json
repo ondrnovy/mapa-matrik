@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be87a912-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be87a912-f13c-102f-8255-0050568c0263",
+ "signature": "VM VII 3",
+ "parish": "Lešná",
+ "records": {
+  "N": "1794–1889",
+  "Z": "1794–1889"
+ },
+ "places": [
+  "Lešná"
+ ],
+ "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1804,
+   "months": "I",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1813,
+   "months": "III",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 161,
+   "type": "Z",
+   "year": 1823,
+   "months": "I",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -19,12 +19,29 @@
    "scan": 99,
    "type": "Z",
    "year": 1803
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1805,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1820,
+   "months": "XI",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
   {
    "by": "michal-source",
    "date": "2026-11-24"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
   }
  ]
 }

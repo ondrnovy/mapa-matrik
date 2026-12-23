@@ -1,0 +1,101 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be87a066-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be87a066-f13c-102f-8255-0050568c0263",
+ "signature": "VM VI 1",
+ "parish": "Choryně",
+ "records": {
+  "N": "1788–1833"
+ },
+ "places": [
+  "Choryně"
+ ],
+ "scans": 60,
+ "points": [
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1788,
+   "months": "VII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1807,
+   "year_to": 1808,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1809,
+   "year_to": 1810,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1810,
+   "year_to": 1811,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1811,
+   "year_to": 1812,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1819,
+   "months": "V",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1821,
+   "months": "V",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1823,
+   "months": "VII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1824,
+   "months": "VI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1826,
+   "months": "XII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1832,
+   "months": "II",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

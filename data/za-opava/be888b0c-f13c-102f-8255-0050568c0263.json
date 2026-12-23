@@ -1,0 +1,89 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be888b0c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be888b0c-f13c-102f-8255-0050568c0263",
+ "signature": "F I 23",
+ "parish": "Dolní Lutyně",
+ "records": {
+  "N": "1865–1885"
+ },
+ "places": [
+  "Dolní Lutyně",
+  "Lutyně",
+  "Nová Ves",
+  "Skřečoň",
+  "Věřňovice"
+ ],
+ "scans": 225,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1872,
+   "place": "Lutyně",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1879,
+   "months": "II",
+   "place": "Lutyně",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1879,
+   "months": "VI",
+   "place": "Lutyně",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1880,
+   "place": "Lutyně",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1878,
+   "year_to": 1879,
+   "place": "Dolní Lutyně",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1879,
+   "months": "II–VI",
+   "place": "Dolní Lutyně",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1882,
+   "place": "Dolní Lutyně",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1884,
+   "months": "I",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

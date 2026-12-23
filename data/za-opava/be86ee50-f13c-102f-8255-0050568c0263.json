@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be86ee50-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be86ee50-f13c-102f-8255-0050568c0263",
+ "signature": "MO VII 1",
+ "parish": "Vítkovice",
+ "records": {
+  "N": "1784–1842"
+ },
+ "places": [
+  "Vítkovice"
+ ],
+ "scans": 37,
+ "points": [
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1841,
+   "months": "I–IV",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1841,
+   "months": "III–V",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1841,
+   "year_to": 1842,
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

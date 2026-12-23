@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be887d10-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be887d10-f13c-102f-8255-0050568c0263",
+ "signature": "F I 2",
+ "parish": "Dolní Lutyně",
+ "records": {
+  "N": "1728–1753"
+ },
+ "places": [
+  "Dětmarovice",
+  "Dolní Lutyně",
+  "Lutyně",
+  "Skřečoň",
+  "Věřňovice"
+ ],
+ "scans": 134,
+ "points": [
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1739,
+   "year_to": 1740,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1749,
+   "months": "X–XII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1750,
+   "months": "I–II",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1750,
+   "months": "V–VII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1750,
+   "months": "VII–XI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1750,
+   "year_to": 1751,
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

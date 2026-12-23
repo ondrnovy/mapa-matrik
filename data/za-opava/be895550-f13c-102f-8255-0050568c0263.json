@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be895550-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be895550-f13c-102f-8255-0050568c0263",
+ "signature": "SO VII 13",
+ "parish": "Slezská Ostrava",
+ "records": {
+  "Z": "1827–1855",
+  "iZ": "1827–1855"
+ },
+ "places": [
+  "Františkov",
+  "Heřmanice",
+  "Hladnov",
+  "Hranečník",
+  "Hrušov",
+  "Křivec",
+  "Kunčičky",
+  "Lipina",
+  "Michálkovice",
+  "Muglinov",
+  "Radvanice",
+  "Slezská Ostrava"
+ ],
+ "scans": 119,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1848,
+   "months": "XII",
+   "place": "Radvanice",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

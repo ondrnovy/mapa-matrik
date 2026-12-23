@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:-2f6a35b5:1416dd44d60:-7c93",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:-2f6a35b5:1416dd44d60:-7c93",
+ "signature": "Fr XII 16",
+ "parish": "Baška",
+ "records": {
+  "O": "1901–1947"
+ },
+ "places": [
+  "Baška",
+  "Krásná",
+  "Raškovice",
+  "Skalice"
+ ],
+ "scans": 175,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 161,
+   "type": "O",
+   "year": 1906,
+   "months": "X",
+   "place": "Krásná",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

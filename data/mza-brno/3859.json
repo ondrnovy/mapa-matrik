@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3859",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3859",
+ "signature": "N Čučice 1707–1784, kniha 1084",
+ "parish": "Čučice",
+ "records": {
+  "N": "1707–1784"
+ },
+ "places": [
+  "Čučice"
+ ],
+ "scans": 161,
+ "points": [
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1733,
+   "year_to": 1734,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1741,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1745,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1749,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1750,
+   "year_to": 1751,
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

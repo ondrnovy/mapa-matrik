@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be89493e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be89493e-f13c-102f-8255-0050568c0263",
+ "signature": "SO IV 3",
+ "parish": "Petřvald",
+ "records": {
+  "O": "1840–1898"
+ },
+ "places": [
+  "Petřvald"
+ ],
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1850,
+   "months": "IX",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1859,
+   "months": "VII",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

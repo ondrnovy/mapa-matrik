@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be86b732-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be86b732-f13c-102f-8255-0050568c0263",
+ "signature": "MO I 14",
+ "parish": "Moravská Ostrava",
+ "records": {
+  "O": "1839–1864",
+  "iO": "1839–1864"
+ },
+ "places": [
+  "Moravská Ostrava"
+ ],
+ "scans": 221,
+ "points": [
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1859,
+   "months": "VI",
+   "page": "242–243",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1859,
+   "months": "VII–VIII",
+   "page": "244–245",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

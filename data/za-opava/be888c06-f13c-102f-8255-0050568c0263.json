@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be888c06-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be888c06-f13c-102f-8255-0050568c0263",
+ "signature": "F I 25",
+ "parish": "Dolní Lutyně",
+ "records": {
+  "O": "1846–1875"
+ },
+ "places": [
+  "Dolní Lutyně"
+ ],
+ "scans": 132,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1871,
+   "months": "IX",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 79,
+   "type": "O",
+   "year": 1860,
+   "months": "VI",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -36,6 +36,45 @@
    "scan": 84,
    "type": "N",
    "year": 1806
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1788,
+   "year_to": 1789,
+   "page": "16–17",
+   "place": "Mohelno",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1801,
+   "year_to": 1802,
+   "page": "56–57",
+   "place": "Mohelno",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1788,
+   "months": "XII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1790,
+   "months": "X",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1793,
+   "months": "I",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
@@ -46,6 +85,10 @@
   {
    "by": "agentperi1492-cell",
    "date": "2026-12-17"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
   }
  ]
 }

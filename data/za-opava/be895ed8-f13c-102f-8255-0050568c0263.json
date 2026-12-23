@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be895ed8-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be895ed8-f13c-102f-8255-0050568c0263",
+ "signature": "SO VII 30",
+ "parish": "Hrušov",
+ "records": {
+  "Z": "1871–1909",
+  "iZ": "1871–1909"
+ },
+ "places": [
+  "Hrušov"
+ ],
+ "scans": 106,
+ "points": [
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1872,
+   "year_to": 1873,
+   "page": "6–7",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1873,
+   "months": "II",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1873,
+   "year_to": 1874,
+   "page": "8–9",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

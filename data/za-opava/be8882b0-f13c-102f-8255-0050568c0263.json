@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8882b0-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8882b0-f13c-102f-8255-0050568c0263",
+ "signature": "F I 6",
+ "parish": "Dolní Lutyně",
+ "records": {
+  "N": "1804–1823"
+ },
+ "places": [
+  "Dětmarovice",
+  "Dolní Lutyně",
+  "Lutyně",
+  "Koukolná",
+  "Nová Ves",
+  "Skřečoň",
+  "Věřňovice"
+ ],
+ "scans": 196,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1822,
+   "months": "I",
+   "place": "Lutyně",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1805,
+   "months": "X",
+   "place": "Dětmarovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1808,
+   "months": "VII",
+   "place": "Dětmarovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1811,
+   "months": "VII",
+   "place": "Dětmarovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 183,
+   "type": "N",
+   "year": 1813,
+   "months": "VIII",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

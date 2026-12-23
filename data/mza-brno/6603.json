@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6603",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6603",
+ "signature": "O Náměšť nad Oslavou 1786–1890, kniha 10732",
+ "parish": "Náměšť nad Oslavou",
+ "records": {
+  "O": "1786–1890"
+ },
+ "places": [
+  "Náměšť nad Oslavou",
+  "Vícenice",
+  "Zňátky",
+  "Naloučany",
+  "Ocmanice"
+ ],
+ "scans": 372,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 241,
+   "type": "O",
+   "year": 1810,
+   "months": "IX",
+   "place": "Zňátky",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 247,
+   "type": "O",
+   "year": 1833,
+   "year_to": 1834,
+   "page": "207/208",
+   "place": "Zňátky",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 250,
+   "type": "O",
+   "year": 1843,
+   "year_to": 1844,
+   "page": "213/214",
+   "place": "Zňátky",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 250,
+   "type": "O",
+   "year": 1844,
+   "months": "XI",
+   "place": "Zňátky",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 254,
+   "type": "O",
+   "year": 1857,
+   "months": "II",
+   "place": "Zňátky",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "11825",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/11825",
+ "signature": "Z Naloučany, Zňátky, Vícenice, Ocmanice 1861–1944, kniha 10740",
+ "parish": "Naloučany",
+ "records": {
+  "Z": "1861–1944"
+ },
+ "places": [
+  "Naloučany",
+  "Zňátky",
+  "Vícenice",
+  "Ocmanice"
+ ],
+ "scans": 189,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1869,
+   "months": "II",
+   "place": "Zňátky",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1875,
+   "months": "XI",
+   "place": "Zňátky",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1876,
+   "months": "XI",
+   "place": "Zňátky",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

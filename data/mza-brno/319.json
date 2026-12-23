@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "319",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/319",
+ "signature": "Z, I-Z Napajedla 1879–1909, kniha č. 4462",
+ "parish": "Napajedla",
+ "records": {
+  "Z": "1879–1909",
+  "iZ": "1879–1909"
+ },
+ "places": [
+  "Napajedla"
+ ],
+ "scans": 315,
+ "points": [
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1898,
+   "months": "XI",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

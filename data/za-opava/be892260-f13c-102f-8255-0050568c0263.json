@@ -148,6 +148,55 @@
    "months": "V–VI",
    "note": "konec svazku",
    "by": "jkasztur"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1767,
+   "months": "XII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1775,
+   "months": "III",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1776,
+   "year_to": 1777,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1777,
+   "months": "IX–X",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1778,
+   "months": "V–VII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1778,
+   "months": "IX–XI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1778,
+   "year_to": 1779,
+   "by": "nvkyrk"
   }
  ],
  "sources": [
@@ -161,6 +210,10 @@
   },
   {
    "by": "jkasztur",
+   "date": "2026-12-23"
+  },
+  {
+   "by": "nvkyrk",
    "date": "2026-12-23"
   }
  ]

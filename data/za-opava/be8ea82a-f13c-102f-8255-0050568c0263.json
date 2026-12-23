@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8ea82a-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8ea82a-f13c-102f-8255-0050568c0263",
+ "signature": "Hr V 15",
+ "parish": "Pustá Polom",
+ "records": {
+  "O": "1900–1932",
+  "iO": "1900–1932"
+ },
+ "places": [
+  "Těškovice"
+ ],
+ "scans": 142,
+ "points": [
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1912,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1919,
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

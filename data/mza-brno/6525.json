@@ -46,6 +46,104 @@
    "type": "O",
    "year": 1781,
    "by": "michal-source"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1749,
+   "months": "XI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1752,
+   "months": "IX",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1753,
+   "months": "X",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1759,
+   "year_to": 1760,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1770,
+   "months": "II",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1779,
+   "months": "I–III",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1779,
+   "year_to": 1780,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1780,
+   "months": "II–XI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 75,
+   "type": "O",
+   "year": 1780,
+   "year_to": 1781,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 76,
+   "type": "O",
+   "year": 1781,
+   "months": "V–XI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1781,
+   "year_to": 1782,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1782,
+   "year_to": 1783,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 79,
+   "type": "O",
+   "year": 1783,
+   "year_to": 1784,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1784,
+   "months": "II",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
@@ -56,6 +154,10 @@
   {
    "by": "agentperi1492-cell",
    "date": "2026-12-22"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
   }
  ]
 }

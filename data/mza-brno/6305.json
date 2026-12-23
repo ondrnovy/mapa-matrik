@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6305",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6305",
+ "signature": "N Hartvíkovice 1785–1851, kniha 10226",
+ "parish": "Hartvíkovice",
+ "records": {
+  "N": "1785–1851"
+ },
+ "places": [
+  "Hartvíkovice",
+  "Sedlec",
+  "Popůvky",
+  "Třesov"
+ ],
+ "scans": 233,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1786,
+   "months": "III",
+   "place": "Sedlec",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1818,
+   "place": "Sedlec",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1819,
+   "year_to": 1820,
+   "page": "190/191",
+   "place": "Sedlec",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1820,
+   "months": "VIII",
+   "place": "Sedlec",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1822,
+   "months": "X",
+   "place": "Sedlec",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1823,
+   "year_to": 1824,
+   "page": "196/197",
+   "place": "Sedlec",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1835,
+   "place": "Sedlec",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be87a3fe-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be87a3fe-f13c-102f-8255-0050568c0263",
+ "signature": "VM VI 9",
+ "parish": "Choryně",
+ "records": {
+  "O": "1855–1903"
+ },
+ "places": [
+  "Choryně"
+ ],
+ "points": [
+  {
+   "scan": 1,
+   "type": "O",
+   "year": 1855,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1856,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1856,
+   "year_to": 1857,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1858,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1859,
+   "year_to": 1860,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1860,
+   "year_to": 1861,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1862,
+   "year_to": 1863,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1863,
+   "year_to": 1864,
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

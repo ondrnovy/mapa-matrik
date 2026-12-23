@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8eeb8c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8eeb8c-f13c-102f-8255-0050568c0263",
+ "signature": "O Hrabůvka 1907–1921",
+ "parish": "Hrabová",
+ "records": {
+  "O": "1907–1921"
+ },
+ "places": [
+  "Hrabůvka"
+ ],
+ "points": [
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1920,
+   "months": "IV",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 141,
+   "type": "O",
+   "year": 1920,
+   "months": "V",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 143,
+   "type": "O",
+   "year": 1920,
+   "months": "VI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1920,
+   "months": "XI",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

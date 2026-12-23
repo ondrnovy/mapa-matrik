@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:-2641c770:149084a24a7:-7f6c",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:-2641c770:149084a24a7:-7f6c",
+ "signature": "VM I 54",
+ "parish": "Valašské Meziříčí",
+ "records": {
+  "O": "1800–1917"
+ },
+ "places": [
+  "Mštěnovice"
+ ],
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1804,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1835,
+   "months": "II",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1862,
+   "months": "VI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1879,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1880,
+   "months": "IX",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1886,
+   "months": "II–VI",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

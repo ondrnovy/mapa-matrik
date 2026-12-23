@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8f1756-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8f1756-f13c-102f-8255-0050568c0263",
+ "signature": "SO VII 31",
+ "parish": "Slezská Ostrava",
+ "records": {
+  "O": "1900–1913",
+  "iO": "1900–1913"
+ },
+ "places": [
+  "Kunčičky",
+  "Michálkovice",
+  "Muglinov",
+  "Radvanice",
+  "Slezská Ostrava"
+ ],
+ "scans": 299,
+ "points": [
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1901,
+   "months": "X",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1905,
+   "months": "X",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 141,
+   "type": "O",
+   "year": 1907,
+   "months": "V",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

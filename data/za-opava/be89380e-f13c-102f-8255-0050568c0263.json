@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be89380e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be89380e-f13c-102f-8255-0050568c0263",
+ "signature": "Ka V 10",
+ "parish": "Orlová",
+ "records": {
+  "O": "1842–1869",
+  "iO": "1842–1869"
+ },
+ "places": [
+  "Orlová",
+  "Lazy",
+  "Doubrava",
+  "Poruba"
+ ],
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1844,
+   "year_to": 1845,
+   "place": "Orlová",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1848,
+   "months": "II",
+   "place": "Orlová",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1853,
+   "year_to": 1855,
+   "place": "Orlová",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1859,
+   "year_to": 1860,
+   "place": "Orlová",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1862,
+   "year_to": 1863,
+   "place": "Orlová",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1862,
+   "months": "XI",
+   "place": "Lazy",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1842,
+   "months": "X",
+   "place": "Doubrava",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1856,
+   "months": "X",
+   "place": "Poruba",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

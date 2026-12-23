@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be83df26-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be83df26-f13c-102f-8255-0050568c0263",
+ "signature": "Bi XIII 13",
+ "parish": "Slatina",
+ "records": {
+  "O": "1843–1890"
+ },
+ "places": [
+  "Bravinné",
+  "Karlovice",
+  "Nový Dvůr",
+  "Nový Svět",
+  "Ohrada",
+  "Slatina",
+  "Tísek",
+  "Výškovice"
+ ],
+ "scans": 180,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1856,
+   "months": "IX",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

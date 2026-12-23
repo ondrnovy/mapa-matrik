@@ -132,6 +132,75 @@
    "year": 1858,
    "months": "XII",
    "by": "schranka"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1829,
+   "months": "VII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1832,
+   "months": "I",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1835,
+   "months": "I–VI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1835,
+   "months": "VII–XII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1836,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1836,
+   "year_to": 1837,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1838,
+   "months": "V–XII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1838,
+   "year_to": 1839,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1839,
+   "months": "VII–XI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1839,
+   "year_to": 1840,
+   "by": "nvkyrk"
   }
  ],
  "sources": [
@@ -142,6 +211,10 @@
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
   }
  ]
 }

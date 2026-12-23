@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be83ea98-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be83ea98-f13c-102f-8255-0050568c0263",
+ "signature": "Bi XVII 2",
+ "parish": "Velká Polom",
+ "records": {
+  "N": "1687–1757",
+  "Z": "1687–1757",
+  "O": "1687–1757"
+ },
+ "places": [
+  "Velká Polom"
+ ],
+ "scans": 370,
+ "points": [
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1730,
+   "months": "VIII",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

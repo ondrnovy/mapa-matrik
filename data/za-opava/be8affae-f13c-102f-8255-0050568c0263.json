@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8affae-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8affae-f13c-102f-8255-0050568c0263",
+ "signature": "ET V 1",
+ "parish": "Orlová",
+ "records": {
+  "N": "1862–1874"
+ },
+ "places": [
+  "Bohumín",
+  "Darkov",
+  "Dětmarovice",
+  "Lazy",
+  "Orlová",
+  "Poruba"
+ ],
+ "scans": 224,
+ "points": [
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1866,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1866,
+   "months": "VII",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9080",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9080",
+ "signature": "O Podhradní Lhota 1784–1879, kniha 8254",
+ "parish": "Podhradní Lhota",
+ "records": {
+  "O": "1784–1879"
+ },
+ "places": [
+  "Podhradní Lhota"
+ ],
+ "scans": 54,
+ "points": [
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1848,
+   "year_to": 1849,
+   "page": "53–54",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1849,
+   "year_to": 1850,
+   "page": "55–56",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1853,
+   "year_to": 1854,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1858,
+   "year_to": 1859,
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

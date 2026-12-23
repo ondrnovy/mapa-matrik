@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be895e56-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be895e56-f13c-102f-8255-0050568c0263",
+ "signature": "SO VII 29",
+ "parish": "Slezská Ostrava",
+ "records": {
+  "Z": "1894–1907",
+  "iZ": "1894–1907"
+ },
+ "places": [
+  "Křivec",
+  "Kunčice",
+  "Lipina",
+  "Michálkovice",
+  "Muglinov",
+  "Radvanice",
+  "Slezská Ostrava",
+  "Švrkl"
+ ],
+ "scans": 391,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 187,
+   "type": "Z",
+   "year": 1907,
+   "months": "XI",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

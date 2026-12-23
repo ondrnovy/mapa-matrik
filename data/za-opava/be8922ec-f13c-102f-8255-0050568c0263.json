@@ -1,0 +1,78 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8922ec-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8922ec-f13c-102f-8255-0050568c0263",
+ "signature": "Ka II 6",
+ "parish": "Karviná",
+ "records": {
+  "N": "1779–1788"
+ },
+ "places": [
+  "Karviná",
+  "Albrechtice",
+  "Dolní Suchá",
+  "Horní Suchá",
+  "Solca",
+  "Stonava"
+ ],
+ "scans": 34,
+ "points": [
+  {
+   "scan": 1,
+   "type": "N",
+   "year": 1779,
+   "months": "VI–VIII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1779,
+   "months": "VIII–XI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1779,
+   "year_to": 1780,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1781,
+   "months": "III–V",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1781,
+   "months": "V–VII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1781,
+   "months": "VII–XI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1781,
+   "year_to": 1782,
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8ee9f2-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8ee9f2-f13c-102f-8255-0050568c0263",
+ "signature": "O Hrabová 1875–1911",
+ "parish": "Hrabová",
+ "records": {
+  "O": "1875–1911"
+ },
+ "places": [
+  "Hrabová"
+ ],
+ "scans": 157,
+ "points": [
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1899,
+   "months": "XI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1900,
+   "months": "VIII–X",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 105,
+   "type": "O",
+   "year": 1904,
+   "months": "X",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

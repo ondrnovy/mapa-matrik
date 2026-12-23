@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:-2f6a35b5:1416dd44d60:-7f1a",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:-2f6a35b5:1416dd44d60:-7f1a",
+ "signature": "SO V 1",
+ "parish": "Radvanice",
+ "records": {
+  "N": "1906–1919",
+  "iN": "1906–1919"
+ },
+ "places": [
+  "Radvanice"
+ ],
+ "scans": 290,
+ "points": [
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1907,
+   "months": "VIII",
+   "page": "59–60",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1907,
+   "months": "IX",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

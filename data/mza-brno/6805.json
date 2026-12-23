@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6805",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6805",
+ "signature": "O Tasov 1785–1870, kniha č. 10920",
+ "parish": "Tasov",
+ "records": {
+  "O": "1785–1870"
+ },
+ "places": [
+  "Tasov",
+  "Čikov",
+  "Vaneč",
+  "Dolní Heřmanice"
+ ],
+ "scans": 214,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1836,
+   "place": "Tasov",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 105,
+   "type": "O",
+   "year": 1868,
+   "months": "V",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 174,
+   "type": "O",
+   "year": 1868,
+   "months": "VIII",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

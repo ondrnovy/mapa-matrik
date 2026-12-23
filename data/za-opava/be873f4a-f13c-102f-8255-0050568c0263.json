@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be873f4a-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be873f4a-f13c-102f-8255-0050568c0263",
+ "signature": "NJ X 7",
+ "parish": "Starý Jičín",
+ "records": {
+  "O": "1784–1821"
+ },
+ "places": [
+  "Bernartice",
+  "Hůrka",
+  "Janovice",
+  "Jičina",
+  "Kojetín",
+  "Loučka",
+  "Palačov",
+  "Petřkovice",
+  "Starojická Lhota",
+  "Starý Jičín",
+  "Straník",
+  "Vlčnov"
+ ],
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1820,
+   "months": "VI",
+   "place": "Loučka",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1788,
+   "months": "IX",
+   "place": "Kojetín",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1802,
+   "year_to": 1812,
+   "place": "Kojetín",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1805,
+   "months": "X",
+   "place": "Kojetín",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1815,
+   "months": "XI",
+   "place": "Kojetín",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

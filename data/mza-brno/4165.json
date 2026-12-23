@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4165",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4165",
+ "signature": "N Oslavany 1806–1822, kniha 1493",
+ "parish": "Oslavany",
+ "records": {
+  "N": "1806–1822"
+ },
+ "places": [
+  "Oslavany",
+  "Letkovice",
+  "Nová Ves",
+  "Padochov",
+  "Zbýšov"
+ ],
+ "scans": 156,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1812,
+   "months": "X",
+   "place": "Oslavany",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1817,
+   "year_to": 1819,
+   "page": "253/254",
+   "place": "Padochov",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1819,
+   "months": "I",
+   "place": "Padochov",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

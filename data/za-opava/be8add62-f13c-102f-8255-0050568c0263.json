@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8add62-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8add62-f13c-102f-8255-0050568c0263",
+ "signature": "ET I 13",
+ "parish": "Dolní Bludovice",
+ "records": {
+  "Z": "1855–1866"
+ },
+ "places": [
+  "Bartovice",
+  "Dolní Bludovice",
+  "Lazy",
+  "Orlová"
+ ],
+ "scans": 173,
+ "points": [
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1857,
+   "months": "XI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1857,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1857,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1860,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1863,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1863,
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

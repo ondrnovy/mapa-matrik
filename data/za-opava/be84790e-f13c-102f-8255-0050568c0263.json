@@ -1,0 +1,87 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be84790e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be84790e-f13c-102f-8255-0050568c0263",
+ "signature": "Hr V 9",
+ "parish": "Pustá Polom",
+ "records": {
+  "O": "1840–1900",
+  "iO": "1840–1900"
+ },
+ "places": [
+  "Budišovice",
+  "Hlubočec",
+  "Kyjovice",
+  "Podvihov",
+  "Pustá Polom",
+  "Těškovice"
+ ],
+ "scans": 234,
+ "points": [
+  {
+   "scan": 98,
+   "type": "O",
+   "year": 1849,
+   "months": "V",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 113,
+   "type": "O",
+   "year": 1875,
+   "year_to": 1876,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 114,
+   "type": "O",
+   "year": 1877,
+   "year_to": 1878,
+   "page": "38–39",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1884,
+   "year_to": 1885,
+   "page": "46–47",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1885,
+   "months": "V",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1887,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1891,
+   "months": "VI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1894,
+   "year_to": 1895,
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

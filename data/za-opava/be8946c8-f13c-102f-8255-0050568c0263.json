@@ -218,6 +218,29 @@
    "year": 1851,
    "place": "Hradiště",
    "by": "santicz88"
+  },
+  {
+   "scan": 228,
+   "type": "N",
+   "year": 1848,
+   "year_to": 1850,
+   "place": "Chotěbuz",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 358,
+   "type": "N",
+   "year": 1845,
+   "place": "Hradiště",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 372,
+   "type": "N",
+   "year": 1859,
+   "months": "IX",
+   "place": "Hradiště",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
@@ -232,6 +255,10 @@
   {
    "by": "santicz88",
    "date": "2026-12-21"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
   }
  ]
 }

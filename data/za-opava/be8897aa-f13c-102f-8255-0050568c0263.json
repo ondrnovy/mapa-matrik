@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8897aa-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8897aa-f13c-102f-8255-0050568c0263",
+ "signature": "F IV 14",
+ "parish": "Fryštát",
+ "records": {
+  "N": "1837–1858",
+  "iN": "1837–1858"
+ },
+ "places": [
+  "Bonkov",
+  "Darkov",
+  "Fryštát",
+  "Kaczyce",
+  "Mizerov",
+  "Nové Město",
+  "Ráj",
+  "Staré Město",
+  "Špluchov",
+  "Vydmuchov"
+ ],
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 189,
+   "type": "N",
+   "year": 1843,
+   "place": "Ráj",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

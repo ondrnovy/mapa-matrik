@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6528",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6528",
+ "signature": "O Mohelno 1881–1913, kniha č. 10647",
+ "parish": "Mohelno",
+ "records": {
+  "O": "1881–1913"
+ },
+ "places": [
+  "Mohelno",
+  "Lhánice",
+  "Kladeruby",
+  "Kramolín",
+  "Senorady"
+ ],
+ "scans": 107,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1895,
+   "months": "VII",
+   "place": "Mohelno",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

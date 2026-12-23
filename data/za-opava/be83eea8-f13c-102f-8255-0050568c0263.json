@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be83eea8-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be83eea8-f13c-102f-8255-0050568c0263",
+ "signature": "Bi XVII 8",
+ "parish": "Velká Polom",
+ "records": {
+  "Z": "1784–1817"
+ },
+ "places": [
+  "Čavisov",
+  "Dolní Lhota",
+  "Horní Lhota",
+  "Hrabyně",
+  "Chabičov",
+  "Krásné Pole",
+  "Velká Polom"
+ ],
+ "scans": 86,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1788,
+   "months": "X",
+   "place": "Horní Lhota",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1789,
+   "months": "VI",
+   "place": "Horní Lhota",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

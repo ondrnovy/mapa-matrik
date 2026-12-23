@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be89508c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be89508c-f13c-102f-8255-0050568c0263",
+ "signature": "SO VII 5",
+ "parish": "Slezská Ostrava",
+ "records": {
+  "O": "1784–1829"
+ },
+ "places": [
+  "Slezská Ostrava",
+  "Heřmanice",
+  "Hladnov",
+  "Hrušov",
+  "Michálkovice",
+  "Muglinov",
+  "Radvanice",
+  "Lipina",
+  "Zámostí"
+ ],
+ "scans": 81,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1794,
+   "months": "V–XI",
+   "place": "Radvanice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1800,
+   "months": "IX",
+   "place": "Radvanice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1802,
+   "months": "V",
+   "place": "Radvanice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1819,
+   "months": "V",
+   "place": "Radvanice",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be893692-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be893692-f13c-102f-8255-0050568c0263",
+ "signature": "Ka V 7",
+ "parish": "Orlová",
+ "records": {
+  "N": "1870–1885",
+  "iN": "1870–1885"
+ },
+ "places": [
+  "Orlová",
+  "Lazy",
+  "Doubrava",
+  "Poruba"
+ ],
+ "points": [
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1870,
+   "months": "I",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1870,
+   "months": "I",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1884,
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

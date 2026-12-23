@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be87a142-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be87a142-f13c-102f-8255-0050568c0263",
+ "signature": "VM VI 3",
+ "parish": "Choryně",
+ "records": {
+  "O": "1788–1854"
+ },
+ "places": [
+  "Choryně"
+ ],
+ "points": [
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1806,
+   "months": "VII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1818,
+   "months": "X",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1850,
+   "year_to": 1852,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1852,
+   "year_to": 1853,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1854,
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

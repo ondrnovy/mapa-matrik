@@ -1,0 +1,88 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be895000-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be895000-f13c-102f-8255-0050568c0263",
+ "signature": "SO VII 4",
+ "parish": "Slezská Ostrava",
+ "records": {
+  "N": "1781–1837"
+ },
+ "places": [
+  "Slezská Ostrava",
+  "Heřmanice",
+  "Hladnov",
+  "Hrušov",
+  "Michálkovice",
+  "Muglinov",
+  "Radvanice",
+  "Zámostí"
+ ],
+ "scans": 276,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1795,
+   "months": "III",
+   "place": "Radvanice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1798,
+   "months": "I",
+   "place": "Radvanice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1799,
+   "months": "XII",
+   "place": "Radvanice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1803,
+   "months": "VIII",
+   "place": "Radvanice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1804,
+   "months": "VIII",
+   "place": "Radvanice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1807,
+   "months": "II",
+   "place": "Radvanice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1809,
+   "months": "VI",
+   "place": "Radvanice",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

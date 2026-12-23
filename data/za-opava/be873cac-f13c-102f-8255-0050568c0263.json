@@ -1,0 +1,77 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be873cac-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be873cac-f13c-102f-8255-0050568c0263",
+ "signature": "NJ X 2",
+ "parish": "Starý Jičín",
+ "records": {
+  "N": "1676–1763"
+ },
+ "places": [
+  "Bernartice",
+  "Hůrka",
+  "Janovice",
+  "Jičina",
+  "Kojetín",
+  "Loučka",
+  "Palačov",
+  "Petřkovice",
+  "Starojická Lhota",
+  "Starý Jičín",
+  "Straník",
+  "Vlčnov"
+ ],
+ "scans": 492,
+ "points": [
+  {
+   "scan": 449,
+   "type": "N",
+   "year": 1758,
+   "year_to": 1759,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 457,
+   "type": "N",
+   "year": 1759,
+   "months": "XI–XII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 458,
+   "type": "N",
+   "year": 1759,
+   "year_to": 1760,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 468,
+   "type": "N",
+   "year": 1760,
+   "year_to": 1761,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 470,
+   "type": "N",
+   "year": 1761,
+   "months": "III",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 475,
+   "type": "N",
+   "year": 1761,
+   "months": "X–XII",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

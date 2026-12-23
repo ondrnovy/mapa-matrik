@@ -123,6 +123,38 @@
    "year_to": 1867,
    "place": "Podvihov",
    "by": "ochaloup"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1827,
+   "months": "X",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1833,
+   "months": "V",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1864,
+   "months": "V",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1872,
+   "months": "VII",
+   "place": "Těškovice",
+   "by": "nvkyrk"
   }
  ],
  "notes": [
@@ -132,6 +164,10 @@
  "sources": [
   {
    "by": "ochaloup",
+   "date": "2026-12-23"
+  },
+  {
+   "by": "nvkyrk",
    "date": "2026-12-23"
   }
  ]

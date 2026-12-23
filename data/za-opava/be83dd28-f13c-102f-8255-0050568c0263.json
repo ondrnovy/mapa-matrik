@@ -1,0 +1,81 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be83dd28-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be83dd28-f13c-102f-8255-0050568c0263",
+ "signature": "Bi XIII 9",
+ "parish": "Slatina",
+ "records": {
+  "Z": "1784–1826"
+ },
+ "places": [
+  "Bravinné",
+  "Karlovice",
+  "Nový Svět",
+  "Ohrada",
+  "Slatina",
+  "Tísek",
+  "Výškovice"
+ ],
+ "scans": 118,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1824,
+   "place": "Slatina",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1786,
+   "year_to": 1789,
+   "page": "2–3",
+   "place": "Ohrada",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1789,
+   "months": "III–XII",
+   "place": "Ohrada",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1790,
+   "year_to": 1793,
+   "page": "4–5",
+   "place": "Ohrada",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1800,
+   "year_to": 1805,
+   "page": "8–9",
+   "place": "Ohrada",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1812,
+   "year_to": 1817,
+   "place": "Ohrada",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

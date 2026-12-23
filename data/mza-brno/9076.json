@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9076",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9076",
+ "signature": "N Podhradní Lhota 1784–1863, kniha 8246",
+ "parish": "Podhradní Lhota",
+ "records": {
+  "N": "1784–1863"
+ },
+ "places": [
+  "Podhradní Lhota"
+ ],
+ "scans": 121,
+ "points": [
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1818,
+   "year_to": 1819,
+   "page": "59–60",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1827,
+   "year_to": 1828,
+   "page": "83–84",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1829,
+   "page": "85–86",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1830,
+   "page": "87–88",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1837,
+   "page": "103–104",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1840,
+   "year_to": 1841,
+   "page": "123–124",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

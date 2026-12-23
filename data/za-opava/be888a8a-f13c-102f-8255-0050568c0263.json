@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be888a8a-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be888a8a-f13c-102f-8255-0050568c0263",
+ "signature": "F I 22",
+ "parish": "Dolní Lutyně",
+ "records": {
+  "N": "1852–1864"
+ },
+ "places": [
+  "Dolní Lutyně",
+  "Lutyně"
+ ],
+ "scans": 160,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1853,
+   "place": "Lutyně",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1853,
+   "year_to": 1854,
+   "place": "Lutyně",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1854,
+   "place": "Lutyně",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1854,
+   "months": "IX–X",
+   "place": "Lutyně",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1854,
+   "year_to": 1855,
+   "place": "Lutyně",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1855,
+   "place": "Lutyně",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

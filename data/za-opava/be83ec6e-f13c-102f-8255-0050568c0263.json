@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be83ec6e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be83ec6e-f13c-102f-8255-0050568c0263",
+ "signature": "Bi XVII 5",
+ "parish": "Velká Polom",
+ "records": {
+  "N": "1827–1839"
+ },
+ "places": [
+  "Čavisov",
+  "Dolní Lhota",
+  "Háj ve Slezsku",
+  "Horní Lhota",
+  "Chabičov",
+  "Krásné Pole",
+  "Velká Polom"
+ ],
+ "scans": 86,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1832,
+   "months": "II",
+   "place": "Horní Lhota",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}

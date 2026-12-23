@@ -207,6 +207,65 @@
    "page": "16–17",
    "place": "Poruba",
    "by": "mboron"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1771,
+   "months": "IX",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1776,
+   "months": "II",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 68,
+   "type": "O",
+   "year": 1826,
+   "months": "V",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1827,
+   "months": "VI–VIII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 79,
+   "type": "O",
+   "year": 1822,
+   "place": "Lazy",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1832,
+   "months": "III",
+   "place": "Lazy",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1790,
+   "months": "IV",
+   "place": "Poruba",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 116,
+   "type": "O",
+   "year": 1796,
+   "months": "XI",
+   "place": "Poruba",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
@@ -221,6 +280,10 @@
   {
    "by": "mboron",
    "date": "2026-12-09"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
   }
  ]
 }

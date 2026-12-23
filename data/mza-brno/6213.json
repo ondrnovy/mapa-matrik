@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6213",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6213",
+ "signature": "N Březník 1870–1889, kniha č. 10073",
+ "parish": "Březník",
+ "records": {
+  "N": "1870–1889"
+ },
+ "places": [
+  "Březník"
+ ],
+ "scans": 121,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1878,
+   "months": "I",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-23"
+  }
+ ]
+}
