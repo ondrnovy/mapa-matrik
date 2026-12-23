@@ -8,21 +8,58 @@
  "parish": "Dačice",
  "district": "Jindřichův Hradec",
  "places": [
+  "Dačice",
+  "Budíškovice",
   "Borek",
   "Bílkov"
  ],
  "place_codes": {
+  "Budíškovice": 15458,
   "Borek": 7536,
   "Bílkov": 4375
  },
  "records": {
-  "N": "1767"
+  "N": "1745–1782"
  },
  "points": [
   {
    "scan": 143,
    "type": "N",
    "year": 1767,
+   "by": "xerus",
+   "page": "278",
+   "months": "IX"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "page": "280–281",
+   "year": 1767,
+   "months": "X–XII",
+   "by": "xerus"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "page": "284–285",
+   "year": 1768,
+   "months": "I–III",
+   "by": "xerus"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "page": "300–301",
+   "year": 1768,
+   "months": "XI–XII",
+   "by": "xerus"
+  },
+  {
+   "scan": 212,
+   "type": "N",
+   "page": "414",
+   "year": 1775,
+   "months": "VIII",
    "by": "xerus"
   }
  ],
@@ -30,6 +67,10 @@
   {
    "by": "xerus",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
   }
  ]
 }

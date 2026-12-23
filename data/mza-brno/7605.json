@@ -55,11 +55,58 @@
    "page": "27–28",
    "place": "Myslůvka",
    "by": "VitZak"
+  },
+  {
+   "scan": 145,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1790,
+   "page": "1–2",
+   "place": "Černíč",
+   "by": "xerus"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "page": "5–6",
+   "year": 1792,
+   "year_to": 1794,
+   "place": "Černíč",
+   "by": "xerus"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "page": "7–8",
+   "place": "Černíč",
+   "by": "xerus"
+  },
+  {
+   "scan": 150,
+   "type": "Z",
+   "page": "11–12",
+   "year": 1802,
+   "year_to": 1805,
+   "place": "Černíč",
+   "by": "xerus"
+  },
+  {
+   "scan": 151,
+   "type": "Z",
+   "page": "13–14",
+   "year": 1805,
+   "year_to": 1808,
+   "place": "Černíč",
+   "by": "xerus"
   }
  ],
  "sources": [
   {
    "by": "VitZak",
+   "date": "2026-12-23"
+  },
+  {
+   "by": "xerus",
    "date": "2026-12-23"
   }
  ]

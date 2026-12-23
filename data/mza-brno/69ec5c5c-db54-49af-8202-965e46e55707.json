@@ -1,0 +1,95 @@
+{
+ "schema": 1,
+ "kind": "land_book",
+ "archive": "mza-brno",
+ "portal": "aron",
+ "portal_id": "69ec5c5c-db54-49af-8202-965e46e55707",
+ "url": "https://www.mza.cz/aron/apu/69ec5c5c-db54-49af-8202-965e46e55707",
+ "signature": "C 17, kniha 10342",
+ "parish": "Hodějice",
+ "district": "Vyškov",
+ "places": [
+  "Hodějice"
+ ],
+ "place_codes": {
+  "Hodějice": 40231
+ },
+ "years": "1763–1883",
+ "scans": 224,
+ "points": [
+  {
+   "scan": 104,
+   "page": "282–283",
+   "house": "9",
+   "by": "xerus"
+  },
+  {
+   "scan": 105,
+   "page": "284–285",
+   "house": "9",
+   "by": "xerus"
+  },
+  {
+   "scan": 106,
+   "page": "286–287",
+   "house": "9",
+   "by": "xerus"
+  },
+  {
+   "scan": 149,
+   "page": "392–393",
+   "house": "67",
+   "by": "xerus"
+  },
+  {
+   "scan": 154,
+   "page": "402–403",
+   "by": "xerus"
+  },
+  {
+   "scan": 155,
+   "page": "404–405",
+   "house": "48",
+   "by": "xerus"
+  },
+  {
+   "scan": 157,
+   "page": "408–409",
+   "house": "48",
+   "by": "xerus"
+  },
+  {
+   "scan": 194,
+   "page": "526–527",
+   "topic": "seznam usedlostí podle čísel domů",
+   "by": "xerus"
+  },
+  {
+   "scan": 204,
+   "page": "546–547",
+   "house": "2",
+   "by": "xerus"
+  },
+  {
+   "scan": 207,
+   "page": "552–553",
+   "house": "1",
+   "by": "xerus"
+  },
+  {
+   "scan": 210,
+   "page": "558–559",
+   "house": "4",
+   "by": "xerus"
+  }
+ ],
+ "notes": [
+  "Každá usedlost má 6 stran. Seznam usedlostí podle čísel domů je na konci, s. 526–529 (sn. 194–195)."
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
+  }
+ ]
+}

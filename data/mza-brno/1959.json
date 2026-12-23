@@ -8,21 +8,51 @@
  "parish": "Slavkov u Brna",
  "district": "Vyškov",
  "places": [
-  "Hodějice"
+  "Slavkov u Brna",
+  "Špitálka",
+  "Křenovice",
+  "Hrušky",
+  "Němčany",
+  "Hodějice",
+  "Heršpice"
  ],
  "place_codes": {
-  "Hodějice": 40231
+  "Slavkov u Brna": 412732,
+  "Křenovice": 75884,
+  "Hrušky": 48721,
+  "Němčany": 102903,
+  "Hodějice": 40231,
+  "Heršpice": 104744
  },
  "records": {
   "O": "1794–1820"
  },
+ "order": "by_village",
  "points": [
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1810,
+   "months": "V–IX",
+   "page": "27",
+   "place": "Slavkov u Brna",
+   "by": "xerus"
+  },
   {
    "scan": 78,
    "type": "O",
    "year": 1816,
    "months": "IX",
    "by": "matriky-index"
+  },
+  {
+   "scan": 79,
+   "type": "O",
+   "year": 1818,
+   "months": "VII",
+   "page": "86",
+   "place": "Křenovice",
+   "by": "xerus"
   },
   {
    "scan": 91,
@@ -57,6 +87,10 @@
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
   }
  ]
 }

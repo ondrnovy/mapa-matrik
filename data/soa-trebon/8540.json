@@ -1,0 +1,122 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8540",
+ "url": "https://digi.ceskearchivy.cz/8540",
+ "signature": "Volfířov 9",
+ "parish": "Volfířov",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Volfířov",
+  "Dolní Němčice",
+  "Řečice",
+  "Radlice",
+  "Lhota",
+  "Brandlín",
+  "Šach"
+ ],
+ "place_codes": {
+  "Volfířov": 184926,
+  "Dolní Němčice": 29840,
+  "Řečice": 144819,
+  "Radlice": 138061,
+  "Brandlín": 9024,
+  "Šach": 184918
+ },
+ "aliases": {
+  "Volfířov": [
+   "Wolfirsch"
+  ]
+ },
+ "records": {
+  "iN": "1784–1825",
+  "iO": "1784–1825",
+  "iZ": "1784–1825"
+ },
+ "scans": 145,
+ "points": [
+  {
+   "scan": 3,
+   "type": "iO",
+   "note": "začátek rejstříku oddaných",
+   "by": "xerus"
+  },
+  {
+   "scan": 30,
+   "type": "iO",
+   "year": 1784,
+   "year_to": 1788,
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
+   "scan": 31,
+   "type": "iO",
+   "year": 1789,
+   "year_to": 1806,
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
+   "scan": 32,
+   "type": "iO",
+   "year": 1807,
+   "year_to": 1825,
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
+   "scan": 38,
+   "type": "iN",
+   "note": "začátek rejstříku narozených",
+   "by": "xerus"
+  },
+  {
+   "scan": 86,
+   "type": "iN",
+   "letters": "R",
+   "by": "xerus"
+  },
+  {
+   "scan": 88,
+   "type": "iN",
+   "year": 1788,
+   "year_to": 1793,
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
+   "scan": 89,
+   "type": "iN",
+   "year": 1793,
+   "year_to": 1799,
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
+   "scan": 90,
+   "type": "iN",
+   "year": 1799,
+   "year_to": 1802,
+   "letters": "S",
+   "note": "pravá strana",
+   "by": "xerus"
+  },
+  {
+   "scan": 100,
+   "type": "iZ",
+   "note": "začátek rejstříku zemřelých",
+   "by": "xerus"
+  }
+ ],
+ "notes": [
+  "Abecedně, uvnitř písmene po letech; ženich a nevěsta zapsáni každý zvlášť."
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
+  }
+ ]
+}

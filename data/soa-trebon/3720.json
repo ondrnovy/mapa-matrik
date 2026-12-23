@@ -1,0 +1,152 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3720",
+ "url": "https://digi.ceskearchivy.cz/3720",
+ "signature": "Horní Slatina 10",
+ "parish": "Horní Slatina",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Horní Slatina",
+  "Budíškovice",
+  "Chotěbudice",
+  "Jersice",
+  "Vesce",
+  "Zavadilka"
+ ],
+ "place_codes": {
+  "Horní Slatina": 44032,
+  "Budíškovice": 15458,
+  "Chotěbudice": 52949,
+  "Jersice": 21075,
+  "Vesce": 180394
+ },
+ "records": {
+  "Z": "1813–1864"
+ },
+ "language": "němčina",
+ "order": "by_village",
+ "index": {
+  "volume": "soa-trebon/3723"
+ },
+ "points": [
+  {
+   "scan": 20,
+   "type": "Z",
+   "page": "30–31",
+   "place": "Horní Slatina",
+   "by": "xerus"
+  },
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1813,
+   "year_to": 1814,
+   "months": "IX–V",
+   "page": "1 a fol. 2",
+   "place": "Budíškovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "page": "fol. 3",
+   "year": 1814,
+   "year_to": 1816,
+   "place": "Budíškovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "page": "fol. 5",
+   "year": 1817,
+   "year_to": 1820,
+   "place": "Budíškovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "page": "fol. 12–13",
+   "year": 1828,
+   "year_to": 1830,
+   "place": "Budíškovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "page": "20–21",
+   "year": 1836,
+   "year_to": 1837,
+   "place": "Budíškovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "page": "22–23",
+   "year": 1837,
+   "year_to": 1838,
+   "place": "Budíškovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "page": "34–35",
+   "year": 1847,
+   "year_to": 1848,
+   "place": "Budíškovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "page": "36–37",
+   "year": 1848,
+   "year_to": 1849,
+   "place": "Budíškovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "page": "38–39",
+   "year": 1849,
+   "year_to": 1852,
+   "months": "XI–I",
+   "place": "Budíškovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "page": "11–12",
+   "year": 1831,
+   "year_to": 1832,
+   "place": "Chotěbudice",
+   "by": "xerus"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "page": "15–16",
+   "year": 1834,
+   "year_to": 1835,
+   "place": "Chotěbudice",
+   "by": "xerus"
+  }
+ ],
+ "notes": [
+  "Každá obec má vlastní strany."
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
+  }
+ ]
+}

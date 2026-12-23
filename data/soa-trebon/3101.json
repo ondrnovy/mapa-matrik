@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3101",
+ "url": "https://digi.ceskearchivy.cz/3101",
+ "signature": "Dačice 16",
+ "parish": "Dačice",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Dačice"
+ ],
+ "records": {
+  "Z": "1796–1863"
+ },
+ "language": "němčina",
+ "order": "chronological",
+ "index": {
+  "volume": "soa-trebon/3108"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1800,
+   "months": "VIII–XII",
+   "page": "12–13",
+   "by": "xerus"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1801,
+   "page": "14–15",
+   "by": "xerus"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1802,
+   "page": "20–21",
+   "by": "xerus"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "page": "22–23",
+   "by": "xerus"
+  }
+ ],
+ "notes": [
+  "Jen město Dačice."
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
+  }
+ ]
+}

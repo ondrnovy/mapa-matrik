@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be92572c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be92572c-f13c-102f-8255-0050568c0263",
+ "signature": "VB XII 13",
+ "parish": "Svatý Kopeček",
+ "district": "Olomouc",
+ "places": [
+  "Svatý Kopeček",
+  "Droždín",
+  "Lošov",
+  "Posluchov",
+  "Radíkov",
+  "Samotišky"
+ ],
+ "place_codes": {
+  "Svatý Kopeček": 69281,
+  "Droždín": 32638,
+  "Lošov": 86878,
+  "Posluchov": 126101,
+  "Radíkov": 137740,
+  "Samotišky": 146030
+ },
+ "records": {
+  "Z": "1808–1838"
+ },
+ "scans": 136,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1833,
+   "months": "IV",
+   "page": "364–365",
+   "place": "Samotišky",
+   "by": "xerus"
+  },
+  {
+   "scan": 129,
+   "type": "Z",
+   "page": "368–369",
+   "place": "Samotišky",
+   "by": "xerus"
+  },
+  {
+   "scan": 131,
+   "type": "Z",
+   "year": 1836,
+   "months": "X",
+   "page": "372–373",
+   "place": "Samotišky",
+   "by": "xerus"
+  }
+ ],
+ "notes": [
+  "Strany: Svatý Kopeček 1–54, Droždín 65–118, Lošov 136–178, Posluchov 201–218, Radíkov 253–274, Samotišky 309–380."
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be9295d4-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be9295d4-f13c-102f-8255-0050568c0263",
+ "signature": "VB I 23",
+ "parish": "Velká Bystřice",
+ "district": "Olomouc",
+ "places": [
+  "Velká Bystřice",
+  "Přáslavice",
+  "Svésedlice",
+  "Bystrovany",
+  "Bukovany",
+  "Hlubočky",
+  "Mrsklesy",
+  "Kocourovec"
+ ],
+ "place_codes": {
+  "Velká Bystřice": 178284,
+  "Přáslavice": 134112,
+  "Svésedlice": 160318,
+  "Bystrovany": 16691,
+  "Bukovany": 15920,
+  "Hlubočky": 39527,
+  "Mrsklesy": 100153,
+  "Kocourovec": 134104
+ },
+ "records": {
+  "Z": "1789–1802"
+ },
+ "scans": 92,
+ "order": "by_village",
+ "index": {
+  "volume": "za-opava/be9290ca-f13c-102f-8255-0050568c0263"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "Z",
+   "year": 1790,
+   "page": "2–3",
+   "months": "I",
+   "place": "Velká Bystřice",
+   "by": "xerus"
+  }
+ ],
+ "notes": [
+  "Strany: Velká Bystřice 1–65, Přáslavice 89–117, Svésedlice 175–187, Bystrovany 233–251, Bukovany 299–314, Hlubočky 365–379, Mrsklesy 415–427, Kocourovec 470–473."
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
+  }
+ ]
+}

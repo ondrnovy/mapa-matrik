@@ -8,13 +8,29 @@
  "parish": "Velká Bystřice",
  "district": "Olomouc",
  "places": [
-  "Velká Bystřice"
+  "Velká Bystřice",
+  "Přáslavice",
+  "Svésedlice",
+  "Bystrovany",
+  "Bukovany",
+  "Hlubočky",
+  "Mrsklesy",
+  "Kocourovec"
  ],
  "place_codes": {
-  "Velká Bystřice": 178284
+  "Velká Bystřice": 178284,
+  "Přáslavice": 134112,
+  "Svésedlice": 160318,
+  "Bystrovany": 16691,
+  "Bukovany": 15920,
+  "Hlubočky": 39527,
+  "Mrsklesy": 100153,
+  "Kocourovec": 134104
  },
  "records": {
-  "N": "1784–1801"
+  "iN": "1784–1823",
+  "iO": "1784–1823",
+  "iZ": "1784–1823"
  },
  "points": [
   {
@@ -45,6 +61,32 @@
    "scan": 49,
    "year": 1784,
    "year_to": 1823,
+   "by": "xerus"
+  },
+  {
+   "scan": 60,
+   "type": "iN",
+   "year": 1786,
+   "year_to": 1790,
+   "letters": "S",
+   "page": "125",
+   "by": "xerus"
+  },
+  {
+   "scan": 61,
+   "type": "iN",
+   "year": 1790,
+   "year_to": 1794,
+   "letters": "S",
+   "page": "127",
+   "by": "xerus"
+  },
+  {
+   "scan": 66,
+   "type": "iN",
+   "year": 1807,
+   "year_to": 1810,
+   "letters": "S",
    "by": "xerus"
   },
   {
@@ -107,6 +149,40 @@
    "by": "xerus"
   },
   {
+   "scan": 106,
+   "type": "iO",
+   "year": 1784,
+   "year_to": 1813,
+   "letters": "P",
+   "page": "239",
+   "by": "xerus"
+  },
+  {
+   "scan": 107,
+   "type": "iO",
+   "year": 1813,
+   "year_to": 1823,
+   "letters": "P",
+   "by": "xerus"
+  },
+  {
+   "scan": 109,
+   "type": "iO",
+   "year": 1784,
+   "year_to": 1823,
+   "letters": "R",
+   "by": "xerus"
+  },
+  {
+   "scan": 110,
+   "type": "iO",
+   "year": 1784,
+   "year_to": 1802,
+   "letters": "S",
+   "page": "249",
+   "by": "xerus"
+  },
+  {
    "scan": 113,
    "year": 1786,
    "year_to": 1822,
@@ -149,6 +225,73 @@
    "by": "xerus"
   },
   {
+   "scan": 166,
+   "type": "iZ",
+   "year": 1787,
+   "year_to": 1791,
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
+   "scan": 167,
+   "type": "iZ",
+   "year": 1791,
+   "year_to": 1795,
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
+   "scan": 168,
+   "type": "iZ",
+   "year": 1795,
+   "year_to": 1799,
+   "letters": "S",
+   "page": "405",
+   "by": "xerus"
+  },
+  {
+   "scan": 169,
+   "type": "iZ",
+   "year": 1800,
+   "year_to": 1803,
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
+   "scan": 170,
+   "type": "iZ",
+   "year": 1803,
+   "year_to": 1806,
+   "letters": "S",
+   "page": "409",
+   "by": "xerus"
+  },
+  {
+   "scan": 171,
+   "type": "iZ",
+   "year": 1806,
+   "year_to": 1809,
+   "letters": "S",
+   "page": "411",
+   "by": "xerus"
+  },
+  {
+   "scan": 172,
+   "type": "iZ",
+   "year": 1809,
+   "year_to": 1812,
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
+   "scan": 173,
+   "type": "iZ",
+   "year": 1813,
+   "year_to": 1816,
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
    "scan": 183,
    "year": 1784,
    "year_to": 1823,
@@ -177,6 +320,10 @@
   {
    "by": "xerus",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
   }
  ]
 }

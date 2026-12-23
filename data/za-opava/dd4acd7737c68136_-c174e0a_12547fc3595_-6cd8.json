@@ -1,0 +1,465 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "dd4acd7737c68136:-c174e0a:12547fc3595:-6cd8",
+ "url": "https://digi.archives.cz/da/permalink?xid=dd4acd7737c68136:-c174e0a:12547fc3595:-6cd8",
+ "signature": "Bu VIII 1",
+ "parish": "Podlesí",
+ "district": "Opava",
+ "places": [
+  "Podlesí"
+ ],
+ "place_codes": {
+  "Podlesí": 123919
+ },
+ "aliases": {
+  "Podlesí": [
+   "Schönwald"
+  ]
+ },
+ "records": {
+  "N": "1741–1786",
+  "O": "1741–1785",
+  "Z": "1741–1786"
+ },
+ "scans": 70,
+ "points": [
+  {
+   "scan": 1,
+   "type": "N",
+   "year": 1741,
+   "months": "I–IX",
+   "by": "xerus"
+  },
+  {
+   "scan": 3,
+   "type": "N",
+   "page": "50–51",
+   "year": 1741,
+   "year_to": 1746,
+   "months": "X–II",
+   "by": "xerus"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "page": "52–53",
+   "year": 1746,
+   "year_to": 1749,
+   "months": "III–X",
+   "by": "xerus"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "page": "54–55",
+   "year": 1749,
+   "year_to": 1751,
+   "months": "XI–XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1752,
+   "year_to": 1753,
+   "months": "I–XI",
+   "page": "56 a 155",
+   "by": "xerus"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "page": "156–157",
+   "year": 1753,
+   "year_to": 1755,
+   "months": "XII–XII",
+   "by": "xerus"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "page": "24–25",
+   "year": 1765,
+   "year_to": 1767,
+   "months": "III–I",
+   "by": "xerus"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "page": "26–27",
+   "year": 1767,
+   "year_to": 1768,
+   "months": "II–XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "page": "28–29",
+   "year": 1768,
+   "year_to": 1770,
+   "months": "XI–IV",
+   "by": "xerus"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "page": "30",
+   "year": 1770,
+   "year_to": 1771,
+   "months": "IV–I",
+   "by": "xerus"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1771,
+   "months": "III–X",
+   "page": "31?",
+   "by": "xerus"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "page": "32–33",
+   "year": 1771,
+   "year_to": 1773,
+   "months": "X–VIII",
+   "by": "xerus"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "page": "34–35",
+   "year": 1773,
+   "year_to": 1774,
+   "months": "IX–XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "page": "40–41",
+   "year": 1777,
+   "year_to": 1778,
+   "months": "V–I",
+   "by": "xerus"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "page": "42–43",
+   "year": 1778,
+   "months": "II–XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "page": "87",
+   "year": 1741,
+   "year_to": 1743,
+   "by": "xerus"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1745,
+   "year_to": 1749,
+   "page": "88–89",
+   "by": "xerus"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "page": "90–91",
+   "year": 1750,
+   "year_to": 1751,
+   "by": "xerus"
+  },
+  {
+   "scan": 39,
+   "type": "Z",
+   "page": "92–93",
+   "year": 1752,
+   "year_to": 1754,
+   "months": "I–V",
+   "by": "xerus"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "page": "94–95",
+   "year": 1754,
+   "year_to": 1759,
+   "months": "VIII–VII",
+   "by": "xerus"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1759,
+   "page": "96 a 57",
+   "by": "xerus"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "page": "58–59",
+   "year": 1760,
+   "year_to": 1762,
+   "by": "xerus"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "page": "60–61",
+   "year": 1763,
+   "year_to": 1764,
+   "by": "xerus"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "page": "62–63",
+   "year": 1765,
+   "year_to": 1768,
+   "months": "II–XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "page": "64–65",
+   "year": 1769,
+   "year_to": 1771,
+   "months": "II–I",
+   "by": "xerus"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "page": "66–67",
+   "year": 1771,
+   "year_to": 1772,
+   "months": "III–III",
+   "by": "xerus"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "page": "68–69",
+   "year": 1772,
+   "year_to": 1774,
+   "months": "IV–II",
+   "by": "xerus"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "page": "70–71",
+   "year": 1774,
+   "year_to": 1775,
+   "months": "III–X",
+   "by": "xerus"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "page": "72–73",
+   "year": 1775,
+   "year_to": 1777,
+   "months": "XII–XII",
+   "by": "xerus"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "page": "74–75",
+   "year": 1778,
+   "year_to": 1779,
+   "months": "III–II",
+   "by": "xerus"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "page": "76–77",
+   "year": 1779,
+   "year_to": 1780,
+   "by": "xerus"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "page": "78–79",
+   "year": 1780,
+   "year_to": 1781,
+   "months": "XI–VIII",
+   "by": "xerus"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "page": "80–81",
+   "year": 1781,
+   "year_to": 1782,
+   "months": "VIII–XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "page": "82–83",
+   "year": 1783,
+   "year_to": 1784,
+   "months": "III–X",
+   "by": "xerus"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "page": "84–85",
+   "year": 1784,
+   "year_to": 1785,
+   "months": "XII–XII",
+   "by": "xerus"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "page": "86",
+   "year": 1786,
+   "months": "IV–V",
+   "by": "xerus"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "page": "135",
+   "year": 1741,
+   "year_to": 1746,
+   "months": "I–I",
+   "by": "xerus"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "page": "136–137",
+   "year": 1746,
+   "year_to": 1751,
+   "months": "I–II",
+   "by": "xerus"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "page": "138–139",
+   "year": 1751,
+   "year_to": 1755,
+   "months": "II–X",
+   "by": "xerus"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1755,
+   "year_to": 1760,
+   "months": "XI–VI",
+   "note": "vpravo druhý záznam od VIII. 1758",
+   "by": "xerus"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "page": "114–115",
+   "year": 1761,
+   "year_to": 1767,
+   "months": "I–XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "page": "116–117",
+   "year": 1768,
+   "year_to": 1771,
+   "by": "xerus"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "page": "118–119",
+   "year": 1771,
+   "year_to": 1773,
+   "months": "VI–VI",
+   "by": "xerus"
+  },
+  {
+   "scan": 64,
+   "type": "O",
+   "page": "120–121",
+   "year": 1773,
+   "year_to": 1776,
+   "months": "XI–V",
+   "by": "xerus"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "page": "122–123",
+   "year": 1776,
+   "year_to": 1778,
+   "months": "VII–VII",
+   "by": "xerus"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "page": "124–125",
+   "year": 1778,
+   "year_to": 1779,
+   "months": "X–II",
+   "by": "xerus"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "page": "126–127",
+   "year": 1779,
+   "year_to": 1780,
+   "months": "V–XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 68,
+   "type": "O",
+   "page": "128–129",
+   "year": 1780,
+   "year_to": 1781,
+   "months": "XI–XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "page": "130–131",
+   "year": 1782,
+   "year_to": 1783,
+   "months": "I–XI",
+   "by": "xerus"
+  }
+ ],
+ "notes": [
+  "Bez rejstříku. Sn. 18 je duplikát."
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
+  }
+ ]
+}

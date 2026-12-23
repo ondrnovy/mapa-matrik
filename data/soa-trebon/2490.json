@@ -29,7 +29,9 @@
   ]
  },
  "records": {
-  "iN": "1676–1899"
+  "iN": "1657–1899",
+  "iO": "1657–1899",
+  "iZ": "1657–1899"
  },
  "points": [
   {
@@ -47,6 +49,14 @@
    "by": "xerus"
   },
   {
+   "scan": 14,
+   "type": "iO",
+   "year": 1658,
+   "year_to": 1883,
+   "letters": "J",
+   "by": "xerus"
+  },
+  {
    "scan": 29,
    "type": "iO",
    "year": 1751,
@@ -54,10 +64,78 @@
    "by": "xerus"
   },
   {
+   "scan": 39,
+   "type": "iN",
+   "note": "začátek rejstříku narozených",
+   "by": "xerus"
+  },
+  {
+   "scan": 45,
+   "type": "iN",
+   "year": 1658,
+   "year_to": 1847,
+   "letters": "C",
+   "by": "xerus"
+  },
+  {
+   "scan": 59,
+   "type": "iN",
+   "year": 1657,
+   "year_to": 1721,
+   "letters": "H",
+   "by": "xerus"
+  },
+  {
    "scan": 60,
    "type": "iN",
    "year": 1764,
    "year_to": 1808,
+   "by": "xerus"
+  },
+  {
+   "scan": 63,
+   "type": "iN",
+   "year": 1657,
+   "year_to": 1739,
+   "letters": "J",
+   "by": "xerus"
+  },
+  {
+   "scan": 64,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1813,
+   "letters": "J",
+   "by": "xerus"
+  },
+  {
+   "scan": 90,
+   "type": "iN",
+   "year": 1688,
+   "year_to": 1737,
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
+   "scan": 91,
+   "type": "iN",
+   "year": 1737,
+   "year_to": 1775,
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
+   "scan": 108,
+   "type": "iZ",
+   "note": "začátek rejstříku zemřelých",
+   "by": "xerus"
+  },
+  {
+   "scan": 124,
+   "type": "iZ",
+   "year": 1660,
+   "year_to": 1735,
+   "letters": "H",
    "by": "xerus"
   },
   {
@@ -73,12 +151,65 @@
    "year": 1827,
    "year_to": 1898,
    "by": "xerus"
+  },
+  {
+   "scan": 128,
+   "type": "iZ",
+   "year": 1658,
+   "year_to": 1747,
+   "letters": "J",
+   "by": "xerus"
+  },
+  {
+   "scan": 129,
+   "type": "iZ",
+   "year": 1747,
+   "year_to": 1818,
+   "letters": "J",
+   "by": "xerus"
+  },
+  {
+   "scan": 152,
+   "type": "iZ",
+   "year": 1720,
+   "year_to": 1767,
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
+   "scan": 154,
+   "type": "iZ",
+   "year": 1800,
+   "year_to": 1826,
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
+   "scan": 155,
+   "type": "iZ",
+   "year": 1827,
+   "year_to": 1851,
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
+   "scan": 156,
+   "type": "iZ",
+   "year": 1851,
+   "year_to": 1867,
+   "letters": "S",
+   "note": "levá strana",
+   "by": "xerus"
   }
  ],
  "sources": [
   {
    "by": "xerus",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
   }
  ]
 }

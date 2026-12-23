@@ -1,0 +1,73 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7609",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7609",
+ "signature": "6648",
+ "parish": "Krasonice",
+ "district": "Jihlava",
+ "places": [
+  "Krasonice",
+  "Zdeňkov",
+  "Zavětice"
+ ],
+ "place_codes": {
+  "Krasonice": 74012,
+  "Zdeňkov": 192295
+ },
+ "records": {
+  "N": "1657–1751",
+  "O": "1658–1751",
+  "Z": "1657–1751"
+ },
+ "scans": 132,
+ "points": [
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1736,
+   "year_to": 1739,
+   "page": "26–27",
+   "by": "xerus"
+  },
+  {
+   "scan": 128,
+   "type": "Z",
+   "year": 1739,
+   "year_to": 1742,
+   "page": "28–29",
+   "by": "xerus"
+  },
+  {
+   "scan": 129,
+   "type": "Z",
+   "year": 1743,
+   "year_to": 1746,
+   "page": "30–31",
+   "by": "xerus"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1746,
+   "year_to": 1748,
+   "page": "32–33",
+   "by": "xerus"
+  },
+  {
+   "scan": 131,
+   "type": "Z",
+   "year": 1748,
+   "year_to": 1751,
+   "page": "34–35",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
+  }
+ ]
+}

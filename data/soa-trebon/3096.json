@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3096",
+ "url": "https://digi.ceskearchivy.cz/3096",
+ "signature": "Dačice 11",
+ "parish": "Dačice",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Dačice"
+ ],
+ "records": {
+  "O": "1721–1770"
+ },
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1758,
+   "months": "X",
+   "by": "xerus"
+  },
+  {
+   "scan": 93,
+   "type": "O",
+   "year": 1761,
+   "months": "V",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
+  }
+ ]
+}

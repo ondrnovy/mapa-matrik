@@ -20,6 +20,15 @@
  },
  "points": [
   {
+   "scan": 3,
+   "type": "N",
+   "year": 1789,
+   "months": "X",
+   "page": "5",
+   "place": "Velká Bystřice",
+   "by": "xerus"
+  },
+  {
    "scan": 5,
    "type": "N",
    "year": 1790,
@@ -46,6 +55,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
   }
  ]
 }

@@ -1,0 +1,336 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5954",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5954",
+ "signature": "6995",
+ "parish": "Telč",
+ "district": "Jihlava",
+ "places": [
+  "Telč",
+  "Krahulčí",
+  "Kostelní Myslová",
+  "Černíč"
+ ],
+ "place_codes": {
+  "Krahulčí": 72206,
+  "Kostelní Myslová": 70530,
+  "Černíč": 20133
+ },
+ "records": {
+  "Z": "1729–1783"
+ },
+ "scans": 225,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 22,
+   "type": "Z",
+   "page": "40–41",
+   "by": "xerus"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "page": "44–45",
+   "by": "xerus"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "page": "128–129",
+   "year": 1755,
+   "months": "VII–XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "page": "130–131",
+   "year": 1755,
+   "year_to": 1756,
+   "months": "XI–I",
+   "by": "xerus"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1756,
+   "months": "V–IX",
+   "by": "xerus"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1756,
+   "place": "Kostelní Myslová",
+   "note": "oddíl Myslová, zařazený za leden 1757",
+   "by": "xerus"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "page": "144–145",
+   "year": 1757,
+   "months": "IV–VIII",
+   "by": "xerus"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1757,
+   "place": "Kostelní Myslová",
+   "note": "oddíl Myslová",
+   "by": "xerus"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "page": "154–155",
+   "year": 1758,
+   "months": "I–III",
+   "by": "xerus"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1758,
+   "place": "Kostelní Myslová",
+   "note": "oddíl Myslová",
+   "by": "xerus"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "page": "170–171",
+   "year": 1759,
+   "months": "III–V",
+   "by": "xerus"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1759,
+   "place": "Kostelní Myslová",
+   "note": "oddíl Myslová",
+   "by": "xerus"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1760,
+   "place": "Kostelní Myslová",
+   "note": "oddíl Myslová",
+   "by": "xerus"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1761,
+   "place": "Kostelní Myslová",
+   "note": "oddíl Myslová",
+   "by": "xerus"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1762,
+   "place": "Kostelní Myslová",
+   "note": "oddíl Myslová",
+   "by": "xerus"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1763,
+   "place": "Kostelní Myslová",
+   "note": "oddíl Myslová",
+   "by": "xerus"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "page": "218–219",
+   "year": 1764,
+   "months": "IV–VII",
+   "by": "xerus"
+  },
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1764,
+   "place": "Kostelní Myslová",
+   "note": "oddíl Myslová",
+   "by": "xerus"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "page": "228–229",
+   "year": 1765,
+   "months": "II–III",
+   "by": "xerus"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1765,
+   "place": "Kostelní Myslová",
+   "note": "oddíl Myslová",
+   "by": "xerus"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1766,
+   "place": "Kostelní Myslová",
+   "note": "oddíl Myslová",
+   "by": "xerus"
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "page": "356–357",
+   "year": 1774,
+   "months": "VII–X",
+   "by": "xerus"
+  },
+  {
+   "scan": 184,
+   "type": "Z",
+   "page": "364–365",
+   "year": 1775,
+   "months": "VII–IX",
+   "by": "xerus"
+  },
+  {
+   "scan": 186,
+   "type": "Z",
+   "year": 1775,
+   "place": "Kostelní Myslová",
+   "note": "oddíl Myslová",
+   "by": "xerus"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1776,
+   "months": "V–IX",
+   "by": "xerus"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1776,
+   "place": "Kostelní Myslová",
+   "note": "oddíl Myslová",
+   "by": "xerus"
+  },
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1777,
+   "months": "VIII–XII",
+   "by": "xerus"
+  },
+  {
+   "scan": 197,
+   "type": "Z",
+   "year": 1777,
+   "place": "Kostelní Myslová",
+   "note": "oddíl Myslová",
+   "by": "xerus"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "page": "396–397",
+   "year": 1778,
+   "months": "VI–IX",
+   "by": "xerus"
+  },
+  {
+   "scan": 202,
+   "type": "Z",
+   "year": 1778,
+   "place": "Kostelní Myslová",
+   "note": "oddíl Myslová",
+   "by": "xerus"
+  },
+  {
+   "scan": 203,
+   "type": "Z",
+   "page": "402–403",
+   "year": 1779,
+   "months": "I–IV",
+   "by": "xerus"
+  },
+  {
+   "scan": 206,
+   "type": "Z",
+   "year": 1779,
+   "place": "Kostelní Myslová",
+   "note": "oddíl Myslová",
+   "by": "xerus"
+  },
+  {
+   "scan": 210,
+   "type": "Z",
+   "page": "416–417",
+   "year": 1780,
+   "months": "VII–X",
+   "by": "xerus"
+  },
+  {
+   "scan": 211,
+   "type": "Z",
+   "year": 1780,
+   "place": "Kostelní Myslová",
+   "note": "oddíl Myslová",
+   "by": "xerus"
+  },
+  {
+   "scan": 215,
+   "type": "Z",
+   "year": 1781,
+   "place": "Kostelní Myslová",
+   "note": "oddíl Myslová",
+   "by": "xerus"
+  },
+  {
+   "scan": 218,
+   "type": "Z",
+   "page": "432–433",
+   "year": 1782,
+   "months": "VI–IX",
+   "by": "xerus"
+  },
+  {
+   "scan": 220,
+   "type": "Z",
+   "year": 1782,
+   "place": "Kostelní Myslová",
+   "note": "oddíl Myslová",
+   "by": "xerus"
+  },
+  {
+   "scan": 224,
+   "type": "Z",
+   "year": 1783,
+   "place": "Kostelní Myslová",
+   "note": "oddíl Myslová",
+   "by": "xerus"
+  }
+ ],
+ "notes": [
+  "Na konci každého roku je zvláštní oddíl pohřbených v Kostelní Myslové (patří sem i Černíč); oddíl 1756 je až za lednem 1757.",
+  "Mezi sn. 22 (s. 40–41) a 23 (s. 44–45) chybí snímek stran 42–43."
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
+  }
+ ]
+}

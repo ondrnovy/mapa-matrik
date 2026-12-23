@@ -1,0 +1,226 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be96e97c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be96e97c-f13c-102f-8255-0050568c0263",
+ "signature": "D I 2",
+ "parish": "Dub nad Moravou",
+ "district": "Olomouc",
+ "places": [
+  "Dub nad Moravou",
+  "Bolelouc",
+  "Nenakonice",
+  "Rakodavy",
+  "Tučapy"
+ ],
+ "place_codes": {
+  "Dub nad Moravou": 33278,
+  "Bolelouc": 7099,
+  "Nenakonice": 180246,
+  "Rakodavy": 180254,
+  "Tučapy": 7102
+ },
+ "records": {
+  "N": "1682–1765",
+  "O": "1682–1765",
+  "Z": "1682–1765"
+ },
+ "scans": 399,
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1716,
+   "months": "VII",
+   "page": "160",
+   "by": "xerus"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1717,
+   "months": "VI",
+   "page": "163",
+   "by": "xerus"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1718,
+   "months": "X",
+   "page": "170",
+   "by": "xerus"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1721,
+   "months": "II",
+   "page": "180",
+   "by": "xerus"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1722,
+   "months": "V",
+   "page": "185",
+   "by": "xerus"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1722,
+   "months": "VIII",
+   "page": "186",
+   "by": "xerus"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1725,
+   "months": "VII",
+   "page": "203",
+   "by": "xerus"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1745,
+   "months": "X",
+   "page": "322",
+   "by": "xerus"
+  },
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1747,
+   "months": "VII",
+   "page": "330",
+   "by": "xerus"
+  },
+  {
+   "scan": 173,
+   "type": "N",
+   "year": 1750,
+   "months": "I",
+   "page": "342",
+   "by": "xerus"
+  },
+  {
+   "scan": 175,
+   "type": "N",
+   "year": 1750,
+   "months": "IX",
+   "page": "347",
+   "by": "xerus"
+  },
+  {
+   "scan": 179,
+   "type": "N",
+   "year": 1752,
+   "months": "I–IV",
+   "page": "354–355",
+   "by": "xerus"
+  },
+  {
+   "scan": 182,
+   "type": "N",
+   "year": 1753,
+   "months": "II",
+   "page": "360",
+   "by": "xerus"
+  },
+  {
+   "scan": 189,
+   "type": "N",
+   "year": 1755,
+   "months": "III",
+   "page": "374",
+   "by": "xerus"
+  },
+  {
+   "scan": 198,
+   "type": "N",
+   "year": 1757,
+   "months": "X",
+   "page": "392",
+   "by": "xerus"
+  },
+  {
+   "scan": 202,
+   "type": "N",
+   "year": 1759,
+   "place": "Dub nad Moravou",
+   "note": "začátek oddílu",
+   "by": "xerus"
+  },
+  {
+   "scan": 228,
+   "type": "N",
+   "year": 1759,
+   "page": "471",
+   "place": "Bolelouc",
+   "note": "začátek oddílu",
+   "by": "xerus"
+  },
+  {
+   "scan": 341,
+   "type": "O",
+   "year": 1736,
+   "months": "VI",
+   "page": "699",
+   "by": "xerus"
+  },
+  {
+   "scan": 348,
+   "type": "O",
+   "year": 1739,
+   "months": "VIII",
+   "page": "712",
+   "by": "xerus"
+  },
+  {
+   "scan": 363,
+   "type": "O",
+   "year": 1749,
+   "months": "I",
+   "page": "742",
+   "by": "xerus"
+  },
+  {
+   "scan": 381,
+   "type": "O",
+   "year": 1759,
+   "months": "II",
+   "note": "konec společných oddaných, pak oddíl Dub",
+   "by": "xerus"
+  },
+  {
+   "scan": 393,
+   "type": "O",
+   "place": "Tučapy",
+   "note": "začátek oddílu",
+   "by": "xerus"
+  },
+  {
+   "scan": 395,
+   "type": "O",
+   "page": "809",
+   "place": "Bolelouc",
+   "note": "začátek oddílu",
+   "by": "xerus"
+  }
+ ],
+ "notes": [
+  "Narození celé fary společně do IV. 1759, od 1. 5. 1759 každá obec zvlášť; oddaní společně do II. 1759, pak po obcích."
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
+  }
+ ]
+}

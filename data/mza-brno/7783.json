@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7783",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7783",
+ "signature": "6996",
+ "parish": "Telč",
+ "district": "Jihlava",
+ "places": [
+  "Telč",
+  "Krahulčí",
+  "Mysliboř"
+ ],
+ "place_codes": {
+  "Krahulčí": 72206,
+  "Mysliboř": 100587
+ },
+ "records": {
+  "Z": "1784–1830"
+ },
+ "scans": 260,
+ "order": "by_village",
+ "index": {
+  "volume": "mza-brno/8468"
+ },
+ "points": [
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1819,
+   "year_to": 1820,
+   "page": "62–63",
+   "place": "Telč",
+   "note": "Nové Předměstí",
+   "by": "xerus"
+  },
+  {
+   "scan": 187,
+   "type": "Z",
+   "page": "4–5",
+   "year": 1791,
+   "year_to": 1795,
+   "place": "Krahulčí",
+   "by": "xerus"
+  },
+  {
+   "scan": 188,
+   "type": "Z",
+   "page": "6–7",
+   "year": 1796,
+   "year_to": 1799,
+   "place": "Krahulčí",
+   "by": "xerus"
+  },
+  {
+   "scan": 189,
+   "type": "Z",
+   "page": "8–9",
+   "year": 1799,
+   "year_to": 1803,
+   "place": "Krahulčí",
+   "by": "xerus"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1799,
+   "year_to": 1803,
+   "page": "12–13",
+   "place": "Mysliboř",
+   "by": "xerus"
+  }
+ ],
+ "notes": [
+  "Oddíly po částech města a obcích, každý s vlastním stránkováním."
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3090",
+ "url": "https://digi.ceskearchivy.cz/3090",
+ "signature": "Dačice 5",
+ "parish": "Dačice",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Dačice"
+ ],
+ "records": {
+  "N": "1783–1855"
+ },
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1794,
+   "page": "99–100",
+   "by": "xerus"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1795,
+   "year_to": 1796,
+   "page": "109–110",
+   "by": "xerus"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1797,
+   "page": "115–116",
+   "by": "xerus"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1798,
+   "year_to": 1799,
+   "months": "XII–IV",
+   "page": "123–124",
+   "by": "xerus"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1802,
+   "page": "141–142",
+   "by": "xerus"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1804,
+   "page": "155–156",
+   "by": "xerus"
+  }
+ ],
+ "notes": [
+  "Po roce 1789 jen město Dačice."
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
+  }
+ ]
+}

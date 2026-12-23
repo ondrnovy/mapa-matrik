@@ -1,0 +1,146 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2479",
+ "url": "https://digi.ceskearchivy.cz/2479",
+ "signature": "Budeč 2",
+ "parish": "Budeč",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Budeč",
+  "Bohusoudov",
+  "Borová",
+  "Knínice",
+  "Lomy",
+  "Radkovice u Budče"
+ ],
+ "place_codes": {
+  "Budeč": 15211,
+  "Bohusoudov": 67121,
+  "Borová": 15202,
+  "Knínice": 67130,
+  "Lomy": 86819,
+  "Radkovice u Budče": 138037
+ },
+ "records": {
+  "N": "1742–1784",
+  "O": "1742–1784",
+  "Z": "1742–1784"
+ },
+ "language": "latina",
+ "order": "mixed",
+ "index": {
+  "volume": "soa-trebon/2490"
+ },
+ "points": [
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1775,
+   "year_to": 1778,
+   "page": "fol. 35–36",
+   "place": "Budeč",
+   "by": "xerus"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1758,
+   "year_to": 1759,
+   "page": "fol. 18–19",
+   "place": "Lomy",
+   "by": "xerus"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1746,
+   "year_to": 1747,
+   "page": "fol. 8–9",
+   "place": "Knínice",
+   "by": "xerus"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1763,
+   "year_to": 1764,
+   "page": "fol. 37–38",
+   "place": "Knínice",
+   "by": "xerus"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1770,
+   "year_to": 1771,
+   "page": "fol. 49–50",
+   "place": "Knínice",
+   "by": "xerus"
+  },
+  {
+   "scan": 126,
+   "type": "O",
+   "year": 1754,
+   "year_to": 1755,
+   "page": "fol. 24–25",
+   "by": "xerus"
+  },
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1759,
+   "year_to": 1760,
+   "page": "fol. 30–31",
+   "by": "xerus"
+  },
+  {
+   "scan": 132,
+   "type": "O",
+   "year": 1763,
+   "year_to": 1764,
+   "page": "fol. 36–37",
+   "by": "xerus"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1767,
+   "page": "fol. 42–43",
+   "by": "xerus"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1742,
+   "months": "II–V",
+   "by": "xerus"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1748,
+   "year_to": 1749,
+   "page": "fol. 14–15",
+   "by": "xerus"
+  },
+  {
+   "scan": 162,
+   "type": "Z",
+   "year": 1754,
+   "year_to": 1755,
+   "page": "fol. 28–29",
+   "by": "xerus"
+  }
+ ],
+ "notes": [
+  "Křty po obcích, oddaní a zemřelí celé fary společně podle let."
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
+  }
+ ]
+}

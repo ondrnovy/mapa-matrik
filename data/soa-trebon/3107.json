@@ -37,7 +37,6 @@
   ]
  },
  "records": {
-  "N": "1784–1798",
   "iO": "1784–1863"
  },
  "points": [
@@ -57,6 +56,14 @@
    "scan": 13,
    "year": 1784,
    "year_to": 1787,
+   "by": "xerus"
+  },
+  {
+   "scan": 28,
+   "type": "iO",
+   "year": 1826,
+   "year_to": 1832,
+   "letters": "K",
    "by": "xerus"
   },
   {
@@ -94,12 +101,49 @@
    "year": 1836,
    "year_to": 1863,
    "by": "xerus"
+  },
+  {
+   "scan": 43,
+   "type": "iO",
+   "year": 1784,
+   "year_to": 1793,
+   "letters": "S",
+   "note": "pravá strana",
+   "by": "xerus"
+  },
+  {
+   "scan": 44,
+   "type": "iO",
+   "year": 1793,
+   "year_to": 1807,
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
+   "scan": 45,
+   "type": "iO",
+   "year": 1808,
+   "year_to": 1823,
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
+   "scan": 47,
+   "type": "iO",
+   "year": 1851,
+   "year_to": 1863,
+   "letters": "S",
+   "by": "xerus"
   }
  ],
  "sources": [
   {
    "by": "xerus",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
   }
  ]
 }

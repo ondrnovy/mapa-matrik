@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8468",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8468",
+ "signature": "7007",
+ "parish": "Telč",
+ "district": "Jihlava",
+ "places": [
+  "Telč",
+  "Krahulčí",
+  "Mysliboř"
+ ],
+ "place_codes": {
+  "Krahulčí": 72206,
+  "Mysliboř": 100587
+ },
+ "records": {
+  "iZ": "1784–1897"
+ },
+ "scans": 309,
+ "points": [
+  {
+   "scan": 297,
+   "type": "iZ",
+   "year": 1784,
+   "year_to": 1787,
+   "letters": "Z",
+   "note": "pravá strana",
+   "by": "xerus"
+  },
+  {
+   "scan": 298,
+   "type": "iZ",
+   "year": 1787,
+   "year_to": 1795,
+   "letters": "Z",
+   "by": "xerus"
+  },
+  {
+   "scan": 299,
+   "type": "iZ",
+   "year": 1795,
+   "year_to": 1806,
+   "letters": "Z",
+   "by": "xerus"
+  }
+ ],
+ "notes": [
+  "Po písmenech a letech; strany se vztahují k oddílu obce."
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
+  }
+ ]
+}

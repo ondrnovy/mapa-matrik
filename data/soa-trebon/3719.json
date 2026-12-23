@@ -1,0 +1,96 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3719",
+ "url": "https://digi.ceskearchivy.cz/3719",
+ "signature": "Horní Slatina 9",
+ "parish": "Horní Slatina",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Horní Slatina",
+  "Budíškovice",
+  "Chotěbudice",
+  "Jersice",
+  "Vesce",
+  "Zavadilka"
+ ],
+ "place_codes": {
+  "Horní Slatina": 44032,
+  "Budíškovice": 15458,
+  "Chotěbudice": 52949,
+  "Jersice": 21075,
+  "Vesce": 180394
+ },
+ "records": {
+  "Z": "1784–1812"
+ },
+ "language": "němčina",
+ "order": "by_village",
+ "index": {
+  "volume": "soa-trebon/3723"
+ },
+ "points": [
+  {
+   "scan": 60,
+   "type": "Z",
+   "page": "fol. 23",
+   "year": 1803,
+   "place": "Budíškovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "page": "fol. 31",
+   "year": 1808,
+   "place": "Budíškovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "page": "fol. 1",
+   "year": 1784,
+   "year_to": 1786,
+   "place": "Vesce",
+   "by": "xerus"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "page": "fol. 2",
+   "year": 1786,
+   "year_to": 1787,
+   "place": "Vesce",
+   "by": "xerus"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "page": "fol. 3",
+   "year": 1788,
+   "year_to": 1790,
+   "place": "Vesce",
+   "by": "xerus"
+  },
+  {
+   "scan": 139,
+   "type": "Z",
+   "page": "fol. 15",
+   "year": 1809,
+   "year_to": 1810,
+   "place": "Vesce",
+   "by": "xerus"
+  }
+ ],
+ "notes": [
+  "Každá obec má vlastní folia, zápis jde přes obě strany."
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
+  }
+ ]
+}

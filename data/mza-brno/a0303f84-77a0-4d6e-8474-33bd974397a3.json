@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "kind": "land_book",
+ "archive": "mza-brno",
+ "portal": "aron",
+ "portal_id": "a0303f84-77a0-4d6e-8474-33bd974397a3",
+ "url": "https://www.mza.cz/aron/apu/a0303f84-77a0-4d6e-8474-33bd974397a3",
+ "signature": "C 17, kniha 10343",
+ "parish": "Hodějice",
+ "district": "Vyškov",
+ "places": [
+  "Hodějice"
+ ],
+ "place_codes": {
+  "Hodějice": 40231
+ },
+ "years": "1808–1883",
+ "scans": 347,
+ "points": [
+  {
+   "scan": 22,
+   "page": "fol. 33v–34r",
+   "house": "9",
+   "by": "xerus"
+  },
+  {
+   "scan": 28,
+   "page": "fol. 41v–42r",
+   "house": "11",
+   "by": "xerus"
+  },
+  {
+   "scan": 38,
+   "page": "fol. 52",
+   "by": "xerus"
+  },
+  {
+   "scan": 140,
+   "page": "fol. 167",
+   "by": "xerus"
+  },
+  {
+   "scan": 154,
+   "page": "fol. 187v–188r",
+   "house": "48",
+   "by": "xerus"
+  },
+  {
+   "scan": 207,
+   "page": "fol. 267v–268r",
+   "house": "74",
+   "by": "xerus"
+  },
+  {
+   "scan": 313,
+   "topic": "jmenný rejstřík – začátek",
+   "by": "xerus"
+  }
+ ],
+ "notes": [
+  "Navazuje na knihu 10342. Číslovaná po listech, na konci abecední jmenný rejstřík (sn. 313–322)."
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be980ce4-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be980ce4-f13c-102f-8255-0050568c0263",
+ "signature": "D I 3",
+ "parish": "Dub nad Moravou",
+ "district": "Olomouc",
+ "places": [
+  "Dub nad Moravou",
+  "Bolelouc",
+  "Nenakonice",
+  "Rakodavy",
+  "Tučapy"
+ ],
+ "place_codes": {
+  "Dub nad Moravou": 33278,
+  "Bolelouc": 7099,
+  "Nenakonice": 180246,
+  "Rakodavy": 180254,
+  "Tučapy": 7102
+ },
+ "records": {
+  "N": "1766–1784",
+  "O": "1766–1784"
+ },
+ "scans": 180,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1779,
+   "year_to": 1780,
+   "place": "Bolelouc",
+   "by": "xerus"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1780,
+   "months": "II",
+   "page": "270–271",
+   "place": "Bolelouc",
+   "by": "xerus"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1781,
+   "year_to": 1782,
+   "place": "Bolelouc",
+   "by": "xerus"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1782,
+   "months": "VI",
+   "page": "280–281",
+   "place": "Bolelouc",
+   "by": "xerus"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1784,
+   "months": "I",
+   "page": "286–287",
+   "place": "Bolelouc",
+   "note": "konec oddílu",
+   "by": "xerus"
+  },
+  {
+   "scan": 167,
+   "type": "O",
+   "year": 1766,
+   "year_to": 1767,
+   "page": "425",
+   "place": "Bolelouc",
+   "by": "xerus"
+  },
+  {
+   "scan": 168,
+   "type": "O",
+   "page": "426–427",
+   "place": "Bolelouc",
+   "by": "xerus"
+  },
+  {
+   "scan": 170,
+   "type": "O",
+   "year": 1771,
+   "year_to": 1773,
+   "page": "430–431",
+   "place": "Bolelouc",
+   "by": "xerus"
+  },
+  {
+   "scan": 173,
+   "type": "O",
+   "year": 1777,
+   "months": "V",
+   "page": "436–437",
+   "place": "Bolelouc",
+   "by": "xerus"
+  },
+  {
+   "scan": 175,
+   "type": "O",
+   "year": 1779,
+   "year_to": 1780,
+   "page": "440–441",
+   "place": "Bolelouc",
+   "by": "xerus"
+  },
+  {
+   "scan": 179,
+   "type": "O",
+   "year": 1782,
+   "year_to": 1783,
+   "place": "Bolelouc",
+   "by": "xerus"
+  }
+ ],
+ "notes": [
+  "Strany narozených: Dub 3–57, Sokol 70–77, Nenakonice 87–129, Rakodavy 141–165, Tučapy 187–215, Bolelouc 223–287, nemanželské 299–304. Strany oddaných: Dub 311–339, Sokol 354–359, Nenakonice 361–375, Rakodavy 389–401, Tučapy 409–421, Bolelouc 425–451."
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
+  }
+ ]
+}

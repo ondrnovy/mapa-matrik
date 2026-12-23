@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7608",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7608",
+ "signature": "6647",
+ "parish": "Kostelní Myslová",
+ "district": "Jihlava",
+ "places": [
+  "Kostelní Myslová",
+  "Horní Myslová",
+  "Myslůvka",
+  "Mysletice",
+  "Zadní Vydří",
+  "Černíč",
+  "Olší"
+ ],
+ "place_codes": {
+  "Kostelní Myslová": 70530,
+  "Horní Myslová": 43583,
+  "Myslůvka": 20141,
+  "Mysletice": 100544,
+  "Zadní Vydří": 100561,
+  "Černíč": 20133,
+  "Olší": 100552
+ },
+ "records": {
+  "iZ": "1784–1892"
+ },
+ "scans": 74,
+ "points": [
+  {
+   "scan": 40,
+   "type": "iZ",
+   "year": 1888,
+   "year_to": 1892,
+   "letters": "J",
+   "by": "xerus"
+  },
+  {
+   "scan": 48,
+   "type": "iZ",
+   "letters": "M",
+   "note": "konec písmene",
+   "by": "xerus"
+  },
+  {
+   "scan": 49,
+   "type": "iZ",
+   "year": 1784,
+   "year_to": 1789,
+   "letters": "N",
+   "by": "xerus"
+  },
+  {
+   "scan": 50,
+   "type": "iZ",
+   "year": 1790,
+   "year_to": 1802,
+   "letters": "N",
+   "by": "xerus"
+  },
+  {
+   "scan": 51,
+   "type": "iZ",
+   "year": 1803,
+   "year_to": 1814,
+   "letters": "N",
+   "by": "xerus"
+  }
+ ],
+ "notes": [
+  "Po písmenech a letech; strany se vztahují k oddílu obce."
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
+  }
+ ]
+}

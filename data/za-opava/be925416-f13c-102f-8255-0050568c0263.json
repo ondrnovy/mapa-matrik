@@ -6,11 +6,35 @@
  "url": "https://digi.archives.cz/da/permalink?xid=be925416-f13c-102f-8255-0050568c0263",
  "signature": "VB XIII 2",
  "parish": "Tršice",
+ "district": "Olomouc",
+ "places": [
+  "Tršice",
+  "Doloplazy",
+  "Zákřov",
+  "Daskabát",
+  "Lipňany",
+  "Vacanovice",
+  "Lazníčky",
+  "Výkleky",
+  "Svrčov"
+ ],
+ "place_codes": {
+  "Tršice": 168874,
+  "Doloplazy": 30503,
+  "Zákřov": 190489,
+  "Daskabát": 24767,
+  "Lipňany": 84123,
+  "Vacanovice": 175927,
+  "Lazníčky": 79391,
+  "Výkleky": 187607,
+  "Svrčov": 79405
+ },
  "records": {
   "N": "1709–1784",
   "O": "1709–1784",
   "Z": "1709–1784"
  },
+ "scans": 544,
  "points": [
   {
    "scan": 204,
@@ -103,6 +127,40 @@
    "by": "schranka"
   },
   {
+   "scan": 405,
+   "type": "O",
+   "page": "184–185",
+   "year": 1782,
+   "months": "I–V",
+   "by": "xerus"
+  },
+  {
+   "scan": 406,
+   "type": "O",
+   "page": "186–187",
+   "year": 1782,
+   "year_to": 1783,
+   "months": "VII–I",
+   "by": "xerus"
+  },
+  {
+   "scan": 407,
+   "type": "O",
+   "page": "188–189",
+   "year": 1783,
+   "months": "I–V",
+   "by": "xerus"
+  },
+  {
+   "scan": 408,
+   "type": "O",
+   "page": "190–191",
+   "year": 1783,
+   "year_to": 1784,
+   "months": "VI–II",
+   "by": "xerus"
+  },
+  {
    "scan": 530,
    "type": "Z",
    "year": 1784,
@@ -115,10 +173,17 @@
    "by": "schranka"
   }
  ],
+ "notes": [
+  "Oddaní: obce celé farnosti dohromady."
+ ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
   }
  ]
 }

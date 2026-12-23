@@ -1,0 +1,88 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3723",
+ "url": "https://digi.ceskearchivy.cz/3723",
+ "signature": "Horní Slatina 13",
+ "parish": "Horní Slatina",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Horní Slatina",
+  "Budíškovice",
+  "Chotěbudice",
+  "Jersice",
+  "Vesce",
+  "Zavadilka"
+ ],
+ "place_codes": {
+  "Horní Slatina": 44032,
+  "Budíškovice": 15458,
+  "Chotěbudice": 52949,
+  "Jersice": 21075,
+  "Vesce": 180394
+ },
+ "records": {
+  "iZ": "1784–1851"
+ },
+ "points": [
+  {
+   "scan": 30,
+   "type": "iZ",
+   "letters": "J",
+   "by": "xerus"
+  },
+  {
+   "scan": 32,
+   "type": "iZ",
+   "year": 1836,
+   "year_to": 1849,
+   "letters": "H",
+   "note": "levá strana",
+   "by": "xerus"
+  },
+  {
+   "scan": 32,
+   "type": "iZ",
+   "year": 1804,
+   "year_to": 1836,
+   "letters": "L",
+   "note": "pravá strana",
+   "by": "xerus"
+  },
+  {
+   "scan": 41,
+   "type": "iZ",
+   "year": 1808,
+   "year_to": 1822,
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
+   "scan": 42,
+   "type": "iZ",
+   "year": 1823,
+   "year_to": 1840,
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
+   "scan": 43,
+   "type": "iZ",
+   "year": 1841,
+   "year_to": 1851,
+   "letters": "S",
+   "note": "levá strana; vpravo U a W",
+   "by": "xerus"
+  }
+ ],
+ "notes": [
+  "Od roku 1804 abecedně podle prvního písmene, uvnitř po letech. Strany platí pro oddíl dané obce v knihách Horní Slatina 9 (do 1812) a 10 (od 1813)."
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -4,18 +4,71 @@
  "portal": "actapublica",
  "portal_id": "1960",
  "url": "https://www.mza.cz/actapublica/matrika/detail/1960",
- "signature": "Slavkov Brna",
- "parish": "Slavkov Brna",
+ "signature": "13138",
+ "parish": "Slavkov u Brna",
+ "district": "Vyškov",
+ "places": [
+  "Němčany",
+  "Hodějice"
+ ],
+ "place_codes": {
+  "Němčany": 102903,
+  "Hodějice": 40231
+ },
  "records": {
   "O": "1821–1860"
  },
+ "scans": 356,
+ "order": "by_village",
  "points": [
+  {
+   "scan": 250,
+   "type": "O",
+   "year": 1845,
+   "page": "46–47",
+   "place": "Němčany",
+   "by": "xerus"
+  },
   {
    "scan": 257,
    "type": "O",
    "year": 1849,
    "months": "XI",
    "by": "schranka"
+  },
+  {
+   "scan": 265,
+   "type": "O",
+   "year": 1856,
+   "page": "76–77",
+   "place": "Němčany",
+   "by": "xerus"
+  },
+  {
+   "scan": 272,
+   "type": "O",
+   "year": 1860,
+   "page": "90–91",
+   "place": "Němčany",
+   "by": "xerus"
+  },
+  {
+   "scan": 274,
+   "type": "O",
+   "year": 1821,
+   "page": "1",
+   "place": "Hodějice",
+   "note": "začátek oddílu na pravé straně; vlevo konec Němčan",
+   "by": "xerus"
+  },
+  {
+   "scan": 276,
+   "type": "O",
+   "year": 1823,
+   "year_to": 1824,
+   "page": "4–5",
+   "place": "Hodějice",
+   "by": "xerus"
   },
   {
    "scan": 337,
@@ -32,6 +85,10 @@
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
   }
  ]
 }

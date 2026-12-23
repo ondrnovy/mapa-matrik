@@ -6,10 +6,44 @@
  "url": "https://digi.archives.cz/da/permalink?xid=be924f7a-f13c-102f-8255-0050568c0263",
  "signature": "VB XIII 11",
  "parish": "Tršice",
+ "district": "Olomouc",
+ "places": [
+  "Tršice",
+  "Doloplazy",
+  "Zákřov",
+  "Daskabát",
+  "Lipňany",
+  "Vacanovice",
+  "Lazníčky",
+  "Výkleky",
+  "Svrčov"
+ ],
+ "place_codes": {
+  "Tršice": 168874,
+  "Doloplazy": 30503,
+  "Zákřov": 190489,
+  "Daskabát": 24767,
+  "Lipňany": 84123,
+  "Vacanovice": 175927,
+  "Lazníčky": 79391,
+  "Výkleky": 187607,
+  "Svrčov": 79405
+ },
  "records": {
   "O": "1784–1807"
  },
+ "scans": 61,
+ "order": "by_village",
  "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1785,
+   "year_to": 1786,
+   "page": "2–3",
+   "place": "Tršice",
+   "by": "xerus"
+  },
   {
    "scan": 3,
    "type": "O",
@@ -29,10 +63,17 @@
    "by": "schranka"
   }
  ],
+ "notes": [
+  "Strany: Tršice 1–27, Doloplazy 31–48, Zákřov 51–54, Daskabát 59–66, Lipňany 75–81, Vacanovice 87–95, Lazníčky 99–110, Výkleky 115–122, Svrčov 127–130."
+ ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
   }
  ]
 }

@@ -18,10 +18,77 @@
  },
  "points": [
   {
+   "scan": 1,
+   "type": "iO",
+   "year": 1784,
+   "by": "xerus"
+  },
+  {
+   "scan": 2,
+   "type": "iO",
+   "year": 1784,
+   "year_to": 1787,
+   "by": "xerus"
+  },
+  {
+   "scan": 3,
+   "type": "iO",
+   "year": 1787,
+   "year_to": 1789,
+   "by": "xerus"
+  },
+  {
+   "scan": 4,
+   "type": "iO",
+   "year": 1790,
+   "year_to": 1792,
+   "by": "xerus"
+  },
+  {
+   "scan": 5,
+   "type": "iO",
+   "year": 1792,
+   "year_to": 1793,
+   "by": "xerus"
+  },
+  {
+   "scan": 6,
+   "type": "iO",
+   "year": 1794,
+   "year_to": 1795,
+   "by": "xerus"
+  },
+  {
+   "scan": 7,
+   "type": "iO",
+   "year": 1796,
+   "year_to": 1797,
+   "by": "xerus"
+  },
+  {
+   "scan": 8,
+   "type": "iO",
+   "year": 1798,
+   "year_to": 1799,
+   "by": "xerus"
+  },
+  {
+   "scan": 15,
+   "type": "iO",
+   "letters": "F, J",
+   "by": "xerus"
+  },
+  {
    "scan": 16,
    "type": "iO",
    "year": 1814,
    "year_to": 1853,
+   "by": "xerus"
+  },
+  {
+   "scan": 19,
+   "type": "iO",
+   "letters": "P, R",
    "by": "xerus"
   }
  ],
@@ -29,6 +96,10 @@
   {
    "by": "xerus",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
   }
  ]
 }

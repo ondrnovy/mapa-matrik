@@ -1,0 +1,98 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be9255ba-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be9255ba-f13c-102f-8255-0050568c0263",
+ "signature": "VB XII 16",
+ "parish": "Svatý Kopeček",
+ "district": "Olomouc",
+ "places": [
+  "Svatý Kopeček",
+  "Droždín",
+  "Lošov",
+  "Posluchov",
+  "Radíkov",
+  "Samotišky"
+ ],
+ "place_codes": {
+  "Svatý Kopeček": 69281,
+  "Droždín": 32638,
+  "Lošov": 86878,
+  "Posluchov": 126101,
+  "Radíkov": 137740,
+  "Samotišky": 146030
+ },
+ "records": {
+  "iN": "1785–1832",
+  "iO": "1785–1832",
+  "iZ": "1785–1832"
+ },
+ "scans": 164,
+ "points": [
+  {
+   "scan": 36,
+   "type": "iN",
+   "letters": "O",
+   "by": "xerus"
+  },
+  {
+   "scan": 39,
+   "type": "iN",
+   "letters": "P",
+   "page": "111",
+   "by": "xerus"
+  },
+  {
+   "scan": 40,
+   "type": "iN",
+   "letters": "P",
+   "page": "113",
+   "by": "xerus"
+  },
+  {
+   "scan": 42,
+   "type": "iN",
+   "letters": "P",
+   "page": "117",
+   "by": "xerus"
+  },
+  {
+   "scan": 43,
+   "type": "iN",
+   "letters": "P–R",
+   "page": "118–119",
+   "by": "xerus"
+  },
+  {
+   "scan": 140,
+   "type": "iZ",
+   "letters": "P",
+   "page": "502–503",
+   "by": "xerus"
+  },
+  {
+   "scan": 141,
+   "type": "iZ",
+   "letters": "P–R",
+   "page": "504–505",
+   "by": "xerus"
+  },
+  {
+   "scan": 145,
+   "type": "iZ",
+   "letters": "S",
+   "note": "začátek písmene",
+   "by": "xerus"
+  }
+ ],
+ "notes": [
+  "Bez letopočtů, jen obec a strana matriky. Strany: narození 1–191, oddaní 197–381, zemřelí 389–574."
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
+  }
+ ]
+}

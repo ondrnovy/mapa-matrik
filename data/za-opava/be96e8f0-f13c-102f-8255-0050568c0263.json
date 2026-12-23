@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be96e8f0-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be96e8f0-f13c-102f-8255-0050568c0263",
+ "signature": "D I 4",
+ "parish": "Dub nad Moravou",
+ "district": "Olomouc",
+ "places": [
+  "Dub nad Moravou",
+  "Bolelouc",
+  "Nenakonice",
+  "Rakodavy",
+  "Tučapy"
+ ],
+ "place_codes": {
+  "Dub nad Moravou": 33278,
+  "Bolelouc": 7099,
+  "Nenakonice": 180246,
+  "Rakodavy": 180254,
+  "Tučapy": 7102
+ },
+ "records": {
+  "N": "1784–1796"
+ },
+ "scans": 77,
+ "order": "by_village",
+ "index": {
+  "volume": "za-opava/be96de64-f13c-102f-8255-0050568c0263"
+ },
+ "points": [
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1784,
+   "year_to": 1785,
+   "page": "85–86",
+   "place": "Bolelouc",
+   "by": "xerus"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1786,
+   "page": "89–90",
+   "place": "Bolelouc",
+   "by": "xerus"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "page": "91–92",
+   "place": "Bolelouc",
+   "by": "xerus"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1788,
+   "year_to": 1789,
+   "page": "97–98",
+   "place": "Bolelouc",
+   "by": "xerus"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1791,
+   "year_to": 1792,
+   "page": "105–106",
+   "place": "Bolelouc",
+   "by": "xerus"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1793,
+   "page": "109",
+   "place": "Bolelouc",
+   "by": "xerus"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1794,
+   "year_to": 1795,
+   "page": "115–116",
+   "place": "Bolelouc",
+   "by": "xerus"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1796,
+   "page": "121–122",
+   "place": "Bolelouc",
+   "note": "konec oddílu",
+   "by": "xerus"
+  }
+ ],
+ "notes": [
+  "Strany: Dub 1–39, Sokol 40–48, Tučapy 62–76, Bolelouc 85–122, Nenakonice 123–145, Rakodavy 160–175."
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
+  }
+ ]
+}

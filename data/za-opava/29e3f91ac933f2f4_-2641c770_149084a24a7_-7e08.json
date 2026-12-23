@@ -8,13 +8,25 @@
  "parish": "Svatý Kopeček",
  "district": "Olomouc",
  "places": [
-  "Svatý Kopeček"
+  "Svatý Kopeček",
+  "Droždín",
+  "Lošov",
+  "Posluchov",
+  "Radíkov",
+  "Samotišky"
  ],
  "place_codes": {
-  "Svatý Kopeček": 69281
+  "Svatý Kopeček": 69281,
+  "Droždín": 32638,
+  "Lošov": 86878,
+  "Posluchov": 126101,
+  "Radíkov": 137740,
+  "Samotišky": 146030
  },
  "records": {
-  "N": "1832–1908"
+  "iN": "1832–1913",
+  "iO": "1832–1913",
+  "iZ": "1832–1913"
  },
  "points": [
   {
@@ -39,6 +51,14 @@
    "scan": 30,
    "year": 1908,
    "year_to": 1913,
+   "by": "xerus"
+  },
+  {
+   "scan": 74,
+   "type": "iN",
+   "year": 1832,
+   "year_to": 1836,
+   "letters": "P",
    "by": "xerus"
   },
   {
@@ -154,6 +174,22 @@
    "by": "xerus"
   },
   {
+   "scan": 229,
+   "type": "iZ",
+   "year": 1836,
+   "year_to": 1845,
+   "letters": "P",
+   "by": "xerus"
+  },
+  {
+   "scan": 230,
+   "type": "iZ",
+   "year": 1846,
+   "year_to": 1850,
+   "letters": "P",
+   "by": "xerus"
+  },
+  {
    "scan": 263,
    "year": 1832,
    "year_to": 1913,
@@ -176,6 +212,10 @@
   {
    "by": "xerus",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
   }
  ]
 }

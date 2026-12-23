@@ -8,15 +8,91 @@
  "parish": "Slavkov u Brna",
  "district": "Vyškov",
  "places": [
-  "Hodějice"
+  "Slavkov u Brna",
+  "Špitálka",
+  "Křenovice",
+  "Hrušky",
+  "Němčany",
+  "Hodějice",
+  "Heršpice"
  ],
  "place_codes": {
-  "Hodějice": 40231
+  "Slavkov u Brna": 412732,
+  "Křenovice": 75884,
+  "Hrušky": 48721,
+  "Němčany": 102903,
+  "Hodějice": 40231,
+  "Heršpice": 104744
  },
  "records": {
   "N": "1794–1821"
  },
+ "order": "by_village",
  "points": [
+  {
+   "scan": 98,
+   "type": "N",
+   "page": "96",
+   "year": 1811,
+   "months": "IX–XI",
+   "place": "Slavkov u Brna",
+   "by": "xerus"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "page": "97",
+   "year": 1811,
+   "months": "XI–XII",
+   "place": "Slavkov u Brna",
+   "by": "xerus"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "page": "98",
+   "year": 1811,
+   "year_to": 1812,
+   "months": "XII–II",
+   "place": "Slavkov u Brna",
+   "by": "xerus"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "page": "99",
+   "year": 1812,
+   "months": "III–VII",
+   "place": "Slavkov u Brna",
+   "by": "xerus"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "page": "100",
+   "year": 1812,
+   "months": "VII–X",
+   "place": "Slavkov u Brna",
+   "by": "xerus"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1820,
+   "months": "I",
+   "page": "161",
+   "place": "Špitálka",
+   "by": "xerus"
+  },
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1794,
+   "months": "I",
+   "page": "169",
+   "place": "Křenovice",
+   "by": "xerus"
+  },
   {
    "scan": 326,
    "type": "N",
@@ -32,6 +108,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
   }
  ]
 }

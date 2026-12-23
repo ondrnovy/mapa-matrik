@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be96de64-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be96de64-f13c-102f-8255-0050568c0263",
+ "signature": "D I 28",
+ "parish": "Dub nad Moravou",
+ "district": "Olomouc",
+ "places": [
+  "Dub nad Moravou",
+  "Bolelouc",
+  "Nenakonice",
+  "Rakodavy",
+  "Tučapy"
+ ],
+ "place_codes": {
+  "Dub nad Moravou": 33278,
+  "Bolelouc": 7099,
+  "Nenakonice": 180246,
+  "Rakodavy": 180254,
+  "Tučapy": 7102
+ },
+ "records": {
+  "iN": "1784–1794",
+  "iO": "1784–1794",
+  "iZ": "1784–1794"
+ },
+ "scans": 44,
+ "points": [
+  {
+   "scan": 1,
+   "type": "iO",
+   "page": "1",
+   "note": "začátek rejstříku oddaných",
+   "by": "xerus"
+  },
+  {
+   "scan": 17,
+   "type": "iN",
+   "letters": "P",
+   "page": "19",
+   "by": "xerus"
+  }
+ ],
+ "notes": [
+  "Jedna strana na snímek. Oddaní s. 1–11 (sn. 1–10), narození s. 13–31 (sn. 11–28), zemřelí s. 33–51 (sn. 29–44)."
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2478",
+ "url": "https://digi.ceskearchivy.cz/2478",
+ "signature": "Budeč 1",
+ "parish": "Budeč",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Budeč",
+  "Bohusoudov",
+  "Borová",
+  "Knínice",
+  "Lomy",
+  "Radkovice u Budče"
+ ],
+ "place_codes": {
+  "Budeč": 15211,
+  "Bohusoudov": 67121,
+  "Borová": 15202,
+  "Knínice": 67130,
+  "Lomy": 86819,
+  "Radkovice u Budče": 138037
+ },
+ "records": {
+  "N": "1657–1742",
+  "O": "1657–1742",
+  "Z": "1657–1742"
+ },
+ "order": "mixed",
+ "index": {
+  "volume": "soa-trebon/2490"
+ },
+ "points": [
+  {
+   "scan": 74,
+   "type": "N",
+   "page": "14–15",
+   "year": 1669,
+   "year_to": 1670,
+   "place": "Knínice",
+   "by": "xerus"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "page": "54–55",
+   "year": 1698,
+   "year_to": 1701,
+   "place": "Knínice",
+   "by": "xerus"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "page": "62–63",
+   "year": 1707,
+   "year_to": 1709,
+   "place": "Knínice",
+   "by": "xerus"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "page": "64–65",
+   "year": 1709,
+   "year_to": 1710,
+   "place": "Knínice",
+   "by": "xerus"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1711,
+   "year_to": 1713,
+   "place": "Knínice",
+   "by": "xerus"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "page": "86–87",
+   "year": 1731,
+   "year_to": 1732,
+   "place": "Knínice",
+   "by": "xerus"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "page": "88–89",
+   "year": 1732,
+   "year_to": 1734,
+   "place": "Knínice",
+   "by": "xerus"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "page": "90–91",
+   "year": 1734,
+   "year_to": 1736,
+   "place": "Knínice",
+   "by": "xerus"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "page": "92–93",
+   "year": 1736,
+   "year_to": 1737,
+   "place": "Knínice",
+   "by": "xerus"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "page": "96–97",
+   "year": 1739,
+   "year_to": 1740,
+   "place": "Knínice",
+   "by": "xerus"
+  },
+  {
+   "scan": 170,
+   "type": "O",
+   "year": 1678,
+   "year_to": 1681,
+   "by": "xerus"
+  },
+  {
+   "scan": 175,
+   "type": "O",
+   "page": "32–33",
+   "year": 1690,
+   "year_to": 1692,
+   "by": "xerus"
+  },
+  {
+   "scan": 177,
+   "type": "O",
+   "page": "36–37",
+   "year": 1694,
+   "year_to": 1695,
+   "by": "xerus"
+  },
+  {
+   "scan": 190,
+   "type": "O",
+   "year": 1720,
+   "year_to": 1721,
+   "by": "xerus"
+  },
+  {
+   "scan": 192,
+   "type": "O",
+   "page": "66–67",
+   "year": 1728,
+   "year_to": 1731,
+   "by": "xerus"
+  },
+  {
+   "scan": 193,
+   "type": "O",
+   "page": "68–69",
+   "year": 1731,
+   "year_to": 1734,
+   "by": "xerus"
+  },
+  {
+   "scan": 195,
+   "type": "O",
+   "page": "72–73",
+   "year": 1736,
+   "year_to": 1738,
+   "by": "xerus"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "note": "začátek zemřelých",
+   "by": "xerus"
+  },
+  {
+   "scan": 224,
+   "type": "Z",
+   "page": "52–53",
+   "year": 1725,
+   "year_to": 1727,
+   "by": "xerus"
+  },
+  {
+   "scan": 228,
+   "type": "Z",
+   "page": "60–61",
+   "year": 1733,
+   "year_to": 1734,
+   "months": "III–IX",
+   "by": "xerus"
+  }
+ ],
+ "notes": [
+  "Křty po obcích, oddaní a zemřelí celé fary společně podle let."
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
+  }
+ ]
+}

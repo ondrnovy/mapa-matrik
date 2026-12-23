@@ -1,0 +1,108 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3711",
+ "url": "https://digi.ceskearchivy.cz/3711",
+ "signature": "Horní Slatina 1",
+ "parish": "Horní Slatina",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Horní Slatina",
+  "Vesce",
+  "Jersice"
+ ],
+ "place_codes": {
+  "Horní Slatina": 44032,
+  "Vesce": 180394,
+  "Jersice": 21075
+ },
+ "records": {
+  "N": "1717–1770",
+  "O": "1717–1770",
+  "Z": "1717–1770"
+ },
+ "language": "latina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1770,
+   "page": "46–47",
+   "place": "Horní Slatina",
+   "by": "xerus"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1768,
+   "year_to": 1770,
+   "page": "30–31",
+   "place": "Vesce",
+   "by": "xerus"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1766,
+   "year_to": 1768,
+   "page": "22–23",
+   "place": "Jersice",
+   "by": "xerus"
+  },
+  {
+   "scan": 81,
+   "type": "O",
+   "page": "fol. 22–23",
+   "year": 1756,
+   "year_to": 1758,
+   "months": "XI–XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "page": "fol. 24–25",
+   "year": 1758,
+   "year_to": 1760,
+   "months": "XI–XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "page": "30–31",
+   "year": 1763,
+   "year_to": 1764,
+   "months": "XI–XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "page": "32–33",
+   "year": 1765,
+   "year_to": 1767,
+   "months": "IV–V",
+   "by": "xerus"
+  },
+  {
+   "scan": 87,
+   "type": "O",
+   "page": "34–35",
+   "year": 1767,
+   "year_to": 1770,
+   "by": "xerus"
+  }
+ ],
+ "notes": [
+  "Křty po obcích, oddaní celé fary společně. Křty z Budíškovic v knize nejsou (tehdy fara Dačice)."
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-23"
+  }
+ ]
+}
