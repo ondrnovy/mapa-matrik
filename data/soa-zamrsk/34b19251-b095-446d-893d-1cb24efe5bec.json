@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "34b19251-b095-446d-893d-1cb24efe5bec",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/34b19251-b095-446d-893d-1cb24efe5bec",
+ "signature": "9023",
+ "parish": "Vysoké Mýto",
+ "district": "Ústí nad Orlicí",
+ "records": {
+  "O": "1911–1943"
+ },
+ "scans": 424,
+ "points": [
+  {
+   "scan": 268,
+   "type": "O",
+   "year": 1930,
+   "page": "259",
+   "by": "upoutnika"
+  }
+ ],
+ "sources": [
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
+  }
+ ]
+}

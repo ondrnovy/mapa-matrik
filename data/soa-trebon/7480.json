@@ -23,12 +23,39 @@
    "year": 1830,
    "months": "IX",
    "by": "matriky-index"
+  },
+  {
+   "scan": 350,
+   "type": "Z",
+   "year": 1837,
+   "page": "fol. 8",
+   "place": "Horní Lhota",
+   "by": "upoutnika"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
   }
- ]
+ ],
+ "places": [
+  "Horní Lhota"
+ ],
+ "place_codes": {
+  "Horní Lhota": 30449
+ },
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "343–352",
+   "type": "Z",
+   "place": "Horní Lhota"
+  }
+ ],
+ "district": "Jindřichův Hradec"
 }

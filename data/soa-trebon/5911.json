@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5911",
+ "url": "https://digi.ceskearchivy.cz/5911",
+ "signature": "Nová Bystřice 28",
+ "parish": "Nová Bystřice",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Nová Bystřice"
+ ],
+ "place_codes": {
+  "Nová Bystřice": 104973
+ },
+ "records": {
+  "Z": "1784–1791"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1788,
+   "by": "upoutnika"
+  }
+ ],
+ "sources": [
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
+  }
+ ]
+}

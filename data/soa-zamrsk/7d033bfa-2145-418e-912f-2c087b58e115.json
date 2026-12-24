@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "7d033bfa-2145-418e-912f-2c087b58e115",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7d033bfa-2145-418e-912f-2c087b58e115",
+ "signature": "7589",
+ "parish": "Polička",
+ "district": "Svitavy",
+ "records": {
+  "O": "1872–1911"
+ },
+ "scans": 111,
+ "points": [
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1908,
+   "page": "fol. 91",
+   "by": "upoutnika"
+  }
+ ],
+ "sources": [
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
+  }
+ ]
+}

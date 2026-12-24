@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "14209",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/14209",
+ "signature": "Sněžné HV, kn. 16781, Z 1907–1949",
+ "parish": "Sněžné (helvetské vyznání)",
+ "district": "Žďár nad Sázavou",
+ "places": [
+  "Sněžné",
+  "Kadov",
+  "Krátká",
+  "Kuklík",
+  "Líšná",
+  "Milovy",
+  "Blatiny",
+  "Odranec",
+  "Samotín",
+  "Vříšť"
+ ],
+ "place_codes": {
+  "Sněžné": 151459,
+  "Kadov": 61972,
+  "Krátká": 61981,
+  "Kuklík": 76996,
+  "Líšná": 85022,
+  "Milovy": 151432,
+  "Blatiny": 151424,
+  "Odranec": 177466,
+  "Samotín": 61999,
+  "Vříšť": 151467
+ },
+ "records": {
+  "Z": "1907–1949"
+ },
+ "points": [
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1909,
+   "page": "11",
+   "by": "upoutnika"
+  }
+ ],
+ "sources": [
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
+  }
+ ]
+}

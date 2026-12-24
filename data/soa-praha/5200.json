@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5200",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5200",
+ "signature": "Dolní Kralovice 38, O 1863–1892",
+ "parish": "Dolní Kralovice",
+ "district": "Benešov",
+ "places": [
+  "Dolní Kralovice",
+  "Horní Kralovice"
+ ],
+ "place_codes": {
+  "Dolní Kralovice": 29335
+ },
+ "order": "by_village",
+ "records": {
+  "O": "1863–1892"
+ },
+ "points": [
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1863,
+   "page": "49",
+   "place": "Horní Kralovice",
+   "by": "upoutnika"
+  }
+ ],
+ "sources": [
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
+  }
+ ]
+}

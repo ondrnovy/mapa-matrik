@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5893",
+ "url": "https://digi.ceskearchivy.cz/5893",
+ "signature": "Nová Bystřice 10",
+ "parish": "Nová Bystřice",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Nová Bystřice"
+ ],
+ "place_codes": {
+  "Nová Bystřice": 104973
+ },
+ "order": "by_village",
+ "records": {
+  "N": "1814–1823"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1818,
+   "page": "fol. 8",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1819,
+   "page": "fol. 96",
+   "place": "Nová Bystřice",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1821,
+   "page": "fol. 102",
+   "place": "Nová Bystřice",
+   "by": "upoutnika"
+  }
+ ],
+ "sources": [
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
+  }
+ ]
+}

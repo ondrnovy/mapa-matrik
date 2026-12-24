@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "367428c0-7036-45fd-947d-414a4ec1aa47",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/367428c0-7036-45fd-947d-414a4ec1aa47",
+ "signature": "M-27 7445",
+ "parish": "Radiměř",
+ "district": "Svitavy",
+ "records": {
+  "O": "1835–1901"
+ },
+ "scans": 212,
+ "points": [
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1869,
+   "page": "100",
+   "by": "upoutnika"
+  }
+ ],
+ "sources": [
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
+  }
+ ]
+}

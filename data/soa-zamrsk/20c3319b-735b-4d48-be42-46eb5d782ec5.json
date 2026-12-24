@@ -7,7 +7,7 @@
  "signature": "Sbírka matrik Východočeského kraje",
  "parish": "Sbírka matrik Východočeského kraje",
  "records": {
-  "Z": "1793–1817"
+  "Z": "1784–1850"
  },
  "points": [
   {
@@ -21,13 +21,39 @@
    "type": "Z",
    "year": 1817,
    "by": "schranka"
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1848,
+   "page": "fol. 256",
+   "place": "Cerekvice nad Bystřicí",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 224,
+   "type": "Z",
+   "year": 1842,
+   "page": "fol. 300",
+   "place": "Třebovětice",
+   "by": "upoutnika"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-23"
+  },
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
   }
  ],
- "scans": 237
+ "scans": 237,
+ "places": [
+  "Třebovětice",
+  "Cerekvice nad Bystřicí"
+ ],
+ "order": "by_village",
+ "district": "Hradec Králové"
 }

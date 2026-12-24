@@ -7,7 +7,7 @@
  "signature": "Sbírka matrik Východočeského kraje",
  "parish": "Sbírka matrik Východočeského kraje",
  "records": {
-  "O": "1802"
+  "O": "1784–1850"
  },
  "points": [
   {
@@ -15,13 +15,45 @@
    "type": "O",
    "year": 1802,
    "by": "schranka"
+  },
+  {
+   "scan": 145,
+   "type": "O",
+   "year": 1849,
+   "page": "fol. 256",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 155,
+   "type": "O",
+   "year": 1819,
+   "page": "fol. 265",
+   "place": "Třebovětice",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 176,
+   "type": "O",
+   "year": 1844,
+   "page": "286",
+   "place": "Třebovětice",
+   "by": "upoutnika"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-23"
+  },
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
   }
  ],
- "scans": 187
+ "scans": 187,
+ "places": [
+  "Třebovětice"
+ ],
+ "order": "by_village",
+ "district": "Hradec Králové"
 }

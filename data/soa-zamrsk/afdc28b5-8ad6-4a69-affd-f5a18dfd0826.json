@@ -1,0 +1,93 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "afdc28b5-8ad6-4a69-affd-f5a18dfd0826",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/afdc28b5-8ad6-4a69-affd-f5a18dfd0826",
+ "signature": "2504",
+ "parish": "Hněvkovice",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Chotěměřice"
+ ],
+ "place_codes": {
+  "Chotěměřice": 40100
+ },
+ "order": "by_village",
+ "records": {
+  "Z": "1828–1855"
+ },
+ "scans": 63,
+ "points": [
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1832,
+   "page": "39",
+   "place": "Chotěměřice",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1834,
+   "page": "41",
+   "place": "Chotěměřice",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1836,
+   "page": "42",
+   "place": "Chotěměřice",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1837,
+   "page": "43",
+   "place": "Chotěměřice",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1843,
+   "page": "48",
+   "place": "Chotěměřice",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1845,
+   "page": "49",
+   "place": "Chotěměřice",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1848,
+   "page": "50",
+   "place": "Chotěměřice",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1855,
+   "page": "53",
+   "place": "Chotěměřice",
+   "by": "upoutnika"
+  }
+ ],
+ "sources": [
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
+  }
+ ]
+}

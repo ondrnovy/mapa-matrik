@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e0f216e7-1c90-4db4-9caa-ce771c70714b",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e0f216e7-1c90-4db4-9caa-ce771c70714b",
+ "signature": "167-4572",
+ "parish": "Úpice",
+ "district": "Trutnov",
+ "records": {
+  "N": "1888–1896"
+ },
+ "scans": 204,
+ "points": [
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1892,
+   "page": "82",
+   "by": "upoutnika"
+  }
+ ],
+ "sources": [
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5890",
+ "url": "https://digi.ceskearchivy.cz/5890",
+ "signature": "Nová Bystřice 7",
+ "parish": "Nová Bystřice",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Nová Bystřice"
+ ],
+ "place_codes": {
+  "Nová Bystřice": 104973
+ },
+ "records": {
+  "N": "1771–1782"
+ },
+ "points": [
+  {
+   "scan": 229,
+   "type": "N",
+   "year": 1780,
+   "by": "upoutnika"
+  },
+  {
+   "scan": 287,
+   "type": "N",
+   "year": 1782,
+   "page": "286",
+   "by": "upoutnika"
+  }
+ ],
+ "sources": [
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
+  }
+ ]
+}

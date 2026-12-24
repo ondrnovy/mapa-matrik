@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7489",
+ "url": "https://digi.ceskearchivy.cz/7489",
+ "signature": "Stráž nad Nežárkou 21",
+ "parish": "Stráž nad Nežárkou",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Horní Lhota"
+ ],
+ "place_codes": {
+  "Horní Lhota": 30449
+ },
+ "order": "chronological",
+ "records": {
+  "N": "1793–1852",
+  "O": "1807–1851"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1796,
+   "page": "fol. 4",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1818,
+   "page": "fol. 101",
+   "by": "upoutnika"
+  }
+ ],
+ "sources": [
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
+  }
+ ]
+}

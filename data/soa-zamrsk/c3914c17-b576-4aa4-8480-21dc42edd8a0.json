@@ -7,9 +7,17 @@
  "signature": "Sbírka matrik Východočeského kraje",
  "parish": "Sbírka matrik Východočeského kraje",
  "records": {
-  "O": "1888"
+  "O": "1851–1895"
  },
  "points": [
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1877,
+   "page": "fol. 123",
+   "place": "Cerekvice nad Bystřicí",
+   "by": "upoutnika"
+  },
   {
    "scan": 151,
    "type": "O",
@@ -21,7 +29,16 @@
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
   }
  ],
- "scans": 354
+ "scans": 354,
+ "places": [
+  "Cerekvice nad Bystřicí"
+ ],
+ "order": "by_village",
+ "district": "Hradec Králové"
 }

@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "14194",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/14194",
+ "signature": "Jimramov, kn. 15696, Z 1875–1949",
+ "parish": "Jimramov",
+ "district": "Žďár nad Sázavou",
+ "places": [
+  "Jimramov",
+  "Borovnice",
+  "Javorek",
+  "Jimramovské Paseky",
+  "Široké Pole",
+  "Nový Jimramov",
+  "Jimramovské Pavlovice"
+ ],
+ "place_codes": {
+  "Jimramov": 60232,
+  "Borovnice": 7889,
+  "Javorek": 57711,
+  "Jimramovské Paseky": 107581,
+  "Široké Pole": 413003,
+  "Nový Jimramov": 107590,
+  "Jimramovské Pavlovice": 177440
+ },
+ "order": "by_village",
+ "records": {
+  "Z": "1875–1949"
+ },
+ "points": [
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1943,
+   "page": "206",
+   "place": "Jimramov",
+   "by": "upoutnika"
+  }
+ ],
+ "sections": [
+  {
+   "scans": "2–113",
+   "type": "Z",
+   "place": "Jimramov",
+   "years": "1875–1946"
+  },
+  {
+   "scans": "113–131",
+   "type": "Z",
+   "place": "Borovnice"
+  },
+  {
+   "scans": "131–135",
+   "type": "Z",
+   "place": "Jimramov",
+   "years": "1947–48"
+  },
+  {
+   "scans": "135–147",
+   "type": "Z",
+   "place": "Javorek"
+  },
+  {
+   "scans": "148–150",
+   "type": "Z",
+   "place": "Jimramov",
+   "years": "1949"
+  },
+  {
+   "scans": "151–156",
+   "type": "Z",
+   "place": "Jimramovské Paseky"
+  },
+  {
+   "scans": "157–162",
+   "type": "Z",
+   "place": "Široké Pole"
+  },
+  {
+   "scans": "163–176",
+   "type": "Z",
+   "place": "Nový Jimramov"
+  },
+  {
+   "scans": "177–178",
+   "type": "Z",
+   "place": "Jimramovské Pavlovice",
+   "years": "1945–49"
+  }
+ ],
+ "sources": [
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
+  }
+ ]
+}

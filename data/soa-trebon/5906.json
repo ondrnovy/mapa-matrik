@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5906",
+ "url": "https://digi.ceskearchivy.cz/5906",
+ "signature": "Nová Bystřice 23",
+ "parish": "Nová Bystřice",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Nová Bystřice"
+ ],
+ "place_codes": {
+  "Nová Bystřice": 104973
+ },
+ "order": "by_village",
+ "records": {
+  "O": "1791–1822"
+ },
+ "points": [
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1805,
+   "page": "138",
+   "place": "Nová Bystřice",
+   "by": "upoutnika"
+  }
+ ],
+ "sources": [
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "11942",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/11942",
+ "signature": "Sněžné, kn. 16229, Z 1895–1945",
+ "parish": "Sněžné",
+ "district": "Žďár nad Sázavou",
+ "places": [
+  "Sněžné",
+  "Kadov",
+  "Krátká",
+  "Kuklík",
+  "Líšná",
+  "Milovy",
+  "Blatiny",
+  "Odranec",
+  "Samotín",
+  "Vříšť"
+ ],
+ "place_codes": {
+  "Sněžné": 151459,
+  "Kadov": 61972,
+  "Krátká": 61981,
+  "Kuklík": 76996,
+  "Líšná": 85022,
+  "Milovy": 151432,
+  "Blatiny": 151424,
+  "Odranec": 177466,
+  "Samotín": 61999,
+  "Vříšť": 151467
+ },
+ "order": "by_village",
+ "records": {
+  "Z": "1895–1945"
+ },
+ "points": [
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1899,
+   "page": "2",
+   "place": "Líšná",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1915,
+   "page": "10",
+   "place": "Líšná",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1919,
+   "page": "11",
+   "place": "Líšná",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1901,
+   "page": "3",
+   "place": "Blatiny",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1924,
+   "page": "19",
+   "place": "Blatiny",
+   "by": "upoutnika"
+  }
+ ],
+ "sections": [
+  {
+   "scans": "2–21",
+   "type": "Z",
+   "place": "Sněžné"
+  },
+  {
+   "scans": "22–33",
+   "type": "Z",
+   "place": "Kadov"
+  },
+  {
+   "scans": "34–42",
+   "type": "Z",
+   "place": "Krátká"
+  },
+  {
+   "scans": "43–58",
+   "type": "Z",
+   "place": "Kuklík"
+  },
+  {
+   "scans": "59–69",
+   "type": "Z",
+   "place": "Líšná"
+  },
+  {
+   "scans": "69–72",
+   "type": "Z",
+   "place": "Milovy"
+  },
+  {
+   "scans": "73–87",
+   "type": "Z",
+   "place": "Blatiny"
+  },
+  {
+   "scans": "88–93",
+   "type": "Z",
+   "place": "Odranec"
+  },
+  {
+   "scans": "94–99",
+   "type": "Z",
+   "place": "Samotín"
+  },
+  {
+   "scans": "100–109",
+   "type": "Z",
+   "place": "Vříšť"
+  }
+ ],
+ "notes": [
+  "Osada Novosady (Neustift) je v oddílu Blatiny."
+ ],
+ "sources": [
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
+  }
+ ]
+}

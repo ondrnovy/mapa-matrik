@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a7807278-986c-451b-8961-92393ce39911",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a7807278-986c-451b-8961-92393ce39911",
+ "signature": "1693",
+ "parish": "Pomezí",
+ "district": "Svitavy",
+ "records": {
+  "N": "1759–1784",
+  "O": "1759–1784",
+  "Z": "1759–1784"
+ },
+ "scans": 223,
+ "points": [
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1766,
+   "page": "76",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1777,
+   "page": "183",
+   "by": "upoutnika"
+  }
+ ],
+ "sources": [
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
+  }
+ ]
+}

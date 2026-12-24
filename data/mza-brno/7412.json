@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7412",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7412",
+ "signature": "Sněžné HV, kn. 16778, Z 1792–1819",
+ "parish": "Sněžné (helvetské vyznání)",
+ "district": "Žďár nad Sázavou",
+ "places": [
+  "Sněžné",
+  "Kadov",
+  "Krátká",
+  "Kuklík",
+  "Líšná",
+  "Milovy",
+  "Blatiny",
+  "Odranec",
+  "Samotín",
+  "Vříšť"
+ ],
+ "place_codes": {
+  "Sněžné": 151459,
+  "Kadov": 61972,
+  "Krátká": 61981,
+  "Kuklík": 76996,
+  "Líšná": 85022,
+  "Milovy": 151432,
+  "Blatiny": 151424,
+  "Odranec": 177466,
+  "Samotín": 61999,
+  "Vříšť": 151467
+ },
+ "order": "by_village",
+ "records": {
+  "Z": "1792–1819"
+ },
+ "points": [
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1810,
+   "page": "329",
+   "place": "Blatiny",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1817,
+   "page": "333",
+   "place": "Blatiny",
+   "by": "upoutnika"
+  }
+ ],
+ "sources": [
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
+  }
+ ]
+}

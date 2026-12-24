@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a1d74226-504b-4816-9764-2dc42e64eeec",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a1d74226-504b-4816-9764-2dc42e64eeec",
+ "signature": "2530",
+ "parish": "Ledeč nad Sázavou",
+ "district": "Havlíčkův Brod",
+ "records": {
+  "O": "1807–1853"
+ },
+ "scans": 93,
+ "points": [
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1822,
+   "page": "41",
+   "by": "upoutnika"
+  }
+ ],
+ "sources": [
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "c47259bd-58ba-49be-bd6b-a18d3847e8b3",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c47259bd-58ba-49be-bd6b-a18d3847e8b3",
+ "signature": "M-27 2361",
+ "parish": "Radiměř",
+ "district": "Svitavy",
+ "records": {
+  "N": "1784–1820"
+ },
+ "scans": 281,
+ "points": [
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1803,
+   "page": "149",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1816,
+   "page": "253",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1817,
+   "page": "258",
+   "by": "upoutnika"
+  }
+ ],
+ "sources": [
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
+  }
+ ]
+}

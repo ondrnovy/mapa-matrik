@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "6a3a2bd2-c6b6-47d6-bb4c-db1baf3bec06",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/6a3a2bd2-c6b6-47d6-bb4c-db1baf3bec06",
+ "signature": "167-7243",
+ "parish": "Úpice",
+ "district": "Trutnov",
+ "records": {
+  "N": "1904–1907"
+ },
+ "scans": 208,
+ "points": [
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1905,
+   "page": "105",
+   "by": "upoutnika"
+  }
+ ],
+ "sources": [
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
+  }
+ ]
+}

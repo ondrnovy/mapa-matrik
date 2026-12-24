@@ -7,7 +7,7 @@
  "signature": "167-26",
  "parish": "Úpice",
  "records": {
-  "O": "1757–1760"
+  "O": "1752–1785"
  },
  "points": [
   {
@@ -29,6 +29,20 @@
    "type": "O",
    "year": 1760,
    "by": "schranka"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1765,
+   "page": "fol. 68",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 97,
+   "type": "O",
+   "year": 1770,
+   "page": "fol. 92",
+   "by": "upoutnika"
   }
  ],
  "sources": [
@@ -39,6 +53,12 @@
   {
    "by": "schranka",
    "date": "2026-12-24"
+  },
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
   }
- ]
+ ],
+ "district": "Trutnov",
+ "scans": 141
 }

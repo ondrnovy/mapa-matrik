@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "2874e5a9-73d9-4c55-98d4-0eb580fc1868",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/2874e5a9-73d9-4c55-98d4-0eb580fc1868",
+ "signature": "2501",
+ "parish": "Hněvkovice",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Chotěměřice"
+ ],
+ "place_codes": {
+  "Chotěměřice": 40100
+ },
+ "order": "by_village",
+ "records": {
+  "O": "1787–1835"
+ },
+ "scans": 88,
+ "points": [
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1793,
+   "page": "30",
+   "place": "Chotěměřice",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1822,
+   "page": "35",
+   "place": "Chotěměřice",
+   "by": "upoutnika"
+  }
+ ],
+ "sources": [
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
+  }
+ ]
+}

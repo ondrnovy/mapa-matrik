@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5915",
+ "url": "https://digi.ceskearchivy.cz/5915",
+ "signature": "Nová Bystřice 32",
+ "parish": "Nová Bystřice",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Nová Bystřice"
+ ],
+ "place_codes": {
+  "Nová Bystřice": 104973
+ },
+ "records": {
+  "Z": "1845–1877"
+ },
+ "points": [
+  {
+   "scan": 123,
+   "type": "Z",
+   "year": 1857,
+   "page": "fol. 119",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 154,
+   "type": "Z",
+   "year": 1861,
+   "page": "fol. 151",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 258,
+   "type": "Z",
+   "year": 1874,
+   "page": "fol. 255",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 277,
+   "type": "Z",
+   "year": 1876,
+   "page": "fol. 274",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 281,
+   "type": "Z",
+   "year": 1877,
+   "page": "fol. 278",
+   "by": "upoutnika"
+  }
+ ],
+ "sources": [
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
+  }
+ ]
+}

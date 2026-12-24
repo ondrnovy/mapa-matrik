@@ -11,6 +11,30 @@
  },
  "points": [
   {
+   "scan": 115,
+   "type": "N",
+   "year": 1799,
+   "page": "115",
+   "place": "Pertoltice",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1802,
+   "page": "118",
+   "place": "Pertoltice",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1804,
+   "page": "120",
+   "place": "Pertoltice",
+   "by": "upoutnika"
+  },
+  {
    "scan": 192,
    "type": "N",
    "year": 1814,
@@ -22,6 +46,18 @@
   {
    "by": "matriky-index",
    "date": "2026-11-29"
+  },
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
   }
- ]
+ ],
+ "places": [
+  "Pertoltice"
+ ],
+ "place_codes": {
+  "Pertoltice": 119482
+ },
+ "order": "by_village",
+ "district": "Kutná Hora"
 }

@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5902",
+ "url": "https://digi.ceskearchivy.cz/5902",
+ "signature": "Nová Bystřice 19",
+ "parish": "Nová Bystřice",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Nová Bystřice"
+ ],
+ "place_codes": {
+  "Nová Bystřice": 104973
+ },
+ "records": {
+  "O": "1744–1756",
+  "Z": "1744–1756"
+ },
+ "points": [
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1752,
+   "page": "fol. 202",
+   "by": "upoutnika"
+  }
+ ],
+ "sources": [
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
+  }
+ ]
+}

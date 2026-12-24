@@ -1,0 +1,100 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7491",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7491",
+ "signature": "Žďár – zámek, kn. 16647, Z 1807–1853",
+ "parish": "Žďár – zámek",
+ "district": "Žďár nad Sázavou",
+ "places": [
+  "Zámek Žďár",
+  "Česká Mez",
+  "Světnov",
+  "Cikháj",
+  "Stržanov",
+  "Polnička"
+ ],
+ "place_codes": {
+  "Česká Mez": 146234,
+  "Světnov": 160661,
+  "Cikháj": 160652,
+  "Stržanov": 125521,
+  "Polnička": 125504
+ },
+ "order": "by_village",
+ "records": {
+  "Z": "1807–1853"
+ },
+ "points": [
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1845,
+   "page": "26",
+   "place": "Cikháj",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1846,
+   "page": "27",
+   "place": "Cikháj",
+   "by": "upoutnika"
+  }
+ ],
+ "sections": [
+  {
+   "scans": "1–33",
+   "type": "Z",
+   "place": "Zámek Žďár"
+  },
+  {
+   "scans": "68–68",
+   "type": "Z",
+   "place": "Zámek Žďár"
+  },
+  {
+   "scans": "33–40",
+   "type": "Z",
+   "place": "Česká Mez"
+  },
+  {
+   "scans": "41–49",
+   "type": "Z",
+   "place": "Světnov"
+  },
+  {
+   "scans": "143–166",
+   "type": "Z",
+   "place": "Světnov"
+  },
+  {
+   "scans": "50–67",
+   "type": "Z",
+   "place": "Cikháj"
+  },
+  {
+   "scans": "69–70",
+   "type": "Z",
+   "place": "Stržanov"
+  },
+  {
+   "scans": "122–143",
+   "type": "Z",
+   "place": "Stržanov"
+  },
+  {
+   "scans": "71–121",
+   "type": "Z",
+   "place": "Polnička"
+  }
+ ],
+ "sources": [
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7413",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7413",
+ "signature": "Sněžné HV, kn. 16779, Z 1820–1880",
+ "parish": "Sněžné (helvetské vyznání)",
+ "district": "Žďár nad Sázavou",
+ "places": [
+  "Sněžné",
+  "Kadov",
+  "Krátká",
+  "Kuklík",
+  "Líšná",
+  "Milovy",
+  "Blatiny",
+  "Odranec",
+  "Samotín",
+  "Vříšť"
+ ],
+ "place_codes": {
+  "Sněžné": 151459,
+  "Kadov": 61972,
+  "Krátká": 61981,
+  "Kuklík": 76996,
+  "Líšná": 85022,
+  "Milovy": 151432,
+  "Blatiny": 151424,
+  "Odranec": 177466,
+  "Samotín": 61999,
+  "Vříšť": 151467
+ },
+ "records": {
+  "Z": "1820–1880"
+ },
+ "points": [
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1849,
+   "page": "137",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1852,
+   "page": "155",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1859,
+   "page": "193",
+   "by": "upoutnika"
+  }
+ ],
+ "sources": [
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
+  }
+ ]
+}

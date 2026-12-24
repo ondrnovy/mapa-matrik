@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "c4b79833-dbf9-42b1-89d8-7d9dbc66ea02",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c4b79833-dbf9-42b1-89d8-7d9dbc66ea02",
+ "signature": "2187",
+ "parish": "Luže",
+ "district": "Chrudim",
+ "records": {
+  "N": "1796–1824"
+ },
+ "scans": 140,
+ "points": [
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1808,
+   "by": "upoutnika"
+  }
+ ],
+ "sources": [
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
+  }
+ ]
+}

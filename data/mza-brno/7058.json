@@ -1,0 +1,117 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7058",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7058",
+ "signature": "Sněžné, kn. 16219, O 1751–1815",
+ "parish": "Sněžné",
+ "district": "Žďár nad Sázavou",
+ "places": [
+  "Sněžné",
+  "Kadov",
+  "Krátká",
+  "Kuklík",
+  "Líšná",
+  "Milovy",
+  "Blatiny",
+  "Odranec",
+  "Samotín",
+  "Vříšť"
+ ],
+ "place_codes": {
+  "Sněžné": 151459,
+  "Kadov": 61972,
+  "Krátká": 61981,
+  "Kuklík": 76996,
+  "Líšná": 85022,
+  "Milovy": 151432,
+  "Blatiny": 151424,
+  "Odranec": 177466,
+  "Samotín": 61999,
+  "Vříšť": 151467
+ },
+ "order": "mixed",
+ "records": {
+  "O": "1751–1815"
+ },
+ "points": [
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1778,
+   "page": "58",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 92,
+   "type": "O",
+   "year": 1797,
+   "page": "180",
+   "place": "Blatiny",
+   "by": "upoutnika"
+  }
+ ],
+ "sections": [
+  {
+   "scans": "52–62",
+   "type": "O",
+   "place": "Sněžné"
+  },
+  {
+   "scans": "64–69",
+   "type": "O",
+   "place": "Kadov"
+  },
+  {
+   "scans": "70–74",
+   "type": "O",
+   "place": "Krátká"
+  },
+  {
+   "scans": "75–81",
+   "type": "O",
+   "place": "Kuklík"
+  },
+  {
+   "scans": "82–87",
+   "type": "O",
+   "place": "Líšná"
+  },
+  {
+   "scans": "88–89",
+   "type": "O",
+   "place": "Milovy"
+  },
+  {
+   "scans": "89–94",
+   "type": "O",
+   "place": "Blatiny"
+  },
+  {
+   "scans": "95–99",
+   "type": "O",
+   "place": "Odranec"
+  },
+  {
+   "scans": "100–102",
+   "type": "O",
+   "place": "Samotín"
+  },
+  {
+   "scans": "103–108",
+   "type": "O",
+   "place": "Vříšť"
+  }
+ ],
+ "notes": [
+  "Do roku 1784 všechny obce společně podle data (sn. 14–51), pak oddíly po obcích.",
+  "Osada Novosady (Neustift) je v oddílu Blatiny."
+ ],
+ "sources": [
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
+  }
+ ]
+}

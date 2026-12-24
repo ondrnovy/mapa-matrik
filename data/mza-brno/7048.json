@@ -1,0 +1,145 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7048",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7048",
+ "signature": "Sněžné, kn. 16212, N 1751–1815",
+ "parish": "Sněžné",
+ "district": "Žďár nad Sázavou",
+ "places": [
+  "Sněžné",
+  "Kadov",
+  "Krátká",
+  "Kuklík",
+  "Líšná",
+  "Milovy",
+  "Blatiny",
+  "Odranec",
+  "Samotín",
+  "Vříšť"
+ ],
+ "place_codes": {
+  "Sněžné": 151459,
+  "Kadov": 61972,
+  "Krátká": 61981,
+  "Kuklík": 76996,
+  "Líšná": 85022,
+  "Milovy": 151432,
+  "Blatiny": 151424,
+  "Odranec": 177466,
+  "Samotín": 61999,
+  "Vříšť": 151467
+ },
+ "order": "mixed",
+ "records": {
+  "N": "1751–1815"
+ },
+ "points": [
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1771,
+   "page": "486",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 266,
+   "type": "N",
+   "year": 1804,
+   "page": "565",
+   "place": "Blatiny",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 272,
+   "type": "N",
+   "year": 1813,
+   "place": "Blatiny",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 305,
+   "type": "N",
+   "year": 1796,
+   "place": "Vříšť",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 307,
+   "type": "N",
+   "year": 1798,
+   "place": "Vříšť",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 308,
+   "type": "N",
+   "year": 1800,
+   "place": "Vříšť",
+   "by": "upoutnika"
+  }
+ ],
+ "sections": [
+  {
+   "scans": "140–177",
+   "type": "N",
+   "place": "Sněžné"
+  },
+  {
+   "scans": "177–195",
+   "type": "N",
+   "place": "Kadov"
+  },
+  {
+   "scans": "195–208",
+   "type": "N",
+   "place": "Krátká"
+  },
+  {
+   "scans": "209–232",
+   "type": "N",
+   "place": "Kuklík"
+  },
+  {
+   "scans": "233–251",
+   "type": "N",
+   "place": "Líšná"
+  },
+  {
+   "scans": "252–255",
+   "type": "N",
+   "place": "Milovy"
+  },
+  {
+   "scans": "256–273",
+   "type": "N",
+   "place": "Blatiny"
+  },
+  {
+   "scans": "274–290",
+   "type": "N",
+   "place": "Odranec"
+  },
+  {
+   "scans": "291–300",
+   "type": "N",
+   "place": "Samotín"
+  },
+  {
+   "scans": "300–316",
+   "type": "N",
+   "place": "Vříšť"
+  }
+ ],
+ "notes": [
+  "Do roku 1784 všechny obce společně podle data (sn. 5–139), pak oddíly po obcích.",
+  "Osada Novosady (Neustift) je v oddílu Blatiny."
+ ],
+ "sources": [
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
+  }
+ ]
+}

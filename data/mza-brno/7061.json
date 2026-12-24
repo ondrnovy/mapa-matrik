@@ -1,0 +1,80 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7061",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7061",
+ "signature": "Sněžné, kn. 16222, O 1843–1894",
+ "parish": "Sněžné",
+ "district": "Žďár nad Sázavou",
+ "places": [
+  "Sněžné",
+  "Líšná",
+  "Blatiny"
+ ],
+ "place_codes": {
+  "Sněžné": 151459,
+  "Líšná": 85022,
+  "Blatiny": 151424
+ },
+ "order": "by_village",
+ "records": {
+  "O": "1843–1894"
+ },
+ "points": [
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1875,
+   "page": "33",
+   "place": "Sněžné",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 87,
+   "type": "O",
+   "year": 1845,
+   "page": "2",
+   "place": "Blatiny",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1881,
+   "place": "Blatiny",
+   "by": "upoutnika"
+  }
+ ],
+ "sections": [
+  {
+   "scans": "1–25",
+   "type": "O",
+   "place": "Sněžné"
+  },
+  {
+   "scans": "85–85",
+   "type": "O",
+   "place": "Sněžné"
+  },
+  {
+   "scans": "69–81",
+   "type": "O",
+   "place": "Líšná"
+  },
+  {
+   "scans": "86–103",
+   "type": "O",
+   "place": "Blatiny"
+  }
+ ],
+ "notes": [
+  "Osada Novosady (Neustift) je v oddílu Blatiny."
+ ],
+ "sources": [
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
+  }
+ ]
+}

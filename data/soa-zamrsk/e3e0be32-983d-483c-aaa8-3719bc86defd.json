@@ -7,9 +7,16 @@
  "signature": "Sbírka matrik Východočeského kraje",
  "parish": "Sbírka matrik Východočeského kraje",
  "records": {
-  "N": "1749"
+  "N": "1740–1759"
  },
  "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1740,
+   "page": "fol. 222",
+   "by": "upoutnika"
+  },
   {
    "scan": 71,
    "type": "N",
@@ -21,7 +28,12 @@
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
   }
  ],
- "scans": 223
+ "scans": 223,
+ "district": "Trutnov"
 }

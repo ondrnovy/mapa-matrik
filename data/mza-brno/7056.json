@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7056",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7056",
+ "signature": "Sněžné, kn. 16215, N 1840–1858",
+ "parish": "Sněžné",
+ "district": "Žďár nad Sázavou",
+ "places": [
+  "Líšná",
+  "Blatiny"
+ ],
+ "place_codes": {
+  "Líšná": 85022,
+  "Blatiny": 151424
+ },
+ "order": "by_village",
+ "records": {
+  "N": "1840–1858"
+ },
+ "points": [
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1841,
+   "place": "Líšná",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1843,
+   "page": "9",
+   "place": "Blatiny",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1853,
+   "place": "Blatiny",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1858,
+   "page": "29",
+   "place": "Blatiny",
+   "by": "upoutnika"
+  }
+ ],
+ "sections": [
+  {
+   "scans": "76–88",
+   "type": "N",
+   "place": "Líšná"
+  }
+ ],
+ "sources": [
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
+  }
+ ]
+}

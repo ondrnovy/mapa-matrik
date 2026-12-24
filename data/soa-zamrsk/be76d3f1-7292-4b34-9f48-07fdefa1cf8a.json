@@ -1,0 +1,74 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "be76d3f1-7292-4b34-9f48-07fdefa1cf8a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/be76d3f1-7292-4b34-9f48-07fdefa1cf8a",
+ "signature": "41-6207",
+ "parish": "Hněvčeves",
+ "district": "Hradec Králové",
+ "places": [
+  "Cerekvice nad Bystřicí"
+ ],
+ "order": "by_village",
+ "records": {
+  "Z": "1850–1900"
+ },
+ "scans": 274,
+ "points": [
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1852,
+   "page": "152",
+   "place": "Cerekvice nad Bystřicí",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1853,
+   "page": "153",
+   "place": "Cerekvice nad Bystřicí",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1856,
+   "page": "159",
+   "place": "Cerekvice nad Bystřicí",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1858,
+   "page": "164",
+   "place": "Cerekvice nad Bystřicí",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1859,
+   "page": "167",
+   "place": "Cerekvice nad Bystřicí",
+   "by": "upoutnika"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1862,
+   "page": "172",
+   "place": "Cerekvice nad Bystřicí",
+   "by": "upoutnika"
+  }
+ ],
+ "sources": [
+  {
+   "by": "upoutnika",
+   "date": "2026-12-24"
+  }
+ ]
+}
