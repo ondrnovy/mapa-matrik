@@ -1,0 +1,81 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "02a460fe-2d9c-4def-9800-1b974c2f7209",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/02a460fe-2d9c-4def-9800-1b974c2f7209",
+ "signature": "168-2804",
+ "parish": "Vamberk",
+ "district": "Rychnov nad Kněžnou",
+ "places": [
+  "Jahodov",
+  "Lupenice",
+  "Merklovice",
+  "Peklo",
+  "Roveň",
+  "Vamberk",
+  "Podřezov",
+  "Zářečí"
+ ],
+ "place_codes": {
+  "Jahodov": 142034,
+  "Lupenice": 89095,
+  "Merklovice": 93203,
+  "Peklo": 118877,
+  "Roveň": 142042,
+  "Vamberk": 176788
+ },
+ "records": {
+  "iO": "1784–1814"
+ },
+ "scans": 9,
+ "language": "němčina",
+ "points": [
+  {
+   "scan": 4,
+   "type": "iO",
+   "letters": "A–D",
+   "by": "patekova"
+  },
+  {
+   "scan": 5,
+   "type": "iO",
+   "letters": "D–J",
+   "by": "patekova"
+  },
+  {
+   "scan": 6,
+   "type": "iO",
+   "letters": "J–M",
+   "by": "patekova"
+  },
+  {
+   "scan": 7,
+   "type": "iO",
+   "letters": "M–S",
+   "by": "patekova"
+  },
+  {
+   "scan": 8,
+   "type": "iO",
+   "letters": "S–W",
+   "by": "patekova"
+  },
+  {
+   "scan": 9,
+   "type": "iO",
+   "letters": "W–Z",
+   "by": "patekova"
+  }
+ ],
+ "notes": [
+  "Rejstřík ženichů ke knize sign. 168-11, uvnitř písmene po vsích; odkazuje na stranu oddílu vsi.",
+  "Datum v rejstříku se někdy liší od knihy o den, měsíc nebo rok."
+ ],
+ "sources": [
+  {
+   "by": "patekova",
+   "date": "2026-12-24"
+  }
+ ]
+}

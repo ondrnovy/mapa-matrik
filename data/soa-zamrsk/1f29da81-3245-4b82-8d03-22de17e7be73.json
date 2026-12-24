@@ -13,7 +13,9 @@
   "Merklovice",
   "Peklo",
   "Roveň",
-  "Vamberk"
+  "Vamberk",
+  "Podřezov",
+  "Zářečí"
  ],
  "place_codes": {
   "Jahodov": 142034,
@@ -26,6 +28,14 @@
  "records": {
   "O": "1784–1814"
  },
+ "scans": 57,
+ "language": "čeština",
+ "order": "by_village",
+ "index": {
+  "volume": "soa-zamrsk/02a460fe-2d9c-4def-9800-1b974c2f7209",
+  "by": "groom",
+  "refers_to": "page"
+ },
  "points": [
   {
    "scan": 6,
@@ -35,10 +45,76 @@
    "by": "patekova"
   }
  ],
+ "sections": [
+  {
+   "scans": "4–6",
+   "type": "O",
+   "place": "Jahodov",
+   "years": "1784–1810"
+  },
+  {
+   "scans": "5–9",
+   "type": "O",
+   "years": "1812–1814"
+  },
+  {
+   "scans": "10–13",
+   "type": "O",
+   "place": "Lupenice",
+   "years": "1784–1811"
+  },
+  {
+   "scans": "14–21",
+   "type": "O",
+   "place": "Merklovice",
+   "years": "1784–1811"
+  },
+  {
+   "scans": "21–27",
+   "type": "O",
+   "place": "Peklo",
+   "years": "1784–1811"
+  },
+  {
+   "scans": "28–30",
+   "type": "O",
+   "place": "Podřezov",
+   "years": "1785–1810"
+  },
+  {
+   "scans": "30–34",
+   "type": "O",
+   "place": "Roveň",
+   "years": "1785–1811"
+  },
+  {
+   "scans": "35–54",
+   "type": "O",
+   "place": "Vamberk",
+   "years": "1784–1811"
+  },
+  {
+   "scans": "55–56",
+   "type": "O",
+   "place": "Zářečí",
+   "years": "1784–1811"
+  }
+ ],
+ "notes": [
+  "Každá ves má vlastní oddíl s vlastním číslováním folií a stran od 1.",
+  "Od ledna 1812 do února 1814 je v oddílu Jahodov zapsaná celá farnost (sn. 5 vpravo až 9).",
+  "Snímky 5 a 6 jsou táž dvoustrana; na sn. 5 zakrývá část zápisů přilepený lístek, na sn. 6 je odklopený.",
+  "Prázdné strany: 10 vlevo, 14 vlevo, 28 vlevo, 35 vlevo, 54 vpravo, 55 vlevo, 56 vpravo.",
+  "Soupis folií na sn. 57 neodpovídá dnešnímu rozsahu knihy."
+ ],
  "sources": [
   {
    "by": "patekova",
    "date": "2026-12-20"
+  },
+  {
+   "by": "patekova",
+   "date": "2026-12-24"
   }
  ]
 }
