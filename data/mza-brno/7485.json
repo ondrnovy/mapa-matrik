@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7485",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7485",
+ "signature": "Žďár-zámek, kn. 16642, O 1807–1853",
+ "parish": "Žďár-zámek",
+ "records": {
+  "O": "1807–1853"
+ },
+ "points": [
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1824,
+   "page": "18–19",
+   "place": "Světnov",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "places": [
+  "Světnov",
+  "Polnička",
+  "Stržanov"
+ ],
+ "place_codes": {
+  "Světnov": 160661,
+  "Polnička": 125504,
+  "Stržanov": 125521
+ }
+}

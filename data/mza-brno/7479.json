@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7479",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7479",
+ "signature": "Žďár-zámek, kn. 16634, N 1784–1806",
+ "parish": "Žďár-zámek",
+ "records": {
+  "N": "1784–1806"
+ },
+ "points": [
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1794,
+   "place": "Světnov",
+   "by": "schranka"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1795,
+   "place": "Světnov",
+   "by": "schranka"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1797,
+   "year_to": 1798,
+   "place": "Světnov",
+   "by": "schranka"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1802,
+   "year_to": 1803,
+   "place": "Světnov",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "places": [
+  "Světnov"
+ ],
+ "place_codes": {
+  "Světnov": 160661
+ }
+}
