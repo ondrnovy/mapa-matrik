@@ -28,6 +28,8 @@
   "Z": "1751–1784",
   "O": "1751–1784"
  },
+ "scans": 250,
+ "language": "latina",
  "points": [
   {
    "scan": 14,
@@ -114,10 +116,26 @@
    "by": "patekova"
   }
  ],
+ "sections": [
+  {
+   "scans": "196–250",
+   "type": "Z",
+   "years": "1751–1784"
+  }
+ ],
+ "notes": [
+  "Oddíl zemřelých: sn. 196 vpravo až 250 vlevo, chronologicky pro celou farnost, do 24. 4. 1784.",
+  "Zemřelí: bez zápisů IV/1766, IX/1768 a 24. 4. – 23. 6. 1783; u ledna 1757 stojí „Vacat“.",
+  "Zemřelí 1781–1784 (sn. 246–250) jsou podle poznámky faráře na sn. 246 vlevo zpětný opis z jiné knihy."
+ ],
  "sources": [
   {
    "by": "patekova",
    "date": "2026-12-20"
+  },
+  {
+   "by": "patekova",
+   "date": "2026-12-24"
   }
  ]
 }
