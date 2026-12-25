@@ -9,7 +9,7 @@ import time
 import urllib.error
 import urllib.request
 
-from mapa import file_id, in_district, load, mark_verified, norm, place_names, slug, WEB
+from mapa import file_id, in_district, load, mark_verified, norm, parish_matches, place_names, slug, WEB
 
 CACHE = pathlib.Path(os.environ.get("MAPA_MATRIK_CACHE", pathlib.Path.home() / ".cache" / "mapa-matrik" / "web"))
 TTL = 24 * 3600
@@ -39,13 +39,16 @@ class Local:
         return list(vols.values())
 
     def volumes(self, place, okres=None):
-        """Knihy obce (název, jiný název, nebo kód části obce RÚIAN), volitelně jen v okrese."""
+        """Knihy obce (název, jiný název, nebo kód části obce RÚIAN), volitelně jen v okrese.
+        Za nimi knihy bez vyplněných obcí, které obci odpovídají názvem fary."""
         vols = self._with_pending()
+        by_parish = []
         if str(place or "").isdigit():
             vols = [v for v in vols if int(place) in (v.get("place_codes") or {}).values()]
         elif place:
+            by_parish = [v for v in vols if parish_matches(v, place, okres)]
             vols = [v for v in vols if slug(place) in [slug(p) for p in place_names(v)]]
-        return [v for v in vols if in_district(v, place, okres)]
+        return [v for v in vols if in_district(v, place, okres)] + by_parish
 
     def volume(self, archive, portal_id):
         import body
