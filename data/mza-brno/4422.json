@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4422",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4422",
+ "signature": "Otrokovice, kn. 4502, O 1786–1850",
+ "parish": "Otrokovice",
+ "district": "Zlín",
+ "places": [
+  "Otrokovice"
+ ],
+ "place_codes": {
+  "Otrokovice": 412180
+ },
+ "records": {
+  "O": "1786–1850",
+  "iO": "1786–1850"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1795,
+   "months": "X",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1828,
+   "months": "I",
+   "by": "FiikCz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "FiikCz",
+   "date": "2026-12-25"
+  }
+ ]
+}

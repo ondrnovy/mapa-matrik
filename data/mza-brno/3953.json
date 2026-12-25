@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3953",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3953",
+ "signature": "Malenovice, kn. 4132, O 1752–1783",
+ "parish": "Malenovice",
+ "district": "Zlín",
+ "places": [
+  "Malenovice",
+  "Tečovice",
+  "Chlum",
+  "Lhotka"
+ ],
+ "place_codes": {
+  "Malenovice": 412236,
+  "Tečovice": 36021
+ },
+ "records": {
+  "O": "1752–1783"
+ },
+ "points": [
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1775,
+   "months": "X",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1780,
+   "months": "VI",
+   "by": "FiikCz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "FiikCz",
+   "date": "2026-12-25"
+  }
+ ]
+}

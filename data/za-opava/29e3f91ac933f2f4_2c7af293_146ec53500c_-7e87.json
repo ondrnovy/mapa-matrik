@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:2c7af293:146ec53500c:-7e87",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:2c7af293:146ec53500c:-7e87",
+ "signature": "VK IV 39",
+ "parish": "Lidečko",
+ "district": "Vsetín",
+ "places": [
+  "Lidečko"
+ ],
+ "place_codes": {
+  "Lidečko": 83674
+ },
+ "records": {
+  "Z": "1902–1949",
+  "iZ": "1902–1949"
+ },
+ "index": {
+  "scans": "162–182"
+ },
+ "points": [
+  {
+   "scan": 161,
+   "type": "Z",
+   "year": 1949,
+   "months": "XI",
+   "by": "FiikCz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "FiikCz",
+   "date": "2026-12-25"
+  }
+ ]
+}

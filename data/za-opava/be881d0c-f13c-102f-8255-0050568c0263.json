@@ -1,0 +1,81 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be881d0c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be881d0c-f13c-102f-8255-0050568c0263",
+ "signature": "VK IV 18",
+ "parish": "Lidečko",
+ "district": "Vsetín",
+ "places": [
+  "Pulčín"
+ ],
+ "place_codes": {
+  "Pulčín": 136786
+ },
+ "records": {
+  "N": "1868–1882",
+  "O": "1868–1882",
+  "Z": "1868–1882",
+  "iN": "1868–1882",
+  "iO": "1868–1882",
+  "iZ": "1868–1882"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1874,
+   "months": "I",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1876,
+   "months": "I",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1878,
+   "months": "II",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1882,
+   "months": "VI",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1869,
+   "months": "II",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1873,
+   "months": "VIII",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1880,
+   "months": "VIII",
+   "by": "FiikCz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "FiikCz",
+   "date": "2026-12-25"
+  }
+ ]
+}

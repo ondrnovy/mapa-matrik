@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8325",
+ "url": "https://digi.ceskearchivy.cz/8325",
+ "signature": "Vitějovice, kniha 10, NOZ 1785–1830",
+ "parish": "Vitějovice",
+ "district": "Prachatice",
+ "places": [
+  "Hracholusky"
+ ],
+ "place_codes": {
+  "Hracholusky": 47601
+ },
+ "records": {
+  "N": "1785–1830",
+  "O": "1785–1830",
+  "Z": "1785–1830"
+ },
+ "points": [
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1801,
+   "months": "XI",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1803,
+   "months": "VII",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1793,
+   "months": "XI",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1795,
+   "months": "XI",
+   "by": "FiikCz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "FiikCz",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be88112c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be88112c-f13c-102f-8255-0050568c0263",
+ "signature": "VK III 1",
+ "parish": "Francova Lhota",
+ "district": "Vsetín",
+ "places": [
+  "Francova Lhota",
+  "Valašská Senice"
+ ],
+ "place_codes": {
+  "Francova Lhota": 34584,
+  "Valašská Senice": 176290
+ },
+ "records": {
+  "N": "1787–1854"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1789,
+   "months": "VIII",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1795,
+   "months": "XI",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1806,
+   "months": "X",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1829,
+   "by": "FiikCz"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1836,
+   "months": "V",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1839,
+   "by": "FiikCz"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1839,
+   "by": "FiikCz"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1839,
+   "months": "IX–XI",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 327,
+   "type": "N",
+   "year": 1836,
+   "months": "IX",
+   "by": "FiikCz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "FiikCz",
+   "date": "2026-12-25"
+  }
+ ]
+}

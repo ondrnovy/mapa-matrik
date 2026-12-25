@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4314",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4314",
+ "signature": "Napajedla, kn. 4436, N 1786–1838",
+ "parish": "Napajedla",
+ "district": "Zlín",
+ "places": [
+  "Kvítkovice"
+ ],
+ "place_codes": {
+  "Kvítkovice": 116769
+ },
+ "records": {
+  "N": "1786–1838",
+  "iN": "1786–1838"
+ },
+ "points": [
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1838,
+   "months": "V",
+   "by": "FiikCz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "FiikCz",
+   "date": "2026-12-25"
+  }
+ ]
+}

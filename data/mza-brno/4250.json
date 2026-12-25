@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4250",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4250",
+ "signature": "Mysločovice, kn. 4386, N 1784–1825",
+ "parish": "Mysločovice",
+ "district": "Zlín",
+ "places": [
+  "Sazovice"
+ ],
+ "place_codes": {},
+ "records": {
+  "N": "1784–1825",
+  "iN": "1784–1825"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1789,
+   "months": "X",
+   "by": "FiikCz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "FiikCz",
+   "date": "2026-12-25"
+  }
+ ]
+}

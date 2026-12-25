@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:2c7af293:146ec53500c:-7e8e",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:2c7af293:146ec53500c:-7e8e",
+ "signature": "VK IV 32",
+ "parish": "Lidečko",
+ "district": "Vsetín",
+ "places": [
+  "Horní Lideč"
+ ],
+ "place_codes": {
+  "Horní Lideč": 43354
+ },
+ "records": {
+  "Z": "1902–1949",
+  "iZ": "1902–1949"
+ },
+ "index": {
+  "scans": "76–84"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1903,
+   "months": "V",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1926,
+   "months": "XI",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1933,
+   "months": "VII",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1934,
+   "months": "II",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1945,
+   "months": "I",
+   "by": "FiikCz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "FiikCz",
+   "date": "2026-12-25"
+  }
+ ]
+}

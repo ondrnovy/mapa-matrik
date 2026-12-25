@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3064",
+ "url": "https://digi.ceskearchivy.cz/3064",
+ "signature": "Čkyně, kniha 13, O 1821–1863",
+ "parish": "Čkyně",
+ "district": "Prachatice",
+ "places": [
+  "Čkyně",
+  "Dolany",
+  "Horosedly",
+  "Předenice",
+  "Záhoří"
+ ],
+ "place_codes": {
+  "Čkyně": 24210,
+  "Horosedly": 24244
+ },
+ "records": {
+  "O": "1821–1863"
+ },
+ "points": [
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1839,
+   "months": "IX",
+   "by": "FiikCz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "FiikCz",
+   "date": "2026-12-25"
+  }
+ ]
+}

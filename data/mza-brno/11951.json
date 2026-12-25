@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "11951",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/11951",
+ "signature": "Napajedla, kn. 4466, Z 1857–1946",
+ "parish": "Napajedla",
+ "district": "Zlín",
+ "places": [
+  "Kvítkovice"
+ ],
+ "place_codes": {
+  "Kvítkovice": 116769
+ },
+ "records": {
+  "Z": "1857–1946",
+  "iZ": "1857–1946"
+ },
+ "points": [
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1895,
+   "months": "V",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1899,
+   "months": "IV",
+   "by": "FiikCz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "FiikCz",
+   "date": "2026-12-25"
+  }
+ ]
+}

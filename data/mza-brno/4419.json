@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4419",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4419",
+ "signature": "Otrokovice, kn. 4498, N 1825–1867",
+ "parish": "Otrokovice",
+ "district": "Zlín",
+ "places": [
+  "Otrokovice"
+ ],
+ "place_codes": {
+  "Otrokovice": 412180
+ },
+ "records": {
+  "N": "1825–1867",
+  "iN": "1825–1867"
+ },
+ "points": [
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1842,
+   "months": "IX",
+   "by": "FiikCz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "FiikCz",
+   "date": "2026-12-25"
+  }
+ ]
+}

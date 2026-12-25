@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8f0860-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8f0860-f13c-102f-8255-0050568c0263",
+ "signature": "VK III 9",
+ "parish": "Francova Lhota",
+ "district": "Vsetín",
+ "places": [
+  "Francova Lhota",
+  "Valašská Senice"
+ ],
+ "place_codes": {
+  "Francova Lhota": 34584,
+  "Valašská Senice": 176290
+ },
+ "records": {
+  "Z": "1864–1919",
+  "iZ": "1864–1919"
+ },
+ "points": [
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1882,
+   "months": "I",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1917,
+   "months": "XII",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 238,
+   "type": "Z",
+   "year": 1875,
+   "months": "XII",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 284,
+   "type": "Z",
+   "year": 1898,
+   "months": "V",
+   "by": "FiikCz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "FiikCz",
+   "date": "2026-12-25"
+  }
+ ]
+}

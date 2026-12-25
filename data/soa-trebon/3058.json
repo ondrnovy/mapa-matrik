@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3058",
+ "url": "https://digi.ceskearchivy.cz/3058",
+ "signature": "Čkyně, kniha 7, NZ 1787–1821",
+ "parish": "Čkyně",
+ "district": "Prachatice",
+ "places": [
+  "Předenice"
+ ],
+ "place_codes": {},
+ "records": {
+  "N": "1787–1821",
+  "Z": "1787–1821"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1819,
+   "months": "V",
+   "by": "FiikCz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "FiikCz",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3950",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3950",
+ "signature": "Malenovice, kn. 4125, N 1784–1886",
+ "parish": "Malenovice",
+ "district": "Zlín",
+ "places": [
+  "Chlum",
+  "Lhotka"
+ ],
+ "place_codes": {},
+ "records": {
+  "N": "1784–1886",
+  "iN": "1784–1886"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1794,
+   "months": "III",
+   "by": "FiikCz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "FiikCz",
+   "date": "2026-12-25"
+  }
+ ]
+}

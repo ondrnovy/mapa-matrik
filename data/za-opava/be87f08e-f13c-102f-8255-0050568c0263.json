@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be87f08e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be87f08e-f13c-102f-8255-0050568c0263",
+ "signature": "Vs V 2",
+ "parish": "Liptál",
+ "district": "Vsetín",
+ "places": [
+  "Liptál",
+  "Lhota u Vsetína",
+  "Seninka",
+  "Rokytnice"
+ ],
+ "place_codes": {
+  "Liptál": 84760,
+  "Lhota u Vsetína": 81248,
+  "Seninka": 147486,
+  "Rokytnice": 186953
+ },
+ "records": {
+  "N": "1760–1784",
+  "O": "1760–1784",
+  "Z": "1760–1784"
+ },
+ "points": [
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1775,
+   "months": "I",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1777,
+   "months": "VI",
+   "by": "FiikCz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "FiikCz",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3957",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3957",
+ "signature": "Malenovice, kn. 4142, O 1784–1888",
+ "parish": "Malenovice",
+ "district": "Zlín",
+ "places": [
+  "Tečovice"
+ ],
+ "place_codes": {
+  "Tečovice": 36021
+ },
+ "records": {
+  "O": "1784–1888",
+  "iO": "1784–1888"
+ },
+ "index": {
+  "scans": "88–92"
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1819,
+   "months": "VIII",
+   "by": "FiikCz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "FiikCz",
+   "date": "2026-12-25"
+  }
+ ]
+}

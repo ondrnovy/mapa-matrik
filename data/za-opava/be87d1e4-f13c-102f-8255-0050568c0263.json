@@ -11,17 +11,63 @@
  },
  "points": [
   {
+   "scan": 40,
+   "type": "N",
+   "year": 1730,
+   "months": "II",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1735,
+   "months": "IV",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1737,
+   "months": "X",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1741,
+   "months": "VI",
+   "by": "FiikCz"
+  },
+  {
    "scan": 208,
    "type": "N",
    "year": 1750,
    "months": "X",
    "by": "matriky-index"
+  },
+  {
+   "scan": 274,
+   "type": "N",
+   "year": 1751,
+   "months": "VIII",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 278,
+   "type": "N",
+   "year": 1752,
+   "months": "I",
+   "by": "FiikCz"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "FiikCz",
+   "date": "2026-12-25"
   }
  ]
 }

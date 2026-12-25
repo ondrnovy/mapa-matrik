@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8329",
+ "url": "https://digi.ceskearchivy.cz/8329",
+ "signature": "Vitějovice, kniha 14, Z 1829–1881",
+ "parish": "Vitějovice",
+ "district": "Prachatice",
+ "places": [
+  "Hracholusky"
+ ],
+ "place_codes": {
+  "Hracholusky": 47601
+ },
+ "records": {
+  "Z": "1829–1881"
+ },
+ "points": [
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1874,
+   "months": "V",
+   "by": "FiikCz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "FiikCz",
+   "date": "2026-12-25"
+  }
+ ]
+}

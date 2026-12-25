@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6657",
+ "url": "https://digi.ceskearchivy.cz/6657",
+ "signature": "Prachatice, kniha 21, N 1785–1895",
+ "parish": "Prachatice",
+ "district": "Prachatice",
+ "places": [
+  "Bělč"
+ ],
+ "place_codes": {},
+ "records": {
+  "N": "1785–1895"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1789,
+   "months": "XI",
+   "by": "FiikCz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "FiikCz",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:2c7af293:146ec53500c:-7e83",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:2c7af293:146ec53500c:-7e83",
+ "signature": "VK IV 43",
+ "parish": "Lidečko",
+ "district": "Vsetín",
+ "places": [
+  "Pulčín"
+ ],
+ "place_codes": {
+  "Pulčín": 136786
+ },
+ "records": {
+  "Z": "1902–1949",
+  "iZ": "1902–1949"
+ },
+ "index": {
+  "scans": "53–64"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1905,
+   "months": "VII",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1913,
+   "months": "XI",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1917,
+   "months": "IV",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1918,
+   "months": "X",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1920,
+   "months": "X",
+   "by": "FiikCz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "FiikCz",
+   "date": "2026-12-25"
+  }
+ ]
+}

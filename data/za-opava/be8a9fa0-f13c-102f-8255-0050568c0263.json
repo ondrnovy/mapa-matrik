@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8a9fa0-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8a9fa0-f13c-102f-8255-0050568c0263",
+ "signature": "ČV VI 2",
+ "parish": "Liptál (evang. h. v.)",
+ "district": "Vsetín",
+ "places": [
+  "Liptál",
+  "Lhota u Vsetína",
+  "Seninka",
+  "Lužná",
+  "Jasenná",
+  "Prlov"
+ ],
+ "place_codes": {
+  "Liptál": 84760,
+  "Lhota u Vsetína": 81248,
+  "Seninka": 147486,
+  "Lužná": 89419,
+  "Jasenná": 57681,
+  "Prlov": 133086
+ },
+ "records": {
+  "N": "1791–1816"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 188,
+   "type": "N",
+   "year": 1800,
+   "months": "III",
+   "by": "FiikCz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "FiikCz",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8327",
+ "url": "https://digi.ceskearchivy.cz/8327",
+ "signature": "Vitějovice, kniha 12, O 1829–1877",
+ "parish": "Vitějovice",
+ "district": "Prachatice",
+ "places": [
+  "Hracholusky"
+ ],
+ "place_codes": {
+  "Hracholusky": 47601
+ },
+ "records": {
+  "O": "1829–1877"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1839,
+   "months": "VII",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1849,
+   "by": "FiikCz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "FiikCz",
+   "date": "2026-12-25"
+  }
+ ]
+}

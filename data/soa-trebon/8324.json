@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8324",
+ "url": "https://digi.ceskearchivy.cz/8324",
+ "signature": "Vitějovice, kniha 9, Z 1880–1929",
+ "parish": "Vitějovice",
+ "district": "Prachatice",
+ "places": [
+  "Vitějovice"
+ ],
+ "place_codes": {
+  "Vitějovice": 182672
+ },
+ "records": {
+  "Z": "1880–1929"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1883,
+   "months": "VI",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1901,
+   "months": "II",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1902,
+   "months": "II",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1906,
+   "months": "VIII",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1915,
+   "months": "VIII",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1926,
+   "months": "XII",
+   "by": "FiikCz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "FiikCz",
+   "date": "2026-12-25"
+  }
+ ]
+}

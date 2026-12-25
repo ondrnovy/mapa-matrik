@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4275",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4275",
+ "signature": "Mysločovice, kn. 4405, O 1784–1825",
+ "parish": "Mysločovice",
+ "district": "Zlín",
+ "places": [
+  "Sazovice"
+ ],
+ "place_codes": {},
+ "records": {
+  "O": "1784–1825",
+  "iO": "1784–1825"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1813,
+   "months": "II",
+   "by": "FiikCz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "FiikCz",
+   "date": "2026-12-25"
+  }
+ ]
+}

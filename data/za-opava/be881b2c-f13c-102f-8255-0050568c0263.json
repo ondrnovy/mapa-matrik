@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be881b2c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be881b2c-f13c-102f-8255-0050568c0263",
+ "signature": "VK IV 14",
+ "parish": "Lidečko",
+ "district": "Vsetín",
+ "places": [
+  "Lidečko"
+ ],
+ "place_codes": {
+  "Lidečko": 83674
+ },
+ "records": {
+  "N": "1867–1882",
+  "O": "1867–1882",
+  "Z": "1867–1882",
+  "iN": "1867–1882",
+  "iO": "1867–1882",
+  "iZ": "1867–1882"
+ },
+ "points": [
+  {
+   "scan": 227,
+   "type": "Z",
+   "year": 1875,
+   "months": "V",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 235,
+   "type": "Z",
+   "year": 1877,
+   "months": "X",
+   "by": "FiikCz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "FiikCz",
+   "date": "2026-12-25"
+  }
+ ]
+}

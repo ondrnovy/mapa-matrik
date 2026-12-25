@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:2c7af293:146ec53500c:-7e93",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:2c7af293:146ec53500c:-7e93",
+ "signature": "VK III 15",
+ "parish": "Valašská Senice",
+ "district": "Vsetín",
+ "places": [
+  "Francova Lhota",
+  "Valašská Senice"
+ ],
+ "place_codes": {
+  "Francova Lhota": 34584,
+  "Valašská Senice": 176290
+ },
+ "records": {
+  "Z": "1920–1949",
+  "iZ": "1920–1949"
+ },
+ "points": [
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1932,
+   "months": "XI",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1940,
+   "months": "VII",
+   "by": "FiikCz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "FiikCz",
+   "date": "2026-12-25"
+  }
+ ]
+}
