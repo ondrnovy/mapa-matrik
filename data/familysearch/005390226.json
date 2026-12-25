@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005390226",
+ "url": "https://www.familysearch.org/search/film/005390226",
+ "signature": "FamilySearch DGS 005390226 (Třinec, inv. č. 2953)",
+ "parish": "Třinec",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Třinec"
+ ],
+ "records": {
+  "N": "1784–1855"
+ },
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (originál ZA Opava).",
+  "FamilySearch má u snímků jmenný index."
+ ],
+ "scans": 108,
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1786,
+   "year_to": 1787,
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-25"
+  }
+ ]
+}

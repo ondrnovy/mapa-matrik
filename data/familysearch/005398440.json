@@ -1,0 +1,197 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005398440",
+ "url": "https://www.familysearch.org/search/film/005398440",
+ "signature": "FamilySearch DGS 005398440 (Komorní Lhotka ev., ET III 2)",
+ "parish": "Komorní Lhotka (evang.)",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Komorní Lhotka",
+  "Dolní Tošanovice",
+  "Horní Tošanovice",
+  "Smilovice",
+  "Hnojník",
+  "Řeka",
+  "Guty",
+  "Lískovec"
+ ],
+ "place_codes": {
+  "Komorní Lhotka": 68811,
+  "Dolní Tošanovice": 30236,
+  "Horní Tošanovice": 44466,
+  "Smilovice": 151041,
+  "Hnojník": 40193,
+  "Řeka": 145050,
+  "Guty": 36293,
+  "Lískovec": 84891
+ },
+ "records": {
+  "N": "1812–1848"
+ },
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (originál ZA Opava).",
+  "Snímek FamilySearch ≈ snímek ZA Opava + 1. FamilySearch má u snímků jmenný index."
+ ],
+ "scans": 275,
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1812,
+   "months": "IV",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1819,
+   "months": "VII",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1819,
+   "months": "VIII–X",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1820,
+   "months": "I–III",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1820,
+   "months": "XI–I",
+   "year_to": 1821,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1821,
+   "months": "IV–VI",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1821,
+   "months": "VI–VIII",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1822,
+   "months": "I–II",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1822,
+   "months": "VI–IX",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1822,
+   "months": "XI–I",
+   "year_to": 1823,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1823,
+   "months": "III–V",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1823,
+   "months": "V–VIII",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1823,
+   "months": "XII–II",
+   "year_to": 1824,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1824,
+   "months": "V–VII",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1824,
+   "months": "VIII–IX",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1825,
+   "months": "I–IV",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1825,
+   "months": "IV–VI",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1825,
+   "months": "XI–I",
+   "year_to": 1826,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1826,
+   "months": "V–VII",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1827,
+   "months": "I–II",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1827,
+   "months": "VI–VIII",
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-25"
+  }
+ ]
+}

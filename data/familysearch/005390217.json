@@ -1,0 +1,698 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005390217",
+ "url": "https://www.familysearch.org/search/film/005390217",
+ "signature": "FamilySearch DGS 005390217 (Střítež, inv. č. 2946)",
+ "parish": "Střítež",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Střítež",
+  "Ropice",
+  "Konská",
+  "Guty",
+  "Smilovice",
+  "Dolní Žukov",
+  "Nebory",
+  "Oldřichovice",
+  "Tyra",
+  "Rakovec",
+  "Řeka"
+ ],
+ "place_codes": {
+  "Střítež": 157937,
+  "Ropice": 141160,
+  "Konská": 171018,
+  "Guty": 36293,
+  "Smilovice": 151041,
+  "Nebory": 101796,
+  "Oldřichovice": 110035,
+  "Tyra": 172448,
+  "Řeka": 145050
+ },
+ "records": {
+  "O": "1725–1784"
+ },
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (originál ZA Opava).",
+  "Na FamilySearch chybně nazváno „Burials 1724–1784“ – jsou to oddaní.",
+  "Od IX/1749 jsou u obou snoubenců uvedeni rodiče."
+ ],
+ "scans": 251,
+ "points": [
+  {
+   "scan": 3,
+   "type": "title",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1725,
+   "months": "I–IV",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1725,
+   "months": "IV–X",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1725,
+   "months": "X–I",
+   "year_to": 1726,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1726,
+   "months": "I–VIII",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1726,
+   "months": "VIII–I",
+   "year_to": 1727,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1727,
+   "months": "I–IX",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1727,
+   "months": "X–I",
+   "year_to": 1728,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1728,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1729,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1730,
+   "months": "I",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1730,
+   "months": "X",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1731,
+   "months": "V",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1732,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1733,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1734,
+   "months": "I",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1735,
+   "months": "I",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1736,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1737,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1738,
+   "months": "I",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1739,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1740,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1741,
+   "months": "I",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1742,
+   "months": "I",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1743,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1744,
+   "months": "I",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1745,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1746,
+   "months": "I",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1747,
+   "months": "I",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1747,
+   "months": "X–XII",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1748,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1748,
+   "year_to": 1749,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1749,
+   "months": "IX–X",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1749,
+   "months": "X–XI",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1749,
+   "months": "XI–I",
+   "year_to": 1750,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1750,
+   "months": "I–V",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1750,
+   "months": "VI–X",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1750,
+   "months": "XI",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1751,
+   "months": "I",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1751,
+   "months": "II–V",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1751,
+   "months": "VI–VIII",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1751,
+   "months": "IX–X",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1751,
+   "months": "X",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1751,
+   "months": "XI",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1752,
+   "months": "I",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1752,
+   "months": "II–IV",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 68,
+   "type": "O",
+   "year": 1752,
+   "months": "V–VI",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1752,
+   "months": "VII–X",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1752,
+   "months": "X",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1752,
+   "months": "XI",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1753,
+   "months": "I–II",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 76,
+   "type": "O",
+   "year": 1753,
+   "months": "V",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1753,
+   "months": "VII",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1753,
+   "months": "VIII–IX",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1753,
+   "months": "X",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 81,
+   "type": "O",
+   "year": 1753,
+   "months": "XI",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1754,
+   "months": "I–II",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1754,
+   "months": "VI–VIII",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 87,
+   "type": "O",
+   "year": 1754,
+   "months": "IX–X",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1754,
+   "months": "X–XI",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1754,
+   "months": "XI",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 91,
+   "type": "O",
+   "year": 1755,
+   "months": "I",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 92,
+   "type": "O",
+   "year": 1755,
+   "months": "II–VI",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 93,
+   "type": "O",
+   "year": 1755,
+   "months": "VII",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1755,
+   "months": "VIII–X",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 95,
+   "type": "O",
+   "year": 1755,
+   "months": "X",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 96,
+   "type": "O",
+   "year": 1755,
+   "months": "XI",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 99,
+   "type": "O",
+   "year": 1756,
+   "months": "I",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1756,
+   "months": "II",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1756,
+   "months": "V",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 102,
+   "type": "O",
+   "year": 1756,
+   "months": "VII–VIII",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 103,
+   "type": "O",
+   "year": 1756,
+   "months": "IX–X",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 104,
+   "type": "O",
+   "year": 1756,
+   "months": "X",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 105,
+   "type": "O",
+   "year": 1756,
+   "months": "XI",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 107,
+   "type": "O",
+   "year": 1757,
+   "months": "I",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 109,
+   "type": "O",
+   "year": 1757,
+   "months": "II",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1757,
+   "months": "V",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 116,
+   "type": "O",
+   "year": 1758,
+   "months": "I",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1758,
+   "months": "XI",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1759,
+   "months": "I",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 142,
+   "type": "O",
+   "year": 1760,
+   "months": "I",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 143,
+   "type": "O",
+   "year": 1760,
+   "months": "V",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 145,
+   "type": "O",
+   "year": 1760,
+   "months": "IX–X",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1764,
+   "months": "I–II",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 190,
+   "type": "O",
+   "year": 1772,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 200,
+   "type": "O",
+   "year": 1774,
+   "months": "I–V",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 210,
+   "type": "O",
+   "year": 1776,
+   "months": "X–XI",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 216,
+   "type": "O",
+   "year": 1778,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 220,
+   "type": "O",
+   "year": 1779,
+   "months": "IV–IX",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 225,
+   "type": "O",
+   "year": 1780,
+   "months": "IV–VIII",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 226,
+   "type": "O",
+   "year": 1780,
+   "months": "VIII–X",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 229,
+   "type": "O",
+   "year": 1781,
+   "months": "II–III",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 234,
+   "type": "O",
+   "year": 1782,
+   "months": "II–VI",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 240,
+   "type": "O",
+   "year": 1783,
+   "months": "I–II",
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-25"
+  }
+ ]
+}

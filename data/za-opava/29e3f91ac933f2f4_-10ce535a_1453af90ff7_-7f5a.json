@@ -1,0 +1,104 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:-10ce535a:1453af90ff7:-7f5a",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:-10ce535a:1453af90ff7:-7f5a",
+ "signature": "Ja V 4",
+ "parish": "Ropice",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Dolní Žukov"
+ ],
+ "records": {
+  "N": "1859–1922",
+  "O": "1859–1922",
+  "Z": "1859–1922"
+ },
+ "scans": 133,
+ "notes": "narození sn. 2–74, rejstřík pokřtěných 75–81, oddaní od 81, rejstřík oddaných 98–100, zemřelí od 101, rejstřík zemřelých ke konci",
+ "points": [
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1859,
+   "year_to": 1860,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1862,
+   "months": "XI",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "page": "104",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "page": "118",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 76,
+   "type": "iN",
+   "letters": "D",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 81,
+   "type": "O",
+   "year": 1859,
+   "year_to": 1862,
+   "page": "1",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "page": "18",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1864,
+   "months": "XII",
+   "page": "4",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1879,
+   "months": "V",
+   "page": "13",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1899,
+   "months": "I",
+   "page": "30",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 129,
+   "type": "iZ",
+   "letters": "B–G",
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-25"
+  }
+ ]
+}

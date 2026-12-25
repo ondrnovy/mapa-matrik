@@ -1,0 +1,80 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005392443",
+ "url": "https://www.familysearch.org/search/film/005392443",
+ "signature": "FamilySearch DGS 005392443 (Těrlicko, inv. č. 3056)",
+ "parish": "Těrlicko",
+ "district": "Karviná",
+ "places": [
+  "Těrlicko",
+  "Koty",
+  "Koňákov",
+  "Chotěbuz",
+  "Mistřovice",
+  "Hradiště"
+ ],
+ "place_codes": {
+  "Koňákov": 96113,
+  "Chotěbuz": 52957,
+  "Mistřovice": 96121,
+  "Hradiště": 47481
+ },
+ "records": {
+  "N": "1727–1774"
+ },
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (originál ZA Opava)."
+ ],
+ "points": [
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1747,
+   "months": "XII",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1748,
+   "months": "IV",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1752,
+   "months": "XI",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1754,
+   "months": "III",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1755,
+   "months": "VIII",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1756,
+   "months": "IX",
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-25"
+  }
+ ]
+}

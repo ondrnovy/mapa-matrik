@@ -1,0 +1,73 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005390212",
+ "url": "https://www.familysearch.org/search/film/005390212",
+ "signature": "FamilySearch DGS 005390212 (Ropice)",
+ "parish": "Ropice",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Ropice"
+ ],
+ "place_codes": {
+  "Ropice": 141160
+ },
+ "records": {
+  "N": "1785–1858",
+  "O": "1785–1858",
+  "Z": "1785–1858"
+ },
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (originál ZA Opava).",
+  "Na FamilySearch nazváno „Burials 1785–1858“, je to kniha N, O, Z vsi Ropice."
+ ],
+ "points": [
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1785,
+   "months": "I",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1800,
+   "months": "XI",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1816,
+   "year_to": 1817,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1800,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1800,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1824,
+   "year_to": 1825,
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-25"
+  }
+ ]
+}

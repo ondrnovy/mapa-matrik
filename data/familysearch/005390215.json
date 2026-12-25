@@ -1,0 +1,149 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005390215",
+ "url": "https://www.familysearch.org/search/film/005390215",
+ "signature": "FamilySearch DGS 005390215 (Střítež, inv. č. 2944)",
+ "parish": "Střítež",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Střítež",
+  "Ropice",
+  "Konská",
+  "Guty",
+  "Smilovice",
+  "Dolní Žukov",
+  "Nebory",
+  "Oldřichovice",
+  "Tyra",
+  "Rakovec",
+  "Řeka"
+ ],
+ "place_codes": {
+  "Střítež": 157937,
+  "Ropice": 141160,
+  "Konská": 171018,
+  "Guty": 36293,
+  "Smilovice": 151041,
+  "Nebory": 101796,
+  "Oldřichovice": 110035,
+  "Tyra": 172448,
+  "Řeka": 145050
+ },
+ "records": {
+  "N": "1725–1768"
+ },
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (originál ZA Opava).",
+  "Od 20. 7. 1761 rodná příjmení matek."
+ ],
+ "scans": 341,
+ "points": [
+  {
+   "scan": 262,
+   "type": "N",
+   "year": 1759,
+   "months": "X",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 269,
+   "type": "N",
+   "year": 1760,
+   "months": "I",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 290,
+   "type": "N",
+   "year": 1761,
+   "months": "I",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 295,
+   "type": "N",
+   "year": 1761,
+   "months": "VII",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 299,
+   "type": "N",
+   "year": 1762,
+   "months": "I",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 305,
+   "type": "N",
+   "year": 1763,
+   "months": "I",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 311,
+   "type": "N",
+   "year": 1763,
+   "months": "XI",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 312,
+   "type": "N",
+   "year": 1764,
+   "months": "II",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 317,
+   "type": "N",
+   "year": 1764,
+   "months": "XII",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 321,
+   "type": "N",
+   "year": 1765,
+   "months": "VI",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 328,
+   "type": "N",
+   "year": 1766,
+   "months": "V",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 331,
+   "type": "N",
+   "year": 1767,
+   "months": "I",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 335,
+   "type": "N",
+   "year": 1767,
+   "months": "VIII",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 338,
+   "type": "N",
+   "year": 1767,
+   "months": "XII–II",
+   "year_to": 1768,
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-25"
+  }
+ ]
+}

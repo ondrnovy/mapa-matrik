@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005390231",
+ "url": "https://www.familysearch.org/search/film/005390231",
+ "signature": "FamilySearch DGS 005390231 (Vendryně, inv. č. 2958, Ja IX 2)",
+ "parish": "Vendryně",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Vendryně",
+  "Bystřice",
+  "Karpentná",
+  "Lyžbice",
+  "Nýdek"
+ ],
+ "place_codes": {
+  "Vendryně": 180017,
+  "Bystřice": 16926,
+  "Karpentná": 63819,
+  "Lyžbice": 413267,
+  "Nýdek": 108189
+ },
+ "records": {
+  "N": "1745–1785"
+ },
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (originál ZA Opava)."
+ ],
+ "scans": 278,
+ "points": [
+  {
+   "scan": 227,
+   "type": "N",
+   "year": 1779,
+   "months": "II–III",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 228,
+   "type": "N",
+   "year": 1779,
+   "months": "III–IV",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 229,
+   "type": "N",
+   "year": 1779,
+   "months": "V–VII",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 231,
+   "type": "N",
+   "year": 1779,
+   "months": "IX–X",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 233,
+   "type": "N",
+   "year": 1779,
+   "months": "XII–I",
+   "year_to": 1780,
+   "by": "jkasztur"
+  },
+  {
+   "scan": 235,
+   "type": "N",
+   "year": 1780,
+   "months": "II–III",
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-25"
+  }
+ ]
+}

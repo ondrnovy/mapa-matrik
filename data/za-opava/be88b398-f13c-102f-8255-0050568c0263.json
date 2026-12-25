@@ -1,0 +1,130 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be88b398-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be88b398-f13c-102f-8255-0050568c0263",
+ "signature": "F VIII 6",
+ "parish": "Petrovice u Karviné",
+ "district": "Karviná",
+ "places": [
+  "Petrovice u Karviné",
+  "Prstná",
+  "Závada"
+ ],
+ "place_codes": {
+  "Petrovice u Karviné": 120359,
+  "Prstná": 120367,
+  "Závada": 120375
+ },
+ "records": {
+  "O": "1797–1858"
+ },
+ "scans": 80,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1841,
+   "place": "Petrovice u Karviné",
+   "page": "48–49",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1843,
+   "year_to": 1845,
+   "place": "Petrovice u Karviné",
+   "page": "50–51",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1845,
+   "year_to": 1846,
+   "place": "Petrovice u Karviné",
+   "page": "52–53",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1847,
+   "place": "Petrovice u Karviné",
+   "page": "54–55",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "place": "Petrovice u Karviné",
+   "page": "62–63",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "place": "Petrovice u Karviné",
+   "page": "68–69",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "place": "Petrovice u Karviné",
+   "page": "72–73",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1832,
+   "place": "Prstná",
+   "page": "18–19",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "place": "Prstná",
+   "page": "20–21",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1842,
+   "year_to": 1844,
+   "place": "Prstná",
+   "page": "24–25",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1844,
+   "year_to": 1846,
+   "place": "Prstná",
+   "page": "26–27",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1849,
+   "year_to": 1850,
+   "place": "Prstná",
+   "page": "30–31",
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-25"
+  }
+ ]
+}

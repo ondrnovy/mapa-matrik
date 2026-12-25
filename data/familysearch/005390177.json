@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005390177",
+ "url": "https://www.familysearch.org/search/film/005390177",
+ "signature": "FamilySearch DGS 005390177 (Jablunkov)",
+ "parish": "Jablunkov",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Jablunkov",
+  "Mosty u Jablunkova",
+  "Návsí",
+  "Písek",
+  "Bukovec",
+  "Bystřice"
+ ],
+ "place_codes": {
+  "Jablunkov": 413135,
+  "Mosty u Jablunkova": 99899,
+  "Návsí": 56341,
+  "Písek": 120944,
+  "Bukovec": 15997,
+  "Bystřice": 16926
+ },
+ "records": {
+  "O": "1617–1712"
+ },
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (originál ZA Opava)."
+ ],
+ "scans": 135,
+ "points": [
+  {
+   "scan": 95,
+   "type": "O",
+   "year": 1684,
+   "months": "VII–XI",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 96,
+   "type": "O",
+   "year": 1685,
+   "months": "I–VII",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1688,
+   "year_to": 1689,
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-25"
+  }
+ ]
+}

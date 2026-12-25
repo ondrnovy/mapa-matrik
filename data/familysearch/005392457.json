@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005392457",
+ "url": "https://www.familysearch.org/search/film/005392457",
+ "signature": "FamilySearch DGS 005392457 (Těrlicko, Ka VII 19, 1. část)",
+ "parish": "Těrlicko",
+ "district": "Karviná",
+ "places": [
+  "Těrlicko",
+  "Koty",
+  "Koňákov",
+  "Chotěbuz",
+  "Mistřovice",
+  "Hradiště"
+ ],
+ "place_codes": {
+  "Koňákov": 96113,
+  "Chotěbuz": 52957,
+  "Mistřovice": 96121,
+  "Hradiště": 47481
+ },
+ "records": {
+  "N": "1828–1878"
+ },
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (originál ZA Opava).",
+  "Řazeno po obcích."
+ ],
+ "scans": 318,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 223,
+   "type": "N",
+   "year": 1842,
+   "year_to": 1843,
+   "place": "Chotěbuz",
+   "page": "444–445",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 290,
+   "type": "N",
+   "year": 1837,
+   "year_to": 1838,
+   "place": "Mistřovice",
+   "page": "574–575",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 312,
+   "type": "N",
+   "year": 1841,
+   "place": "Koty",
+   "page": "618–619",
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-25"
+  }
+ ]
+}

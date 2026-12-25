@@ -1,0 +1,88 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005398439",
+ "url": "https://www.familysearch.org/search/film/005398439",
+ "signature": "FamilySearch DGS 005398439 (Komorní Lhotka ev., ET III 1)",
+ "parish": "Komorní Lhotka (evang.)",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Komorní Lhotka",
+  "Dolní Tošanovice",
+  "Horní Tošanovice",
+  "Smilovice",
+  "Hnojník",
+  "Řeka",
+  "Guty",
+  "Lískovec"
+ ],
+ "place_codes": {
+  "Komorní Lhotka": 68811,
+  "Dolní Tošanovice": 30236,
+  "Horní Tošanovice": 44466,
+  "Smilovice": 151041,
+  "Hnojník": 40193,
+  "Řeka": 145050,
+  "Guty": 36293,
+  "Lískovec": 84891
+ },
+ "records": {
+  "N": "1782–1811"
+ },
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (originál ZA Opava).",
+  "FamilySearch má u snímků jmenný index s rodiči."
+ ],
+ "scans": 172,
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1784,
+   "months": "VIII–X",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1789,
+   "months": "XII",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1796,
+   "months": "IV–VII",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1802,
+   "months": "IV–V",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1809,
+   "months": "VIII–X",
+   "by": "jkasztur"
+  },
+  {
+   "scan": 172,
+   "type": "N",
+   "year": 1811,
+   "months": "XII",
+   "by": "jkasztur"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jkasztur",
+   "date": "2026-12-25"
+  }
+ ]
+}
