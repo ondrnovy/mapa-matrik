@@ -1,0 +1,368 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:-64ab7bf1:1503c0399c5:-7ff9",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:-64ab7bf1:1503c0399c5:-7ff9",
+ "signature": "Bu IV 1 O",
+ "parish": "Guntramovice",
+ "district": "Opava",
+ "places": [
+  "Guntramovice",
+  "Podlesí"
+ ],
+ "place_codes": {
+  "Guntramovice": 413879,
+  "Podlesí": 123919
+ },
+ "aliases": {
+  "Guntramovice": [
+   "Gundersdorf"
+  ],
+  "Podlesí": [
+   "Schönwald"
+  ]
+ },
+ "records": {
+  "N": "1688–1840",
+  "O": "1688–1840",
+  "Z": "1709–1840"
+ },
+ "scans": 560,
+ "order": "mixed",
+ "notes": [
+  "Opisy matrik po letech: křty Guntramovice, křty Podlesí, oddaní, od roku 1709 zemřelí; asi 4–5 snímků na rok. Opisy 1718–1720 a 1740 chybějí. Bez rejstříku."
+ ],
+ "points": [
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1696,
+   "by": "xerus"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1702,
+   "by": "xerus"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1702,
+   "by": "xerus"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1702,
+   "by": "xerus"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1702,
+   "place": "Podlesí",
+   "by": "xerus"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1703,
+   "place": "Guntramovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1703,
+   "place": "Podlesí",
+   "by": "xerus"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1703,
+   "by": "xerus"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1704,
+   "place": "Guntramovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1704,
+   "place": "Podlesí",
+   "by": "xerus"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1705,
+   "place": "Guntramovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1705,
+   "place": "Podlesí",
+   "by": "xerus"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1705,
+   "by": "xerus"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1706,
+   "place": "Guntramovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1706,
+   "place": "Podlesí",
+   "by": "xerus"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1707,
+   "place": "Podlesí",
+   "by": "xerus"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1708,
+   "place": "Podlesí",
+   "by": "xerus"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1709,
+   "place": "Podlesí",
+   "by": "xerus"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1710,
+   "place": "Podlesí",
+   "by": "xerus"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1711,
+   "place": "Podlesí",
+   "by": "xerus"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1712,
+   "place": "Podlesí",
+   "by": "xerus"
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1712,
+   "place": "Podlesí",
+   "by": "xerus"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1713,
+   "place": "Podlesí",
+   "by": "xerus"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1713,
+   "place": "Podlesí",
+   "by": "xerus"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1714,
+   "place": "Podlesí",
+   "by": "xerus"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1714,
+   "place": "Podlesí",
+   "by": "xerus"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1715,
+   "place": "Podlesí",
+   "by": "xerus"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1715,
+   "place": "Podlesí",
+   "by": "xerus"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1716,
+   "place": "Podlesí",
+   "by": "xerus"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1717,
+   "by": "xerus"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1721,
+   "place": "Podlesí",
+   "by": "xerus"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1721,
+   "place": "Podlesí",
+   "by": "xerus"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1722,
+   "place": "Podlesí",
+   "by": "xerus"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1723,
+   "by": "xerus"
+  },
+  {
+   "scan": 152,
+   "type": "O",
+   "year": 1732,
+   "by": "xerus"
+  },
+  {
+   "scan": 155,
+   "type": "O",
+   "year": 1733,
+   "place": "Podlesí",
+   "note": "vlevo konec křtů 1733",
+   "by": "xerus"
+  },
+  {
+   "scan": 156,
+   "type": "Z",
+   "year": 1733,
+   "by": "xerus"
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1734,
+   "by": "xerus"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1735,
+   "place": "Podlesí",
+   "by": "xerus"
+  },
+  {
+   "scan": 165,
+   "type": "Z",
+   "year": 1735,
+   "place": "Podlesí",
+   "by": "xerus"
+  },
+  {
+   "scan": 169,
+   "type": "N",
+   "year": 1736,
+   "place": "Podlesí",
+   "by": "xerus"
+  },
+  {
+   "scan": 170,
+   "type": "O",
+   "year": 1736,
+   "place": "Podlesí",
+   "by": "xerus"
+  },
+  {
+   "scan": 175,
+   "type": "Z",
+   "year": 1737,
+   "place": "Podlesí",
+   "by": "xerus"
+  },
+  {
+   "scan": 181,
+   "type": "O",
+   "year": 1738,
+   "place": "Podlesí",
+   "by": "xerus"
+  },
+  {
+   "scan": 186,
+   "type": "N",
+   "year": 1739,
+   "place": "Podlesí",
+   "by": "xerus"
+  },
+  {
+   "scan": 187,
+   "type": "O",
+   "year": 1739,
+   "place": "Podlesí",
+   "by": "xerus"
+  },
+  {
+   "scan": 192,
+   "type": "N",
+   "year": 1741,
+   "by": "xerus"
+  },
+  {
+   "scan": 199,
+   "type": "N",
+   "year": 1742,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-25"
+  }
+ ]
+}

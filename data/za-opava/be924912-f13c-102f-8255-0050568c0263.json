@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be924912-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be924912-f13c-102f-8255-0050568c0263",
+ "signature": "VB XIII 23",
+ "parish": "Tršice",
+ "district": "Olomouc",
+ "places": [
+  "Tršice"
+ ],
+ "place_codes": {
+  "Tršice": 168874
+ },
+ "records": {
+  "iN": "1784–1806",
+  "iO": "1784–1807",
+  "iZ": "1784–1794"
+ },
+ "scans": 111,
+ "points": [
+  {
+   "scan": 75,
+   "type": "iO",
+   "year": 1784,
+   "year_to": 1792,
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
+   "scan": 76,
+   "type": "iO",
+   "year": 1792,
+   "year_to": 1807,
+   "letters": "S",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-25"
+  }
+ ]
+}

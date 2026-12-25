@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be923cba-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be923cba-f13c-102f-8255-0050568c0263",
+ "signature": "Zá I 1",
+ "parish": "Zábřeh",
+ "district": "Šumperk",
+ "places": [
+  "Zábřeh",
+  "Krumpach",
+  "Pivonín",
+  "Kosov",
+  "Nemile",
+  "Hněvkov",
+  "Hoštejn",
+  "Postřelmůvek",
+  "Drozdov",
+  "Sudkov",
+  "Václavov",
+  "Postřelmov",
+  "Rovensko",
+  "Leština",
+  "Jedlí"
+ ],
+ "place_codes": {
+  "Zábřeh": 414701,
+  "Pivonín": 121193,
+  "Kosov": 69990,
+  "Nemile": 103128,
+  "Hněvkov": 40053,
+  "Hoštejn": 46159,
+  "Postřelmůvek": 126187,
+  "Drozdov": 32611,
+  "Sudkov": 158771,
+  "Václavov": 176001,
+  "Postřelmov": 126179,
+  "Rovensko": 142051,
+  "Leština": 80527,
+  "Jedlí": 58076
+ },
+ "records": {
+  "N": "1649–1692",
+  "O": "1649–1692",
+  "Z": "1649–1692",
+  "iN": "1649–1692"
+ },
+ "scans": 465,
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 6,
+   "type": "iN",
+   "letters": "F, G",
+   "by": "xerus"
+  },
+  {
+   "scan": 9,
+   "type": "iN",
+   "letters": "H, I",
+   "by": "xerus"
+  },
+  {
+   "scan": 10,
+   "type": "iN",
+   "letters": "K",
+   "by": "xerus"
+  },
+  {
+   "scan": 451,
+   "type": "Z",
+   "year": 1684,
+   "page": "858–859",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-25"
+  }
+ ]
+}

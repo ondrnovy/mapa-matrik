@@ -8,10 +8,12 @@
  "parish": "Velká Bystřice",
  "district": "Olomouc",
  "places": [
-  "Velká Bystřice"
+  "Velká Bystřice",
+  "Přáslavice"
  ],
  "place_codes": {
-  "Velká Bystřice": 178284
+  "Velká Bystřice": 178284,
+  "Přáslavice": 134112
  },
  "records": {
   "Z": "1803–1823"
@@ -46,6 +48,22 @@
    "type": "Z",
    "year": 1819,
    "by": "xerus"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1806,
+   "page": "104–105",
+   "place": "Přáslavice",
+   "by": "xerus"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1818,
+   "page": "138–139",
+   "place": "Přáslavice",
+   "by": "xerus"
   }
  ],
  "sources": [
@@ -56,6 +74,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-25"
   }
  ]
 }

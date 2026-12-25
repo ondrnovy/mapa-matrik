@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be93b32e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be93b32e-f13c-102f-8255-0050568c0263",
+ "signature": "Št VI 3",
+ "parish": "Jívová",
+ "district": "Olomouc",
+ "places": [
+  "Jívová",
+  "Pohořany"
+ ],
+ "place_codes": {
+  "Jívová": 61409,
+  "Pohořany": 124851
+ },
+ "records": {
+  "N": "1713–1785"
+ },
+ "scans": 181,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1768,
+   "by": "xerus"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1768,
+   "months": "VIII–XI",
+   "page": "221–222",
+   "by": "xerus"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1772,
+   "year_to": 1773,
+   "page": "247–248",
+   "by": "xerus"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1773,
+   "months": "IV–VI",
+   "page": "249–250",
+   "by": "xerus"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1777,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-25"
+  }
+ ]
+}

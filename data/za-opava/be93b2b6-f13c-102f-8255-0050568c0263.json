@@ -1,0 +1,73 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be93b2b6-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be93b2b6-f13c-102f-8255-0050568c0263",
+ "signature": "Št VI 4",
+ "parish": "Jívová",
+ "district": "Olomouc",
+ "places": [
+  "Jívová",
+  "Pohořany"
+ ],
+ "place_codes": {
+  "Jívová": 61409,
+  "Pohořany": 124851
+ },
+ "records": {
+  "N": "1784–1829"
+ },
+ "scans": 121,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1784,
+   "page": "2–3",
+   "by": "xerus"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1802,
+   "year_to": 1803,
+   "page": "184–185",
+   "place": "Pohořany",
+   "by": "xerus"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1803,
+   "year_to": 1804,
+   "page": "186–187",
+   "place": "Pohořany",
+   "by": "xerus"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1805,
+   "page": "188–189",
+   "place": "Pohořany",
+   "by": "xerus"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1805,
+   "year_to": 1806,
+   "page": "190–191",
+   "place": "Pohořany",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-25"
+  }
+ ]
+}

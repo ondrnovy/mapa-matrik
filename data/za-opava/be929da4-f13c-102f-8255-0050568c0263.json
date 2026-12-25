@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be929da4-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be929da4-f13c-102f-8255-0050568c0263",
+ "signature": "VB I 10",
+ "parish": "Velká Bystřice",
+ "district": "Olomouc",
+ "places": [
+  "Velká Bystřice",
+  "Přáslavice"
+ ],
+ "place_codes": {
+  "Velká Bystřice": 178284,
+  "Přáslavice": 134112
+ },
+ "records": {
+  "N": "1858–1866"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1858,
+   "page": "4",
+   "place": "Velká Bystřice",
+   "by": "xerus"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1859,
+   "page": "30",
+   "place": "Velká Bystřice",
+   "by": "xerus"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1862,
+   "page": "70",
+   "place": "Velká Bystřice",
+   "by": "xerus"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1866,
+   "page": "141",
+   "place": "Velká Bystřice",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-25"
+  }
+ ]
+}

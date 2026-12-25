@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7991",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7991",
+ "signature": "17117",
+ "parish": "Brno-Křenová",
+ "district": "Brno-město",
+ "places": [
+  "Brno"
+ ],
+ "records": {
+  "iN": "1888–1917"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "iN",
+   "letters": "C",
+   "by": "xerus"
+  },
+  {
+   "scan": 26,
+   "type": "iN",
+   "letters": "C",
+   "by": "xerus"
+  },
+  {
+   "scan": 27,
+   "type": "iN",
+   "letters": "C",
+   "by": "xerus"
+  },
+  {
+   "scan": 28,
+   "type": "iN",
+   "letters": "C",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-25"
+  }
+ ]
+}

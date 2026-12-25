@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7771",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7771",
+ "signature": "6976",
+ "parish": "Telč",
+ "district": "Jihlava",
+ "places": [
+  "Telč",
+  "Černíč",
+  "Strachoňovice"
+ ],
+ "place_codes": {
+  "Černíč": 20133,
+  "Strachoňovice": 155861
+ },
+ "records": {
+  "N": "1769–1809"
+ },
+ "scans": 372,
+ "order": "mixed",
+ "notes": [
+  "Do roku 1784 (sn. 3–148) všechny obce společně chronologicky, od sn. 149 oddíly po obcích."
+ ],
+ "points": [
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1772,
+   "months": "VIII",
+   "page": "66–67",
+   "by": "xerus"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1774,
+   "months": "I",
+   "page": "88–89",
+   "by": "xerus"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1774,
+   "months": "I–II",
+   "page": "90–91",
+   "by": "xerus"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1774,
+   "months": "X–XII",
+   "page": "102–103",
+   "by": "xerus"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1778,
+   "months": "IX",
+   "page": "166–167",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-25"
+  }
+ ]
+}

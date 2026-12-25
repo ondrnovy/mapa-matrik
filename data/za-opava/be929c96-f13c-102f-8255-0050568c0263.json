@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be929c96-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be929c96-f13c-102f-8255-0050568c0263",
+ "signature": "VB I 11",
+ "parish": "Velká Bystřice",
+ "district": "Olomouc",
+ "places": [
+  "Velká Bystřice",
+  "Přáslavice"
+ ],
+ "place_codes": {
+  "Velká Bystřice": 178284,
+  "Přáslavice": 134112
+ },
+ "records": {
+  "N": "1867–1874"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1873,
+   "page": "189",
+   "place": "Přáslavice",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-25"
+  }
+ ]
+}

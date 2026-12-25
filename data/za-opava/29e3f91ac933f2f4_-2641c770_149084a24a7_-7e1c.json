@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:-2641c770:149084a24a7:-7e1c",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:-2641c770:149084a24a7:-7e1c",
+ "signature": "VB XII 31",
+ "parish": "Svatý Kopeček",
+ "district": "Olomouc",
+ "places": [
+  "Svatý Kopeček"
+ ],
+ "place_codes": {
+  "Svatý Kopeček": 69281
+ },
+ "records": {
+  "Z": "1894–1939"
+ },
+ "scans": 102,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1910,
+   "page": "84–85",
+   "by": "xerus"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1911,
+   "page": "88–89",
+   "by": "xerus"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1916,
+   "page": "109–110",
+   "by": "xerus"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1922,
+   "page": "131",
+   "by": "xerus"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1929,
+   "page": "153",
+   "by": "xerus"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1934,
+   "page": "173",
+   "by": "xerus"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1939,
+   "page": "195",
+   "by": "xerus"
+  },
+  {
+   "scan": 102,
+   "type": "blank",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-25"
+  }
+ ]
+}

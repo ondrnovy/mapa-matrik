@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6899",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6899",
+ "signature": "6302",
+ "parish": "Brtnice",
+ "district": "Jihlava",
+ "places": [
+  "Brtnice"
+ ],
+ "place_codes": {
+  "Brtnice": 12955
+ },
+ "records": {
+  "Z": "1857–1900"
+ },
+ "scans": 202,
+ "points": [
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1864,
+   "page": "50–51",
+   "by": "xerus"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1866,
+   "page": "68–69",
+   "by": "xerus"
+  },
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1866,
+   "page": "74–75",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-25"
+  }
+ ]
+}

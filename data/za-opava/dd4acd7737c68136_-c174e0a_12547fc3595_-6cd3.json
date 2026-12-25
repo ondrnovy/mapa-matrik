@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "dd4acd7737c68136:-c174e0a:12547fc3595:-6cd3",
+ "url": "https://digi.archives.cz/da/permalink?xid=dd4acd7737c68136:-c174e0a:12547fc3595:-6cd3",
+ "signature": "Bu VIII 4",
+ "parish": "Podlesí",
+ "district": "Opava",
+ "places": [
+  "Podlesí"
+ ],
+ "place_codes": {
+  "Podlesí": 123919
+ },
+ "aliases": {
+  "Podlesí": [
+   "Schönwald"
+  ]
+ },
+ "records": {
+  "O": "1784–1852"
+ },
+ "scans": 71,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1803,
+   "year_to": 1806,
+   "page": "8–9",
+   "by": "xerus"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1815,
+   "year_to": 1816,
+   "page": "18–19",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-25"
+  }
+ ]
+}

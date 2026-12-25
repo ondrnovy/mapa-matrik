@@ -1,0 +1,1634 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7768",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7768",
+ "signature": "6973",
+ "parish": "Telč",
+ "district": "Jihlava",
+ "places": [
+  "Telč",
+  "Krahulčí",
+  "Černíč",
+  "Strachoňovice",
+  "Radkov",
+  "Malý Vanůvek"
+ ],
+ "place_codes": {
+  "Krahulčí": 72206,
+  "Černíč": 20133,
+  "Strachoňovice": 155861,
+  "Radkov": 137987
+ },
+ "records": {
+  "N": "1635–1694",
+  "O": "1654–1692",
+  "Z": "1663–1697"
+ },
+ "scans": 421,
+ "language": "čeština",
+ "order": "chronological",
+ "notes": [
+  "Kniha je bez rejstříku; narození sn. 7–291, oddaní sn. 292–367, zemřelí sn. 368–421."
+ ],
+ "points": [
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1635,
+   "months": "VI",
+   "page": "14–15",
+   "by": "xerus"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1649,
+   "year_to": 1650,
+   "page": "28–29",
+   "by": "xerus"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1651,
+   "months": "X–XII",
+   "by": "xerus"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1651,
+   "year_to": 1652,
+   "page": "50–51",
+   "by": "xerus"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1653,
+   "months": "VII–IX",
+   "by": "xerus"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1653,
+   "months": "X–XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1653,
+   "year_to": 1654,
+   "page": "70–71",
+   "by": "xerus"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1656,
+   "by": "xerus"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1658,
+   "months": "I–III",
+   "by": "xerus"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1658,
+   "year_to": 1659,
+   "by": "xerus"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1659,
+   "months": "II–III",
+   "by": "xerus"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1659,
+   "months": "III–V",
+   "by": "xerus"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1659,
+   "months": "V–VI",
+   "by": "xerus"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1659,
+   "months": "VI–VII",
+   "by": "xerus"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1659,
+   "months": "VII–X",
+   "by": "xerus"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1659,
+   "months": "X–XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1659,
+   "months": "XI–XII",
+   "by": "xerus"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1660,
+   "months": "I–II",
+   "page": "130–131",
+   "by": "xerus"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1660,
+   "months": "II",
+   "by": "xerus"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1660,
+   "months": "III–IV",
+   "by": "xerus"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1660,
+   "months": "IV–VI",
+   "by": "xerus"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1660,
+   "months": "VI–VIII",
+   "by": "xerus"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1660,
+   "months": "IX–X",
+   "by": "xerus"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1660,
+   "months": "X–XII",
+   "by": "xerus"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1661,
+   "months": "I–II",
+   "page": "144–145",
+   "by": "xerus"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1661,
+   "months": "II–III",
+   "by": "xerus"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1661,
+   "months": "III–VI",
+   "by": "xerus"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1661,
+   "months": "VI–VIII",
+   "by": "xerus"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1661,
+   "months": "VIII",
+   "by": "xerus"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1661,
+   "months": "IX–X",
+   "by": "xerus"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1661,
+   "months": "X–XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1661,
+   "months": "XI–XII",
+   "by": "xerus"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1661,
+   "year_to": 1662,
+   "by": "xerus"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1662,
+   "months": "II–III",
+   "by": "xerus"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1662,
+   "months": "III–V",
+   "by": "xerus"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1662,
+   "months": "VI–IX",
+   "by": "xerus"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1662,
+   "months": "IX–XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1662,
+   "year_to": 1663,
+   "by": "xerus"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1663,
+   "months": "I–II",
+   "by": "xerus"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1663,
+   "months": "III–IV",
+   "by": "xerus"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1663,
+   "months": "IV–VI",
+   "by": "xerus"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1663,
+   "months": "VI–IX",
+   "by": "xerus"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1663,
+   "months": "IX–X",
+   "by": "xerus"
+  },
+  {
+   "scan": 91,
+   "type": "blank",
+   "note": "prázdný, křty od konce X. 1663 do začátku II. 1664 chybějí",
+   "by": "xerus"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1664,
+   "months": "II–VII",
+   "page": "184–185",
+   "by": "xerus"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1664,
+   "months": "VII–XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1664,
+   "months": "XI–XII",
+   "by": "xerus"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1665,
+   "months": "I–II",
+   "page": "190–191",
+   "by": "xerus"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1665,
+   "months": "II–IV",
+   "by": "xerus"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1665,
+   "months": "IV–VII",
+   "by": "xerus"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1665,
+   "months": "VII–IX",
+   "by": "xerus"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1665,
+   "months": "IX–XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1665,
+   "year_to": 1666,
+   "page": "200–201",
+   "by": "xerus"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1666,
+   "months": "I–II",
+   "by": "xerus"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1666,
+   "months": "III",
+   "by": "xerus"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1666,
+   "months": "IV–V",
+   "by": "xerus"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1666,
+   "months": "V–VII",
+   "by": "xerus"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1666,
+   "months": "X–XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1667,
+   "page": "216–217",
+   "note": "rok 1667 začíná na pravé straně",
+   "by": "xerus"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1667,
+   "months": "III–V",
+   "by": "xerus"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1667,
+   "months": "IX–XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1668,
+   "months": "II–IV",
+   "by": "xerus"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1668,
+   "months": "VII–IX",
+   "by": "xerus"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1669,
+   "months": "IV–V",
+   "page": "240–241",
+   "by": "xerus"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1669,
+   "months": "V–VIII",
+   "by": "xerus"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1669,
+   "months": "VIII–IX",
+   "by": "xerus"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1669,
+   "months": "X",
+   "page": "246–247",
+   "by": "xerus"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1669,
+   "months": "XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1669,
+   "months": "XII",
+   "by": "xerus"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1670,
+   "page": "252–253",
+   "by": "xerus"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1670,
+   "months": "II–IV",
+   "by": "xerus"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1670,
+   "months": "IV–VII",
+   "by": "xerus"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1670,
+   "months": "VII–IX",
+   "by": "xerus"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1670,
+   "months": "X–XII",
+   "page": "260–261",
+   "by": "xerus"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1671,
+   "page": "262–263",
+   "by": "xerus"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1671,
+   "months": "II–IV",
+   "page": "264–265",
+   "note": "březen 1671 chybí",
+   "by": "xerus"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1671,
+   "months": "IV–VI",
+   "page": "266–267",
+   "by": "xerus"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1671,
+   "months": "VI–VII",
+   "by": "xerus"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1671,
+   "months": "VIII–IX",
+   "by": "xerus"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1671,
+   "months": "IX–X",
+   "by": "xerus"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1671,
+   "months": "XI–XII",
+   "by": "xerus"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1672,
+   "page": "276–277",
+   "by": "xerus"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1672,
+   "months": "II–IV",
+   "by": "xerus"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1672,
+   "months": "IV–V",
+   "by": "xerus"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1672,
+   "months": "VI–VIII",
+   "by": "xerus"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1672,
+   "months": "VIII–XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1672,
+   "months": "XI–XII",
+   "by": "xerus"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1673,
+   "page": "288–289",
+   "by": "xerus"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1673,
+   "months": "III–IV",
+   "by": "xerus"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1673,
+   "months": "IV–VI",
+   "by": "xerus"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1673,
+   "months": "VI–IX",
+   "page": "294–295",
+   "by": "xerus"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1673,
+   "months": "IX–XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1673,
+   "months": "XI–XII",
+   "by": "xerus"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1673,
+   "year_to": 1674,
+   "page": "300–301",
+   "by": "xerus"
+  },
+  {
+   "scan": 151,
+   "type": "N",
+   "year": 1674,
+   "months": "II–IV",
+   "by": "xerus"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1674,
+   "months": "IV–VI",
+   "by": "xerus"
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1674,
+   "months": "VI–VIII",
+   "page": "306–307",
+   "by": "xerus"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1674,
+   "months": "IX–X",
+   "by": "xerus"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1674,
+   "page": "310–311",
+   "by": "xerus"
+  },
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1674,
+   "year_to": 1675,
+   "by": "xerus"
+  },
+  {
+   "scan": 157,
+   "type": "N",
+   "year": 1675,
+   "months": "I–II",
+   "by": "xerus"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1675,
+   "months": "II–III",
+   "by": "xerus"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1675,
+   "months": "III–V",
+   "by": "xerus"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1675,
+   "months": "V–VI",
+   "by": "xerus"
+  },
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1675,
+   "months": "VII–VIII",
+   "by": "xerus"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1675,
+   "months": "VIII–IX",
+   "by": "xerus"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1675,
+   "page": "326–327",
+   "by": "xerus"
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1675,
+   "months": "XI–XII",
+   "page": "328–329",
+   "by": "xerus"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1676,
+   "page": "330–331",
+   "by": "xerus"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1676,
+   "months": "I–II",
+   "by": "xerus"
+  },
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1676,
+   "months": "II–IV",
+   "by": "xerus"
+  },
+  {
+   "scan": 168,
+   "type": "N",
+   "year": 1676,
+   "months": "IV–VI",
+   "by": "xerus"
+  },
+  {
+   "scan": 169,
+   "type": "N",
+   "year": 1676,
+   "months": "VI–IX",
+   "by": "xerus"
+  },
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1676,
+   "months": "IX–XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 171,
+   "type": "N",
+   "year": 1676,
+   "year_to": 1677,
+   "page": "342–343",
+   "by": "xerus"
+  },
+  {
+   "scan": 172,
+   "type": "N",
+   "year": 1677,
+   "months": "I–III",
+   "by": "xerus"
+  },
+  {
+   "scan": 173,
+   "type": "N",
+   "year": 1677,
+   "months": "III–IV",
+   "by": "xerus"
+  },
+  {
+   "scan": 174,
+   "type": "N",
+   "year": 1677,
+   "months": "V–VIII",
+   "by": "xerus"
+  },
+  {
+   "scan": 175,
+   "type": "N",
+   "year": 1677,
+   "months": "VIII–X",
+   "by": "xerus"
+  },
+  {
+   "scan": 176,
+   "type": "N",
+   "year": 1677,
+   "months": "X–XII",
+   "by": "xerus"
+  },
+  {
+   "scan": 177,
+   "type": "N",
+   "year": 1677,
+   "year_to": 1678,
+   "page": "354–355",
+   "by": "xerus"
+  },
+  {
+   "scan": 178,
+   "type": "N",
+   "year": 1678,
+   "page": "356–357",
+   "by": "xerus"
+  },
+  {
+   "scan": 179,
+   "type": "N",
+   "year": 1678,
+   "months": "III–V",
+   "by": "xerus"
+  },
+  {
+   "scan": 181,
+   "type": "N",
+   "year": 1678,
+   "year_to": 1679,
+   "page": "362–363",
+   "by": "xerus"
+  },
+  {
+   "scan": 182,
+   "type": "N",
+   "year": 1679,
+   "months": "II–III",
+   "by": "xerus"
+  },
+  {
+   "scan": 183,
+   "type": "N",
+   "year": 1679,
+   "months": "IV–VI",
+   "by": "xerus"
+  },
+  {
+   "scan": 184,
+   "type": "N",
+   "year": 1679,
+   "months": "VI–VIII",
+   "by": "xerus"
+  },
+  {
+   "scan": 185,
+   "type": "N",
+   "year": 1679,
+   "months": "VIII–X",
+   "by": "xerus"
+  },
+  {
+   "scan": 186,
+   "type": "N",
+   "year": 1679,
+   "year_to": 1680,
+   "page": "372–373",
+   "by": "xerus"
+  },
+  {
+   "scan": 187,
+   "type": "N",
+   "year": 1680,
+   "months": "I–III",
+   "by": "xerus"
+  },
+  {
+   "scan": 188,
+   "type": "N",
+   "year": 1680,
+   "months": "III–V",
+   "by": "xerus"
+  },
+  {
+   "scan": 189,
+   "type": "N",
+   "year": 1680,
+   "months": "V–VII",
+   "by": "xerus"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1680,
+   "months": "VIII–IX",
+   "page": "380–381",
+   "by": "xerus"
+  },
+  {
+   "scan": 195,
+   "type": "N",
+   "year": 1681,
+   "months": "IV–VII",
+   "by": "xerus"
+  },
+  {
+   "scan": 196,
+   "type": "N",
+   "year": 1681,
+   "months": "VII–X",
+   "by": "xerus"
+  },
+  {
+   "scan": 197,
+   "type": "N",
+   "year": 1681,
+   "year_to": 1682,
+   "by": "xerus"
+  },
+  {
+   "scan": 198,
+   "type": "N",
+   "year": 1682,
+   "months": "I–III",
+   "by": "xerus"
+  },
+  {
+   "scan": 199,
+   "type": "N",
+   "year": 1682,
+   "months": "III–V",
+   "by": "xerus"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1682,
+   "months": "V–VII",
+   "page": "400–401",
+   "by": "xerus"
+  },
+  {
+   "scan": 201,
+   "type": "N",
+   "year": 1682,
+   "months": "VIII–X",
+   "by": "xerus"
+  },
+  {
+   "scan": 292,
+   "type": "O",
+   "year": 1654,
+   "page": "584–585",
+   "by": "xerus"
+  },
+  {
+   "scan": 293,
+   "type": "O",
+   "year": 1654,
+   "year_to": 1655,
+   "page": "586–587",
+   "by": "xerus"
+  },
+  {
+   "scan": 294,
+   "type": "O",
+   "year": 1655,
+   "months": "II–XI",
+   "page": "588–589",
+   "by": "xerus"
+  },
+  {
+   "scan": 295,
+   "type": "O",
+   "year": 1655,
+   "year_to": 1656,
+   "page": "590–591",
+   "by": "xerus"
+  },
+  {
+   "scan": 296,
+   "type": "blank",
+   "page": "592–593",
+   "note": "oddaní III. 1656 – 1657 chybějí",
+   "by": "xerus"
+  },
+  {
+   "scan": 297,
+   "type": "O",
+   "year": 1658,
+   "year_to": 1659,
+   "page": "594–595",
+   "by": "xerus"
+  },
+  {
+   "scan": 302,
+   "type": "O",
+   "year": 1663,
+   "months": "I–VI",
+   "page": "604–605",
+   "by": "xerus"
+  },
+  {
+   "scan": 312,
+   "type": "O",
+   "year": 1668,
+   "year_to": 1669,
+   "page": "624–625",
+   "by": "xerus"
+  },
+  {
+   "scan": 313,
+   "type": "O",
+   "year": 1669,
+   "months": "II–IX",
+   "page": "626–627",
+   "by": "xerus"
+  },
+  {
+   "scan": 314,
+   "type": "O",
+   "year": 1669,
+   "year_to": 1670,
+   "page": "628–629",
+   "by": "xerus"
+  },
+  {
+   "scan": 315,
+   "type": "O",
+   "year": 1670,
+   "months": "I–II",
+   "page": "630–631",
+   "by": "xerus"
+  },
+  {
+   "scan": 316,
+   "type": "O",
+   "year": 1670,
+   "year_to": 1671,
+   "page": "632–633",
+   "by": "xerus"
+  },
+  {
+   "scan": 317,
+   "type": "O",
+   "year": 1671,
+   "year_to": 1672,
+   "page": "634–635",
+   "by": "xerus"
+  },
+  {
+   "scan": 336,
+   "type": "O",
+   "year": 1680,
+   "page": "672–673",
+   "by": "xerus"
+  },
+  {
+   "scan": 337,
+   "type": "O",
+   "year": 1680,
+   "months": "II–V",
+   "page": "674–675",
+   "by": "xerus"
+  },
+  {
+   "scan": 338,
+   "type": "O",
+   "year": 1680,
+   "year_to": 1681,
+   "page": "676–677",
+   "by": "xerus"
+  },
+  {
+   "scan": 339,
+   "type": "O",
+   "year": 1681,
+   "months": "I–VII",
+   "by": "xerus"
+  },
+  {
+   "scan": 340,
+   "type": "O",
+   "year": 1681,
+   "year_to": 1682,
+   "page": "680–681",
+   "by": "xerus"
+  },
+  {
+   "scan": 341,
+   "type": "O",
+   "year": 1682,
+   "months": "I–VIII",
+   "page": "682–683",
+   "by": "xerus"
+  },
+  {
+   "scan": 342,
+   "type": "O",
+   "year": 1682,
+   "months": "IX–XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 343,
+   "type": "O",
+   "year": 1682,
+   "year_to": 1683,
+   "page": "686–687",
+   "by": "xerus"
+  },
+  {
+   "scan": 344,
+   "type": "O",
+   "year": 1683,
+   "months": "II–X",
+   "by": "xerus"
+  },
+  {
+   "scan": 345,
+   "type": "O",
+   "year": 1683,
+   "year_to": 1684,
+   "page": "690–691",
+   "by": "xerus"
+  },
+  {
+   "scan": 361,
+   "type": "O",
+   "year": 1689,
+   "page": "722–723",
+   "by": "xerus"
+  },
+  {
+   "scan": 362,
+   "type": "O",
+   "year": 1689,
+   "months": "VII–XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 363,
+   "type": "O",
+   "year": 1690,
+   "months": "I–IV",
+   "by": "xerus"
+  },
+  {
+   "scan": 364,
+   "type": "O",
+   "year": 1690,
+   "months": "IV–XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 365,
+   "type": "O",
+   "year": 1690,
+   "year_to": 1691,
+   "by": "xerus"
+  },
+  {
+   "scan": 366,
+   "type": "O",
+   "year": 1691,
+   "months": "II–XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 367,
+   "type": "O",
+   "year": 1692,
+   "months": "I–XI",
+   "page": "734–735",
+   "by": "xerus"
+  },
+  {
+   "scan": 368,
+   "type": "Z",
+   "year": 1663,
+   "page": "737",
+   "by": "xerus"
+  },
+  {
+   "scan": 369,
+   "type": "Z",
+   "year": 1663,
+   "months": "I–II",
+   "by": "xerus"
+  },
+  {
+   "scan": 370,
+   "type": "Z",
+   "year": 1663,
+   "months": "II–VII",
+   "by": "xerus"
+  },
+  {
+   "scan": 371,
+   "type": "Z",
+   "year": 1663,
+   "year_to": 1667,
+   "page": "742–743",
+   "note": "zemřelí od X. 1663 do konce roku 1666 chybějí",
+   "by": "xerus"
+  },
+  {
+   "scan": 372,
+   "type": "Z",
+   "year": 1667,
+   "months": "IV–XII",
+   "by": "xerus"
+  },
+  {
+   "scan": 373,
+   "type": "Z",
+   "year": 1668,
+   "months": "I–VI",
+   "page": "746–747",
+   "by": "xerus"
+  },
+  {
+   "scan": 374,
+   "type": "Z",
+   "year": 1668,
+   "months": "VI–XII",
+   "page": "748–749",
+   "by": "xerus"
+  },
+  {
+   "scan": 375,
+   "type": "Z",
+   "year": 1669,
+   "months": "I–VII",
+   "page": "750–751",
+   "by": "xerus"
+  },
+  {
+   "scan": 380,
+   "type": "Z",
+   "year": 1671,
+   "year_to": 1672,
+   "page": "760–761",
+   "by": "xerus"
+  },
+  {
+   "scan": 381,
+   "type": "Z",
+   "year": 1672,
+   "months": "V–XII",
+   "by": "xerus"
+  },
+  {
+   "scan": 382,
+   "type": "Z",
+   "year": 1673,
+   "page": "764–765",
+   "by": "xerus"
+  },
+  {
+   "scan": 383,
+   "type": "Z",
+   "year": 1673,
+   "year_to": 1674,
+   "by": "xerus"
+  },
+  {
+   "scan": 384,
+   "type": "Z",
+   "year": 1674,
+   "months": "V–XII",
+   "by": "xerus"
+  },
+  {
+   "scan": 385,
+   "type": "Z",
+   "year": 1675,
+   "page": "770–771",
+   "by": "xerus"
+  },
+  {
+   "scan": 386,
+   "type": "Z",
+   "year": 1675,
+   "year_to": 1676,
+   "by": "xerus"
+  },
+  {
+   "scan": 387,
+   "type": "Z",
+   "year": 1676,
+   "months": "III–VII",
+   "by": "xerus"
+  },
+  {
+   "scan": 388,
+   "type": "Z",
+   "year": 1676,
+   "months": "VIII–X",
+   "by": "xerus"
+  },
+  {
+   "scan": 389,
+   "type": "Z",
+   "year": 1676,
+   "year_to": 1677,
+   "by": "xerus"
+  },
+  {
+   "scan": 390,
+   "type": "Z",
+   "year": 1677,
+   "months": "II–IX",
+   "by": "xerus"
+  },
+  {
+   "scan": 391,
+   "type": "Z",
+   "year": 1677,
+   "year_to": 1678,
+   "by": "xerus"
+  },
+  {
+   "scan": 392,
+   "type": "Z",
+   "year": 1678,
+   "months": "III–X",
+   "by": "xerus"
+  },
+  {
+   "scan": 393,
+   "type": "Z",
+   "year": 1678,
+   "year_to": 1679,
+   "by": "xerus"
+  },
+  {
+   "scan": 394,
+   "type": "Z",
+   "year": 1679,
+   "months": "V–X",
+   "by": "xerus"
+  },
+  {
+   "scan": 395,
+   "type": "Z",
+   "year": 1680,
+   "page": "790–791",
+   "note": "rok 1680 začíná na pravé straně",
+   "by": "xerus"
+  },
+  {
+   "scan": 396,
+   "type": "Z",
+   "year": 1680,
+   "months": "IV–X",
+   "by": "xerus"
+  },
+  {
+   "scan": 397,
+   "type": "Z",
+   "year": 1680,
+   "year_to": 1681,
+   "by": "xerus"
+  },
+  {
+   "scan": 398,
+   "type": "Z",
+   "year": 1681,
+   "months": "IV–XII",
+   "by": "xerus"
+  },
+  {
+   "scan": 399,
+   "type": "Z",
+   "year": 1682,
+   "page": "798–799",
+   "by": "xerus"
+  },
+  {
+   "scan": 400,
+   "type": "Z",
+   "year": 1682,
+   "year_to": 1683,
+   "by": "xerus"
+  },
+  {
+   "scan": 401,
+   "type": "Z",
+   "year": 1683,
+   "months": "II–X",
+   "by": "xerus"
+  },
+  {
+   "scan": 402,
+   "type": "Z",
+   "year": 1683,
+   "year_to": 1684,
+   "by": "xerus"
+  },
+  {
+   "scan": 403,
+   "type": "Z",
+   "year": 1684,
+   "months": "III–IX",
+   "by": "xerus"
+  },
+  {
+   "scan": 404,
+   "type": "Z",
+   "year": 1684,
+   "year_to": 1685,
+   "page": "808–809",
+   "by": "xerus"
+  },
+  {
+   "scan": 405,
+   "type": "Z",
+   "year": 1685,
+   "months": "III–IX",
+   "by": "xerus"
+  },
+  {
+   "scan": 406,
+   "type": "Z",
+   "year": 1685,
+   "year_to": 1686,
+   "by": "xerus"
+  },
+  {
+   "scan": 407,
+   "type": "Z",
+   "year": 1686,
+   "year_to": 1687,
+   "by": "xerus"
+  },
+  {
+   "scan": 408,
+   "type": "Z",
+   "year": 1687,
+   "months": "III–XII",
+   "by": "xerus"
+  },
+  {
+   "scan": 409,
+   "type": "Z",
+   "year": 1688,
+   "months": "I–IX",
+   "by": "xerus"
+  },
+  {
+   "scan": 410,
+   "type": "Z",
+   "year": 1688,
+   "year_to": 1689,
+   "by": "xerus"
+  },
+  {
+   "scan": 411,
+   "type": "Z",
+   "year": 1689,
+   "months": "IV–XII",
+   "by": "xerus"
+  },
+  {
+   "scan": 412,
+   "type": "Z",
+   "year": 1690,
+   "page": "824–825",
+   "by": "xerus"
+  },
+  {
+   "scan": 413,
+   "type": "Z",
+   "year": 1690,
+   "year_to": 1691,
+   "by": "xerus"
+  },
+  {
+   "scan": 414,
+   "type": "Z",
+   "year": 1691,
+   "year_to": 1692,
+   "by": "xerus"
+  },
+  {
+   "scan": 415,
+   "type": "Z",
+   "year": 1692,
+   "year_to": 1693,
+   "by": "xerus"
+  },
+  {
+   "scan": 416,
+   "type": "Z",
+   "year": 1693,
+   "months": "III–XII",
+   "by": "xerus"
+  },
+  {
+   "scan": 417,
+   "type": "Z",
+   "year": 1694,
+   "months": "I–IX",
+   "by": "xerus"
+  },
+  {
+   "scan": 418,
+   "type": "Z",
+   "year": 1694,
+   "year_to": 1695,
+   "by": "xerus"
+  },
+  {
+   "scan": 419,
+   "type": "Z",
+   "year": 1695,
+   "year_to": 1696,
+   "by": "xerus"
+  },
+  {
+   "scan": 420,
+   "type": "Z",
+   "year": 1696,
+   "year_to": 1697,
+   "by": "xerus"
+  },
+  {
+   "scan": 421,
+   "type": "Z",
+   "year": 1697,
+   "months": "VI–XII",
+   "page": "842",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -18,9 +18,110 @@
  },
  "points": [
   {
+   "scan": 40,
+   "type": "Z",
+   "year": 1875,
+   "page": "16–17",
+   "place": "Budíškovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1876,
+   "year_to": 1877,
+   "page": "18–19",
+   "place": "Budíškovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1877,
+   "year_to": 1878,
+   "page": "20–21",
+   "place": "Budíškovice",
+   "by": "xerus"
+  },
+  {
    "scan": 53,
    "type": "Z",
    "year": 1896,
+   "by": "xerus"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1898,
+   "year_to": 1899,
+   "place": "Budíškovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1900,
+   "year_to": 1901,
+   "place": "Budíškovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1902,
+   "year_to": 1903,
+   "place": "Budíškovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1904,
+   "year_to": 1906,
+   "place": "Budíškovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1906,
+   "year_to": 1908,
+   "place": "Budíškovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1908,
+   "year_to": 1910,
+   "place": "Budíškovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1910,
+   "year_to": 1911,
+   "page": "56–57",
+   "place": "Budíškovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1912,
+   "year_to": 1914,
+   "page": "58–59",
+   "place": "Budíškovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1914,
+   "year_to": 1915,
+   "page": "60–61",
+   "place": "Budíškovice",
    "by": "xerus"
   }
  ],
@@ -32,6 +133,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-25"
   }
  ]
 }

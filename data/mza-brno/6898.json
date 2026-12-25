@@ -11,9 +11,30 @@
  },
  "points": [
   {
+   "scan": 104,
+   "type": "Z",
+   "year": 1837,
+   "year_to": 1838,
+   "page": "206–207",
+   "by": "xerus"
+  },
+  {
+   "scan": 166,
+   "type": "Z",
+   "year": 1854,
+   "page": "330",
+   "by": "xerus"
+  },
+  {
    "scan": 249,
    "type": "Z",
    "year": 1824
+  },
+  {
+   "scan": 249,
+   "type": "Z",
+   "year": 1821,
+   "by": "michal-source"
   },
   {
    "scan": 256,
@@ -24,18 +45,16 @@
    "scan": 259,
    "type": "Z",
    "year": 1854
-  },
-  {
-   "scan": 249,
-   "type": "Z",
-   "year": 1821,
-   "by": "michal-source"
   }
  ],
  "sources": [
   {
    "by": "michal-source",
    "date": "2026-11-24"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-25"
   }
  ]
 }

@@ -1,0 +1,208 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7769",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7769",
+ "signature": "6974",
+ "parish": "Telč",
+ "district": "Jihlava",
+ "places": [
+  "Telč",
+  "Černíč",
+  "Mysletice",
+  "Strachoňovice"
+ ],
+ "place_codes": {
+  "Černíč": 20133,
+  "Mysletice": 100544,
+  "Strachoňovice": 155861
+ },
+ "records": {
+  "N": "1695–1729",
+  "O": "1695–1729",
+  "Z": "1699–1728"
+ },
+ "order": "mixed",
+ "notes": [
+  "Narození 1695–1723 sn. 7–264, oddaní sn. 265–369, narození 1724–1728 sn. 369–405, zemřelí sn. 406–438 (mezera III. 1703 – 1711), narození 1728–1729 sn. 439–452. Bez rejstříku."
+ ],
+ "points": [
+  {
+   "scan": 265,
+   "type": "O",
+   "year": 1695,
+   "page": "530–531",
+   "by": "xerus"
+  },
+  {
+   "scan": 268,
+   "type": "O",
+   "year": 1696,
+   "by": "xerus"
+  },
+  {
+   "scan": 270,
+   "type": "O",
+   "year": 1697,
+   "by": "xerus"
+  },
+  {
+   "scan": 272,
+   "type": "O",
+   "year": 1698,
+   "by": "xerus"
+  },
+  {
+   "scan": 275,
+   "type": "O",
+   "year": 1699,
+   "by": "xerus"
+  },
+  {
+   "scan": 277,
+   "type": "O",
+   "year": 1700,
+   "by": "xerus"
+  },
+  {
+   "scan": 280,
+   "type": "O",
+   "year": 1701,
+   "by": "xerus"
+  },
+  {
+   "scan": 283,
+   "type": "O",
+   "year": 1702,
+   "by": "xerus"
+  },
+  {
+   "scan": 287,
+   "type": "O",
+   "year": 1703,
+   "by": "xerus"
+  },
+  {
+   "scan": 290,
+   "type": "O",
+   "year": 1704,
+   "by": "xerus"
+  },
+  {
+   "scan": 292,
+   "type": "O",
+   "year": 1705,
+   "by": "xerus"
+  },
+  {
+   "scan": 296,
+   "type": "O",
+   "year": 1706,
+   "by": "xerus"
+  },
+  {
+   "scan": 298,
+   "type": "O",
+   "year": 1707,
+   "by": "xerus"
+  },
+  {
+   "scan": 299,
+   "type": "O",
+   "year": 1708,
+   "by": "xerus"
+  },
+  {
+   "scan": 301,
+   "type": "O",
+   "year": 1709,
+   "by": "xerus"
+  },
+  {
+   "scan": 406,
+   "type": "Z",
+   "year": 1699,
+   "months": "I–VII",
+   "by": "xerus"
+  },
+  {
+   "scan": 408,
+   "type": "Z",
+   "year": 1700,
+   "year_to": 1701,
+   "by": "xerus"
+  },
+  {
+   "scan": 415,
+   "type": "Z",
+   "year": 1718,
+   "year_to": 1719,
+   "by": "xerus"
+  },
+  {
+   "scan": 417,
+   "type": "Z",
+   "year": 1720,
+   "months": "I–II",
+   "by": "xerus"
+  },
+  {
+   "scan": 422,
+   "type": "Z",
+   "year": 1721,
+   "year_to": 1722,
+   "by": "xerus"
+  },
+  {
+   "scan": 423,
+   "type": "Z",
+   "year": 1722,
+   "months": "VII–XII",
+   "by": "xerus"
+  },
+  {
+   "scan": 426,
+   "type": "Z",
+   "year": 1723,
+   "by": "xerus"
+  },
+  {
+   "scan": 427,
+   "type": "Z",
+   "year": 1723,
+   "year_to": 1724,
+   "by": "xerus"
+  },
+  {
+   "scan": 429,
+   "type": "Z",
+   "year": 1725,
+   "by": "xerus"
+  },
+  {
+   "scan": 430,
+   "type": "Z",
+   "year": 1726,
+   "by": "xerus"
+  },
+  {
+   "scan": 433,
+   "type": "Z",
+   "year": 1727,
+   "by": "xerus"
+  },
+  {
+   "scan": 436,
+   "type": "Z",
+   "year": 1728,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be9546ee-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be9546ee-f13c-102f-8255-0050568c0263",
+ "signature": "L X 13",
+ "parish": "Osek nad Bečvou",
+ "district": "Přerov",
+ "places": [
+  "Veselíčko"
+ ],
+ "place_codes": {
+  "Veselíčko": 180866
+ },
+ "records": {
+  "O": "1792–1872"
+ },
+ "scans": 228,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 1,
+   "type": "O",
+   "year": 1792,
+   "year_to": 1793,
+   "page": "fol. 1",
+   "by": "xerus"
+  },
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1793,
+   "year_to": 1794,
+   "page": "fol. 2",
+   "by": "xerus"
+  },
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1794,
+   "page": "fol. 3",
+   "by": "xerus"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1795,
+   "page": "fol. 4",
+   "by": "xerus"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1796,
+   "page": "fol. 5",
+   "by": "xerus"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1797,
+   "page": "fol. 6",
+   "by": "xerus"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1798,
+   "page": "fol. 7",
+   "by": "xerus"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1799,
+   "page": "fol. 8",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be974eee-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be974eee-f13c-102f-8255-0050568c0263",
+ "signature": "Bu I 1",
+ "parish": "Budišov nad Budišovkou",
+ "district": "Opava",
+ "places": [
+  "Budišov nad Budišovkou"
+ ],
+ "place_codes": {
+  "Budišov nad Budišovkou": 15504
+ },
+ "aliases": {
+  "Budišov nad Budišovkou": [
+   "Bautsch"
+  ]
+ },
+ "records": {
+  "N": "1670–1755",
+  "O": "1670–1755",
+  "Z": "1670–1755"
+ },
+ "scans": 491,
+ "language": "latina",
+ "index": {
+  "volume": "za-opava/be9746b0-f13c-102f-8255-0050568c0263"
+ },
+ "notes": [
+  "Narození sn. 2–209, oddaní sn. 211–330, zemřelí sn. 331–489."
+ ],
+ "points": [
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1710,
+   "page": "176–177",
+   "by": "xerus"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1714,
+   "page": "190–191",
+   "by": "xerus"
+  },
+  {
+   "scan": 260,
+   "type": "O",
+   "year": 1708,
+   "year_to": 1709,
+   "page": "96–97",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-25"
+  }
+ ]
+}

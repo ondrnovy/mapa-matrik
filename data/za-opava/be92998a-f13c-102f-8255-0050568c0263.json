@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be92998a-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be92998a-f13c-102f-8255-0050568c0263",
+ "signature": "VB I 17",
+ "parish": "Velká Bystřice",
+ "district": "Olomouc",
+ "places": [
+  "Velká Bystřice",
+  "Přáslavice",
+  "Svésedlice",
+  "Bystrovany",
+  "Bukovany",
+  "Hlubočky",
+  "Mrsklesy",
+  "Kocourovec"
+ ],
+ "place_codes": {
+  "Velká Bystřice": 178284,
+  "Přáslavice": 134112,
+  "Svésedlice": 160318,
+  "Bystrovany": 16691,
+  "Bukovany": 15920,
+  "Hlubočky": 39527,
+  "Mrsklesy": 100153,
+  "Kocourovec": 134104
+ },
+ "records": {
+  "O": "1824–1837"
+ },
+ "scans": 86,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1826,
+   "year_to": 1827,
+   "page": "50–51",
+   "place": "Přáslavice",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-25"
+  }
+ ]
+}

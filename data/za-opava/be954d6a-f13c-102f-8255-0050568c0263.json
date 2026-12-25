@@ -29,12 +29,83 @@
    "type": "N",
    "year": 1763,
    "by": "schranka"
+  },
+  {
+   "scan": 214,
+   "type": "N",
+   "year": 1776,
+   "months": "III–IV",
+   "by": "xerus"
+  },
+  {
+   "scan": 217,
+   "type": "N",
+   "year": 1776,
+   "months": "IX–XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 219,
+   "type": "N",
+   "year": 1776,
+   "year_to": 1777,
+   "by": "xerus"
+  },
+  {
+   "scan": 220,
+   "type": "N",
+   "year": 1777,
+   "months": "III–V",
+   "by": "xerus"
+  },
+  {
+   "scan": 221,
+   "type": "N",
+   "year": 1777,
+   "months": "VI–VII",
+   "by": "xerus"
+  },
+  {
+   "scan": 223,
+   "type": "N",
+   "year": 1777,
+   "months": "IX–XI",
+   "page": "436",
+   "by": "xerus"
+  },
+  {
+   "scan": 224,
+   "type": "N",
+   "year": 1777,
+   "months": "XI–XII",
+   "by": "xerus"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-25"
   }
- ]
+ ],
+ "places": [
+  "Osek nad Bečvou",
+  "Radvanice",
+  "Veselíčko",
+  "Tupec",
+  "Dolní Újezd",
+  "Trnávka",
+  "Bohuslávky"
+ ],
+ "place_codes": {
+  "Osek nad Bečvou": 113018,
+  "Radvanice": 138851,
+  "Veselíčko": 180866,
+  "Tupec": 180858,
+  "Dolní Újezd": 30325,
+  "Bohuslávky": 6599
+ }
 }

@@ -1,0 +1,180 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:13335513:1461387f2e0:-7f05",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:13335513:1461387f2e0:-7f05",
+ "signature": "VB I 36",
+ "parish": "Velká Bystřice",
+ "district": "Olomouc",
+ "places": [
+  "Velká Bystřice",
+  "Přáslavice",
+  "Svésedlice",
+  "Bystrovany",
+  "Bukovany",
+  "Hlubočky",
+  "Mrsklesy",
+  "Kocourovec"
+ ],
+ "place_codes": {
+  "Velká Bystřice": 178284,
+  "Přáslavice": 134112,
+  "Svésedlice": 160318,
+  "Bystrovany": 16691,
+  "Bukovany": 15920,
+  "Hlubočky": 39527,
+  "Mrsklesy": 100153,
+  "Kocourovec": 134104
+ },
+ "records": {
+  "Z": "1885–1921",
+  "iZ": "1885–1921"
+ },
+ "scans": 642,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1885,
+   "page": "4",
+   "place": "Velká Bystřice",
+   "by": "xerus"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1886,
+   "page": "16",
+   "place": "Velká Bystřice",
+   "by": "xerus"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1892,
+   "page": "87",
+   "place": "Velká Bystřice",
+   "by": "xerus"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1893,
+   "page": "93",
+   "place": "Velká Bystřice",
+   "by": "xerus"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1893,
+   "page": "94",
+   "place": "Velká Bystřice",
+   "by": "xerus"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1894,
+   "page": "102",
+   "place": "Velká Bystřice",
+   "by": "xerus"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1900,
+   "page": "164",
+   "place": "Velká Bystřice",
+   "by": "xerus"
+  },
+  {
+   "scan": 139,
+   "type": "Z",
+   "year": 1900,
+   "page": "169",
+   "place": "Velká Bystřice",
+   "by": "xerus"
+  },
+  {
+   "scan": 217,
+   "type": "Z",
+   "year": 1910,
+   "page": "324",
+   "place": "Velká Bystřice",
+   "by": "xerus"
+  },
+  {
+   "scan": 228,
+   "type": "Z",
+   "year": 1911,
+   "page": "346",
+   "place": "Velká Bystřice",
+   "by": "xerus"
+  },
+  {
+   "scan": 259,
+   "type": "Z",
+   "year": 1916,
+   "page": "409",
+   "place": "Velká Bystřice",
+   "by": "xerus"
+  },
+  {
+   "scan": 263,
+   "type": "Z",
+   "year": 1916,
+   "page": "416",
+   "place": "Velká Bystřice",
+   "by": "xerus"
+  },
+  {
+   "scan": 352,
+   "type": "Z",
+   "year": 1908,
+   "page": "537",
+   "place": "Přáslavice",
+   "by": "xerus"
+  },
+  {
+   "scan": 457,
+   "type": "Z",
+   "year": 1909,
+   "page": "766",
+   "place": "Bystrovany",
+   "by": "xerus"
+  },
+  {
+   "scan": 599,
+   "type": "Z",
+   "year": 1902,
+   "page": "1118",
+   "place": "Mrsklesy",
+   "by": "xerus"
+  },
+  {
+   "scan": 605,
+   "type": "Z",
+   "year": 1905,
+   "page": "1131",
+   "place": "Mrsklesy",
+   "by": "xerus"
+  },
+  {
+   "scan": 625,
+   "type": "Z",
+   "year": 1915,
+   "page": "1170",
+   "place": "Mrsklesy",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-25"
+  }
+ ]
+}

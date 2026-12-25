@@ -19,9 +19,27 @@
  },
  "points": [
   {
+   "scan": 4,
+   "type": "O",
+   "year": 1789,
+   "year_to": 1794,
+   "page": "fol. 1",
+   "place": "Borek",
+   "by": "xerus"
+  },
+  {
    "scan": 5,
    "type": "O",
    "year": 1794,
+   "by": "xerus"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1901,
+   "year_to": 1903,
+   "page": "34",
+   "place": "Borek",
    "by": "xerus"
   },
   {
@@ -29,6 +47,24 @@
    "type": "N",
    "year": 1793,
    "year_to": 1796,
+   "by": "xerus"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1797,
+   "year_to": 1803,
+   "page": "fol. 46–47",
+   "place": "Borek",
+   "by": "xerus"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1803,
+   "year_to": 1807,
+   "page": "fol. 48–49",
+   "place": "Borek",
    "by": "xerus"
   },
   {
@@ -46,6 +82,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-25"
   }
  ]
 }

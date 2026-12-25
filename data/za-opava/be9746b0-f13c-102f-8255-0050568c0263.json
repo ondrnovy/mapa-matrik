@@ -1,0 +1,127 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be9746b0-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be9746b0-f13c-102f-8255-0050568c0263",
+ "signature": "Bu I 18",
+ "parish": "Budišov nad Budišovkou",
+ "district": "Opava",
+ "places": [
+  "Budišov nad Budišovkou"
+ ],
+ "place_codes": {
+  "Budišov nad Budišovkou": 15504
+ },
+ "aliases": {
+  "Budišov nad Budišovkou": [
+   "Bautsch"
+  ]
+ },
+ "records": {
+  "iN": "1670–1755",
+  "iO": "1670–1785"
+ },
+ "scans": 68,
+ "notes": [
+  "Novodobě psaný rejstřík ke knize Bu I 1 a navazujícím; obce neuvádí."
+ ],
+ "points": [
+  {
+   "scan": 2,
+   "type": "iN",
+   "letters": "B",
+   "by": "xerus"
+  },
+  {
+   "scan": 3,
+   "type": "iN",
+   "letters": "B",
+   "by": "xerus"
+  },
+  {
+   "scan": 4,
+   "type": "iN",
+   "letters": "B, D",
+   "by": "xerus"
+  },
+  {
+   "scan": 24,
+   "type": "iN",
+   "letters": "M",
+   "by": "xerus"
+  },
+  {
+   "scan": 25,
+   "type": "iN",
+   "letters": "M",
+   "by": "xerus"
+  },
+  {
+   "scan": 26,
+   "type": "iN",
+   "letters": "M",
+   "by": "xerus"
+  },
+  {
+   "scan": 27,
+   "type": "iN",
+   "letters": "M",
+   "by": "xerus"
+  },
+  {
+   "scan": 28,
+   "type": "iN",
+   "letters": "M",
+   "by": "xerus"
+  },
+  {
+   "scan": 32,
+   "type": "iN",
+   "letters": "P",
+   "by": "xerus"
+  },
+  {
+   "scan": 33,
+   "type": "iN",
+   "letters": "P",
+   "by": "xerus"
+  },
+  {
+   "scan": 53,
+   "type": "iO",
+   "letters": "B, C",
+   "by": "xerus"
+  },
+  {
+   "scan": 54,
+   "type": "iO",
+   "letters": "D–F",
+   "by": "xerus"
+  },
+  {
+   "scan": 60,
+   "type": "iO",
+   "letters": "L, M",
+   "by": "xerus"
+  },
+  {
+   "scan": 61,
+   "type": "iO",
+   "letters": "M",
+   "by": "xerus"
+  },
+  {
+   "scan": 62,
+   "type": "iO",
+   "letters": "M–P",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-25"
+  }
+ ]
+}

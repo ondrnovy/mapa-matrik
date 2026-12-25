@@ -16,9 +16,9 @@
   "Hodějice": 40231
  },
  "records": {
-  "O": "1754–1763",
-  "N": "1738–1769",
-  "Z": "1759"
+  "N": "1738–1778",
+  "O": "1753–1778",
+  "Z": "1744–1778"
  },
  "points": [
   {
@@ -211,6 +211,99 @@
    "scan": 220,
    "type": "N",
    "year": 1769,
+   "by": "xerus"
+  },
+  {
+   "scan": 244,
+   "type": "N",
+   "year": 1772,
+   "page": "137",
+   "by": "xerus"
+  },
+  {
+   "scan": 245,
+   "type": "N",
+   "year": 1772,
+   "months": "VIII–X",
+   "page": "139–140",
+   "by": "xerus"
+  },
+  {
+   "scan": 246,
+   "type": "N",
+   "year": 1772,
+   "months": "X–XII",
+   "page": "141–142",
+   "by": "xerus"
+  },
+  {
+   "scan": 247,
+   "type": "N",
+   "year": 1772,
+   "year_to": 1773,
+   "page": "143–144",
+   "by": "xerus"
+  },
+  {
+   "scan": 248,
+   "type": "N",
+   "year": 1773,
+   "page": "145",
+   "by": "xerus"
+  },
+  {
+   "scan": 249,
+   "type": "N",
+   "year": 1773,
+   "months": "III–V",
+   "page": "147–148",
+   "by": "xerus"
+  },
+  {
+   "scan": 250,
+   "type": "N",
+   "year": 1773,
+   "months": "V–VII",
+   "page": "149–150",
+   "by": "xerus"
+  },
+  {
+   "scan": 251,
+   "type": "N",
+   "year": 1773,
+   "months": "VII–IX",
+   "page": "151–152",
+   "by": "xerus"
+  },
+  {
+   "scan": 252,
+   "type": "N",
+   "year": 1773,
+   "months": "IX–XI",
+   "page": "153–154",
+   "by": "xerus"
+  },
+  {
+   "scan": 253,
+   "type": "N",
+   "year": 1773,
+   "months": "XI–XII",
+   "page": "155–156",
+   "by": "xerus"
+  },
+  {
+   "scan": 254,
+   "type": "N",
+   "year": 1774,
+   "months": "I–II",
+   "page": "157–158",
+   "by": "xerus"
+  },
+  {
+   "scan": 255,
+   "type": "N",
+   "year": 1774,
+   "page": "160",
    "by": "xerus"
   },
   {
@@ -634,6 +727,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-25"
   }
  ]
 }

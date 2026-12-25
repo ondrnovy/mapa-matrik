@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:-2641c770:149084a24a7:-7e1a",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:-2641c770:149084a24a7:-7e1a",
+ "signature": "VB XII 32",
+ "parish": "Svatý Kopeček",
+ "district": "Olomouc",
+ "places": [
+  "Svatý Kopeček"
+ ],
+ "place_codes": {
+  "Svatý Kopeček": 69281
+ },
+ "records": {
+  "Z": "1940–1949"
+ },
+ "scans": 46,
+ "order": "chronological",
+ "language": "němčina a čeština",
+ "points": [
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1944,
+   "year_to": 1945,
+   "page": "40–41",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-25"
+  }
+ ]
+}

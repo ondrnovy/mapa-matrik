@@ -1,0 +1,98 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:-34237737:148c0308ab0:-7f77",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:-34237737:148c0308ab0:-7f77",
+ "signature": "inv. č. 15131",
+ "parish": "Velká Bystřice (církev československá)",
+ "district": "Olomouc",
+ "places": [
+  "Velká Bystřice",
+  "Svatý Kopeček",
+  "Přáslavice",
+  "Bystrovany",
+  "Droždín"
+ ],
+ "place_codes": {
+  "Velká Bystřice": 178284,
+  "Svatý Kopeček": 69281,
+  "Přáslavice": 134112,
+  "Bystrovany": 16691,
+  "Droždín": 32638
+ },
+ "records": {
+  "Z": "1938–1949"
+ },
+ "scans": 67,
+ "language": "čeština",
+ "order": "chronological",
+ "notes": [
+  "Kniha církve československé, bez rejstříku."
+ ],
+ "points": [
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1938,
+   "months": "I",
+   "page": "1–2",
+   "by": "xerus"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1940,
+   "months": "I–II",
+   "page": "23–24",
+   "by": "xerus"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1940,
+   "page": "25–26",
+   "by": "xerus"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1940,
+   "page": "31–32",
+   "by": "xerus"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1941,
+   "page": "35–36",
+   "by": "xerus"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1941,
+   "page": "37–38",
+   "by": "xerus"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1943,
+   "page": "49–50",
+   "by": "xerus"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1949,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-25"
+  }
+ ]
+}
