@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "af133a3c-3d02-4be9-815b-8808e46e5db5",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/af133a3c-3d02-4be9-815b-8808e46e5db5",
+ "signature": "7767",
+ "parish": "Chroustovice",
+ "district": "Chrudim",
+ "places": [
+  "Ostrov"
+ ],
+ "place_codes": {
+  "Ostrov": 115983
+ },
+ "records": {
+  "Z": "1845–1928"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1861,
+   "months": "IV",
+   "place": "Ostrov",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1878,
+   "months": "VIII",
+   "place": "Ostrov",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1889,
+   "months": "II",
+   "place": "Ostrov",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 131,
+   "type": "Z",
+   "year": 1889,
+   "months": "XI",
+   "place": "Ostrov",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1894,
+   "months": "XII",
+   "place": "Ostrov",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 141,
+   "type": "Z",
+   "year": 1900,
+   "months": "XI",
+   "place": "Ostrov",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005690588",
+ "url": "https://www.familysearch.org/search/film/005690588",
+ "signature": "FamilySearch DGS 005690588 (Vrcholtovice 5)",
+ "parish": "Vrcholtovice",
+ "district": "Benešov",
+ "places": [
+  "Zahrádka"
+ ],
+ "records": {
+  "N": "1797–1816"
+ },
+ "order": "by_village",
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (originál SOA Třeboň)."
+ ],
+ "points": [
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1800,
+   "months": "VI",
+   "place": "Zahrádka",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1803,
+   "months": "VI",
+   "place": "Zahrádka",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1808,
+   "months": "VI",
+   "place": "Zahrádka",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-25"
+  }
+ ]
+}

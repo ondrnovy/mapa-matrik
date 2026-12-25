@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005697304",
+ "url": "https://www.familysearch.org/search/film/005697304",
+ "signature": "FamilySearch DGS 005697304 (Kovářov 6a)",
+ "parish": "Kovářov",
+ "district": "Písek",
+ "places": [
+  "Kovářov",
+  "Vesec"
+ ],
+ "place_codes": {
+  "Kovářov": 71382,
+  "Vesec": 70246
+ },
+ "records": {
+  "N": "1687–1768",
+  "O": "1687–1768",
+  "Z": "1687–1768"
+ },
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (originál SOA Třeboň)."
+ ],
+ "points": [
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1740,
+   "months": "I",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1740,
+   "months": "III",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1740,
+   "months": "XI",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1741,
+   "months": "XII",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1742,
+   "months": "IX",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-25"
+  }
+ ]
+}

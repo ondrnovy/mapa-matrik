@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5772",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5772",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/5772/{scan}",
+ "signature": "Hřiměždice 03",
+ "parish": "Hřiměždice",
+ "district": "Příbram",
+ "places": [
+  "Žebrák"
+ ],
+ "place_codes": {
+  "Žebrák": 101931
+ },
+ "records": {
+  "N": "1800–1852"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1826,
+   "months": "VI",
+   "place": "Žebrák",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1828,
+   "months": "X",
+   "place": "Žebrák",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1830,
+   "months": "I",
+   "place": "Žebrák",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1832,
+   "months": "VII",
+   "place": "Žebrák",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-25"
+  }
+ ]
+}

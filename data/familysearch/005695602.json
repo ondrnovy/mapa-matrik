@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005695602",
+ "url": "https://www.familysearch.org/search/film/005695602",
+ "signature": "FamilySearch DGS 005695602 (Milevsko 3a)",
+ "parish": "Milevsko",
+ "district": "Písek",
+ "places": [
+  "Týnice"
+ ],
+ "place_codes": {
+  "Týnice": 135241
+ },
+ "records": {
+  "Z": "1703–1714"
+ },
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (originál SOA Třeboň)."
+ ],
+ "points": [
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1703,
+   "months": "X",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005695559",
+ "url": "https://www.familysearch.org/search/film/005695559",
+ "signature": "FamilySearch DGS 005695559 (Milevsko 11)",
+ "parish": "Milevsko",
+ "district": "Písek",
+ "places": [
+  "Něžovice"
+ ],
+ "place_codes": {
+  "Něžovice": 26751
+ },
+ "records": {
+  "N": "1831–1850"
+ },
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (originál SOA Třeboň)."
+ ],
+ "points": [
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1831,
+   "months": "X",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-25"
+  }
+ ]
+}

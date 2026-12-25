@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "f2f015cf-3be6-4319-83b0-1111101e04e9",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/f2f015cf-3be6-4319-83b0-1111101e04e9",
+ "signature": "2154",
+ "parish": "Chroustovice",
+ "district": "Chrudim",
+ "places": [
+  "Ostrov"
+ ],
+ "place_codes": {
+  "Ostrov": 115983
+ },
+ "records": {
+  "N": "1801–1830"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 243,
+   "type": "N",
+   "year": 1828,
+   "months": "VII",
+   "place": "Ostrov",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-25"
+  }
+ ]
+}

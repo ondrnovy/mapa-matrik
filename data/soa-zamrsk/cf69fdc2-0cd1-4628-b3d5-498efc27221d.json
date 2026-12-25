@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "cf69fdc2-0cd1-4628-b3d5-498efc27221d",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/cf69fdc2-0cd1-4628-b3d5-498efc27221d",
+ "signature": "1725",
+ "parish": "Pustá Kamenice",
+ "district": "Chrudim",
+ "places": [
+  "Františky"
+ ],
+ "place_codes": {
+  "Františky": 34703
+ },
+ "records": {
+  "N": "1784–1795",
+  "O": "1784–1795",
+  "Z": "1784–1795"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1789,
+   "months": "VIII",
+   "place": "Františky",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-25"
+  }
+ ]
+}

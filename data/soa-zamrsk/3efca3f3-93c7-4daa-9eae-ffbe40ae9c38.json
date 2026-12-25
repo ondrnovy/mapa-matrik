@@ -23,12 +23,32 @@
    "year": 1835,
    "months": "XI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 174,
+   "type": "Z",
+   "year": 1838,
+   "months": "XI",
+   "place": "Ostrov",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 176,
+   "type": "Z",
+   "year": 1841,
+   "months": "VII",
+   "place": "Ostrov",
+   "by": "xrojar-byte"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-18"
+  },
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-25"
   }
  ]
 }

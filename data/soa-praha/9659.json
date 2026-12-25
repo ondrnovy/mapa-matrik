@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9659",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9659",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/9659/{scan}",
+ "signature": "Neustupov 01",
+ "parish": "Neustupov",
+ "district": "Benešov",
+ "places": [
+  "Záhoříčko"
+ ],
+ "place_codes": {
+  "Záhoříčko": 401293
+ },
+ "records": {
+  "N": "1665–1697",
+  "O": "1665–1697",
+  "Z": "1665–1697"
+ },
+ "points": [
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1689,
+   "months": "IV",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1686,
+   "months": "II",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-25"
+  }
+ ]
+}

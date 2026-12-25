@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5777",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5777",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/5777/{scan}",
+ "signature": "Hřiměždice 08",
+ "parish": "Hřiměždice",
+ "district": "Příbram",
+ "places": [
+  "Obory"
+ ],
+ "place_codes": {
+  "Obory": 108651
+ },
+ "records": {
+  "Z": "1800–1859"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 186,
+   "type": "Z",
+   "year": 1826,
+   "months": "V",
+   "place": "Obory",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1839,
+   "months": "III",
+   "place": "Obory",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-25"
+  }
+ ]
+}

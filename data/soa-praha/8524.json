@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8524",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8524",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/8524/{scan}",
+ "signature": "Miličín 04",
+ "parish": "Miličín",
+ "district": "Benešov",
+ "places": [
+  "Nové Dvory",
+  "Reksyně",
+  "Záhoříčko"
+ ],
+ "place_codes": {
+  "Nové Dvory": 119831,
+  "Reksyně": 94862,
+  "Záhoříčko": 401293
+ },
+ "records": {
+  "N": "1675–1700"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1675,
+   "months": "VIII",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1678,
+   "months": "I",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1680,
+   "months": "VII",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1681,
+   "months": "X",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-25"
+  }
+ ]
+}

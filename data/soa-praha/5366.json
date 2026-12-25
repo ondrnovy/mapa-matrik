@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5366",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5366",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/5366/{scan}",
+ "signature": "Dublovice 04",
+ "parish": "Dublovice",
+ "district": "Příbram",
+ "places": [
+  "Obory"
+ ],
+ "place_codes": {
+  "Obory": 108651
+ },
+ "records": {
+  "N": "1778–1787",
+  "O": "1778–1787",
+  "Z": "1778–1787"
+ },
+ "points": [
+  {
+   "scan": 153,
+   "type": "O",
+   "year": 1781,
+   "months": "XI",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-25"
+  }
+ ]
+}

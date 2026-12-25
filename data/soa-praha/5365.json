@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5365",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5365",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/5365/{scan}",
+ "signature": "Dublovice 03",
+ "parish": "Dublovice",
+ "district": "Příbram",
+ "places": [
+  "Zvírotice"
+ ],
+ "place_codes": {
+  "Zvírotice": 193992
+ },
+ "records": {
+  "N": "1760–1777",
+  "O": "1760–1777",
+  "Z": "1760–1777"
+ },
+ "points": [
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1762,
+   "months": "IV",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1765,
+   "months": "VI",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-25"
+  }
+ ]
+}

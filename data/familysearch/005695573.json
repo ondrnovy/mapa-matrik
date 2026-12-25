@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005695573",
+ "url": "https://www.familysearch.org/search/film/005695573",
+ "signature": "FamilySearch DGS 005695573 (Milevsko 20)",
+ "parish": "Milevsko",
+ "district": "Písek",
+ "places": [
+  "Něžovice"
+ ],
+ "place_codes": {
+  "Něžovice": 26751
+ },
+ "records": {
+  "O": "1784–1801"
+ },
+ "order": "by_village",
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (originál SOA Třeboň)."
+ ],
+ "points": [
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1793,
+   "months": "X",
+   "place": "Něžovice",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-25"
+  }
+ ]
+}

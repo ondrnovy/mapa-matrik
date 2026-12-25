@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "04c86647-e097-4a2b-9e87-a38a54dd1fa2",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/04c86647-e097-4a2b-9e87-a38a54dd1fa2",
+ "signature": "309",
+ "parish": "Skuteč",
+ "district": "Chrudim",
+ "places": [
+  "Pustá Kamenice",
+  "Skuteč",
+  "Česká Rybná"
+ ],
+ "place_codes": {
+  "Skuteč": 149161,
+  "Česká Rybná": 21661
+ },
+ "records": {
+  "O": "1661–1712"
+ },
+ "points": [
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1680,
+   "months": "XI",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1689,
+   "months": "I",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1693,
+   "months": "XI",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 182,
+   "type": "O",
+   "year": 1711,
+   "months": "X",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-25"
+  }
+ ]
+}

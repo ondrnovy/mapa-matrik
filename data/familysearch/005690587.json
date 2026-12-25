@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005690587",
+ "url": "https://www.familysearch.org/search/film/005690587",
+ "signature": "FamilySearch DGS 005690587 (Vrcholtovice 4)",
+ "parish": "Vrcholtovice",
+ "district": "Benešov",
+ "places": [
+  "Čečkov"
+ ],
+ "place_codes": {
+  "Čečkov": 108936
+ },
+ "records": {
+  "N": "1769–1797",
+  "O": "1769–1797",
+  "Z": "1769–1797"
+ },
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (originál SOA Třeboň)."
+ ],
+ "points": [
+  {
+   "scan": 87,
+   "type": "O",
+   "year": 1786,
+   "months": "II",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1794,
+   "months": "XI",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-25"
+  }
+ ]
+}

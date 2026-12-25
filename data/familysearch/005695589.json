@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005695589",
+ "url": "https://www.familysearch.org/search/film/005695589",
+ "signature": "FamilySearch DGS 005695589 (Milevsko 3)",
+ "parish": "Milevsko",
+ "district": "Písek",
+ "places": [
+  "Týnice"
+ ],
+ "place_codes": {
+  "Týnice": 135241
+ },
+ "records": {
+  "N": "1692–1735",
+  "O": "1692–1735",
+  "Z": "1692–1735"
+ },
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (originál SOA Třeboň)."
+ ],
+ "points": [
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1695,
+   "months": "X",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1697,
+   "months": "IX",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1699,
+   "months": "XII",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1702,
+   "months": "X",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1704,
+   "months": "XII",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1707,
+   "months": "VIII",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1709,
+   "months": "VII",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1721,
+   "months": "IX",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 258,
+   "type": "Z",
+   "year": 1729,
+   "months": "I",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 261,
+   "type": "Z",
+   "year": 1730,
+   "months": "X",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 332,
+   "type": "O",
+   "year": 1695,
+   "months": "I",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 378,
+   "type": "O",
+   "year": 1727,
+   "months": "XI",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-25"
+  }
+ ]
+}

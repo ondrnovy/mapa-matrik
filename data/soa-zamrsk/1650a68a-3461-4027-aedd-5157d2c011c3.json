@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "1650a68a-3461-4027-aedd-5157d2c011c3",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/1650a68a-3461-4027-aedd-5157d2c011c3",
+ "signature": "244",
+ "parish": "Krouna",
+ "district": "Chrudim",
+ "places": [
+  "Františky",
+  "Pustá Kamenice",
+  "Rychnov"
+ ],
+ "place_codes": {
+  "Františky": 34703,
+  "Rychnov": 144088
+ },
+ "records": {
+  "N": "1737–1778",
+  "O": "1737–1778",
+  "Z": "1737–1778"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1738,
+   "months": "VI",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1738,
+   "months": "XII",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1741,
+   "months": "II",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1741,
+   "months": "IX",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1750,
+   "months": "VI",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1738,
+   "months": "II",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 206,
+   "type": "O",
+   "year": 1763,
+   "months": "XI",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 246,
+   "type": "Z",
+   "year": 1742,
+   "months": "I–VII",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 273,
+   "type": "Z",
+   "year": 1756,
+   "months": "XI",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 279,
+   "type": "Z",
+   "year": 1759,
+   "months": "II",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 300,
+   "type": "Z",
+   "year": 1763,
+   "months": "III",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 326,
+   "type": "Z",
+   "year": 1769,
+   "months": "V",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -14,17 +14,56 @@
  "scans": 168,
  "points": [
   {
+   "scan": 13,
+   "type": "N",
+   "year": 1759,
+   "months": "II",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1761,
+   "months": "III",
+   "by": "xrojar-byte"
+  },
+  {
    "scan": 61,
    "type": "N",
    "year": 1766,
    "months": "XI",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1770,
+   "months": "VII",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 116,
+   "type": "O",
+   "year": 1766,
+   "months": "XI",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1767,
+   "months": "XI",
+   "by": "xrojar-byte"
   }
  ],
  "sources": [
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-25"
   }
  ]
 }

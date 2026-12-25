@@ -1,0 +1,122 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005697303",
+ "url": "https://www.familysearch.org/search/film/005697303",
+ "signature": "FamilySearch DGS 005697303 (Kovářov 6)",
+ "parish": "Kovářov",
+ "district": "Písek",
+ "places": [
+  "Kovářov",
+  "Předbořice",
+  "Přílepov",
+  "Vesec"
+ ],
+ "place_codes": {
+  "Kovářov": 71382,
+  "Předbořice": 189898,
+  "Přílepov": 70220,
+  "Vesec": 70246
+ },
+ "records": {
+  "N": "1687–1768",
+  "O": "1687–1768",
+  "Z": "1687–1768"
+ },
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (originál SOA Třeboň)."
+ ],
+ "points": [
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1714,
+   "months": "X",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1727,
+   "months": "XI",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1733,
+   "months": "XI",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1736,
+   "months": "II",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 68,
+   "type": "O",
+   "year": 1736,
+   "months": "XI",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 98,
+   "type": "O",
+   "year": 1756,
+   "months": "VI",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 111,
+   "type": "O",
+   "year": 1759,
+   "months": "II",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 344,
+   "type": "N",
+   "year": 1734,
+   "months": "I",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 348,
+   "type": "N",
+   "year": 1735,
+   "months": "III",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 351,
+   "type": "N",
+   "year": 1735,
+   "months": "VIII",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 364,
+   "type": "N",
+   "year": 1737,
+   "months": "XII",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 372,
+   "type": "N",
+   "year": 1739,
+   "months": "II",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-25"
+  }
+ ]
+}

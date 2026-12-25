@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005695605",
+ "url": "https://www.familysearch.org/search/film/005695605",
+ "signature": "FamilySearch DGS 005695605 (Milevsko 4)",
+ "parish": "Milevsko",
+ "district": "Písek",
+ "places": [
+  "Týnice"
+ ],
+ "place_codes": {
+  "Týnice": 135241
+ },
+ "records": {
+  "N": "1736–1764",
+  "O": "1736–1764",
+  "Z": "1736–1764"
+ },
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (originál SOA Třeboň)."
+ ],
+ "points": [
+  {
+   "scan": 111,
+   "type": "O",
+   "year": 1742,
+   "months": "V",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-25"
+  }
+ ]
+}

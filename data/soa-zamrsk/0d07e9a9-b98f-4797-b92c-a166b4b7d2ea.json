@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "0d07e9a9-b98f-4797-b92c-a166b4b7d2ea",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0d07e9a9-b98f-4797-b92c-a166b4b7d2ea",
+ "signature": "293",
+ "parish": "Skuteč",
+ "district": "Chrudim",
+ "places": [
+  "Kutřín",
+  "Pustá Kamenice",
+  "Rychnov",
+  "Česká Rybná"
+ ],
+ "place_codes": {
+  "Kutřín": 119211,
+  "Rychnov": 144088,
+  "Česká Rybná": 21661
+ },
+ "records": {
+  "N": "1678–1711"
+ },
+ "points": [
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1686,
+   "months": "XI",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1689,
+   "months": "XII",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1698,
+   "months": "XI",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 188,
+   "type": "N",
+   "year": 1701,
+   "months": "XI",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-25"
+  }
+ ]
+}

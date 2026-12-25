@@ -1,0 +1,77 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005690586",
+ "url": "https://www.familysearch.org/search/film/005690586",
+ "signature": "FamilySearch DGS 005690586 (Vrcholtovice 3)",
+ "parish": "Vrcholtovice",
+ "district": "Benešov",
+ "places": [
+  "Vyšetice",
+  "Zahrádka",
+  "Čečkov"
+ ],
+ "place_codes": {
+  "Vyšetice": 188549,
+  "Čečkov": 108936
+ },
+ "records": {
+  "N": "1735–1768",
+  "O": "1735–1768",
+  "Z": "1735–1768"
+ },
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (originál SOA Třeboň)."
+ ],
+ "points": [
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1745,
+   "months": "VII",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1748,
+   "months": "IX",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1755,
+   "months": "VIII",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1761,
+   "months": "III",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1764,
+   "months": "II",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1764,
+   "months": "IX",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-25"
+  }
+ ]
+}

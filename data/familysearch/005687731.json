@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005687731",
+ "url": "https://www.familysearch.org/search/film/005687731",
+ "signature": "FamilySearch DGS 005687731 (Šebířov 3)",
+ "parish": "Šebířov",
+ "district": "Tábor",
+ "places": [
+  "Křekovice",
+  "Otradov"
+ ],
+ "place_codes": {
+  "Křekovice": 75582
+ },
+ "records": {
+  "N": "1714–1742",
+  "O": "1714–1742",
+  "Z": "1714–1742"
+ },
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (originál SOA Třeboň)."
+ ],
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1715,
+   "months": "III",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1716,
+   "months": "VI",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1718,
+   "months": "V",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 161,
+   "type": "O",
+   "year": 1735,
+   "months": "II",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 163,
+   "type": "O",
+   "year": 1736,
+   "months": "XI",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-25"
+  }
+ ]
+}

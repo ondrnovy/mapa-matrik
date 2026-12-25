@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005690577",
+ "url": "https://www.familysearch.org/search/film/005690577",
+ "signature": "FamilySearch DGS 005690577 (Vrcholtovice 1)",
+ "parish": "Vrcholtovice",
+ "district": "Benešov",
+ "places": [
+  "Slavín",
+  "Zahrádka",
+  "Čečkov"
+ ],
+ "place_codes": {
+  "Slavín": 401269,
+  "Čečkov": 108936
+ },
+ "records": {
+  "N": "1687–1717",
+  "O": "1687–1717",
+  "Z": "1687–1717"
+ },
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (originál SOA Třeboň)."
+ ],
+ "points": [
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1706,
+   "months": "I",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1708,
+   "months": "I",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1699,
+   "months": "I",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-25"
+  }
+ ]
+}

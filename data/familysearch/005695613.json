@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005695613",
+ "url": "https://www.familysearch.org/search/film/005695613",
+ "signature": "FamilySearch DGS 005695613 (Milevsko 5a)",
+ "parish": "Milevsko",
+ "district": "Písek",
+ "places": [
+  "Týnice"
+ ],
+ "place_codes": {
+  "Týnice": 135241
+ },
+ "records": {
+  "N": "1746–1784"
+ },
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (originál SOA Třeboň)."
+ ],
+ "points": [
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1749,
+   "months": "IV",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-25"
+  }
+ ]
+}

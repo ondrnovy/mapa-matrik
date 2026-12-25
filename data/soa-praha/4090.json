@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4090",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4090",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/4090/{scan}",
+ "signature": "Borotice 04",
+ "parish": "Borotice",
+ "district": "Příbram",
+ "places": [
+  "Žebrák"
+ ],
+ "place_codes": {
+  "Žebrák": 101931
+ },
+ "records": {
+  "N": "1750–1757"
+ },
+ "points": [
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1755,
+   "months": "X",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1757,
+   "months": "II",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-25"
+  }
+ ]
+}

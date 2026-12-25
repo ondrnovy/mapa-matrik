@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "7d2148dc-2775-49e5-abc4-831864f008d1",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7d2148dc-2775-49e5-abc4-831864f008d1",
+ "signature": "245",
+ "parish": "Krouna",
+ "district": "Chrudim",
+ "places": [
+  "Františky",
+  "Pustá Kamenice"
+ ],
+ "place_codes": {
+  "Františky": 34703
+ },
+ "records": {
+  "N": "1761–1784",
+  "O": "1761–1784",
+  "Z": "1761–1784"
+ },
+ "points": [
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1765,
+   "months": "IV",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1768,
+   "months": "II",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1768,
+   "months": "XI",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-25"
+  }
+ ]
+}
