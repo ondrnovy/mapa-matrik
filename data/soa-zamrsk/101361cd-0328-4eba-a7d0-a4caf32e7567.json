@@ -25,12 +25,57 @@
    "year": 1744,
    "months": "I",
    "by": "pe-pan"
+  },
+  {
+   "scan": 446,
+   "type": "O",
+   "year": 1750,
+   "months": "X–XI",
+   "page": "189",
+   "by": "vmachek"
+  },
+  {
+   "scan": 447,
+   "type": "O",
+   "year": 1750,
+   "year_to": 1751,
+   "months": "XI–I",
+   "page": "191",
+   "by": "vmachek"
+  },
+  {
+   "scan": 448,
+   "type": "O",
+   "year": 1751,
+   "months": "I–II",
+   "page": "193",
+   "by": "vmachek"
+  },
+  {
+   "scan": 450,
+   "type": "O",
+   "year": 1751,
+   "months": "VII–X",
+   "page": "197",
+   "by": "vmachek"
+  },
+  {
+   "scan": 600,
+   "type": "Z",
+   "year": 1750,
+   "months": "II–VII",
+   "page": "210",
+   "by": "vmachek"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-13"
+  },
+  {
+   "by": "vmachek",
+   "date": "2026-12-23"
   }
  ]
 }

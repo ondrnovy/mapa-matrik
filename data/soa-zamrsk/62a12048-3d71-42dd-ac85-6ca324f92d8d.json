@@ -421,6 +421,15 @@
    "by": "ochaloup"
   },
   {
+   "scan": 60,
+   "type": "Z",
+   "year": 1828,
+   "year_to": 1832,
+   "page": "118",
+   "letters": "G",
+   "by": "vmachek"
+  },
+  {
    "scan": 61,
    "type": "iZ",
    "year": 1763,
@@ -452,6 +461,51 @@
    "year_to": 1824,
    "letters": "H",
    "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1763,
+   "year_to": 1764,
+   "page": "169",
+   "letters": "K",
+   "by": "vmachek"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1764,
+   "year_to": 1766,
+   "page": "170",
+   "letters": "K",
+   "by": "vmachek"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1766,
+   "year_to": 1769,
+   "page": "172",
+   "letters": "K",
+   "by": "vmachek"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1769,
+   "year_to": 1772,
+   "page": "174",
+   "letters": "K",
+   "by": "vmachek"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1772,
+   "year_to": 1773,
+   "page": "176",
+   "letters": "K",
+   "by": "vmachek"
   },
   {
    "scan": 95,
@@ -893,6 +947,14 @@
  "sources": [
   {
    "by": "ochaloup",
+   "date": "2026-12-23"
+  },
+  {
+   "by": "vmachek",
+   "date": "2026-12-22"
+  },
+  {
+   "by": "vmachek",
    "date": "2026-12-23"
   }
  ]

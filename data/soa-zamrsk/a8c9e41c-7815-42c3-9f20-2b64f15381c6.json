@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a8c9e41c-7815-42c3-9f20-2b64f15381c6",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a8c9e41c-7815-42c3-9f20-2b64f15381c6",
+ "signature": "R 16-1",
+ "parish": "Proseč",
+ "records": {
+  "N": "1790–1811"
+ },
+ "scans": 210,
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1790,
+   "months": "VIII–XI",
+   "by": "vmachek"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1791,
+   "months": "III",
+   "by": "vmachek"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1791,
+   "months": "V",
+   "by": "vmachek"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1791,
+   "months": "II",
+   "by": "vmachek"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1791,
+   "months": "V–VI",
+   "by": "vmachek"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1791,
+   "months": "VI",
+   "by": "vmachek"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1791,
+   "months": "VII–VIII",
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-12-21"
+  }
+ ]
+}

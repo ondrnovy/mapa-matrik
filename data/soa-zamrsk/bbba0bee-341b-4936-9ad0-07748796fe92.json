@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "bbba0bee-341b-4936-9ad0-07748796fe92",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/bbba0bee-341b-4936-9ad0-07748796fe92",
+ "signature": "1703",
+ "parish": "Proseč",
+ "records": {
+  "N": "1784–1806"
+ },
+ "scans": 395,
+ "points": [
+  {
+   "scan": 222,
+   "type": "N",
+   "year": 1784,
+   "page": "1",
+   "place": "Paseky",
+   "by": "vmachek"
+  },
+  {
+   "scan": 224,
+   "type": "N",
+   "year": 1785,
+   "months": "IX–XII",
+   "page": "3",
+   "place": "Paseky",
+   "by": "vmachek"
+  },
+  {
+   "scan": 227,
+   "type": "N",
+   "year": 1787,
+   "months": "I–V",
+   "page": "6",
+   "place": "Paseky",
+   "by": "vmachek"
+  },
+  {
+   "scan": 231,
+   "type": "N",
+   "year": 1788,
+   "page": "10",
+   "place": "Paseky",
+   "by": "vmachek"
+  },
+  {
+   "scan": 232,
+   "type": "N",
+   "year": 1789,
+   "months": "III–VIII",
+   "page": "11",
+   "place": "Paseky",
+   "by": "vmachek"
+  },
+  {
+   "scan": 233,
+   "type": "N",
+   "year": 1789,
+   "page": "12",
+   "place": "Paseky",
+   "by": "vmachek"
+  },
+  {
+   "scan": 234,
+   "type": "N",
+   "year": 1790,
+   "months": "II–VII",
+   "page": "13",
+   "place": "Paseky",
+   "by": "vmachek"
+  },
+  {
+   "scan": 235,
+   "type": "N",
+   "year": 1790,
+   "page": "14",
+   "place": "Paseky",
+   "by": "vmachek"
+  },
+  {
+   "scan": 242,
+   "type": "N",
+   "year": 1793,
+   "months": "X–XII",
+   "page": "21",
+   "place": "Paseky",
+   "by": "vmachek"
+  },
+  {
+   "scan": 247,
+   "type": "N",
+   "year": 1796,
+   "months": "IV–VI",
+   "page": "26",
+   "place": "Paseky",
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-12-21"
+  }
+ ]
+}

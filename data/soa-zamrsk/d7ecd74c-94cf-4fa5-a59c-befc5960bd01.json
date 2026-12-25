@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "d7ecd74c-94cf-4fa5-a59c-befc5960bd01",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d7ecd74c-94cf-4fa5-a59c-befc5960bd01",
+ "signature": "1700",
+ "parish": "Proseč",
+ "records": {
+  "N": "1754–1772",
+  "Z": "1754–1772"
+ },
+ "scans": 245,
+ "points": [
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1761,
+   "by": "vmachek"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1765,
+   "by": "vmachek"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1765,
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-12-21"
+  }
+ ]
+}

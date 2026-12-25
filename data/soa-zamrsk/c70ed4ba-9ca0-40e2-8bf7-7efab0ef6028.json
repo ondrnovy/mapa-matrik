@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "c70ed4ba-9ca0-40e2-8bf7-7efab0ef6028",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c70ed4ba-9ca0-40e2-8bf7-7efab0ef6028",
+ "signature": "1250",
+ "parish": "Dolní Újezd",
+ "records": {
+  "N": "1761–1779",
+  "Z": "1761–1779",
+  "O": "1761–1779"
+ },
+ "scans": 418,
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1761,
+   "months": "VIII–IX",
+   "page": "1",
+   "by": "vmachek"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1761,
+   "year_to": 1761,
+   "months": "IX–XI",
+   "by": "vmachek"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1762,
+   "months": "II",
+   "by": "vmachek"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1762,
+   "months": "X–XI",
+   "by": "vmachek"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1765,
+   "year_to": 1765,
+   "months": "I–II",
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-12-23"
+  },
+  {
+   "by": "vmachek",
+   "date": "2026-12-24"
+  }
+ ]
+}

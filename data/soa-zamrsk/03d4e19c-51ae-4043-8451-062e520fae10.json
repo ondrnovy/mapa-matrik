@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "03d4e19c-51ae-4043-8451-062e520fae10",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/03d4e19c-51ae-4043-8451-062e520fae10",
+ "signature": "1261",
+ "parish": "Dolní Újezd",
+ "records": {
+  "iN": "1653–1806"
+ },
+ "points": [
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1752,
+   "year_to": 1757,
+   "letters": "H J",
+   "by": "vmachek"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1766,
+   "year_to": 1769,
+   "letters": "H J",
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -79,6 +79,12 @@
    "by": "ochaloup"
   },
   {
+   "scan": 10,
+   "type": "N",
+   "place": "Polička",
+   "by": "vmachek"
+  },
+  {
    "scan": 15,
    "type": "iN",
    "year": 1740,
@@ -119,8 +125,8 @@
    "type": "iN",
    "year": 1740,
    "year_to": 1770,
-   "place": "Polička",
-   "letters": "Z",
+   "place": "Jelínek",
+   "letters": "A, C",
    "by": "ochaloup"
   },
   {
@@ -128,8 +134,8 @@
    "type": "iN",
    "year": 1740,
    "year_to": 1770,
-   "place": "Jelínek",
-   "letters": "A, C",
+   "place": "Polička",
+   "letters": "Z",
    "by": "ochaloup"
   },
   {
@@ -218,8 +224,8 @@
    "type": "iN",
    "year": 1740,
    "year_to": 1770,
-   "place": "Sádek",
-   "letters": "W, Z",
+   "place": "Kamenec u Poličky",
+   "letters": "A, B, C",
    "by": "ochaloup"
   },
   {
@@ -227,8 +233,8 @@
    "type": "iN",
    "year": 1740,
    "year_to": 1770,
-   "place": "Kamenec u Poličky",
-   "letters": "A, B, C",
+   "place": "Sádek",
+   "letters": "W, Z",
    "by": "ochaloup"
   },
   {
@@ -275,6 +281,12 @@
    "place": "Kamenec u Poličky",
    "letters": "P, S, T",
    "by": "ochaloup"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "place": "Starý Kamenec",
+   "by": "vmachek"
   },
   {
    "scan": 54,
@@ -394,6 +406,12 @@
    "by": "ochaloup"
   },
   {
+   "scan": 70,
+   "type": "N",
+   "place": "Borová",
+   "by": "vmachek"
+  },
+  {
    "scan": 75,
    "type": "iN",
    "year": 1740,
@@ -401,6 +419,12 @@
    "place": "Telecí",
    "letters": "F, G, H",
    "by": "ochaloup"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "place": "Telecí",
+   "by": "vmachek"
   },
   {
    "scan": 76,
@@ -440,12 +464,39 @@
   },
   {
    "scan": 80,
+   "type": "N",
+   "place": "Landráty",
+   "by": "vmachek"
+  },
+  {
+   "scan": 80,
    "type": "iN",
    "year": 1740,
    "year_to": 1770,
    "place": "Telecí",
    "letters": "Z",
    "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "place": "Pustá Rybná",
+   "letters": "F–K",
+   "by": "vmachek"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "place": "Pustá Rybná",
+   "letters": "T, V, W",
+   "by": "vmachek"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "place": "Pustá Rybná",
+   "letters": "Z",
+   "by": "vmachek"
   },
   {
    "scan": 95,
@@ -487,6 +538,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "vmachek",
+   "date": "2026-12-22"
   }
  ]
 }

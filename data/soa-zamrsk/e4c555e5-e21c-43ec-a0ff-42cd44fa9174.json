@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e4c555e5-e21c-43ec-a0ff-42cd44fa9174",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e4c555e5-e21c-43ec-a0ff-42cd44fa9174",
+ "signature": "2225",
+ "parish": "Nové Hrady",
+ "records": {
+  "iO": "1662–1827"
+ },
+ "points": [
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1726,
+   "year_to": 1739,
+   "letters": "K",
+   "by": "vmachek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "vmachek",
+   "date": "2026-12-23"
+  }
+ ]
+}

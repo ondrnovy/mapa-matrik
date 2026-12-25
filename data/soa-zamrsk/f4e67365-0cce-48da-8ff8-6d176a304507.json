@@ -423,6 +423,13 @@
    "by": "ochaloup"
   },
   {
+   "scan": 65,
+   "type": "O",
+   "year": 1695,
+   "letters": "K",
+   "by": "vmachek"
+  },
+  {
    "scan": 66,
    "type": "iO",
    "year": 1708,
@@ -439,12 +446,28 @@
    "by": "ochaloup"
   },
   {
+   "scan": 69,
+   "type": "O",
+   "year": 1741,
+   "year_to": 1750,
+   "letters": "K",
+   "by": "vmachek"
+  },
+  {
    "scan": 70,
    "type": "iO",
    "year": 1750,
    "year_to": 1760,
    "letters": "K",
    "by": "ochaloup"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1750,
+   "year_to": 1760,
+   "letters": "K",
+   "by": "vmachek"
   },
   {
    "scan": 74,
@@ -812,6 +835,14 @@
    "by": "ochaloup"
   },
   {
+   "scan": 146,
+   "type": "O",
+   "year": 1724,
+   "year_to": 1746,
+   "letters": "W, V",
+   "by": "vmachek"
+  },
+  {
    "scan": 147,
    "type": "iO",
    "year": 1746,
@@ -846,6 +877,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "vmachek",
+   "date": "2026-12-22"
   }
  ]
 }

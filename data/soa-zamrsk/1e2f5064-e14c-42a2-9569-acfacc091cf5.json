@@ -45,9 +45,10 @@
   "Pustá Rybná": 136891,
   "Březiny": 14231,
   "Makov": 90000,
+  "Lačnov": 69566,
   "Jelínek": 320862,
-  "Jarošov": 57541,
   "Kamenec u Poličky": 62413,
+  "Jarošov": 57541,
   "Pomezí": 125555,
   "Korouhev": 69558,
   "Modřec": 97900,
@@ -1316,6 +1317,21 @@
    "by": "ochaloup"
   },
   {
+   "scan": 393,
+   "type": "N",
+   "year": 1743,
+   "months": "X–XII",
+   "page": "778",
+   "by": "vmachek"
+  },
+  {
+   "scan": 394,
+   "type": "N",
+   "year": 1744,
+   "months": "I–III",
+   "by": "vmachek"
+  },
+  {
    "scan": 395,
    "type": "N",
    "year": 1744,
@@ -1519,6 +1535,38 @@
    "by": "ochaloup"
   },
   {
+   "scan": 465,
+   "type": "N",
+   "year": 1757,
+   "months": "XI–XII",
+   "page": "920",
+   "by": "vmachek"
+  },
+  {
+   "scan": 469,
+   "type": "N",
+   "year": 1758,
+   "months": "VIII–X",
+   "page": "928",
+   "by": "vmachek"
+  },
+  {
+   "scan": 470,
+   "type": "N",
+   "year": 1758,
+   "months": "X–XII",
+   "page": "930",
+   "by": "vmachek"
+  },
+  {
+   "scan": 475,
+   "type": "N",
+   "year": 1759,
+   "months": "VI–VII",
+   "page": "940",
+   "by": "vmachek"
+  },
+  {
    "scan": 478,
    "type": "N",
    "year": 1759,
@@ -1608,6 +1656,14 @@
    "year": 1763,
    "months": "X",
    "by": "ochaloup"
+  },
+  {
+   "scan": 545,
+   "type": "N",
+   "year": 1764,
+   "months": "II",
+   "page": "56",
+   "by": "vmachek"
   }
  ],
  "notes": [
@@ -1626,6 +1682,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-25"
+  },
+  {
+   "by": "vmachek",
+   "date": "2026-12-22"
   }
  ]
 }
