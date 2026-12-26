@@ -7,12 +7,18 @@
  "signature": "Sbírka matrik Východočeského kraje",
  "parish": "Sbírka matrik Východočeského kraje",
  "records": {
-  "N": "1755–1781",
-  "O": "1768–1781"
+  "N": "1755–1782",
+  "O": "1758–1781"
  },
  "points": [
   {
    "scan": 16,
+   "type": "N",
+   "year": 1755,
+   "by": "schranka"
+  },
+  {
+   "scan": 19,
    "type": "N",
    "year": 1755,
    "by": "schranka"
@@ -24,15 +30,45 @@
    "by": "schranka"
   },
   {
+   "scan": 41,
+   "type": "N",
+   "year": 1757,
+   "by": "schranka"
+  },
+  {
    "scan": 54,
    "type": "N",
    "year": 1758,
    "by": "schranka"
   },
   {
+   "scan": 57,
+   "type": "N",
+   "year": 1759,
+   "by": "schranka"
+  },
+  {
    "scan": 70,
    "type": "N",
    "year": 1760,
+   "by": "schranka"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1760,
+   "by": "schranka"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1761,
+   "by": "schranka"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1763,
    "by": "schranka"
   },
   {
@@ -54,9 +90,57 @@
    "by": "schranka"
   },
   {
+   "scan": 131,
+   "type": "N",
+   "year": 1766,
+   "by": "schranka"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1767,
+   "by": "schranka"
+  },
+  {
+   "scan": 157,
+   "type": "N",
+   "year": 1769,
+   "by": "schranka"
+  },
+  {
    "scan": 165,
    "type": "N",
    "year": 1769,
+   "by": "schranka"
+  },
+  {
+   "scan": 168,
+   "type": "N",
+   "year": 1769,
+   "by": "schranka"
+  },
+  {
+   "scan": 206,
+   "type": "N",
+   "year": 1773,
+   "by": "schranka"
+  },
+  {
+   "scan": 219,
+   "type": "N",
+   "year": 1774,
+   "by": "schranka"
+  },
+  {
+   "scan": 243,
+   "type": "N",
+   "year": 1776,
+   "by": "schranka"
+  },
+  {
+   "scan": 285,
+   "type": "N",
+   "year": 1778,
    "by": "schranka"
   },
   {
@@ -78,9 +162,57 @@
    "by": "schranka"
   },
   {
+   "scan": 327,
+   "type": "N",
+   "year": 1781,
+   "by": "schranka"
+  },
+  {
+   "scan": 340,
+   "type": "N",
+   "year": 1782,
+   "by": "schranka"
+  },
+  {
+   "scan": 392,
+   "type": "O",
+   "year": 1758,
+   "by": "schranka"
+  },
+  {
+   "scan": 397,
+   "type": "O",
+   "year": 1759,
+   "by": "schranka"
+  },
+  {
+   "scan": 399,
+   "type": "O",
+   "year": 1759,
+   "by": "schranka"
+  },
+  {
+   "scan": 418,
+   "type": "O",
+   "year": 1765,
+   "by": "schranka"
+  },
+  {
+   "scan": 419,
+   "type": "O",
+   "year": 1765,
+   "by": "schranka"
+  },
+  {
    "scan": 430,
    "type": "O",
    "year": 1768,
+   "by": "schranka"
+  },
+  {
+   "scan": 435,
+   "type": "O",
+   "year": 1770,
    "by": "schranka"
   },
   {
@@ -126,6 +258,12 @@
    "by": "schranka"
   },
   {
+   "scan": 481,
+   "type": "O",
+   "year": 1780,
+   "by": "schranka"
+  },
+  {
    "scan": 482,
    "type": "O",
    "year": 1780,
@@ -146,6 +284,10 @@
   {
    "by": "schranka",
    "date": "2026-12-23"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-26"
   }
  ],
  "scans": 496
