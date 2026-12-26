@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13113",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13113",
+ "signature": "Příbram 011",
+ "parish": "Příbram",
+ "records": {
+  "N": "1817–1831"
+ },
+ "scans": 389,
+ "points": [
+  {
+   "scan": 341,
+   "type": "N",
+   "year": 1829,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

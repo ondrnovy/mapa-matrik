@@ -1197,6 +1197,12 @@
    "by": "gadamcz"
   },
   {
+   "scan": 131,
+   "type": "O",
+   "year": 1811,
+   "by": "proseo"
+  },
+  {
    "scan": 135,
    "type": "O",
    "year": 1785,
@@ -1445,6 +1451,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
   }
  ],
  "district": "Rokycany",
@@ -1472,6 +1482,19 @@
   "Veselá",
   "Vísky"
  ],
+ "place_codes": {
+  "Mirošov": 95427,
+  "Dobřív": 28002,
+  "Hrádek": 47309,
+  "Nová Huť": 47317,
+  "Pavlovsko": 28029,
+  "Příkosice": 136018,
+  "Skořice": 148547,
+  "Štítov": 136026,
+  "Trokavec": 168530,
+  "Veselá": 180521,
+  "Vísky": 406619
+ },
  "scans": 163,
  "notes": [
   "Do roku 1759 jsou zápisy převážně česky, potom latinsky. Od května 1771 jsou v tabulce s nadpisem měsíce.",

@@ -39,12 +39,34 @@
    "year_to": 1819,
    "place": "Věžná",
    "by": "schranka"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1817,
+   "by": "proseo"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1800,
+   "by": "proseo"
+  },
+  {
+   "scan": 171,
+   "type": "N",
+   "year": 1816,
+   "by": "proseo"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-11-19"
+  },
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
   }
  ]
 }

@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6542",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6542",
+ "signature": "Kmetiněves 05",
+ "parish": "Kmetiněves",
+ "records": {
+  "N": "1784–1813"
+ },
+ "scans": 144,
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1786,
+   "by": "proseo"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1809,
+   "by": "proseo"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1810,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

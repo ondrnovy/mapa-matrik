@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9631",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9631",
+ "signature": "Zvoleněves 29",
+ "parish": "Zvoleněves",
+ "records": {
+  "O": "1850–1876"
+ },
+ "scans": 102,
+ "points": [
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1870,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

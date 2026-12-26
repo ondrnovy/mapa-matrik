@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11157",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11157",
+ "signature": "Roztoky 05",
+ "parish": "Roztoky",
+ "records": {
+  "N": "1816–1835",
+  "O": "1816–1835",
+  "Z": "1816–1835"
+ },
+ "points": [
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1817,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

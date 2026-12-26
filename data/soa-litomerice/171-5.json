@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "soal",
+ "portal_id": "171-5",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "Třebívlice 171/5",
+ "parish": "Třebívlice",
+ "records": {
+  "O": "1785–1840"
+ },
+ "points": [
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1834,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

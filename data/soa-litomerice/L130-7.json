@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "soal",
+ "portal_id": "L130-7",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/vysledekDetail/09ddd7cea03b9b8d:30bdd2c7:1201ea2ef5b:-7649",
+ "signature": "Radonice nad Ohří L130/7",
+ "parish": "Radonice nad Ohří",
+ "records": {
+  "N": "1784–1838"
+ },
+ "points": [
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1801,
+   "by": "proseo"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1805,
+   "by": "proseo"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1832,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

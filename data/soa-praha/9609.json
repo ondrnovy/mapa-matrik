@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9609",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9609",
+ "signature": "Zvoleněves 12",
+ "parish": "Zvoleněves",
+ "records": {
+  "N": "1835–1863"
+ },
+ "scans": 240,
+ "points": [
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1845,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9961",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9961",
+ "signature": "Příbram 078",
+ "parish": "Příbram",
+ "records": {
+  "O": "1874–1888"
+ },
+ "scans": 323,
+ "points": [
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1881,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

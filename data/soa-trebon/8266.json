@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8266",
+ "url": "https://digi.ceskearchivy.cz/8266",
+ "signature": "Věžná 11",
+ "parish": "Věžná",
+ "records": {
+  "O": "1858–1929"
+ },
+ "points": [
+  {
+   "scan": 149,
+   "type": "O",
+   "year": 1881,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8260",
+ "url": "https://digi.ceskearchivy.cz/8260",
+ "signature": "Věžná 5",
+ "parish": "Věžná",
+ "records": {
+  "N": "1845–1859"
+ },
+ "points": [
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1853,
+   "by": "proseo"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1856,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

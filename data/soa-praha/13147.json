@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13147",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13147",
+ "signature": "Příbram 045",
+ "parish": "Příbram",
+ "records": {
+  "O": "1801–1835"
+ },
+ "scans": 131,
+ "points": [
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1817,
+   "by": "proseo"
+  },
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1823,
+   "by": "proseo"
+  },
+  {
+   "scan": 79,
+   "type": "O",
+   "year": 1824,
+   "by": "proseo"
+  },
+  {
+   "scan": 95,
+   "type": "O",
+   "year": 1827,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9142",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9142",
+ "signature": "Zeměchy 08",
+ "parish": "Zeměchy",
+ "records": {
+  "N": "1842–1897"
+ },
+ "scans": 147,
+ "points": [
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1882,
+   "by": "proseo"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1884,
+   "by": "proseo"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1886,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

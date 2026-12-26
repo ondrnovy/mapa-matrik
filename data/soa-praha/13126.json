@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13126",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13126",
+ "signature": "Příbram 024",
+ "parish": "Příbram",
+ "records": {
+  "N": "1808–1840"
+ },
+ "scans": 71,
+ "points": [
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1833,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

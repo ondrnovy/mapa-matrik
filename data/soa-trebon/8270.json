@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8270",
+ "url": "https://digi.ceskearchivy.cz/8270",
+ "signature": "Věžná 15",
+ "parish": "Věžná",
+ "records": {
+  "Z": "1879–1918"
+ },
+ "points": [
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1884,
+   "by": "proseo"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1885,
+   "by": "proseo"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1908,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

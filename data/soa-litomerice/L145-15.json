@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "soal",
+ "portal_id": "L145-15",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/vysledekDetail/09ddd7cea03b9b8d:4e496e4e:12216bae987:-79f2",
+ "signature": "Smolnice L145/15",
+ "parish": "Smolnice",
+ "records": {
+  "O": "1785–1881"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1798,
+   "by": "proseo"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1839,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

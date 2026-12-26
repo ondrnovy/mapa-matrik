@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9608",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9608",
+ "signature": "Zvoleněves 11",
+ "parish": "Zvoleněves",
+ "records": {
+  "N": "1800–1834",
+  "O": "1800–1835",
+  "Z": "1800–1873"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1815,
+   "by": "proseo"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1820,
+   "by": "proseo"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1821,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9630",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9630",
+ "signature": "Zvoleněves 28",
+ "parish": "Zvoleněves",
+ "records": {
+  "O": "1835–1876"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1843,
+   "by": "proseo"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1844,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

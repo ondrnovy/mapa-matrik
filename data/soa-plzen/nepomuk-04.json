@@ -11,17 +11,33 @@
  },
  "points": [
   {
+   "scan": 7,
+   "type": "O",
+   "year": 1818,
+   "by": "proseo"
+  },
+  {
    "scan": 10,
    "type": "O",
    "year": 1834,
    "months": "XI",
    "by": "pe-pan"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1790,
+   "by": "proseo"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-13"
+  },
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
   }
  ],
  "notes": [

@@ -372,6 +372,12 @@
    "scan": 30,
    "type": "Z",
    "year": 1805,
+   "by": "proseo"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1805,
    "months": "IX–XI",
    "place": "Dýšina",
    "by": "ochaloup"
@@ -1900,22 +1906,6 @@
   {
    "scan": 127,
    "type": "Z",
-   "year": 1824,
-   "months": "X–XII",
-   "place": "Dýšina",
-   "by": "ochaloup"
-  },
-  {
-   "scan": 127,
-   "type": "Z",
-   "year": 1825,
-   "months": "III–IV",
-   "place": "Dýšina",
-   "by": "ochaloup"
-  },
-  {
-   "scan": 127,
-   "type": "Z",
    "year": 1825,
    "months": "XI",
    "place": "Bušovice",
@@ -1927,6 +1917,22 @@
    "year": 1826,
    "months": "II–X",
    "place": "Bušovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1824,
+   "months": "X–XII",
+   "place": "Dýšina",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1825,
+   "months": "III–IV",
+   "place": "Dýšina",
    "by": "ochaloup"
   },
   {
@@ -2044,6 +2050,13 @@
   {
    "scan": 173,
    "type": "Z",
+   "year": 1795,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 173,
+   "type": "Z",
    "year": 1791,
    "months": "IX–XII",
    "place": "Červený Hrádek",
@@ -2072,13 +2085,6 @@
    "months": "III–XII",
    "place": "Červený Hrádek",
    "by": "ochaloup"
-  },
-  {
-   "scan": 173,
-   "type": "Z",
-   "year": 1795,
-   "months": "I",
-   "by": "pe-pan"
   },
   {
    "scan": 173,
@@ -3044,6 +3050,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-25"
+  },
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
   }
  ],
  "district": "Plzeň-město",
@@ -3140,6 +3150,17 @@
   "Sedlecko",
   "Horomyslice"
  ],
+ "place_codes": {
+  "Dýšina": 34282,
+  "Bušovice": 16331,
+  "Chrást": 53783,
+  "Ejpovice": 34347,
+  "Červený Hrádek": 21083,
+  "Kyšice": 78727,
+  "Nová Huť": 34291,
+  "Smědčice": 16357,
+  "Sedlecko": 16349
+ },
  "scans": 224,
  "notes": [
   "Do podzimu 1784 jsou zemřelí společní pro celou faru, potom má každá ves vlastní oddíl s vlastním číslováním stran. Pokračování po roce 1824 je u některých vsí v prázdných listech jiného oddílu.",
@@ -3148,10 +3169,5 @@
   "Snímky 191 a 194 jsou prázdné formuláře. Snímky 129–167 jsem nečetl, podle číslování stran na nich je i začátek oddílu Ejpovice.",
   "Na snímku 4 je předsádka se štítkem knihy.",
   "V oddílu Chrást chybí strany 73–74 (září až prosinec 1823), ze snímku 123 se přechází rovnou na leden 1824."
- ],
- "place_codes": {
-  "Nová Huť": 34291,
-  "Smědčice": 16357,
-  "Sedlecko": 16349
- }
+ ]
 }

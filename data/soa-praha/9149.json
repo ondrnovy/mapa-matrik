@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9149",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9149",
+ "signature": "Zeměchy 15",
+ "parish": "Zeměchy",
+ "records": {
+  "N": "1842–1949"
+ },
+ "scans": 79,
+ "points": [
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1914,
+   "by": "proseo"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1886,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

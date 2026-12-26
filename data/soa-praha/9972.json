@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9972",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9972",
+ "signature": "Příbram 067",
+ "parish": "Příbram",
+ "records": {
+  "N": "1879–1885"
+ },
+ "scans": 400,
+ "points": [
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1881,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

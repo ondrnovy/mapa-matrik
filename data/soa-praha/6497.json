@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6497",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6497",
+ "signature": "Klobuky 12",
+ "parish": "Klobuky",
+ "records": {
+  "N": "1854–1874",
+  "O": "1852–1872",
+  "Z": "1854–1874"
+ },
+ "scans": 190,
+ "points": [
+  {
+   "scan": 164,
+   "type": "Z",
+   "year": 1866,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

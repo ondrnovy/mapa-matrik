@@ -30,6 +30,12 @@
  "order": "by_village",
  "points": [
   {
+   "scan": 165,
+   "type": "O",
+   "year": 1867,
+   "by": "proseo"
+  },
+  {
    "scan": 255,
    "type": "iO",
    "year": 1859,
@@ -69,6 +75,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
   }
  ]
 }

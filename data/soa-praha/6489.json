@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6489",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6489",
+ "signature": "Klobuky 04",
+ "parish": "Klobuky",
+ "records": {
+  "N": "1812–1853",
+  "O": "1815–1852",
+  "Z": "1815–1853"
+ },
+ "scans": 313,
+ "points": [
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1813,
+   "by": "proseo"
+  },
+  {
+   "scan": 185,
+   "type": "N",
+   "year": 1842,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

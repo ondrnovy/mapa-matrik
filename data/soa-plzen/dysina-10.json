@@ -45,6 +45,12 @@
    "by": "ochaloup"
   },
   {
+   "scan": 34,
+   "type": "O",
+   "year": 1849,
+   "by": "proseo"
+  },
+  {
    "scan": 42,
    "type": "O",
    "year": 1834,
@@ -98,6 +104,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
   }
  ],
  "notes": [
@@ -113,5 +123,9 @@
   "Chrást",
   "Nová Huť"
  ],
+ "place_codes": {
+  "Chrást": 53783,
+  "Nová Huť": 34291
+ },
  "scans": 203
 }

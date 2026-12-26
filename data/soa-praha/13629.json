@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13629",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13629",
+ "signature": "Vepřek 20",
+ "parish": "Vepřek",
+ "records": {
+  "N": "1800–1824",
+  "O": "1802–1822",
+  "Z": "1800–1824"
+ },
+ "scans": 48,
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1807,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

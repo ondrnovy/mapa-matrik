@@ -12,6 +12,12 @@
  },
  "points": [
   {
+   "scan": 72,
+   "type": "N",
+   "year": 1828,
+   "by": "proseo"
+  },
+  {
    "scan": 186,
    "type": "N",
    "year": 1842,
@@ -389,6 +395,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-21"
+  },
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
   }
  ],
  "notes": [
@@ -404,5 +414,8 @@
   "Smědčice",
   "Bušovice"
  ],
+ "place_codes": {
+  "Chrást": 53783
+ },
  "scans": 570
 }

@@ -172,6 +172,12 @@
    "by": "ochaloup"
   },
   {
+   "scan": 25,
+   "type": "N",
+   "year": 1766,
+   "by": "proseo"
+  },
+  {
    "scan": 26,
    "type": "N",
    "year": 1766,
@@ -1557,6 +1563,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
   }
  ],
  "district": "Rokycany",
@@ -1577,6 +1587,19 @@
   "Trokavec",
   "Veselá"
  ],
+ "place_codes": {
+  "Mirošov": 95427,
+  "Dobřív": 28002,
+  "Hrádek": 47309,
+  "Myť": 95435,
+  "Nová Huť": 47317,
+  "Pavlovsko": 28029,
+  "Příkosice": 136018,
+  "Skořice": 148547,
+  "Štítov": 136026,
+  "Trokavec": 168530,
+  "Veselá": 180521
+ },
  "scans": 363,
  "notes": [
   "Do roku 1784 chronologicky pro celou farnost, pak po vsích.",

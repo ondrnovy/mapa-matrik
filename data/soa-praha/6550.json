@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6550",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6550",
+ "signature": "Kmetiněves 13",
+ "parish": "Kmetiněves",
+ "records": {
+  "O": "1784–1835"
+ },
+ "scans": 62,
+ "points": [
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1792,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

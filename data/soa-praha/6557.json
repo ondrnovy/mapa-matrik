@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6557",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6557",
+ "signature": "Kmetiněves 20",
+ "parish": "Kmetiněves",
+ "records": {
+  "O": "1836–1879"
+ },
+ "scans": 117,
+ "points": [
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1844,
+   "by": "proseo"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1870,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

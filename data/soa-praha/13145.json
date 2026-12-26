@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13145",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13145",
+ "signature": "Příbram 043",
+ "parish": "Příbram",
+ "records": {
+  "O": "1779–1787"
+ },
+ "scans": 40,
+ "points": [
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1781,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

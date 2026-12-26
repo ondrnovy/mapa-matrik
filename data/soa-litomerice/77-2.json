@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "soal",
+ "portal_id": "77-2",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/vysledekDetail/09ddd7cea03b9b8d:30bdd2c7:1201ea2ef5b:-7cda",
+ "signature": "Koštice 77/2",
+ "parish": "Koštice",
+ "records": {
+  "N": "1835–1865"
+ },
+ "points": [
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1850,
+   "by": "proseo"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1854,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

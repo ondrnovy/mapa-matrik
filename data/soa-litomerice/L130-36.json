@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "soal",
+ "portal_id": "L130-36",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "Radonice nad Ohří L130/36",
+ "parish": "Radonice nad Ohří",
+ "records": {
+  "O": "1905–1929"
+ },
+ "points": [
+  {
+   "scan": 1,
+   "type": "O",
+   "year": 1905,
+   "by": "proseo"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1907,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

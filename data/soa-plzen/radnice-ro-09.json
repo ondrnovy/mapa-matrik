@@ -29,6 +29,12 @@
  "district": "Rokycany",
  "points": [
   {
+   "scan": 84,
+   "type": "N",
+   "year": 1812,
+   "by": "proseo"
+  },
+  {
    "scan": 140,
    "type": "Z",
    "year": 1777,
@@ -42,6 +48,10 @@
   {
    "by": "ondrnovy",
    "date": "2026-12-17"
+  },
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
   }
  ]
 }

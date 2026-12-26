@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9153",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9153",
+ "signature": "Zeměchy 18",
+ "parish": "Zeměchy",
+ "records": {
+  "O": "1884–1919"
+ },
+ "scans": 327,
+ "points": [
+  {
+   "scan": 260,
+   "type": "O",
+   "year": 1911,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "soal",
+ "portal_id": "140-9",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "Hrádek 140/9",
+ "parish": "Hrádek",
+ "records": {
+  "O": "1785–1917"
+ },
+ "points": [
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1896,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

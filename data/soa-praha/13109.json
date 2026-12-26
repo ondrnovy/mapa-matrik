@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13109",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13109",
+ "signature": "Příbram 007",
+ "parish": "Příbram",
+ "records": {
+  "N": "1763–1789"
+ },
+ "scans": 429,
+ "points": [
+  {
+   "scan": 169,
+   "type": "N",
+   "year": 1770,
+   "by": "proseo"
+  },
+  {
+   "scan": 187,
+   "type": "N",
+   "year": 1773,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

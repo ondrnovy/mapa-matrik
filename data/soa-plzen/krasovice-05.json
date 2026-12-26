@@ -11,6 +11,12 @@
  },
  "points": [
   {
+   "scan": 25,
+   "type": "O",
+   "year": 1843,
+   "by": "proseo"
+  },
+  {
    "scan": 26,
    "type": "O",
    "year": 1827,
@@ -42,12 +48,22 @@
    "months": "XI",
    "page": "34",
    "by": "jindraj"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1841,
+   "by": "proseo"
   }
  ],
  "sources": [
   {
    "by": "jindraj",
    "date": "2026-12-14"
+  },
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
   }
  ]
 }

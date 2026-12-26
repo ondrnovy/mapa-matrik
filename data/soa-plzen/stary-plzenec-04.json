@@ -19,6 +19,12 @@
    "by": "ochaloup"
   },
   {
+   "scan": 31,
+   "type": "N",
+   "year": 1711,
+   "by": "proseo"
+  },
+  {
    "scan": 36,
    "type": "N",
    "year": 1712,
@@ -283,6 +289,12 @@
    "by": "ochaloup"
   },
   {
+   "scan": 264,
+   "type": "O",
+   "year": 1717,
+   "by": "proseo"
+  },
+  {
    "scan": 270,
    "type": "O",
    "year": 1721,
@@ -379,6 +391,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-21"
+  },
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
   }
  ],
  "notes": [
@@ -400,5 +416,16 @@
   "Šťáhlavy",
   "Tymákov"
  ],
+ "place_codes": {
+  "Starý Plzenec": 155152,
+  "Černice": 490326,
+  "Koterov": 71056,
+  "Letkov": 80624,
+  "Lhůta": 172081,
+  "Mokrouše": 172090,
+  "Sedlec": 155144,
+  "Šťáhlavy": 163155,
+  "Tymákov": 172103
+ },
  "scans": 415
 }

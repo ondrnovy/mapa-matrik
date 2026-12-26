@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13970",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13970",
+ "signature": "Klobuky 17",
+ "parish": "Klobuky",
+ "records": {
+  "N": "1893–1915",
+  "O": "1893–1914",
+  "Z": "1893–1915"
+ },
+ "scans": 219,
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1894,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

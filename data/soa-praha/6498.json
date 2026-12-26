@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6498",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6498",
+ "signature": "Klobuky 13",
+ "parish": "Klobuky",
+ "records": {
+  "N": "1875–1893",
+  "O": "1873–1893",
+  "Z": "1875–1893"
+ },
+ "scans": 189,
+ "points": [
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1877,
+   "by": "proseo"
+  },
+  {
+   "scan": 157,
+   "type": "Z",
+   "year": 1880,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}

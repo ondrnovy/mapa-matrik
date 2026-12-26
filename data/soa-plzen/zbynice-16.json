@@ -11,16 +11,32 @@
  },
  "points": [
   {
+   "scan": 4,
+   "type": "O",
+   "year": 1802,
+   "by": "proseo"
+  },
+  {
    "scan": 5,
    "type": "O",
    "year": 1803,
    "by": "schranka"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1806,
+   "by": "proseo"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-25"
+  },
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
   }
  ],
  "scans": 83

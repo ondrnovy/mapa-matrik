@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13144",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13144",
+ "signature": "Příbram 042",
+ "parish": "Příbram",
+ "records": {
+  "O": "1743–1778"
+ },
+ "scans": 236,
+ "points": [
+  {
+   "scan": 132,
+   "type": "O",
+   "year": 1761,
+   "by": "proseo"
+  },
+  {
+   "scan": 211,
+   "type": "O",
+   "year": 1772,
+   "by": "proseo"
+  },
+  {
+   "scan": 215,
+   "type": "O",
+   "year": 1773,
+   "by": "proseo"
+  }
+ ],
+ "sources": [
+  {
+   "by": "proseo",
+   "date": "2026-12-26"
+  }
+ ]
+}
