@@ -9,9 +9,27 @@
  "records": {
   "N": "1683–1707",
   "O": "1683–1707",
-  "Z": "1685"
+  "Z": "1683–1685"
  },
  "points": [
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1686,
+   "by": "schranka"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1690,
+   "by": "schranka"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1690,
+   "by": "schranka"
+  },
   {
    "scan": 134,
    "type": "N",
@@ -27,6 +45,12 @@
    "by": "matriky-index"
   },
   {
+   "scan": 178,
+   "type": "O",
+   "year": 1689,
+   "by": "schranka"
+  },
+  {
    "scan": 194,
    "type": "O",
    "year": 1698,
@@ -34,11 +58,23 @@
    "by": "matriky-index"
   },
   {
+   "scan": 203,
+   "type": "O",
+   "year": 1703,
+   "by": "schranka"
+  },
+  {
    "scan": 214,
    "type": "O",
    "year": 1707,
    "months": "II",
    "by": "matriky-index"
+  },
+  {
+   "scan": 220,
+   "type": "Z",
+   "year": 1683,
+   "by": "schranka"
   },
   {
    "scan": 225,
@@ -52,6 +88,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-26"
   }
  ]
 }

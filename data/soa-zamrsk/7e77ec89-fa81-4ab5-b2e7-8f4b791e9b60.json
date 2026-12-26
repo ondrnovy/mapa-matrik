@@ -27,6 +27,12 @@
    "by": "matriky-index"
   },
   {
+   "scan": 30,
+   "type": "N",
+   "year": 1714,
+   "by": "schranka"
+  },
+  {
    "scan": 36,
    "type": "N",
    "year": 1716,
@@ -48,6 +54,30 @@
    "by": "matriky-index"
   },
   {
+   "scan": 59,
+   "type": "N",
+   "year": 1724,
+   "by": "schranka"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1725,
+   "by": "schranka"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1730,
+   "by": "schranka"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1733,
+   "by": "schranka"
+  },
+  {
    "scan": 98,
    "type": "N",
    "year": 1734,
@@ -55,11 +85,23 @@
    "by": "matriky-index"
   },
   {
+   "scan": 121,
+   "type": "N",
+   "year": 1738,
+   "by": "schranka"
+  },
+  {
    "scan": 143,
    "type": "N",
    "year": 1741,
    "months": "VI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 151,
+   "type": "N",
+   "year": 1742,
+   "by": "schranka"
   },
   {
    "scan": 154,
@@ -92,6 +134,24 @@
    "by": "VitZak"
   },
   {
+   "scan": 250,
+   "type": "O",
+   "year": 1709,
+   "by": "schranka"
+  },
+  {
+   "scan": 261,
+   "type": "O",
+   "year": 1716,
+   "by": "schranka"
+  },
+  {
+   "scan": 268,
+   "type": "O",
+   "year": 1721,
+   "by": "schranka"
+  },
+  {
    "scan": 281,
    "type": "O",
    "year": 1730,
@@ -111,6 +171,24 @@
    "year": 1738,
    "months": "X",
    "by": "matriky-index"
+  },
+  {
+   "scan": 323,
+   "type": "O",
+   "year": 1750,
+   "by": "schranka"
+  },
+  {
+   "scan": 332,
+   "type": "O",
+   "year": 1755,
+   "by": "schranka"
+  },
+  {
+   "scan": 335,
+   "type": "O",
+   "year": 1758,
+   "by": "schranka"
   },
   {
    "scan": 344,
@@ -171,6 +249,10 @@
   {
    "by": "VitZak",
    "date": "2026-12-24"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-26"
   }
  ]
 }

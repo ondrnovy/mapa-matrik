@@ -46,6 +46,12 @@
  "order": "chronological",
  "points": [
   {
+   "scan": 71,
+   "type": "N",
+   "year": 1736,
+   "by": "schranka"
+  },
+  {
    "scan": 233,
    "type": "Z",
    "year": 1739,
@@ -83,6 +89,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-26"
   }
  ]
 }
