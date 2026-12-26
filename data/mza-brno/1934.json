@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1934",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1934",
+ "signature": "N/O/Z Olbramkostel 1697–1777, kniha č. 14314",
+ "parish": "Olbramkostel",
+ "records": {
+  "N": "1697–1777",
+  "O": "1697–1777",
+  "Z": "1697–1777"
+ },
+ "points": [
+  {
+   "scan": 141,
+   "type": "O",
+   "year": 1772
+  },
+  {
+   "scan": 157,
+   "type": "N",
+   "year": 1773
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-26"
+  }
+ ]
+}
