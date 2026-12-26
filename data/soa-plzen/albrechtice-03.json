@@ -8,7 +8,7 @@
  "parish": "Albrechtice",
  "records": {
   "N": "1748–1756",
-  "O": "1748–1762"
+  "O": "1748–1769"
  },
  "points": [
   {
@@ -40,11 +40,130 @@
    "by": "rudakvapil"
   },
   {
-   "scan": 126,
+   "scan": 125,
    "type": "O",
    "year": 1748,
    "months": "II",
-   "by": "matriky-index"
+   "by": "pe-pan"
+  },
+  {
+   "scan": 126,
+   "type": "O",
+   "year": 1748,
+   "months": "II–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 127,
+   "type": "O",
+   "year": 1748,
+   "year_to": 1749,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1749,
+   "months": "II–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1750,
+   "months": "VI–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1751,
+   "months": "IX–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1751,
+   "year_to": 1752,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 132,
+   "type": "O",
+   "year": 1752,
+   "months": "II–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1752,
+   "year_to": 1753,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 134,
+   "type": "O",
+   "year": 1753,
+   "months": "I–V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1753,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 136,
+   "type": "O",
+   "year": 1753,
+   "year_to": 1754,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1754,
+   "year_to": 1755,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 138,
+   "type": "O",
+   "year": 1755,
+   "year_to": 1756,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1756,
+   "months": "II–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1756,
+   "year_to": 1757,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 141,
+   "type": "O",
+   "year": 1757,
+   "year_to": 1758,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 142,
+   "type": "O",
+   "year": 1758,
+   "year_to": 1759,
+   "by": "pe-pan"
   },
   {
    "scan": 143,
@@ -54,11 +173,158 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 144,
+   "type": "O",
+   "year": 1760,
+   "months": "I–VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 145,
+   "type": "O",
+   "year": 1760,
+   "months": "VII–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 146,
+   "type": "O",
+   "year": 1760,
+   "year_to": 1761,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 147,
+   "type": "O",
+   "year": 1761,
+   "months": "I–II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 148,
+   "type": "O",
+   "year": 1761,
+   "months": "V–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 149,
+   "type": "O",
+   "year": 1761,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1761,
+   "year_to": 1762,
+   "by": "pe-pan"
+  },
+  {
    "scan": 151,
    "type": "O",
    "year": 1762,
+   "months": "VII–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 152,
+   "type": "O",
+   "year": 1762,
+   "year_to": 1763,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 153,
+   "type": "O",
+   "year": 1763,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 154,
+   "type": "O",
+   "year": 1764,
+   "months": "II–IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 155,
+   "type": "O",
+   "year": 1764,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 156,
+   "type": "O",
+   "year": 1764,
+   "year_to": 1765,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 157,
+   "type": "O",
+   "year": 1765,
+   "year_to": 1766,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 158,
+   "type": "O",
+   "year": 1766,
+   "months": "I–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 159,
+   "type": "O",
+   "year": 1766,
+   "year_to": 1767,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1767,
+   "months": "V–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 161,
+   "type": "O",
+   "year": 1767,
+   "year_to": 1768,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 162,
+   "type": "O",
+   "year": 1768,
+   "months": "II–IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 163,
+   "type": "O",
+   "year": 1768,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 164,
+   "type": "O",
+   "year": 1768,
    "months": "XI",
-   "by": "matriky-index"
+   "by": "pe-pan"
+  },
+  {
+   "scan": 165,
+   "type": "O",
+   "year": 1768,
+   "year_to": 1769,
+   "by": "pe-pan"
   }
  ],
  "sources": [

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3118",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3118",
+ "signature": "O Pohořelice 1852–1895, kniha č. 3221",
+ "parish": "Pohořelice",
+ "records": {
+  "O": "1852–1895"
+ },
+ "points": [
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1893,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

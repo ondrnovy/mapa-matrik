@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7624",
+ "url": "https://digi.ceskearchivy.cz/7624",
+ "signature": "Střížov, kniha narozených 1784–1844, kniha 10",
+ "parish": "Střížov",
+ "records": {
+  "N": "1784–1844"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1809,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1822,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1837,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

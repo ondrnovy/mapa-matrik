@@ -7,9 +7,17 @@
  "signature": "Domažlice 61",
  "parish": "Domažlice",
  "records": {
-  "iO": "1637–1754"
+  "iO": "1637–1754",
+  "O": "1735–1746"
  },
  "points": [
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1740,
+   "year_to": 1745,
+   "by": "pe-pan"
+  },
   {
    "scan": 18,
    "type": "iO",
@@ -17,10 +25,51 @@
    "by": "gadamcz"
   },
   {
+   "scan": 28,
+   "type": "O",
+   "year": 1735,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1736,
+   "year_to": 1746,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1736,
+   "year_to": 1744,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1738,
+   "year_to": 1744,
+   "by": "pe-pan"
+  },
+  {
    "scan": 31,
    "type": "iO",
    "letters": "K",
    "by": "gadamcz"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1735,
+   "year_to": 1745,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1735,
+   "year_to": 1744,
+   "by": "pe-pan"
   },
   {
    "scan": 35,
@@ -39,6 +88,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

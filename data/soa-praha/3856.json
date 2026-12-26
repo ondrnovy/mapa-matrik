@@ -37,12 +37,6 @@
   {
    "scan": 90,
    "type": "O",
-   "year": 1823,
-   "by": "schranka"
-  },
-  {
-   "scan": 90,
-   "type": "O",
    "year": 1803,
    "by": "schranka"
   },
@@ -50,6 +44,12 @@
    "scan": 90,
    "type": "O",
    "year": 1807,
+   "by": "schranka"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1823,
    "by": "schranka"
   },
   {
@@ -63,6 +63,13 @@
    "type": "O",
    "year": 1811,
    "by": "schranka"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1835,
+   "months": "V",
+   "by": "matriky-index"
   },
   {
    "scan": 106,
@@ -85,13 +92,13 @@
   {
    "scan": 115,
    "type": "O",
-   "year": 1837,
+   "year": 1828,
    "by": "schranka"
   },
   {
    "scan": 115,
    "type": "O",
-   "year": 1828,
+   "year": 1837,
    "by": "schranka"
   },
   {
@@ -121,6 +128,10 @@
   {
    "by": "schranka",
    "date": "2026-12-24"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

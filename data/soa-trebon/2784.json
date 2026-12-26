@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2784",
+ "url": "https://digi.ceskearchivy.cz/2784",
+ "signature": "České Budějovice – sv. Mikuláš, kniha oddaných 1916–1920, kniha 74",
+ "parish": "České Budějovice",
+ "records": {
+  "O": "1916–1920"
+ },
+ "points": [
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1916,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

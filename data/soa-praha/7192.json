@@ -7,7 +7,7 @@
  "signature": "Kozmice 07 – O 1785–1831 (po vsích; Kácova Lhota fol. 30 = sn. 35 pro 1826–28; Smilov fol. 50 = sn. 50; Čakov fol. 76 =",
  "parish": "Kozmice 07 – O 1785–1831 (po vsích; Kácova Lhota fol. 30 = sn. 35 pro 1826–28; Smilov fol. 50 = sn. 50; Čakov fol. 76 =",
  "records": {
-  "O": "1807–1828"
+  "O": "1788–1828"
  },
  "points": [
   {
@@ -21,12 +21,23 @@
    "type": "O",
    "year": 1828,
    "by": "schranka"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1788,
+   "months": "I",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-21"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

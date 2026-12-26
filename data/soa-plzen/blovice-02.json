@@ -1,0 +1,139 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "blovice-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/blovice-02",
+ "signature": "Blovice 02",
+ "parish": "Blovice",
+ "records": {
+  "N": "1688–1720"
+ },
+ "points": [
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1702,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1704,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1706,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1707,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1708,
+   "months": "VII–IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1709,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1710,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1710,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1711,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1711,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1712,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1714,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1714,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1716,
+   "months": "III–V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1717,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1720,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1720,
+   "months": "X",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

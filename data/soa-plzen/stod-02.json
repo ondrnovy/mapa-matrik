@@ -1,0 +1,181 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stod-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/stod-02",
+ "signature": "Stod 02",
+ "parish": "Stod",
+ "records": {
+  "O": "1724–1750"
+ },
+ "points": [
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1734,
+   "months": "VI–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1735,
+   "months": "I–VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1735,
+   "year_to": 1736,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1736,
+   "months": "IV–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 126,
+   "type": "O",
+   "year": 1736,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 127,
+   "type": "O",
+   "year": 1736,
+   "year_to": 1737,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1737,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1737,
+   "year_to": 1738,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1738,
+   "year_to": 1739,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1739,
+   "year_to": 1740,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 132,
+   "type": "O",
+   "year": 1740,
+   "months": "II–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1740,
+   "year_to": 1741,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 134,
+   "type": "O",
+   "year": 1741,
+   "year_to": 1742,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1742,
+   "year_to": 1743,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 136,
+   "type": "O",
+   "year": 1743,
+   "year_to": 1744,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1744,
+   "months": "II–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 138,
+   "type": "O",
+   "year": 1744,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1744,
+   "year_to": 1745,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1745,
+   "year_to": 1746,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 141,
+   "type": "O",
+   "year": 1746,
+   "year_to": 1747,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 142,
+   "type": "O",
+   "year": 1747,
+   "year_to": 1748,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 143,
+   "type": "O",
+   "year": 1748,
+   "months": "I–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 144,
+   "type": "O",
+   "year": 1748,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

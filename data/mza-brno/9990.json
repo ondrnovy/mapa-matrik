@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9990",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9990",
+ "signature": "N Zbraslav u Brna 1894–1910, tomus VIII, kniha č. 2134",
+ "parish": "Zbraslav u Brna",
+ "records": {
+  "N": "1894–1910"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1899,
+   "months": "V",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

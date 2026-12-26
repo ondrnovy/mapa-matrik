@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "13017",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/13017",
+ "signature": "Z Kvasice 1911–1949",
+ "parish": "Kvasice",
+ "records": {
+  "Z": "1911–1949"
+ },
+ "points": [
+  {
+   "scan": 144,
+   "type": "Z",
+   "year": 1917,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 149,
+   "type": "Z",
+   "year": 1920,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 152,
+   "type": "Z",
+   "year": 1924,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

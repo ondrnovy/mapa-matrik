@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4358",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4358",
+ "signature": "N Střelice 1842–1894, kniha č. 1800",
+ "parish": "Střelice",
+ "records": {
+  "N": "1800–1894"
+ },
+ "points": [
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1852,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1871,
+   "months": "III",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

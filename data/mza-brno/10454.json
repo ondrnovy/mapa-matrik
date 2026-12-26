@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10454",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10454",
+ "signature": "O Moravské Budějovice 1906–1937, kniha č. 10682, sv. IV",
+ "parish": "Moravské Budějovice",
+ "records": {
+  "O": "1937"
+ },
+ "points": [
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1914,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1921,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 127,
+   "type": "O",
+   "year": 1929,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

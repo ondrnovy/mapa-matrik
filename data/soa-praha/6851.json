@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6851",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6851",
+ "signature": "Kosova Hora 07, kniha oddaných 1763–1774",
+ "parish": "Kosova Hora",
+ "records": {
+  "O": "1763–1774"
+ },
+ "points": [
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1770,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4935",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4935",
+ "signature": "N O Z Starý a Nový Poddvorov",
+ "parish": "Čejkovice",
+ "records": {
+  "N": "1784–1798",
+  "Z": "1784–1798"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1788,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1793,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10879",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10879",
+ "signature": "Třebsko 03 – N O Z 1715–1784",
+ "parish": "Třebsko",
+ "records": {
+  "N": "1715–1784",
+  "O": "1715–1784",
+  "Z": "1715–1784"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1718,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1721,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1728,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 230,
+   "type": "N",
+   "year": 1761,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 318,
+   "type": "Z",
+   "year": 1726,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 328,
+   "type": "Z",
+   "year": 1739,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 367,
+   "type": "Z",
+   "year": 1755,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 397,
+   "type": "Z",
+   "year": 1771,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 400,
+   "type": "Z",
+   "year": 1772,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 410,
+   "type": "Z",
+   "year": 1779,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 448,
+   "type": "O",
+   "year": 1779,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

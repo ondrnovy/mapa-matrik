@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5075",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5075",
+ "signature": "N fara Kyjov 1782–1819",
+ "parish": "Kyjov",
+ "records": {
+  "N": "1782–1819"
+ },
+ "points": [
+  {
+   "scan": 169,
+   "type": "N",
+   "year": 1797,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 171,
+   "type": "N",
+   "year": 1798,
+   "year_to": 1799,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 186,
+   "type": "N",
+   "year": 1807,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 196,
+   "type": "N",
+   "year": 1813,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 206,
+   "type": "N",
+   "year": 1819,
+   "months": "IX",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

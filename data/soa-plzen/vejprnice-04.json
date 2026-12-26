@@ -24,7 +24,7 @@
   "Vochov": 184420
  },
  "records": {
-  "N": "1739–1789"
+  "N": "1739–1797"
  },
  "scans": 293,
  "language": "latina, čeština, němčina",
@@ -36,6 +36,13 @@
    "year": 1739,
    "months": "III–V",
    "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1739,
+   "months": "X",
+   "by": "matriky-index"
   },
   {
    "scan": 30,
@@ -101,6 +108,13 @@
    "by": "ochaloup"
   },
   {
+   "scan": 76,
+   "type": "N",
+   "year": 1750,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
    "scan": 82,
    "type": "N",
    "year": 1751,
@@ -127,6 +141,13 @@
    "year": 1752,
    "months": "I",
    "by": "ochaloup"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1756,
+   "months": "II",
+   "by": "matriky-index"
   },
   {
    "scan": 130,
@@ -193,6 +214,34 @@
    "by": "ochaloup"
   },
   {
+   "scan": 207,
+   "type": "N",
+   "year": 1776,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 210,
+   "type": "N",
+   "year": 1777,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 216,
+   "type": "N",
+   "year": 1781,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 221,
+   "type": "N",
+   "year": 1783,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 237,
    "type": "N",
    "year": 1787,
@@ -223,6 +272,20 @@
    "months": "I–II",
    "place": "Křimice",
    "by": "ochaloup"
+  },
+  {
+   "scan": 251,
+   "type": "N",
+   "year": 1797,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 257,
+   "type": "N",
+   "year": 1794,
+   "months": "VIII",
+   "by": "matriky-index"
   }
  ],
  "notes": [
@@ -233,6 +296,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

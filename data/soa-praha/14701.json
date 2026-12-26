@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14701",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14701",
+ "signature": "Semtěš-ev 21 – rejstřík N 1878–1950, O 1859–1881, Z 1877–1950",
+ "parish": "Semtěš-ev",
+ "records": {
+  "Z": "1859–1950"
+ },
+ "points": [
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1932,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1926,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4234",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4234",
+ "signature": "Březnice 09, kniha narozených 1858–1869",
+ "parish": "Březnice",
+ "records": {
+  "N": "1858–1869"
+ },
+ "points": [
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1860,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

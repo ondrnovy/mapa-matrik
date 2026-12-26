@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5086",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5086",
+ "signature": "O Bukovany, Boršov, Nětčice, Sobůlky 1863–1889, kniha č. 5526",
+ "parish": "Bukovany",
+ "records": {
+  "O": "1863–1889"
+ },
+ "points": [
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1877,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1878,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1877,
+   "months": "II",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

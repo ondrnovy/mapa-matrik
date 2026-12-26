@@ -7,15 +7,170 @@
  "signature": "Budětice 02",
  "parish": "Budětice",
  "records": {
-  "N": "1686–1693",
-  "Z": "1680–1684"
+  "N": "1678–1701",
+  "Z": "1680–1685",
+  "O": "1677–1701"
  },
  "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1678,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1678,
+   "months": "IV–V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1678,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1678,
+   "year_to": 1679,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1679,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1679,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1680,
+   "months": "II–VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1680,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1681,
+   "months": "III–VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1681,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1682,
+   "months": "I–II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1682,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1683,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1683,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1683,
+   "months": "IX–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1684,
+   "months": "V–VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1684,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1685,
+   "months": "III–V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1685,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1685,
+   "year_to": 1686,
+   "by": "pe-pan"
+  },
   {
    "scan": 25,
    "type": "N",
    "year": 1686,
    "by": "schranka"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1687,
+   "months": "I–VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1687,
+   "year_to": 1688,
+   "by": "pe-pan"
   },
   {
    "scan": 29,
@@ -24,16 +179,107 @@
    "by": "schranka"
   },
   {
+   "scan": 30,
+   "type": "N",
+   "year": 1688,
+   "months": "VIII–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1689,
+   "months": "IV–VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1689,
+   "months": "VII–VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1690,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
    "scan": 34,
    "type": "N",
    "year": 1690,
    "by": "schranka"
   },
   {
+   "scan": 35,
+   "type": "N",
+   "year": 1691,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1691,
+   "months": "VII–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1692,
+   "months": "III–IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1692,
+   "year_to": 1693,
+   "by": "pe-pan"
+  },
+  {
    "scan": 39,
    "type": "N",
    "year": 1693,
    "by": "schranka"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1693,
+   "months": "XI–XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1694,
+   "months": "IV–IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1694,
+   "year_to": 1695,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1695,
+   "months": "VII–XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1696,
+   "months": "III–VIII",
+   "by": "pe-pan"
   },
   {
    "scan": 45,
@@ -62,6 +308,55 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 47,
+   "type": "N",
+   "year": 1698,
+   "months": "I–VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1677,
+   "year_to": 1678,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1678,
+   "year_to": 1682,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1682,
+   "year_to": 1685,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1685,
+   "year_to": 1687,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1687,
+   "year_to": 1688,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1689,
+   "year_to": 1692,
+   "by": "pe-pan"
+  },
+  {
    "scan": 54,
    "type": "O",
    "year": 1692,
@@ -69,6 +364,13 @@
    "months": "IX–XI",
    "page": "fol. 51v–52r",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1693,
+   "year_to": 1696,
+   "by": "pe-pan"
   },
   {
    "scan": 56,
@@ -98,6 +400,13 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 58,
+   "type": "N",
+   "year": 1699,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
    "scan": 59,
    "type": "N",
    "year": 1699,
@@ -121,6 +430,13 @@
    "months": "XI–VII",
    "page": "fol. 58v–59r",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1700,
+   "months": "I–VII",
+   "by": "pe-pan"
   },
   {
    "scan": 62,
@@ -221,6 +537,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ],
  "scans": 74

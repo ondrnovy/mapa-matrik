@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "zinkovy-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/zinkovy-01",
+ "signature": "Žinkovy 01",
+ "parish": "Žinkovy",
+ "records": {
+  "O": "1650–1683"
+ },
+ "points": [
+  {
+   "scan": 117,
+   "type": "O",
+   "year": 1670,
+   "months": "I–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1671,
+   "year_to": 1672,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 119,
+   "type": "O",
+   "year": 1672,
+   "months": "II–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1672,
+   "year_to": 1673,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1673,
+   "months": "IV–VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1673,
+   "year_to": 1674,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1677,
+   "months": "VIII–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1674,
+   "year_to": 1676,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1676,
+   "months": "IX–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 126,
+   "type": "O",
+   "year": 1676,
+   "year_to": 1677,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 127,
+   "type": "O",
+   "year": 1678,
+   "year_to": 1680,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1678,
+   "year_to": 1679,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1679,
+   "year_to": 1680,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

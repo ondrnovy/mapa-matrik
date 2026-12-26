@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3064",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3064",
+ "signature": "Podivín, kniha č. 3173: O 1734–1776, Z 1734–1776",
+ "parish": "Podivín",
+ "records": {
+  "O": "1734–1776"
+ },
+ "points": [
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1743,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1744,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1760,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1766,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1767,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 109,
+   "type": "O",
+   "year": 1774,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

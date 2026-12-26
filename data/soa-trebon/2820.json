@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2820",
+ "url": "https://digi.ceskearchivy.cz/2820",
+ "signature": "České Budějovice – sv. Mikuláš, kniha zemřelých 1918–1923, kniha 110",
+ "parish": "České Budějovice",
+ "records": {
+  "Z": "1918–1923"
+ },
+ "points": [
+  {
+   "scan": 321,
+   "type": "Z",
+   "year": 1921,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

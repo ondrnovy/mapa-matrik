@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7432",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7432",
+ "signature": "N, O, Z Žďár-město 1670–1719, kniha č. 16597",
+ "parish": "N",
+ "records": {
+  "N": "1670–1719"
+ },
+ "points": [
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1714,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

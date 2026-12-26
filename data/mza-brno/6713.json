@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6713",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6713",
+ "signature": "N, O a Z Bobrůvka 1772–1816, kniha č. 15813",
+ "parish": "N",
+ "records": {
+  "N": "1772–1816",
+  "Z": "1772–1816"
+ },
+ "points": [
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1785,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1809,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1783,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

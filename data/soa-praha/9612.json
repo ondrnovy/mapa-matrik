@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9612",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9612",
+ "signature": "Semtěš-ev 13 – O 1896–1920",
+ "parish": "Semtěš-ev",
+ "records": {
+  "O": "1896–1920"
+ },
+ "points": [
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1901,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

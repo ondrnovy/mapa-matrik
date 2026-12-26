@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5306",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5306",
+ "signature": "Velká nad Veličkou, římskokatolická fara – N, O, Z 1741–1756, kniha č. 5896",
+ "parish": "Velká nad Veličkou",
+ "records": {
+  "N": "1741–1756"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1742,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

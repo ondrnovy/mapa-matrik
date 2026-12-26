@@ -1,0 +1,160 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dobrany-05",
+ "url": "https://www.portafontium.eu/register/soap-pn/dobrany-05",
+ "signature": "Dobřany 05",
+ "parish": "Dobřany",
+ "records": {
+  "O": "1729–1770"
+ },
+ "points": [
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1743,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1743,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1743,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1743,
+   "year_to": 1744,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1744,
+   "months": "V–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1744,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1744,
+   "year_to": 1745,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1745,
+   "months": "V–IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1745,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1745,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1746,
+   "months": "I–V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1746,
+   "months": "VII–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1746,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1746,
+   "year_to": 1747,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1747,
+   "months": "V–IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1747,
+   "months": "IX–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1747,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1747,
+   "year_to": 1748,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1748,
+   "months": "VII–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1748,
+   "months": "X–XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

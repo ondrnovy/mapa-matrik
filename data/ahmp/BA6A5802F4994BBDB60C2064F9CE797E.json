@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "BA6A5802F4994BBDB60C2064F9CE797E",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=BA6A5802F4994BBDB60C2064F9CE797E",
+ "signature": "Praha II – Nové Město, fara Nejsvětější Trojice v Podskalí, kniha zemřelých TRP Z13",
+ "parish": "Praha Podskalí – Nejsvětější Trojice",
+ "records": {
+  "Z": "1913–1924"
+ },
+ "points": [
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1917,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 256,
+   "type": "Z",
+   "year": 1921,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

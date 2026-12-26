@@ -1,0 +1,154 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5168",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5168",
+ "signature": "Dolní Kralovice 06 – N, O 1781–1784",
+ "parish": "Dolní Kralovice",
+ "records": {
+  "N": "1781–1784",
+  "O": "1781–1784"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1781,
+   "months": "I–II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1781,
+   "months": "V–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1781,
+   "year_to": 1782,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1782,
+   "months": "II–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1782,
+   "year_to": 1783,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1783,
+   "year_to": 1784,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1784,
+   "months": "II–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1781,
+   "months": "III–V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1781,
+   "months": "VI–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1781,
+   "months": "VIII–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1781,
+   "year_to": 1782,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1782,
+   "months": "I–III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1782,
+   "months": "III–V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1782,
+   "months": "V–VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1782,
+   "months": "VII–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1782,
+   "months": "X–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1782,
+   "year_to": 1783,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1783,
+   "year_to": 1784,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1784,
+   "months": "III–VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -13,6 +13,20 @@
  },
  "points": [
   {
+   "scan": 12,
+   "type": "N",
+   "year": 1765,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1765,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
    "scan": 35,
    "type": "N",
    "year": 1769,
@@ -25,6 +39,13 @@
    "year": 1771,
    "months": "III",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1772,
+   "months": "II",
+   "by": "matriky-index"
   },
   {
    "scan": 59,
@@ -55,6 +76,13 @@
    "by": "pe-pan"
   },
   {
+   "scan": 101,
+   "type": "O",
+   "year": 1765,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
    "scan": 102,
    "type": "O",
    "year": 1766,
@@ -76,10 +104,66 @@
    "by": "pe-pan"
   },
   {
+   "scan": 114,
+   "type": "O",
+   "year": 1773,
+   "year_to": 1774,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 133,
+   "type": "Z",
+   "year": 1764,
+   "months": "VI–VIII",
+   "by": "pe-pan"
+  },
+  {
    "scan": 134,
    "type": "Z",
    "year": 1764,
    "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1765,
+   "year_to": 1766,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1766,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1766,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 139,
+   "type": "Z",
+   "year": 1766,
+   "months": "XI–XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 152,
+   "type": "Z",
+   "year": 1771,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 153,
+   "type": "Z",
+   "year": 1771,
+   "months": "IV",
    "by": "pe-pan"
   },
   {

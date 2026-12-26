@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "188",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/188",
+ "signature": "O Břeclav 1907–1922, tom. X, sign. 2442",
+ "parish": "Břeclav",
+ "records": {
+  "O": "1907–1922"
+ },
+ "points": [
+  {
+   "scan": 260,
+   "type": "O",
+   "year": 1922,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5113",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5113",
+ "signature": "N fara Lovčice 1857–1881, kniha č. 5575",
+ "parish": "Lovčice",
+ "records": {
+  "N": "1857–1881"
+ },
+ "points": [
+  {
+   "scan": 197,
+   "type": "N",
+   "year": 1869,
+   "months": "X",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

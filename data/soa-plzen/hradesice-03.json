@@ -1,0 +1,237 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "hradesice-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/hradesice-03",
+ "signature": "Hradešice 03",
+ "parish": "Hradešice",
+ "records": {
+  "O": "1710–1740"
+ },
+ "points": [
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1710,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1710,
+   "months": "VIII–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 132,
+   "type": "O",
+   "year": 1711,
+   "year_to": 1712,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1712,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 134,
+   "type": "O",
+   "year": 1712,
+   "year_to": 1714,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1714,
+   "year_to": 1715,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 136,
+   "type": "O",
+   "year": 1716,
+   "year_to": 1717,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1717,
+   "months": "IV–IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 138,
+   "type": "O",
+   "year": 1718,
+   "months": "II–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1719,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1720,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 141,
+   "type": "O",
+   "year": 1721,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 142,
+   "type": "O",
+   "year": 1722,
+   "year_to": 1723,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 143,
+   "type": "O",
+   "year": 1723,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 144,
+   "type": "O",
+   "year": 1724,
+   "months": "II–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 145,
+   "type": "O",
+   "year": 1725,
+   "year_to": 1726,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 146,
+   "type": "O",
+   "year": 1727,
+   "months": "IX–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 147,
+   "type": "O",
+   "year": 1728,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 148,
+   "type": "O",
+   "year": 1729,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 149,
+   "type": "O",
+   "year": 1729,
+   "year_to": 1730,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1730,
+   "year_to": 1732,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 151,
+   "type": "O",
+   "year": 1732,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 152,
+   "type": "O",
+   "year": 1732,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 153,
+   "type": "O",
+   "year": 1734,
+   "months": "VI–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 154,
+   "type": "O",
+   "year": 1735,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 155,
+   "type": "O",
+   "year": 1736,
+   "months": "I–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 156,
+   "type": "O",
+   "year": 1737,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 157,
+   "type": "O",
+   "year": 1738,
+   "months": "I–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 158,
+   "type": "O",
+   "year": 1739,
+   "months": "II–IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 159,
+   "type": "O",
+   "year": 1739,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1740,
+   "months": "II",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

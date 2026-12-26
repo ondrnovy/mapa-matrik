@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "ba1c58d9-8717-4d64-b198-674a04bdf9e0",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ba1c58d9-8717-4d64-b198-674a04bdf9e0",
+ "signature": "4908",
+ "parish": "Hrubá Skála",
+ "records": {
+  "N": "1838"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1838,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4700",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4700",
+ "signature": "Čechtice 03 – N 1717–1735, O 1717–1742, Z 1717–1737",
+ "parish": "Čechtice",
+ "records": {
+  "N": "1717–1742",
+  "Z": "1717–1742"
+ },
+ "points": [
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1720,
+   "months": "IV–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 153,
+   "type": "Z",
+   "year": 1737,
+   "months": "I–IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1732,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 154,
+   "type": "Z",
+   "year": 1737,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

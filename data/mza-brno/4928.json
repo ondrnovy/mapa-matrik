@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4928",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4928",
+ "signature": "Čejkovice, kniha č. 5176: N 1699–1743, O 1699–1742, Z 1699–1742",
+ "parish": "Čejkovice",
+ "records": {
+  "N": "1699–1743",
+  "O": "1699–1743",
+  "Z": "1699–1743"
+ },
+ "points": [
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1709,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 176,
+   "type": "O",
+   "year": 1703,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 182,
+   "type": "O",
+   "year": 1707,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 196,
+   "type": "O",
+   "year": 1716,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 222,
+   "type": "O",
+   "year": 1732,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 224,
+   "type": "O",
+   "year": 1733,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 268,
+   "type": "Z",
+   "year": 1717,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 280,
+   "type": "Z",
+   "year": 1725,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 300,
+   "type": "Z",
+   "year": 1736,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 305,
+   "type": "Z",
+   "year": 1740,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 307,
+   "type": "Z",
+   "year": 1742,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

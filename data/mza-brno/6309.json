@@ -11,16 +11,6 @@
  },
  "points": [
   {
-   "scan": 97,
-   "type": "Z",
-   "year": 1793
-  },
-  {
-   "scan": 99,
-   "type": "Z",
-   "year": 1803
-  },
-  {
    "scan": 57,
    "type": "Z",
    "year": 1805,
@@ -32,6 +22,16 @@
    "year": 1820,
    "months": "XI",
    "by": "nvkyrk"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1793
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1803
   }
  ],
  "sources": [
@@ -42,6 +42,10 @@
   {
    "by": "nvkyrk",
    "date": "2026-12-23"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

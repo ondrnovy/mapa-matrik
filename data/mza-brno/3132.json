@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3132",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3132",
+ "signature": "Doubravice nad Svitavou, kniha zemřelých 1834–1882, č. 310",
+ "parish": "Doubravice nad Svitavou",
+ "records": {
+  "Z": "1834–1882"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1839,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -303,13 +303,6 @@
    "scan": 66,
    "type": "N",
    "year": 1766,
-   "months": "IV",
-   "by": "matriky-index"
-  },
-  {
-   "scan": 66,
-   "type": "N",
-   "year": 1766,
    "months": "IV–V",
    "by": "pavel-skopek"
   },
@@ -715,6 +708,13 @@
    "by": "pavel-skopek"
   },
   {
+   "scan": 159,
+   "type": "N",
+   "year": 1779,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
    "scan": 160,
    "type": "N",
    "year": 1779,
@@ -822,12 +822,33 @@
    "by": "pavel-skopek"
   },
   {
+   "scan": 249,
+   "type": "Z",
+   "year": 1756,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
    "scan": 252,
    "type": "Z",
    "year": 1757,
    "year_to": 1758,
    "months": "XII–IV",
    "by": "pavel-skopek"
+  },
+  {
+   "scan": 257,
+   "type": "Z",
+   "year": 1759,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 264,
+   "type": "Z",
+   "year": 1763,
+   "months": "X",
+   "by": "pe-pan"
   },
   {
    "scan": 268,

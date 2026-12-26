@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4905",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4905",
+ "signature": "Blatnice, římskokatolická fara – Z 1847–1902, kniha č. 5133",
+ "parish": "Blatnice",
+ "records": {
+  "Z": "1847–1902"
+ },
+ "points": [
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1866,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

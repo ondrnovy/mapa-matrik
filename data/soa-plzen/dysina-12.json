@@ -1906,22 +1906,6 @@
   {
    "scan": 127,
    "type": "Z",
-   "year": 1825,
-   "months": "XI",
-   "place": "Bušovice",
-   "by": "ochaloup"
-  },
-  {
-   "scan": 127,
-   "type": "Z",
-   "year": 1826,
-   "months": "II–X",
-   "place": "Bušovice",
-   "by": "ochaloup"
-  },
-  {
-   "scan": 127,
-   "type": "Z",
    "year": 1824,
    "months": "X–XII",
    "place": "Dýšina",
@@ -1931,8 +1915,24 @@
    "scan": 127,
    "type": "Z",
    "year": 1825,
+   "months": "XI",
+   "place": "Bušovice",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1825,
    "months": "III–IV",
    "place": "Dýšina",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1826,
+   "months": "II–X",
+   "place": "Bušovice",
    "by": "ochaloup"
   },
   {
@@ -2050,13 +2050,6 @@
   {
    "scan": 173,
    "type": "Z",
-   "year": 1795,
-   "months": "I",
-   "by": "pe-pan"
-  },
-  {
-   "scan": 173,
-   "type": "Z",
    "year": 1791,
    "months": "IX–XII",
    "place": "Červený Hrádek",
@@ -2146,7 +2139,7 @@
    "scan": 175,
    "type": "Z",
    "year": 1802,
-   "months": "II",
+   "year_to": 1804,
    "by": "pe-pan"
   },
   {

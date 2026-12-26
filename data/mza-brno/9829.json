@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9829",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9829",
+ "signature": "Z Uherský Brod 1770–1789, kniha č. 12199",
+ "parish": "Uherský Brod",
+ "records": {
+  "Z": "1770–1789"
+ },
+ "points": [
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1772,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1781,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

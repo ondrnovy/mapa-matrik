@@ -13,15 +13,29 @@
   {
    "scan": 5,
    "type": "O",
+   "year": 1789,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 5,
+   "type": "O",
    "year": 1792,
    "months": "XI",
    "by": "rudakvapil"
   },
   {
+   "scan": 6,
+   "type": "O",
+   "year": 1797,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
    "scan": 7,
    "type": "O",
-   "year": 1809,
-   "months": "XI",
+   "year": 1803,
+   "year_to": 1809,
    "by": "matriky-index"
   },
   {
@@ -32,9 +46,23 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 8,
+   "type": "O",
+   "year": 1817,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
    "scan": 9,
    "type": "O",
    "year": 1826,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1837,
    "months": "II",
    "by": "matriky-index"
   },

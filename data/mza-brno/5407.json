@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5407",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5407",
+ "signature": "N Ždánice 1851–1882, kniha č. 6049",
+ "parish": "Ždánice",
+ "records": {
+  "N": "1851–1882"
+ },
+ "points": [
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1868,
+   "months": "III",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

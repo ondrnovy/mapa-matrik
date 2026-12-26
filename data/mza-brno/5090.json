@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5090",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5090",
+ "signature": "Z fara Kyjov 1834–1860",
+ "parish": "Kyjov",
+ "records": {
+  "Z": "1834–1860"
+ },
+ "points": [
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1841,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1844,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1846,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5157",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5157",
+ "signature": "Mutěnice kn. 5683 – N 1786–1804, O 1786–1822",
+ "parish": "Mutěnice kn.",
+ "records": {
+  "N": "1786–1822",
+  "O": "1786–1822"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1788,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1789,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1792,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1794,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 95,
+   "type": "O",
+   "year": 1787,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 96,
+   "type": "O",
+   "year": 1788,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1792,
+   "months": "VII–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 113,
+   "type": "O",
+   "year": 1801,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 114,
+   "type": "O",
+   "year": 1802,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 117,
+   "type": "O",
+   "year": 1806,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1811,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

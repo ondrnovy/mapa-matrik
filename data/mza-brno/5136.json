@@ -189,13 +189,6 @@
    "scan": 26,
    "type": "N",
    "year": 1768,
-   "months": "II–VI",
-   "by": "matriky-index"
-  },
-  {
-   "scan": 26,
-   "type": "N",
-   "year": 1768,
    "months": "V",
    "by": "lukinslezak"
   },
@@ -260,13 +253,6 @@
    "type": "N",
    "year": 1771,
    "months": "I–III",
-   "by": "matriky-index"
-  },
-  {
-   "scan": 37,
-   "type": "N",
-   "year": 1771,
-   "months": "III–VIII",
    "by": "matriky-index"
   },
   {
@@ -484,7 +470,7 @@
    "type": "N",
    "year": 1782,
    "months": "I–IV",
-   "by": "matriky-index"
+   "by": "pe-pan"
   },
   {
    "scan": 68,
@@ -1450,13 +1436,6 @@
    "type": "N",
    "year": 1840,
    "months": "VII–X",
-   "by": "matriky-index"
-  },
-  {
-   "scan": 208,
-   "type": "N",
-   "year": 1840,
-   "months": "X–XII",
    "by": "matriky-index"
   },
   {
@@ -2541,8 +2520,8 @@
    "scan": 371,
    "type": "N",
    "year": 1802,
-   "months": "IV–XII",
-   "by": "matriky-index"
+   "year_to": 1803,
+   "by": "pe-pan"
   },
   {
    "scan": 372,

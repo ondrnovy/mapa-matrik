@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be949b0e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be949b0e-f13c-102f-8255-0050568c0263",
+ "signature": "Od XI 9",
+ "parish": "O Heltínov",
+ "records": {
+  "O": "1784–1844"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1790,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1832,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

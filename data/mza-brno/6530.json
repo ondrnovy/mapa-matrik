@@ -16,6 +16,12 @@
  "order": "by_village",
  "points": [
   {
+   "scan": 2,
+   "type": "Z",
+   "year": 1785,
+   "by": "michal-source"
+  },
+  {
    "scan": 81,
    "type": "Z",
    "year": 1791,
@@ -28,18 +34,16 @@
    "year": 1809,
    "months": "X",
    "by": "nvkyrk"
-  },
-  {
-   "scan": 2,
-   "type": "Z",
-   "year": 1785,
-   "by": "michal-source"
   }
  ],
  "sources": [
   {
    "by": "nvkyrk",
    "date": "2026-12-23"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8661",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8661",
+ "signature": "Záboří nad Labem 26 – N 1847–1868, O 1847–1869, Z 1847–1892, Bernardov",
+ "parish": "Záboří nad Labem",
+ "records": {
+  "Z": "1847–1892"
+ },
+ "points": [
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1864,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1891,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

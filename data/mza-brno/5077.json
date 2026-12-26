@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5077",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5077",
+ "signature": "N Kyjov, Boršov, Bukovany, Nětčice, Sobůlky 1843–1863, kniha č. 5503",
+ "parish": "Kyjov",
+ "records": {
+  "N": "1843–1863"
+ },
+ "points": [
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1850,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 223,
+   "type": "N",
+   "year": 1850,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 224,
+   "type": "N",
+   "year": 1851,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 234,
+   "type": "N",
+   "year": 1855,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 240,
+   "type": "N",
+   "year": 1857,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 244,
+   "type": "N",
+   "year": 1859,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 319,
+   "type": "N",
+   "year": 1851,
+   "months": "III",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

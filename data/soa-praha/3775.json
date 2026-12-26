@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3775",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3775",
+ "signature": "Bělá pod Bezdězem 11 – N 1821–1880, město Bělá",
+ "parish": "Bělá pod Bezdězem",
+ "records": {
+  "N": "1821–1880"
+ },
+ "points": [
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1837,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

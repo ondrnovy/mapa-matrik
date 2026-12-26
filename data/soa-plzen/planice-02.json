@@ -1,0 +1,148 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "planice-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/planice-02",
+ "signature": "Plánice 02",
+ "parish": "Plánice",
+ "records": {
+  "N": "1681–1690",
+  "O": "1681–1690",
+  "Z": "1681–1690"
+ },
+ "points": [
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1681,
+   "year_to": 1682,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1682,
+   "year_to": 1684,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1684,
+   "year_to": 1687,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1688,
+   "year_to": 1689,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1681,
+   "months": "I–IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1681,
+   "year_to": 1682,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1682,
+   "year_to": 1683,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1683,
+   "year_to": 1684,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1684,
+   "months": "IV–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1684,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 75,
+   "type": "O",
+   "year": 1685,
+   "year_to": 1686,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 76,
+   "type": "O",
+   "year": 1686,
+   "months": "I–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1686,
+   "year_to": 1687,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1687,
+   "year_to": 1688,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 79,
+   "type": "O",
+   "year": 1688,
+   "months": "VII–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1684,
+   "year_to": 1687,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1688,
+   "year_to": 1690,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1689,
+   "months": "I–XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

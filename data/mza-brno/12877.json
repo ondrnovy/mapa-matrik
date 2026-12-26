@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "12877",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/12877",
+ "signature": "Z Bukovany 1890–1949, kniha č. 5544",
+ "parish": "Bukovany",
+ "records": {
+  "Z": "1890–1949"
+ },
+ "points": [
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1897,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1902,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1905,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1916,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1917,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1919,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1932,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 139,
+   "type": "Z",
+   "year": 1947,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 141,
+   "type": "Z",
+   "year": 1948,
+   "year_to": 1949,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

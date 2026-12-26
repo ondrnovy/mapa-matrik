@@ -8,7 +8,7 @@
  "parish": "Bohuslavice",
  "records": {
   "N": "1742–1784",
-  "Z": "1742–1784",
+  "Z": "1742–1794",
   "O": "1742–1784",
   "iN": "1742–1784",
   "iZ": "1742–1784",
@@ -36,12 +36,215 @@
  "district": "Náchod",
  "points": [
   {
+   "scan": 8,
+   "type": "N",
+   "year": 1742,
+   "year_to": 1743,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1743,
+   "months": "I–III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1743,
+   "months": "III–VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1743,
+   "months": "VII–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1743,
+   "months": "IX–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1743,
+   "year_to": 1744,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1744,
+   "months": "IV–VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1744,
+   "months": "VII–IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1744,
+   "months": "IX–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1744,
+   "year_to": 1745,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1745,
+   "months": "II–IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1745,
+   "months": "V–VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1745,
+   "months": "VII–VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1745,
+   "months": "VIII–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1745,
+   "year_to": 1746,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1746,
+   "months": "I–VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1746,
+   "months": "VII–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1746,
+   "year_to": 1747,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1747,
+   "months": "II–V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1747,
+   "months": "VI–IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1747,
+   "year_to": 1748,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1748,
+   "months": "IV–IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1748,
+   "year_to": 1749,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1749,
+   "months": "II–VI",
+   "by": "pe-pan"
+  },
+  {
    "scan": 32,
    "type": "N",
    "year": 1749,
    "months": "VIII",
    "page": "fol. 54",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1749,
+   "year_to": 1750,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1750,
+   "months": "III–IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1750,
+   "year_to": 1751,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1751,
+   "months": "II–VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1751,
+   "months": "VIII–XII",
+   "by": "matriky-index"
   },
   {
    "scan": 38,
@@ -53,16 +256,66 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 39,
+   "type": "N",
+   "year": 1752,
+   "months": "IV–VIII",
+   "by": "pe-pan"
+  },
+  {
    "scan": 40,
    "type": "N",
    "year": 1752,
-   "months": "XI",
+   "year_to": 1753,
    "by": "pe-pan"
   },
   {
    "scan": 41,
    "type": "N",
    "year": 1753,
+   "months": "I–III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1753,
+   "months": "IV–VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1753,
+   "months": "VI–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1753,
+   "year_to": 1754,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1754,
+   "months": "II–VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1754,
+   "months": "VII–IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1754,
+   "months": "X–XII",
    "by": "pe-pan"
   },
   {
@@ -74,6 +327,13 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 49,
+   "type": "N",
+   "year": 1755,
+   "months": "VI–X",
+   "by": "pe-pan"
+  },
+  {
    "scan": 50,
    "type": "N",
    "year": 1755,
@@ -81,6 +341,13 @@
    "months": "X–I",
    "page": "89–90",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1756,
+   "months": "II–V",
+   "by": "pe-pan"
   },
   {
    "scan": 52,
@@ -99,6 +366,48 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 54,
+   "type": "N",
+   "year": 1757,
+   "months": "I–IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1757,
+   "months": "V–IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1757,
+   "months": "IX–XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1757,
+   "year_to": 1758,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1758,
+   "months": "III–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1758,
+   "year_to": 1759,
+   "by": "matriky-index"
+  },
+  {
    "scan": 60,
    "type": "N",
    "year": 1759,
@@ -106,18 +415,165 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 61,
+   "type": "N",
+   "year": 1759,
+   "months": "V–IX",
+   "by": "matriky-index"
+  },
+  {
    "scan": 62,
    "type": "N",
    "year": 1759,
-   "months": "X",
+   "months": "IX–XII",
    "by": "pe-pan"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1760,
+   "months": "I–V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1760,
+   "months": "V–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1760,
+   "year_to": 1761,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1761,
+   "months": "I–VI",
+   "by": "matriky-index"
   },
   {
    "scan": 67,
    "type": "N",
    "year": 1761,
-   "months": "IX",
+   "months": "VI–X",
    "by": "pe-pan"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1761,
+   "year_to": 1762,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1762,
+   "months": "I–V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1762,
+   "months": "V–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1762,
+   "year_to": 1763,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1763,
+   "months": "II–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1763,
+   "year_to": 1764,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1764,
+   "months": "I–V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1764,
+   "months": "VI–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1764,
+   "year_to": 1765,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1765,
+   "months": "III–VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1765,
+   "year_to": 1766,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1766,
+   "months": "I–V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1766,
+   "months": "V–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1766,
+   "year_to": 1767,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1767,
+   "months": "I–V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1767,
+   "months": "V–X",
+   "by": "matriky-index"
   },
   {
    "scan": 84,
@@ -130,7 +586,141 @@
    "scan": 85,
    "type": "N",
    "year": 1768,
+   "months": "III–VII",
    "by": "pe-pan"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1768,
+   "months": "VIII–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1768,
+   "year_to": 1769,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1769,
+   "months": "II–VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1769,
+   "months": "VII–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1769,
+   "year_to": 1770,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1770,
+   "months": "I–VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1770,
+   "months": "VIII–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1770,
+   "year_to": 1771,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1771,
+   "months": "II–V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1771,
+   "months": "V–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1771,
+   "months": "VIII–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1771,
+   "year_to": 1772,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1772,
+   "months": "III–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1772,
+   "months": "IX–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1773,
+   "months": "I–V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1773,
+   "months": "V–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1773,
+   "months": "IX–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1773,
+   "year_to": 1774,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1774,
+   "months": "II–III",
+   "by": "matriky-index"
   },
   {
    "scan": 110,
@@ -138,6 +728,48 @@
    "year": 1775,
    "months": "VI",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1775,
+   "months": "VIII–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1775,
+   "year_to": 1776,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1776,
+   "months": "II–V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1776,
+   "months": "V–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1776,
+   "months": "IX–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1776,
+   "year_to": 1777,
+   "by": "matriky-index"
   },
   {
    "scan": 120,
@@ -148,11 +780,109 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 122,
+   "type": "N",
+   "year": 1778,
+   "months": "I–III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1778,
+   "months": "III–VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1778,
+   "months": "V–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1778,
+   "months": "VIII–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1778,
+   "year_to": 1779,
+   "by": "matriky-index"
+  },
+  {
    "scan": 130,
    "type": "N",
    "year": 1779,
    "year_to": 1780,
    "by": "pe-pan"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1780,
+   "months": "I–III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1780,
+   "months": "III–VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1780,
+   "months": "VII–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1780,
+   "months": "IX–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1780,
+   "months": "X–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1781,
+   "months": "I–III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1781,
+   "months": "III–VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1781,
+   "months": "VI–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1781,
+   "year_to": 1782,
+   "by": "matriky-index"
   },
   {
    "scan": 140,
@@ -161,6 +891,48 @@
    "year_to": 1782,
    "page": "270–271",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1782,
+   "months": "I–III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1782,
+   "months": "III–IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1782,
+   "months": "IV–VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1782,
+   "months": "VII–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1782,
+   "months": "IX–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1782,
+   "months": "XI–XII",
+   "by": "matriky-index"
   },
   {
    "scan": 146,
@@ -245,6 +1017,27 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 161,
+   "type": "O",
+   "year": 1745,
+   "year_to": 1746,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 162,
+   "type": "O",
+   "year": 1746,
+   "months": "II–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 163,
+   "type": "O",
+   "year": 1746,
+   "months": "IX–XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 171,
    "type": "O",
    "year": 1755,
@@ -264,9 +1057,16 @@
   {
    "scan": 176,
    "type": "O",
-   "year": 1759,
-   "months": "II–V",
+   "year": 1758,
+   "year_to": 1759,
    "by": "pe-pan"
+  },
+  {
+   "scan": 177,
+   "type": "O",
+   "year": 1759,
+   "year_to": 1760,
+   "by": "matriky-index"
   },
   {
    "scan": 180,
@@ -274,6 +1074,13 @@
    "year": 1761,
    "year_to": 1762,
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 182,
+   "type": "O",
+   "year": 1763,
+   "months": "V–XI",
+   "by": "matriky-index"
   },
   {
    "scan": 184,
@@ -293,10 +1100,74 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 186,
+   "type": "O",
+   "year": 1766,
+   "months": "I–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 187,
+   "type": "O",
+   "year": 1766,
+   "year_to": 1767,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 188,
+   "type": "O",
+   "year": 1767,
+   "months": "VIII–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 189,
+   "type": "O",
+   "year": 1767,
+   "year_to": 1768,
+   "by": "matriky-index"
+  },
+  {
    "scan": 190,
    "type": "O",
    "year": 1768,
+   "year_to": 1769,
    "by": "pe-pan"
+  },
+  {
+   "scan": 191,
+   "type": "O",
+   "year": 1769,
+   "year_to": 1770,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 192,
+   "type": "O",
+   "year": 1770,
+   "months": "I–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 193,
+   "type": "O",
+   "year": 1770,
+   "year_to": 1771,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 194,
+   "type": "O",
+   "year": 1772,
+   "year_to": 1773,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 195,
+   "type": "O",
+   "year": 1773,
+   "year_to": 1774,
+   "by": "matriky-index"
   },
   {
    "scan": 196,
@@ -304,6 +1175,27 @@
    "year": 1775,
    "months": "I",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 199,
+   "type": "O",
+   "year": 1777,
+   "months": "I–VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 200,
+   "type": "O",
+   "year": 1777,
+   "year_to": 1778,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 201,
+   "type": "O",
+   "year": 1778,
+   "months": "II–XI",
+   "by": "matriky-index"
   },
   {
    "scan": 202,
@@ -317,14 +1209,35 @@
    "scan": 205,
    "type": "O",
    "year": 1781,
-   "months": "VIII",
+   "months": "VIII–XI",
    "by": "pe-pan"
+  },
+  {
+   "scan": 206,
+   "type": "O",
+   "year": 1782,
+   "months": "I–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 207,
+   "type": "O",
+   "year": 1782,
+   "year_to": 1783,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 208,
+   "type": "O",
+   "year": 1783,
+   "months": "VI–XI",
+   "by": "matriky-index"
   },
   {
    "scan": 209,
    "type": "O",
    "year": 1784,
-   "months": "I",
+   "months": "I–V",
    "by": "pe-pan"
   },
   {
@@ -359,6 +1272,13 @@
    "year_to": 1784,
    "letters": "S",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 227,
+   "type": "Z",
+   "year": 1742,
+   "year_to": 1743,
+   "by": "pe-pan"
   },
   {
    "scan": 228,
@@ -424,9 +1344,23 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 236,
+   "type": "Z",
+   "year": 1745,
+   "year_to": 1746,
+   "by": "matriky-index"
+  },
+  {
    "scan": 237,
    "type": "Z",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 237,
+   "type": "Z",
+   "year": 1746,
+   "months": "I–VI",
+   "by": "pe-pan"
   },
   {
    "scan": 238,
@@ -449,6 +1383,13 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 239,
+   "type": "Z",
+   "year": 1794,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
    "scan": 240,
    "type": "Z",
    "year": 1747,
@@ -464,7 +1405,8 @@
   {
    "scan": 241,
    "type": "Z",
-   "year": 1748,
+   "year": 1747,
+   "year_to": 1748,
    "by": "pe-pan"
   },
   {
@@ -519,9 +1461,23 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 247,
+   "type": "Z",
+   "year": 1752,
+   "months": "III–VI",
+   "by": "pe-pan"
+  },
+  {
    "scan": 248,
    "type": "Z",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 248,
+   "type": "Z",
+   "year": 1752,
+   "year_to": 1753,
+   "by": "pe-pan"
   },
   {
    "scan": 249,
@@ -529,14 +1485,35 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 249,
+   "type": "Z",
+   "year": 1753,
+   "year_to": 1754,
+   "by": "matriky-index"
+  },
+  {
    "scan": 250,
+   "type": "Z",
+   "by": "kosarlukascz"
+  },
+  {
+   "scan": 250,
+   "type": "Z",
+   "year": 1754,
+   "year_to": 1755,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 251,
    "type": "Z",
    "by": "kosarlukascz"
   },
   {
    "scan": 251,
    "type": "Z",
-   "by": "kosarlukascz"
+   "year": 1755,
+   "year_to": 1756,
+   "by": "pe-pan"
   },
   {
    "scan": 252,
@@ -547,11 +1524,123 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 253,
+   "type": "Z",
+   "year": 1757,
+   "months": "IV–XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 254,
+   "type": "Z",
+   "year": 1757,
+   "year_to": 1758,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 255,
+   "type": "Z",
+   "year": 1758,
+   "months": "II–III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 256,
+   "type": "Z",
+   "year": 1758,
+   "months": "III–V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 257,
+   "type": "Z",
+   "year": 1758,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 258,
+   "type": "Z",
+   "year": 1758,
+   "months": "V–VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 259,
+   "type": "Z",
+   "year": 1758,
+   "year_to": 1759,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 261,
+   "type": "Z",
+   "year": 1759,
+   "months": "III–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 262,
+   "type": "Z",
+   "year": 1759,
+   "year_to": 1760,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 263,
+   "type": "Z",
+   "year": 1760,
+   "months": "VI–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 264,
+   "type": "Z",
+   "year": 1760,
+   "year_to": 1761,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 265,
+   "type": "Z",
+   "year": 1761,
+   "year_to": 1762,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 266,
+   "type": "Z",
+   "year": 1762,
+   "months": "III–V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 267,
+   "type": "Z",
+   "year": 1762,
+   "months": "V–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 268,
+   "type": "Z",
+   "year": 1762,
+   "year_to": 1763,
+   "by": "pe-pan"
+  },
+  {
    "scan": 269,
    "type": "Z",
    "year": 1763,
-   "months": "V–VI",
+   "months": "IV–X",
    "by": "pe-pan"
+  },
+  {
+   "scan": 270,
+   "type": "Z",
+   "year": 1763,
+   "year_to": 1764,
+   "by": "matriky-index"
   },
   {
    "scan": 271,
@@ -561,29 +1650,199 @@
    "by": "pe-pan"
   },
   {
+   "scan": 272,
+   "type": "Z",
+   "year": 1765,
+   "months": "IV–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 273,
+   "type": "Z",
+   "year": 1765,
+   "year_to": 1766,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 274,
+   "type": "Z",
+   "year": 1766,
+   "months": "IV–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 275,
+   "type": "Z",
+   "year": 1766,
+   "year_to": 1767,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 276,
+   "type": "Z",
+   "year": 1767,
+   "year_to": 1768,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 277,
+   "type": "Z",
+   "year": 1768,
+   "year_to": 1769,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 278,
+   "type": "Z",
+   "year": 1769,
+   "months": "IV–XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 279,
+   "type": "Z",
+   "year": 1769,
+   "year_to": 1770,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 280,
+   "type": "Z",
+   "year": 1770,
+   "months": "VII–XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 281,
+   "type": "Z",
+   "year": 1770,
+   "year_to": 1771,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 282,
+   "type": "Z",
+   "year": 1771,
+   "months": "IV–X",
+   "by": "pe-pan"
+  },
+  {
    "scan": 283,
    "type": "Z",
+   "year": 1771,
+   "year_to": 1772,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 284,
+   "type": "Z",
    "year": 1772,
-   "months": "I",
+   "months": "II–V",
    "by": "pe-pan"
   },
   {
    "scan": 285,
    "type": "Z",
    "year": 1772,
-   "months": "X",
+   "months": "V–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 286,
+   "type": "Z",
+   "year": 1772,
+   "year_to": 1773,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 287,
+   "type": "Z",
+   "year": 1773,
+   "year_to": 1774,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 288,
+   "type": "Z",
+   "year": 1774,
+   "months": "I–VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 289,
+   "type": "Z",
+   "year": 1774,
+   "months": "VIII–XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 290,
+   "type": "Z",
+   "year": 1775,
+   "months": "I–VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 291,
+   "type": "Z",
+   "year": 1775,
+   "months": "IX–XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 292,
+   "type": "Z",
+   "year": 1776,
+   "months": "I–IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 293,
+   "type": "Z",
+   "year": 1776,
+   "year_to": 1777,
    "by": "pe-pan"
   },
   {
    "scan": 294,
    "type": "Z",
    "year": 1777,
+   "months": "I–V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 295,
+   "type": "Z",
+   "year": 1777,
+   "year_to": 1778,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 296,
+   "type": "Z",
+   "year": 1778,
+   "months": "III–VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 297,
+   "type": "Z",
+   "year": 1778,
+   "months": "VIII–IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 298,
+   "type": "Z",
+   "year": 1778,
+   "months": "IX–XII",
    "by": "pe-pan"
   },
   {
    "scan": 299,
    "type": "Z",
    "year": 1779,
+   "months": "I–VI",
    "by": "pe-pan"
   },
   {
@@ -594,10 +1853,38 @@
    "by": "kosarlukascz"
   },
   {
-   "scan": 300,
+   "scan": 301,
    "type": "Z",
    "year": 1780,
-   "months": "I",
+   "months": "II–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 302,
+   "type": "Z",
+   "year": 1780,
+   "year_to": 1781,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 303,
+   "type": "Z",
+   "year": 1781,
+   "months": "III–VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 304,
+   "type": "Z",
+   "year": 1781,
+   "year_to": 1782,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 305,
+   "type": "Z",
+   "year": 1782,
+   "months": "III–VIII",
    "by": "pe-pan"
   },
   {
@@ -606,6 +1893,34 @@
    "year": 1782,
    "months": "IX–XII",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 307,
+   "type": "Z",
+   "year": 1783,
+   "months": "I–IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 308,
+   "type": "Z",
+   "year": 1783,
+   "months": "IV–XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 309,
+   "type": "Z",
+   "year": 1783,
+   "year_to": 1784,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 310,
+   "type": "Z",
+   "year": 1784,
+   "months": "V–VII",
+   "by": "pe-pan"
   },
   {
    "scan": 313,
@@ -767,6 +2082,13 @@
    "year_to": 1784,
    "letters": "Z",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 368,
+   "type": "Z",
+   "year": 1751,
+   "year_to": 1772,
+   "by": "pe-pan"
   }
  ],
  "sources": [

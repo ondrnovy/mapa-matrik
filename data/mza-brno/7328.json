@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7328",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7328",
+ "signature": "Matriky, kniha č. 16528",
+ "parish": "Vojnův Městec",
+ "records": {
+  "N": "1854–1891"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1854,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1858,
+   "months": "IV–V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1858,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1869,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1874,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1876,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1883,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1887,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

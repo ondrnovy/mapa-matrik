@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2777",
+ "url": "https://digi.ceskearchivy.cz/2777",
+ "signature": "České Budějovice – sv. Mikuláš, kniha oddaných 1880–1887, kniha 67",
+ "parish": "České Budějovice",
+ "records": {
+  "O": "1880–1887"
+ },
+ "points": [
+  {
+   "scan": 149,
+   "type": "O",
+   "year": 1882,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 322,
+   "type": "O",
+   "year": 1885,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

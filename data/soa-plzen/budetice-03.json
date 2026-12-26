@@ -29,6 +29,27 @@
  },
  "points": [
   {
+   "scan": 3,
+   "type": "O",
+   "year": 1701,
+   "months": "IX–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1702,
+   "year_to": 1705,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1705,
+   "year_to": 1707,
+   "by": "pe-pan"
+  },
+  {
    "scan": 6,
    "type": "O",
    "year": 1707,
@@ -37,8 +58,78 @@
   {
    "scan": 7,
    "type": "O",
+   "year": 1709,
+   "year_to": 1711,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 7,
+   "type": "O",
    "year": 1711,
    "by": "schranka"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1711,
+   "year_to": 1712,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1713,
+   "year_to": 1715,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1716,
+   "year_to": 1718,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1718,
+   "year_to": 1719,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1719,
+   "year_to": 1720,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1720,
+   "year_to": 1722,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1722,
+   "year_to": 1724,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1724,
+   "year_to": 1725,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1725,
+   "year_to": 1726,
+   "by": "pe-pan"
   },
   {
    "scan": 17,
@@ -50,6 +141,27 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 18,
+   "type": "O",
+   "year": 1727,
+   "year_to": 1729,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1729,
+   "year_to": 1730,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1731,
+   "year_to": 1732,
+   "by": "pe-pan"
+  },
+  {
    "scan": 21,
    "type": "O",
    "year": 1732,
@@ -57,6 +169,69 @@
    "months": "IX–II",
    "page": "fol. 18v–19",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1734,
+   "year_to": 1735,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1736,
+   "year_to": 1737,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1737,
+   "year_to": 1739,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1740,
+   "months": "I–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1740,
+   "year_to": 1742,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1742,
+   "year_to": 1743,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1743,
+   "year_to": 1744,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1702,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1706,
+   "months": "IV",
+   "by": "matriky-index"
   },
   {
    "scan": 48,
@@ -156,6 +331,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

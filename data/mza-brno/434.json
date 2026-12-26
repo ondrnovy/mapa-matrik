@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "434",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/434",
+ "signature": "Z Mutěnice 1863–1917, kniha č. 5699",
+ "parish": "Mutěnice",
+ "records": {
+  "Z": "1863–1917"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1864,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1866,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1868,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1869,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 131,
+   "type": "Z",
+   "year": 1903,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 154,
+   "type": "Z",
+   "year": 1910,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

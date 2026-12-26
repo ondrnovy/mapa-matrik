@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5163",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5163",
+ "signature": "Mutěnice kn. 5692 – O 1823–1858",
+ "parish": "Mutěnice kn.",
+ "records": {
+  "O": "1823–1858"
+ },
+ "points": [
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1833,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1834,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1838,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 75,
+   "type": "O",
+   "year": 1845,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 99,
+   "type": "O",
+   "year": 1850,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

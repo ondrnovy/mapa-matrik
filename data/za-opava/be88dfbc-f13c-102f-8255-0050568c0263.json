@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be88dfbc-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be88dfbc-f13c-102f-8255-0050568c0263",
+ "signature": "Fr VII 18",
+ "parish": "Frýdek",
+ "records": {
+  "Z": "1849–1874"
+ },
+ "points": [
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1852,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1853,
+   "months": "II–III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1860,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1865,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1870,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

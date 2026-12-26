@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5348",
+ "url": "https://digi.ceskearchivy.cz/5348",
+ "signature": "Lštění, okres Prachatice, matrika NOZ 1757–1784, kniha 3",
+ "parish": "Lštění",
+ "records": {
+  "N": "1757–1784",
+  "Z": "1757–1784"
+ },
+ "points": [
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1775,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1773,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

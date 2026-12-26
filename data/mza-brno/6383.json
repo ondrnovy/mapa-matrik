@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6383",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6383",
+ "signature": "O Jaroměřice nad Rokytnou – město, kniha č. 10358",
+ "parish": "Jaroměřice nad Rokytnou",
+ "records": {
+  "O": "1845–1861"
+ },
+ "points": [
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1845,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1861,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "prusiny-11",
+ "url": "https://www.portafontium.eu/register/soap-pn/prusiny-11",
+ "signature": "Prusiny 11",
+ "parish": "Prusiny",
+ "records": {
+  "O": "1740–1755"
+ },
+ "points": [
+  {
+   "scan": 87,
+   "type": "O",
+   "year": 1740,
+   "year_to": 1743,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1743,
+   "year_to": 1755,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

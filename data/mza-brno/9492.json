@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9492",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9492",
+ "signature": "O a Z Hluk 1750–1771, kniha č. 11503",
+ "parish": "a",
+ "records": {
+  "O": "1771"
+ },
+ "points": [
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1769,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4953",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4953",
+ "signature": "O Dolní Bojanovice 1754–1818, kniha č. 5232",
+ "parish": "Dolní Bojanovice",
+ "records": {
+  "O": "1754–1818"
+ },
+ "points": [
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1766,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1775,
+   "year_to": 1776,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1786,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1790,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1791,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1797,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1798,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1817,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

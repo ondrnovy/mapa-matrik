@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13643",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13643",
+ "signature": "Višňová 11 – O 1851–1863",
+ "parish": "Višňová",
+ "records": {
+  "O": "1851–1863"
+ },
+ "points": [
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1863,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

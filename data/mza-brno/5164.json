@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5164",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5164",
+ "signature": "O Mutěnice 1859–1904, kniha č. 5693",
+ "parish": "Mutěnice",
+ "records": {
+  "O": "1859–1904"
+ },
+ "points": [
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1863,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1879,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1888,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 151,
+   "type": "O",
+   "year": 1897,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

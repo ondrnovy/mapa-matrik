@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be83a952-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be83a952-f13c-102f-8255-0050568c0263",
+ "signature": "Bi VI 1",
+ "parish": "Klimkovice",
+ "records": {
+  "N": "1698–1716",
+  "O": "1698–1716"
+ },
+ "points": [
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1712,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1703,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

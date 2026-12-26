@@ -7,8 +7,9 @@
  "signature": "Kotouň 01",
  "parish": "Kotouň",
  "records": {
-  "N": "1676–1679",
-  "O": "1676–1679"
+  "N": "1665–1679",
+  "O": "1676–1679",
+  "Z": "1675–1676"
  },
  "points": [
   {
@@ -33,10 +34,38 @@
    "by": "pe-pan"
   },
   {
+   "scan": 25,
+   "type": "N",
+   "year": 1665,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1678,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
    "scan": 44,
    "type": "N",
    "year": 1678,
    "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1675,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1676,
+   "months": "III",
    "by": "pe-pan"
   }
  ],

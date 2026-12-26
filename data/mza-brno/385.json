@@ -12,6 +12,20 @@
  "scans": 190,
  "points": [
   {
+   "scan": 14,
+   "type": "O",
+   "year": 1848,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1851,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
    "scan": 31,
    "type": "O",
    "year": 1852,
@@ -40,11 +54,25 @@
    "by": "lukinslezak"
   },
   {
+   "scan": 56,
+   "type": "O",
+   "year": 1863,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
    "scan": 60,
    "type": "O",
    "year": 1864,
    "months": "XI",
    "by": "lukinslezak"
+  },
+  {
+   "scan": 87,
+   "type": "O",
+   "year": 1877,
+   "months": "XI",
+   "by": "matriky-index"
   },
   {
    "scan": 91,
@@ -61,6 +89,20 @@
    "by": "lukinslezak"
   },
   {
+   "scan": 109,
+   "type": "O",
+   "year": 1891,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1902,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 145,
    "type": "O",
    "year": 1906,
@@ -72,6 +114,10 @@
   {
    "by": "lukinslezak",
    "date": "2026-12-21"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10344",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10344",
+ "signature": "Z Bohdalov, kniha č. 15386a",
+ "parish": "Bohdalov",
+ "records": {
+  "Z": "1792"
+ },
+ "points": [
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1792,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

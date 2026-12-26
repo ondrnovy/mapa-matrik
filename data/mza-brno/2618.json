@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2618",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2618",
+ "signature": "Topolany, kniha č. 13238: N 1717–1784, O 1717–1784, Z 1717–1784",
+ "parish": "Topolany",
+ "records": {
+  "N": "1717–1784",
+  "O": "1717–1784",
+  "Z": "1717–1784"
+ },
+ "points": [
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1740,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1746,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 224,
+   "type": "O",
+   "year": 1765,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 241,
+   "type": "O",
+   "year": 1782,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 264,
+   "type": "Z",
+   "year": 1732,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 291,
+   "type": "Z",
+   "year": 1753,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 311,
+   "type": "Z",
+   "year": 1765,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be864e82-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be864e82-f13c-102f-8255-0050568c0263",
+ "signature": "M I 28",
+ "parish": "Z Koloredov",
+ "records": {
+  "Z": "1861–1904"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1865,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1888,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1891,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1894,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 131,
+   "type": "Z",
+   "year": 1901,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

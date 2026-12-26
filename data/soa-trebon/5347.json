@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5347",
+ "url": "https://digi.ceskearchivy.cz/5347",
+ "signature": "Lštění, okres Prachatice, matrika NOZ 1741–1784",
+ "parish": "Lštění",
+ "records": {
+  "N": "1741–1784",
+  "O": "1741–1784"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1742,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1745,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1748,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 180,
+   "type": "O",
+   "year": 1774,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

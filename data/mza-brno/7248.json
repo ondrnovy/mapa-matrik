@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7248",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7248",
+ "signature": "N+O+Z Lažínky 1786–1833, kniha č. 10672",
+ "parish": "Lažínky",
+ "records": {
+  "N": "1786–1833",
+  "O": "1786–1833"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1814,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1824,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

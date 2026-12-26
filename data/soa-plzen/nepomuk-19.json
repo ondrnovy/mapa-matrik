@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "nepomuk-19",
+ "url": "https://www.portafontium.eu/register/soap-pn/nepomuk-19",
+ "signature": "Nepomuk 19",
+ "parish": "Nepomuk",
+ "records": {
+  "O": "1740–1777"
+ },
+ "points": [
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1746,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1746,
+   "year_to": 1747,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 144,
+   "type": "O",
+   "year": 1741,
+   "year_to": 1754,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 145,
+   "type": "O",
+   "year": 1741,
+   "year_to": 1755,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

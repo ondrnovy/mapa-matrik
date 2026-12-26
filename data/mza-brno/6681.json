@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6681",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6681",
+ "signature": "Matriky, kniha č. 10864",
+ "parish": "Rudíkov",
+ "records": {
+  "N": "1660–1742"
+ },
+ "points": [
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1721,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

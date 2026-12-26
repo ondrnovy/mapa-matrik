@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2221",
+ "url": "https://digi.ceskearchivy.cz/2221",
+ "signature": "Bílsko, okres Strakonice, matrika NOZ 1726–1754, kniha 2",
+ "parish": "Bílsko",
+ "records": {
+  "N": "1726–1754",
+  "O": "1726–1754"
+ },
+ "points": [
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1737,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 171,
+   "type": "O",
+   "year": 1734,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

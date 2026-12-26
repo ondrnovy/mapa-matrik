@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4407",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4407",
+ "signature": "Bubovice 15 – O 1788–1873",
+ "parish": "Bubovice",
+ "records": {
+  "O": "1788–1873"
+ },
+ "points": [
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1795,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1840,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5083",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5083",
+ "signature": "O fara Kyjov 1831–1863",
+ "parish": "Kyjov",
+ "records": {
+  "O": "1831–1863"
+ },
+ "points": [
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1843,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1831,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1846,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1846,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1854,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 180,
+   "type": "O",
+   "year": 1851,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 192,
+   "type": "O",
+   "year": 1862,
+   "months": "III",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

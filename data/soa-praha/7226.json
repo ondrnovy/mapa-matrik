@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7226",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7226",
+ "signature": "Krásná Hora nad Vltavou 10, kniha oddaných 1842–1850",
+ "parish": "Krásná Hora nad Vltavou",
+ "records": {
+  "O": "1842–1850"
+ },
+ "points": [
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1843,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

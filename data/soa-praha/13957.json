@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13957",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13957",
+ "signature": "Smečno 57, kniha narozených 1897–1911",
+ "parish": "Smečno",
+ "records": {
+  "N": "1897–1911"
+ },
+ "points": [
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1903,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

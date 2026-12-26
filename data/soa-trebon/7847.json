@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7847",
+ "url": "https://digi.ceskearchivy.cz/7847",
+ "signature": "Šumavské Hoštice, okres Prachatice, matrika O 1784–1856, kniha 4",
+ "parish": "Šumavské Hoštice",
+ "records": {
+  "O": "1784–1856"
+ },
+ "points": [
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1799,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

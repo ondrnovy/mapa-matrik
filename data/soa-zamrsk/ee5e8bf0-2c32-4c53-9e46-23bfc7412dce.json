@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "ee5e8bf0-2c32-4c53-9e46-23bfc7412dce",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ee5e8bf0-2c32-4c53-9e46-23bfc7412dce",
+ "signature": "4965",
+ "parish": "Libuň",
+ "records": {
+  "N": "1802–1821"
+ },
+ "points": [
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1804,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 243,
+   "type": "N",
+   "year": 1802,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 245,
+   "type": "N",
+   "year": 1806,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

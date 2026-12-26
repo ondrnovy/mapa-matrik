@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "242",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/242",
+ "signature": "Z fara Lovčice 1857–1913",
+ "parish": "Lovčice",
+ "records": {
+  "Z": "1857–1913"
+ },
+ "points": [
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1859,
+   "months": "X",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

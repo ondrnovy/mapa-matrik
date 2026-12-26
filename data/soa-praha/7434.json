@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7434",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7434",
+ "signature": "N Kutná Hora",
+ "parish": "N Kutná Hora",
+ "records": {
+  "N": "1887–1892"
+ },
+ "points": [
+  {
+   "scan": 279,
+   "type": "N",
+   "year": 1890,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

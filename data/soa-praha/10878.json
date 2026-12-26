@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10878",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10878",
+ "signature": "Třebsko 02 – O 1661–1715, Z 1690–1715",
+ "parish": "Třebsko",
+ "records": {
+  "O": "1661–1715"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1686,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

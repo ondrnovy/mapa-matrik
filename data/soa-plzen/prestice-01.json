@@ -8,8 +8,8 @@
  "parish": "Přeštice",
  "records": {
   "N": "1675–1721",
-  "Z": "1696–1716",
-  "O": "1683–1707"
+  "Z": "1696–1719",
+  "O": "1682–1710"
  },
  "points": [
   {
@@ -91,11 +91,39 @@
    "by": "schranka"
   },
   {
+   "scan": 108,
+   "type": "N",
+   "year": 1683,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1685,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1687,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
    "scan": 115,
    "type": "N",
    "year": 1687,
    "months": "X",
    "by": "BorgDogCZ"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1689,
+   "months": "IX",
+   "by": "matriky-index"
   },
   {
    "scan": 119,
@@ -105,11 +133,25 @@
    "by": "BorgDogCZ"
   },
   {
+   "scan": 125,
+   "type": "N",
+   "year": 1694,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
    "scan": 144,
    "type": "N",
    "year": 1706,
    "months": "V",
    "by": "BorgDogCZ"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1711,
+   "months": "III",
+   "by": "matriky-index"
   },
   {
    "scan": 156,
@@ -126,6 +168,13 @@
    "by": "BorgDogCZ"
   },
   {
+   "scan": 159,
+   "type": "N",
+   "year": 1713,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
    "scan": 162,
    "type": "N",
    "year": 1715,
@@ -138,6 +187,13 @@
    "year": 1716,
    "months": "I",
    "by": "BorgDogCZ"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1716,
+   "months": "X",
+   "by": "matriky-index"
   },
   {
    "scan": 172,
@@ -164,12 +220,47 @@
    "by": "BorgDogCZ"
   },
   {
+   "scan": 178,
+   "type": "N",
+   "year": 1720,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 179,
+   "type": "N",
+   "year": 1720,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
    "scan": 183,
    "type": "N",
    "year": 1721,
    "months": "V–VIII",
    "page": "fol. 159r",
    "by": "BorgDogCZ"
+  },
+  {
+   "scan": 194,
+   "type": "N",
+   "year": 1683,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 196,
+   "type": "N",
+   "year": 1684,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 259,
+   "type": "O",
+   "year": 1682,
+   "months": "XI",
+   "by": "matriky-index"
   },
   {
    "scan": 261,
@@ -196,6 +287,13 @@
    "year": 1707,
    "months": "XI",
    "by": "BorgDogCZ"
+  },
+  {
+   "scan": 282,
+   "type": "O",
+   "year": 1708,
+   "months": "X",
+   "by": "matriky-index"
   },
   {
    "scan": 283,
@@ -253,6 +351,13 @@
    "by": "BorgDogCZ"
   },
   {
+   "scan": 335,
+   "type": "Z",
+   "year": 1712,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 336,
    "type": "Z",
    "year": 1713,
@@ -279,6 +384,13 @@
    "year": 1718,
    "months": "III",
    "by": "BorgDogCZ"
+  },
+  {
+   "scan": 344,
+   "type": "Z",
+   "year": 1719,
+   "months": "I",
+   "by": "matriky-index"
   },
   {
    "scan": 346,

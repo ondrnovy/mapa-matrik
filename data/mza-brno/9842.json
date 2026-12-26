@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9842",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9842",
+ "signature": "Uherský Ostroh – N 1712–1741",
+ "parish": "Uherský Ostroh –",
+ "records": {
+  "N": "1712–1741",
+  "O": "1712–1741"
+ },
+ "points": [
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1717,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1720,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1722,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1724,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1725,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 268,
+   "type": "O",
+   "year": 1717,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

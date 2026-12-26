@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13965",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13965",
+ "signature": "Slaný 61, kniha narozených 1901–1907",
+ "parish": "Slaný",
+ "records": {
+  "N": "1901–1907"
+ },
+ "points": [
+  {
+   "scan": 235,
+   "type": "N",
+   "year": 1905,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

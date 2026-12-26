@@ -7,10 +7,24 @@
  "signature": "2223",
  "parish": "2223",
  "records": {
-  "Z": "1780–1781",
+  "Z": "1778–1781",
   "O": "1754–1784"
  },
  "points": [
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1778,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1779,
+   "months": "XII",
+   "by": "matriky-index"
+  },
   {
    "scan": 136,
    "type": "Z",
@@ -22,12 +36,23 @@
    "type": "Z",
    "year": 1781,
    "by": "schranka"
+  },
+  {
+   "scan": 158,
+   "type": "O",
+   "year": 1761,
+   "months": "I",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-11-28"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

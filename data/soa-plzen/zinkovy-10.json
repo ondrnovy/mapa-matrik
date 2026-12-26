@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "zinkovy-10",
+ "url": "https://www.portafontium.eu/register/soap-pn/zinkovy-10",
+ "signature": "Žinkovy 10",
+ "parish": "Žinkovy",
+ "records": {
+  "O": "1740–1820"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1745,
+   "year_to": 1818,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1740,
+   "year_to": 1757,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1758,
+   "year_to": 1787,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

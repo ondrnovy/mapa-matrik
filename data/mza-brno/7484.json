@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7484",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7484",
+ "signature": "Žďár nad Sázavou-zámek, kniha oddaných 1784–1806, č. 16641",
+ "parish": "Žďár nad Sázavou-zámek",
+ "records": {
+  "O": "1784–1806"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1786,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

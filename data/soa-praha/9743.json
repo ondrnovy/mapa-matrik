@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9743",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9743",
+ "signature": "Žebrák 14, kniha oddaných 1836–1860 s rejstříkem",
+ "parish": "Žebrák",
+ "records": {
+  "O": "1836–1860"
+ },
+ "points": [
+  {
+   "scan": 183,
+   "type": "O",
+   "year": 1857,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

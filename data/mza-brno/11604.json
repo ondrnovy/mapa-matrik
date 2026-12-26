@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "11604",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/11604",
+ "signature": "O Bukovany 1890–1943, kniha č. 5529",
+ "parish": "Bukovany",
+ "records": {
+  "O": "1890–1943"
+ },
+ "points": [
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1906,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1908,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1931,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 158,
+   "type": "O",
+   "year": 1939,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

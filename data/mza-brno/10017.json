@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10017",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10017",
+ "signature": "O Ždánice 1843–1934, kniha č. 6054",
+ "parish": "Ždánice",
+ "records": {
+  "O": "1843–1934"
+ },
+ "points": [
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1866,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

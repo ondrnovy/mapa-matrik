@@ -101,6 +101,13 @@
   },
   {
    "scan": 83,
+   "type": "O",
+   "year": 1736,
+   "year_to": 1745,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 83,
    "type": "iO",
    "year": 1736,
    "year_to": 1765,
@@ -133,11 +140,25 @@
   },
   {
    "scan": 87,
+   "type": "O",
+   "year": 1737,
+   "year_to": 1746,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 87,
    "type": "iO",
    "year": 1737,
    "year_to": 1746,
    "letters": "K",
    "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1746,
+   "year_to": 1748,
+   "by": "pe-pan"
   },
   {
    "scan": 89,
@@ -204,6 +225,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3860",
+ "url": "https://digi.ceskearchivy.cz/3860",
+ "signature": "Hosín, kniha narozených 1821–1864, kniha 10",
+ "parish": "Hosín",
+ "records": {
+  "N": "1821–1864"
+ },
+ "points": [
+  {
+   "scan": 376,
+   "type": "N",
+   "year": 1847,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

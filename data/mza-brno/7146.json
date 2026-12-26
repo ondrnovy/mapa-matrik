@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7146",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7146",
+ "signature": "Matriky, kniha č. 16331",
+ "parish": "Uhřínov",
+ "records": {
+  "N": "1785–1823"
+ },
+ "points": [
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1814,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

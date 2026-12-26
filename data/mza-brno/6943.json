@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6943",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6943",
+ "signature": "Z Radostín, kniha č. 16130",
+ "parish": "Radostín",
+ "records": {
+  "Z": "1783"
+ },
+ "points": [
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1783,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

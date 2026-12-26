@@ -7,8 +7,9 @@
  "signature": "Nezamyslice 01",
  "parish": "Nezamyslice",
  "records": {
-  "O": "1676–1686",
-  "N": "1681"
+  "O": "1672–1692",
+  "N": "1681–1689",
+  "Z": "1689"
  },
  "points": [
   {
@@ -151,6 +152,13 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 28,
+   "type": "N",
+   "year": 1685,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 29,
    "type": "N",
    "year": 1674,
@@ -197,6 +205,13 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 50,
+   "type": "N",
+   "year": 1688,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
    "scan": 51,
    "type": "N",
    "year": 1688,
@@ -205,6 +220,13 @@
    "page": "fol. 48v–49",
    "place": "Kejnice",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1689,
+   "months": "VI",
+   "by": "matriky-index"
   },
   {
    "scan": 52,
@@ -285,6 +307,90 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 86,
+   "type": "O",
+   "year": 1672,
+   "year_to": 1673,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 87,
+   "type": "O",
+   "year": 1674,
+   "year_to": 1679,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1679,
+   "year_to": 1683,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1684,
+   "year_to": 1685,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1686,
+   "months": "I–II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 91,
+   "type": "O",
+   "year": 1686,
+   "year_to": 1688,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 92,
+   "type": "O",
+   "year": 1688,
+   "year_to": 1690,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 93,
+   "type": "O",
+   "year": 1691,
+   "months": "I–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1691,
+   "year_to": 1692,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 95,
+   "type": "O",
+   "year": 1681,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 96,
+   "type": "O",
+   "year": 1682,
+   "year_to": 1684,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 97,
+   "type": "O",
+   "year": 1685,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
    "scan": 98,
    "type": "O",
    "year": 1687,
@@ -293,6 +399,13 @@
    "page": "fol. 106v–107",
    "place": "Kejnice",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 98,
+   "type": "O",
+   "year": 1688,
+   "year_to": 1689,
+   "by": "pe-pan"
   },
   {
    "scan": 99,
@@ -305,10 +418,31 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 99,
+   "type": "O",
+   "year": 1692,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 103,
+   "type": "O",
+   "year": 1682,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
    "scan": 104,
    "type": "O",
    "year": 1686,
    "by": "schranka"
+  },
+  {
+   "scan": 105,
+   "type": "O",
+   "year": 1685,
+   "months": "XI",
+   "by": "pe-pan"
   },
   {
    "scan": 106,
@@ -341,10 +475,66 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 109,
+   "type": "O",
+   "year": 1673,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 114,
+   "type": "O",
+   "year": 1690,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1673,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
    "scan": 116,
    "type": "O",
    "year": 1676,
    "by": "schranka"
+  },
+  {
+   "scan": 116,
+   "type": "O",
+   "year": 1686,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1689,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1674,
+   "year_to": 1676,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1679,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1689,
+   "months": "I",
+   "by": "pe-pan"
   },
   {
    "scan": 134,
@@ -365,6 +555,13 @@
    "page": "fol. 144v–145",
    "place": "Kejnice",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1689,
+   "months": "VI",
+   "by": "matriky-index"
   },
   {
    "scan": 136,
@@ -395,6 +592,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ],
  "scans": 168

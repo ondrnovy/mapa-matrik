@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9646",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9646",
+ "signature": "Semtěš-ev 05 – O 1793–1859",
+ "parish": "Semtěš-ev",
+ "records": {
+  "O": "1793–1859"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1796,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

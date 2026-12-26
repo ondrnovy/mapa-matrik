@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12219",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12219",
+ "signature": "Smečno 49, kniha zemřelých 1875–1898",
+ "parish": "Smečno",
+ "records": {
+  "Z": "1875–1898"
+ },
+ "points": [
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1879,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1893,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 247,
+   "type": "Z",
+   "year": 1898,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4937",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4937",
+ "signature": "N O Z Čejkovice 1813–1858, kniha č. 5189",
+ "parish": "Čejkovice",
+ "records": {
+  "N": "1813–1858",
+  "O": "1813–1858",
+  "Z": "1813–1858"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1822,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1839,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1833,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 263,
+   "type": "Z",
+   "year": 1840,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

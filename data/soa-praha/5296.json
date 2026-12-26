@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5296",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5296",
+ "signature": "Družec 15, kniha narozených 1854–1859",
+ "parish": "Družec",
+ "records": {
+  "N": "1854–1859"
+ },
+ "points": [
+  {
+   "scan": 172,
+   "type": "N",
+   "year": 1857,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9229",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9229",
+ "signature": "Zdounky, kniha č. 8536: O 1726–1784, Z 1726–1784",
+ "parish": "Zdounky",
+ "records": {
+  "O": "1726–1784",
+  "Z": "1726–1784"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1742,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1749,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1758,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 206,
+   "type": "Z",
+   "year": 1762,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 264,
+   "type": "Z",
+   "year": 1774,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

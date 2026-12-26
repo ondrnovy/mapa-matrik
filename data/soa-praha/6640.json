@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6640",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6640",
+ "signature": "Koleč 03, kniha narozených 1805–1838",
+ "parish": "Koleč",
+ "records": {
+  "N": "1805–1838"
+ },
+ "points": [
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1810,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

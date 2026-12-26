@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2513",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2513",
+ "signature": "Břeclav, kniha č. 2418: N 1689–1723, O 1686–1723, Z 1686–1723",
+ "parish": "Břeclav",
+ "records": {
+  "N": "1686–1723",
+  "O": "1686–1723",
+  "Z": "1686–1723"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1693,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1701,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1713,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1713,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1714,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1720,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1722,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1722,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 151,
+   "type": "O",
+   "year": 1691,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 161,
+   "type": "O",
+   "year": 1700,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 176,
+   "type": "O",
+   "year": 1710,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 188,
+   "type": "O",
+   "year": 1717,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 248,
+   "type": "Z",
+   "year": 1719,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

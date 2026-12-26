@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5426",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5426",
+ "signature": "Hobšovice 02, kniha narozených 1807–1834",
+ "parish": "Hobšovice",
+ "records": {
+  "N": "1807–1834"
+ },
+ "points": [
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1823,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

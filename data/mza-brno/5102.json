@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5102",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5102",
+ "signature": "Lipov, římskokatolická fara – N 1841–1874 pro obec Louka, s indexem, kniha č. 5556",
+ "parish": "Lipov",
+ "records": {
+  "N": "1841–1874"
+ },
+ "points": [
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1846,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1853,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1865,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1874,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}
