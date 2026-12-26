@@ -12,11 +12,60 @@
  "scans": 383,
  "points": [
   {
+   "scan": 45,
+   "type": "N",
+   "year": 1720,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1721,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1722,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1726,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
    "scan": 195,
    "type": "N",
    "year": 1745,
    "months": "II",
    "by": "gadamcz"
+  },
+  {
+   "scan": 245,
+   "type": "N",
+   "year": 1755,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 254,
+   "type": "N",
+   "year": 1757,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 285,
+   "type": "N",
+   "year": 1763,
+   "months": "VII",
+   "by": "matriky-index"
   },
   {
    "scan": 347,
@@ -25,12 +74,37 @@
    "months": "IV–VIII",
    "page": "660–661",
    "by": "gadamcz"
+  },
+  {
+   "scan": 363,
+   "type": "N",
+   "year": 1781,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 364,
+   "type": "N",
+   "year": 1782,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 373,
+   "type": "N",
+   "year": 1783,
+   "months": "XII",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

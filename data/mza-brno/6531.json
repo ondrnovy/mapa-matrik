@@ -11,9 +11,33 @@
  },
  "points": [
   {
+   "scan": 17,
+   "type": "Z",
+   "year": 1834,
+   "by": "michal-source"
+  },
+  {
    "scan": 29,
    "type": "Z",
    "year": 1844
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1858,
+   "by": "michal-source"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1834,
+   "by": "michal-source"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1861,
+   "by": "michal-source"
   },
   {
    "scan": 99,
@@ -31,30 +55,6 @@
    "year": 1869
   },
   {
-   "scan": 17,
-   "type": "Z",
-   "year": 1834,
-   "by": "michal-source"
-  },
-  {
-   "scan": 98,
-   "type": "Z",
-   "year": 1861,
-   "by": "michal-source"
-  },
-  {
-   "scan": 50,
-   "type": "Z",
-   "year": 1858,
-   "by": "michal-source"
-  },
-  {
-   "scan": 92,
-   "type": "Z",
-   "year": 1834,
-   "by": "michal-source"
-  },
-  {
    "scan": 108,
    "type": "Z",
    "year": 1827,
@@ -70,6 +70,10 @@
   {
    "by": "nvkyrk",
    "date": "2026-12-23"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

@@ -7,7 +7,8 @@
  "signature": "Žďár nad Sázavou O 1867–1894, kniha 16603",
  "parish": "Žďár nad Sázavou",
  "records": {
-  "O": "1867–1894"
+  "O": "1867–1894",
+  "Z": "1878"
  },
  "points": [
   {
@@ -15,6 +16,13 @@
    "type": "O",
    "year": 1874,
    "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 404,
+   "type": "Z",
+   "year": 1878,
+   "months": "III",
    "by": "matriky-index"
   }
  ],

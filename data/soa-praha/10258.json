@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10258",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10258",
+ "signature": "Těchnice 02, kniha narozených 1812–1838",
+ "parish": "Těchnice",
+ "records": {
+  "N": "1812–1838"
+ },
+ "points": [
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1825,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

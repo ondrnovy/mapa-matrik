@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8855",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8855",
+ "signature": "Koryčany N, O, Z 1728–1759",
+ "parish": "Koryčany",
+ "records": {
+  "N": "1728–1759",
+  "O": "1728–1759"
+ },
+ "points": [
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1752,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 126,
+   "type": "O",
+   "year": 1747,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

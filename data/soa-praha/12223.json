@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12223",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12223",
+ "signature": "Smečno 45, kniha oddaných 1850–1883",
+ "parish": "Smečno",
+ "records": {
+  "O": "1850–1883"
+ },
+ "points": [
+  {
+   "scan": 108,
+   "type": "O",
+   "year": 1876,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

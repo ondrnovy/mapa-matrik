@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5145",
+ "url": "https://digi.ceskearchivy.cz/5145",
+ "signature": "Ledenice, okres České Budějovice, matrika N 1828–1876, kniha 6",
+ "parish": "Ledenice",
+ "records": {
+  "N": "1828–1876"
+ },
+ "points": [
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1866,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

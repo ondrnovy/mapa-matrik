@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9648",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9648",
+ "signature": "Semtěš-ev 07 – Z 1848–1877",
+ "parish": "Semtěš-ev",
+ "records": {
+  "Z": "1848–1877"
+ },
+ "points": [
+  {
+   "scan": 267,
+   "type": "Z",
+   "year": 1876,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

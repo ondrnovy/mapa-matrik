@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4958",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4958",
+ "signature": "Z Dolní Bojanovice 1818–1850, kniha č. 5242",
+ "parish": "Dolní Bojanovice",
+ "records": {
+  "Z": "1818–1850"
+ },
+ "points": [
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1837,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

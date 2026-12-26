@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10380",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10380",
+ "signature": "N Dolní Bojanovice 1783–1817, opis",
+ "parish": "Dolní Bojanovice",
+ "records": {
+  "N": "1783–1817"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1783,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1792,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1796,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

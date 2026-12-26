@@ -7,7 +7,7 @@
  "signature": "Krásná Hora nad Vltavou 03 – N 1807–1841 (197 snímků",
  "parish": "Krásná Hora nad Vltavou 03 – N 1807–1841 (197 snímků",
  "records": {
-  "N": "1823"
+  "N": "1822–1823"
  },
  "points": [
   {
@@ -15,12 +15,23 @@
    "type": "N",
    "year": 1823,
    "by": "schranka"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1822,
+   "months": "XII",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-21"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

@@ -26,6 +26,82 @@
  },
  "points": [
   {
+   "scan": 64,
+   "type": "N",
+   "year": 1768,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1770,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1770,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1778,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1779,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1780,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1782,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1783,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 134,
+   "type": "O",
+   "year": 1765,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1768,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 145,
+   "type": "O",
+   "year": 1770,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 150,
    "type": "O",
    "year": 1774,
@@ -40,12 +116,65 @@
    "months": "XI",
    "page": "fol. 39",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 175,
+   "type": "Z",
+   "year": 1761,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 187,
+   "type": "Z",
+   "year": 1763,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 191,
+   "type": "Z",
+   "year": 1764,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1765,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 223,
+   "type": "Z",
+   "year": 1772,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 226,
+   "type": "Z",
+   "year": 1772,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 234,
+   "type": "Z",
+   "year": 1782,
+   "months": "XI",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

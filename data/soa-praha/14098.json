@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14098",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14098",
+ "signature": "Dolní Hbity 19 – Z 1896–1934",
+ "parish": "Dolní Hbity",
+ "records": {
+  "Z": "1896–1934"
+ },
+ "points": [
+  {
+   "scan": 203,
+   "type": "Z",
+   "year": 1911,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

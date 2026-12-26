@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8090",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8090",
+ "signature": "Loukov 02 – N 1672–1703, O 1681–1703, Z 1686, 1700–1703",
+ "parish": "Loukov",
+ "records": {
+  "N": "1672–1703",
+  "O": "1672–1703",
+  "Z": "1672–1703"
+ },
+ "points": [
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1688,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1695,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1684,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1702,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

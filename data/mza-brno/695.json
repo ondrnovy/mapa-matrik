@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "695",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/695",
+ "signature": "Z Těšnovice 1872–1915, sign. 8449",
+ "parish": "Těšnovice",
+ "records": {
+  "Z": "1872–1915"
+ },
+ "points": [
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1896,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1905,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1880,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

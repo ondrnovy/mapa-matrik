@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3782",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3782",
+ "signature": "Bělá pod Bezdězem 18 – Z 1784–1884",
+ "parish": "Bělá pod Bezdězem",
+ "records": {
+  "Z": "1784–1884"
+ },
+ "points": [
+  {
+   "scan": 205,
+   "type": "Z",
+   "year": 1855,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 231,
+   "type": "Z",
+   "year": 1861,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5128",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5128",
+ "signature": "O Mikulčice 1793–1852, kniha č. 5618",
+ "parish": "Mikulčice",
+ "records": {
+  "O": "1793–1852"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1795,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

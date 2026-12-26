@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "77772d9e-3b2c-46a8-bf42-e58319cac1bb",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/77772d9e-3b2c-46a8-bf42-e58319cac1bb",
+ "signature": "5303",
+ "parish": "Vysoké nad Jizerou",
+ "records": {
+  "N": "1718–1745",
+  "O": "1718–1745",
+  "Z": "1718–1745"
+ },
+ "points": [
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1734,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 222,
+   "type": "N",
+   "year": 1736,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 234,
+   "type": "N",
+   "year": 1737,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 315,
+   "type": "Z",
+   "year": 1740,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6677",
+ "url": "https://digi.ceskearchivy.cz/6677",
+ "signature": "Prachatice, okres Prachatice, matrika narozených 1785–1911 pro Těšovice, kniha 41",
+ "parish": "Prachatice",
+ "records": {
+  "N": "1785–1911"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1791,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

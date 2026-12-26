@@ -20,6 +20,13 @@
    "by": "bchts"
   },
   {
+   "scan": 4,
+   "type": "Z",
+   "year": 1787,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 10,
    "type": "Z",
    "year": 1809,
@@ -38,6 +45,13 @@
    "by": "bchts"
   },
   {
+   "scan": 11,
+   "type": "Z",
+   "year": 1816,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
    "scan": 14,
    "type": "Z",
    "year": 1828,
@@ -45,6 +59,13 @@
    "page": "str. 11",
    "place": "Kamenná Lhota",
    "by": "bchts"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1830,
+   "months": "VII",
+   "by": "matriky-index"
   },
   {
    "scan": 31,
@@ -72,6 +93,13 @@
    "page": "str. 37",
    "place": "Nová Ves u Leštiny",
    "by": "bchts"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1827,
+   "year_to": 1828,
+   "by": "matriky-index"
   },
   {
    "scan": 70,
@@ -104,6 +132,10 @@
  "sources": [
   {
    "by": "bchts",
+   "date": "2026-12-26"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-26"
   }
  ],

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3999",
+ "url": "https://digi.ceskearchivy.cz/3999",
+ "signature": "Husinec, okres Prachatice, matrika N 1784–1834, kniha 3",
+ "parish": "Husinec",
+ "records": {
+  "N": "1784–1834"
+ },
+ "points": [
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1830,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

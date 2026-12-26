@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6849",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6849",
+ "signature": "Kosova Hora 05, narození, oddaní a zemřelí 1750–1762",
+ "parish": "Kosova Hora",
+ "records": {
+  "N": "1750–1762",
+  "Z": "1750–1762"
+ },
+ "points": [
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1752,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1751,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

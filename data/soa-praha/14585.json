@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14585",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14585",
+ "signature": "Kamýk nad Vltavou 26 – Z 1872–1930",
+ "parish": "Kamýk nad Vltavou",
+ "records": {
+  "Z": "1872–1930"
+ },
+ "points": [
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1883,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "9511",
+ "url": "https://digi.ceskearchivy.cz/9511",
+ "signature": "České Budějovice – sv. Mikuláš, kniha zemřelých 1931–1939, kniha 111A",
+ "parish": "České Budějovice",
+ "records": {
+  "Z": "1931–1939"
+ },
+ "points": [
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1933,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1934,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 435,
+   "type": "Z",
+   "year": 1938,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4902",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4902",
+ "signature": "Blatnice, římskokatolická fara – O 1847–1899 s indexem, kniha č. 5127",
+ "parish": "Blatnice",
+ "records": {
+  "O": "1847–1899"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1847,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1848,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1851,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1854,
+   "months": "I–II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1859,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1866,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 102,
+   "type": "O",
+   "year": 1878,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 103,
+   "type": "O",
+   "year": 1878,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 109,
+   "type": "O",
+   "year": 1881,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 132,
+   "type": "O",
+   "year": 1892,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 163,
+   "type": "O",
+   "year": 1899,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

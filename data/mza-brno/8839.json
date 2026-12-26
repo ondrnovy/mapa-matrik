@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8839",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8839",
+ "signature": "N Plešovec 1784–1872, sign. 7778",
+ "parish": "Plešovec",
+ "records": {
+  "N": "1784–1872"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1798,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1822,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

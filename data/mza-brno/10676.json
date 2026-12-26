@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10676",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10676",
+ "signature": "N Holešov 1902–1913, kniha č. 7544",
+ "parish": "Holešov",
+ "records": {
+  "N": "1902–1913"
+ },
+ "points": [
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1905,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 222,
+   "type": "N",
+   "year": 1906,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 301,
+   "type": "N",
+   "year": 1908,
+   "months": "IV",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

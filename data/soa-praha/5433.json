@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5433",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5433",
+ "signature": "Hobšovice 09, kniha narozených 1835–1885",
+ "parish": "Hobšovice",
+ "records": {
+  "N": "1835–1885"
+ },
+ "points": [
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1858,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3114",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3114",
+ "signature": "N Pohořelice 1850–1891, kniha č. 3216",
+ "parish": "Pohořelice",
+ "records": {
+  "N": "1850–1891"
+ },
+ "points": [
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1854,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

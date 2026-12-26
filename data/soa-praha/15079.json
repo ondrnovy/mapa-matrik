@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "15079",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/15079",
+ "signature": "Hobšovice 15, kniha oddaných 1842–1949",
+ "parish": "Hobšovice",
+ "records": {
+  "O": "1842–1949"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1848,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

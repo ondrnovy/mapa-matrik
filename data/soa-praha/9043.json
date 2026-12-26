@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9043",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9043",
+ "signature": "Mukařov-MB 03 – N/O/Z 1824–1875 s rejstříkem",
+ "parish": "Mukařov-MB",
+ "records": {
+  "N": "1824–1875",
+  "Z": "1824–1875"
+ },
+ "points": [
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1847,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1832,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1853,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1868,
+   "year_to": 1869,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

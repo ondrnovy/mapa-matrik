@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4901",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4901",
+ "signature": "Blatnice – O 1719–1785",
+ "parish": "Blatnice –",
+ "records": {
+  "O": "1719–1785"
+ },
+ "points": [
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1734,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1740,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1753,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1758,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1762,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1765,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1771,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1775,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

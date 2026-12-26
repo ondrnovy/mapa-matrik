@@ -1,0 +1,202 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "zinkovy-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/zinkovy-03",
+ "signature": "Žinkovy 03",
+ "parish": "Žinkovy",
+ "records": {
+  "O": "1716–1739"
+ },
+ "points": [
+  {
+   "scan": 87,
+   "type": "O",
+   "year": 1716,
+   "months": "I–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1717,
+   "year_to": 1719,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1719,
+   "year_to": 1720,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1720,
+   "year_to": 1721,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 91,
+   "type": "O",
+   "year": 1721,
+   "year_to": 1722,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 92,
+   "type": "O",
+   "year": 1722,
+   "year_to": 1724,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 93,
+   "type": "O",
+   "year": 1724,
+   "months": "II–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1725,
+   "year_to": 1726,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 95,
+   "type": "O",
+   "year": 1726,
+   "year_to": 1727,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 96,
+   "type": "O",
+   "year": 1727,
+   "year_to": 1728,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 97,
+   "type": "O",
+   "year": 1728,
+   "year_to": 1729,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 98,
+   "type": "O",
+   "year": 1729,
+   "year_to": 1730,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 99,
+   "type": "O",
+   "year": 1731,
+   "months": "I–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1731,
+   "year_to": 1732,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1732,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 102,
+   "type": "O",
+   "year": 1733,
+   "months": "IV–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 103,
+   "type": "O",
+   "year": 1733,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 104,
+   "type": "O",
+   "year": 1733,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 105,
+   "type": "O",
+   "year": 1734,
+   "months": "I–III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1734,
+   "months": "VI–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 107,
+   "type": "O",
+   "year": 1734,
+   "year_to": 1735,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 108,
+   "type": "O",
+   "year": 1735,
+   "year_to": 1736,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 109,
+   "type": "O",
+   "year": 1736,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1737,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 111,
+   "type": "O",
+   "year": 1737,
+   "year_to": 1738,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 112,
+   "type": "O",
+   "year": 1738,
+   "year_to": 1739,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -33,7 +33,8 @@
   "Veselí": 180645
  },
  "records": {
-  "Z": "1794–1823"
+  "Z": "1794–1823",
+  "N": "1802"
  },
  "scans": 183,
  "language": "čeština, latina",
@@ -2249,6 +2250,13 @@
   },
   {
    "scan": 136,
+   "type": "N",
+   "year": 1802,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 136,
    "type": "Z",
    "year": 1802,
    "months": "II–XI",
@@ -3239,6 +3247,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-24"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

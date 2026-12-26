@@ -12,6 +12,90 @@
  "scans": 313,
  "points": [
   {
+   "scan": 8,
+   "type": "Z",
+   "year": 1790,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1793,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1795,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1796,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1803,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1806,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1810,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1827,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1832,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1845,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 204,
+   "type": "Z",
+   "year": 1820,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 235,
+   "type": "Z",
+   "year": 1850,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
    "scan": 236,
    "type": "Z",
    "year": 1850,
@@ -21,6 +105,13 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 236,
+   "type": "Z",
+   "year": 1851,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 237,
    "type": "Z",
    "year": 1851,
@@ -28,12 +119,30 @@
    "months": "IX–VI",
    "page": "fol. 92–93",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 237,
+   "type": "Z",
+   "year": 1852,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 262,
+   "type": "Z",
+   "year": 1864,
+   "months": "II",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

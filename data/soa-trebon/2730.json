@@ -7,7 +7,7 @@
  "signature": "2730",
  "parish": "2730",
  "records": {
-  "N": "1835"
+  "N": "1835–1841"
  },
  "points": [
   {
@@ -16,6 +16,13 @@
    "year": 1835,
    "year_to": 1844,
    "by": "schranka"
+  },
+  {
+   "scan": 191,
+   "type": "N",
+   "year": 1839,
+   "months": "XI",
+   "by": "matriky-index"
   },
   {
    "scan": 196,
@@ -32,6 +39,13 @@
    "months": "VII",
    "page": "fol. 294",
    "by": "jindraj"
+  },
+  {
+   "scan": 310,
+   "type": "N",
+   "year": 1841,
+   "months": "X",
+   "by": "matriky-index"
   }
  ],
  "sources": [
@@ -42,6 +56,10 @@
   {
    "by": "jindraj",
    "date": "2026-12-14"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

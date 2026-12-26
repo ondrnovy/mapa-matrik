@@ -1,0 +1,132 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "hradesice-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/hradesice-02",
+ "signature": "Hradešice 02",
+ "parish": "Hradešice",
+ "records": {
+  "O": "1689–1709"
+ },
+ "points": [
+  {
+   "scan": 107,
+   "type": "O",
+   "year": 1691,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 108,
+   "type": "O",
+   "year": 1691,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 112,
+   "type": "O",
+   "year": 1694,
+   "months": "II–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 116,
+   "type": "O",
+   "year": 1696,
+   "months": "IX–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 117,
+   "type": "O",
+   "year": 1697,
+   "months": "I–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1697,
+   "year_to": 1698,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 119,
+   "type": "O",
+   "year": 1698,
+   "year_to": 1699,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1699,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1700,
+   "months": "I–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1700,
+   "year_to": 1701,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1701,
+   "year_to": 1702,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1702,
+   "year_to": 1703,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1703,
+   "year_to": 1704,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 126,
+   "type": "O",
+   "year": 1704,
+   "year_to": 1705,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 127,
+   "type": "O",
+   "year": 1705,
+   "year_to": 1706,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1709,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

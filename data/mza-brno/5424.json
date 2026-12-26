@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5424",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5424",
+ "signature": "O fara Želetice 1857–1900, kniha č. 6073",
+ "parish": "Želetice",
+ "records": {
+  "O": "1857–1900"
+ },
+ "points": [
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1857,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

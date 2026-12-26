@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be83b1c2-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be83b1c2-f13c-102f-8255-0050568c0263",
+ "signature": "Matrika narozených Josefovice 1788–1846, inv. č. 295",
+ "parish": "Josefovice",
+ "records": {
+  "N": "1788–1846"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1797,
+   "year_to": 1798,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1804,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1807,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1815,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1819,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1821,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1823,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

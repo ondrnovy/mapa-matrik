@@ -7,7 +7,8 @@
  "signature": "Žďár nad Sázavou N+O+Z 1720–1770, kniha 16598",
  "parish": "Žďár nad Sázavou",
  "records": {
-  "N": "1720–1770"
+  "N": "1720–1770",
+  "O": "1744"
  },
  "points": [
   {
@@ -15,6 +16,13 @@
    "type": "N",
    "year": 1768,
    "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 360,
+   "type": "O",
+   "year": 1744,
+   "months": "XI",
    "by": "matriky-index"
   }
  ],

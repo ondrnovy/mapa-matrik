@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13638",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13638",
+ "signature": "Višňová 06 – N 1834–1846",
+ "parish": "Višňová",
+ "records": {
+  "N": "1834–1846"
+ },
+ "points": [
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1844,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

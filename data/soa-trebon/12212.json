@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "12212",
+ "url": "https://digi.ceskearchivy.cz/12212",
+ "signature": "České Budějovice, civilní kniha oddaných 4C, 1937–1943",
+ "parish": "České Budějovice",
+ "records": {
+  "O": "1937–1943"
+ },
+ "points": [
+  {
+   "scan": 232,
+   "type": "O",
+   "year": 1940,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5111",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5111",
+ "signature": "N, O, Z Nechvalín 1789–1856",
+ "parish": "Lovčice",
+ "records": {
+  "N": "1789–1856",
+  "O": "1789–1856",
+  "Z": "1789–1856"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1810,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1839,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1790,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1815,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1842,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 184,
+   "type": "Z",
+   "year": 1855,
+   "months": "III",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

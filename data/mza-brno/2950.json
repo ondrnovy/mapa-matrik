@@ -1,0 +1,113 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2950",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2950",
+ "signature": "Moravská Nová Ves, kniha č. 3003: N 1693–1744, O 1693–1744, Z 1693–1744",
+ "parish": "Moravská Nová Ves",
+ "records": {
+  "N": "1693–1744",
+  "O": "1693–1744",
+  "Z": "1693–1744"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1693,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1694,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1700,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1709,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1710,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 276,
+   "type": "N",
+   "year": 1724,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 290,
+   "type": "N",
+   "year": 1725,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 310,
+   "type": "N",
+   "year": 1729,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 340,
+   "type": "O",
+   "year": 1696,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 369,
+   "type": "O",
+   "year": 1709,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 425,
+   "type": "O",
+   "year": 1735,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 565,
+   "type": "Z",
+   "year": 1724,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 618,
+   "type": "N",
+   "year": 1737,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

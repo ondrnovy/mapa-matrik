@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7932",
+ "url": "https://digi.ceskearchivy.cz/7932",
+ "signature": "Těmice 14, zemřelí 1869–1903",
+ "parish": "Těmice",
+ "records": {
+  "Z": "1869–1903"
+ },
+ "points": [
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1882,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 123,
+   "type": "Z",
+   "year": 1882,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

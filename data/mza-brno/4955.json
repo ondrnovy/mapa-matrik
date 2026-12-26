@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4955",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4955",
+ "signature": "O Dolní Bojanovice 1839–1885, kniha č. 5234",
+ "parish": "Dolní Bojanovice",
+ "records": {
+  "O": "1839–1885"
+ },
+ "points": [
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1850,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 93,
+   "type": "O",
+   "year": 1872,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 117,
+   "type": "O",
+   "year": 1884,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

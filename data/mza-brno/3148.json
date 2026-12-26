@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3148",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3148",
+ "signature": "Poštorná, kniha č. 3244: N 1739–1783",
+ "parish": "Poštorná",
+ "records": {
+  "N": "1739–1783"
+ },
+ "points": [
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1748,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1751,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1754,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1767,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1775,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1780,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

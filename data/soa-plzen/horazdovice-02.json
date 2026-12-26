@@ -1,0 +1,218 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "horazdovice-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/horazdovice-02",
+ "signature": "Horažďovice 02",
+ "parish": "Horažďovice",
+ "records": {
+  "N": "1668–1689",
+  "O": "1668–1689",
+  "Z": "1668–1689"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1669,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1669,
+   "months": "VII–VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1669,
+   "year_to": 1670,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1670,
+   "months": "VI–VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1670,
+   "months": "VIII–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1680,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1683,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 112,
+   "type": "O",
+   "year": 1671,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1672,
+   "year_to": 1673,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 117,
+   "type": "O",
+   "year": 1673,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1678,
+   "months": "IV–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1679,
+   "months": "I–VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 126,
+   "type": "O",
+   "year": 1679,
+   "year_to": 1680,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 127,
+   "type": "O",
+   "year": 1680,
+   "months": "III–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1680,
+   "year_to": 1681,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1681,
+   "year_to": 1682,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1682,
+   "months": "I–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1682,
+   "year_to": 1683,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 132,
+   "type": "O",
+   "year": 1683,
+   "months": "I–IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1683,
+   "year_to": 1684,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 134,
+   "type": "O",
+   "year": 1684,
+   "year_to": 1685,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1685,
+   "year_to": 1686,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 136,
+   "type": "O",
+   "year": 1686,
+   "year_to": 1687,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1687,
+   "months": "I–V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 138,
+   "type": "O",
+   "year": 1687,
+   "months": "IX–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1688,
+   "months": "I–II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1688,
+   "year_to": 1689,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 141,
+   "type": "O",
+   "year": 1689,
+   "months": "IV–VI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

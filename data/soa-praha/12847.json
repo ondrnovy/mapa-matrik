@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12847",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12847",
+ "signature": "Šlapánov 15, kniha zemřelých fary Šlapánov 1800–1866",
+ "parish": "Šlapánov",
+ "records": {
+  "Z": "1800–1866"
+ },
+ "points": [
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1842,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

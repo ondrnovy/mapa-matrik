@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4982",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4982",
+ "signature": "Cetkovice, kniha 216: O 1661–1784",
+ "parish": "Cetkovice",
+ "records": {
+  "O": "1661–1784"
+ },
+ "points": [
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1718,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1734,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1740,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1745,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1782,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1670,
+   "year_to": 1676,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1703,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1708,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1710,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1737,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1738,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1747,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 68,
+   "type": "O",
+   "year": 1774,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

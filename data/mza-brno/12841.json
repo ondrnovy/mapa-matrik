@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "12841",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/12841",
+ "signature": "Častohostice, kniha zemřelých 1861–1949, č. 10153",
+ "parish": "Častohostice",
+ "records": {
+  "Z": "1861–1949"
+ },
+ "points": [
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1915,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

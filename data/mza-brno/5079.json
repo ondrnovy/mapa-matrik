@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5079",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5079",
+ "signature": "N Bukovany, Boršov, Nětčice, Sobůlky 1864–1883, kniha č. 5505",
+ "parish": "Bukovany",
+ "records": {
+  "N": "1864–1883"
+ },
+ "points": [
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1881,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1882,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1882,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 205,
+   "type": "N",
+   "year": 1870,
+   "months": "XII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be93dd54-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be93dd54-f13c-102f-8255-0050568c0263",
+ "signature": "Št I 5",
+ "parish": "Šternberk",
+ "records": {
+  "N": "1771–1786"
+ },
+ "points": [
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1777,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1779,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1780,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1780,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1781,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

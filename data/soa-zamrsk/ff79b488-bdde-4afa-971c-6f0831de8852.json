@@ -12,6 +12,34 @@
  "scans": 232,
  "points": [
   {
+   "scan": 6,
+   "type": "O",
+   "year": 1715,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1717,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1742,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1744,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
    "scan": 120,
    "type": "O",
    "year": 1770,
@@ -27,12 +55,30 @@
    "months": "IV–XI",
    "page": "242–243",
    "by": "gadamcz"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1776,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 205,
+   "type": "O",
+   "year": 1838,
+   "months": "II",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

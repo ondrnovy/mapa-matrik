@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10759",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10759",
+ "signature": "O Dolní Bojanovice 1914–1939, kniha č. 5236",
+ "parish": "Dolní Bojanovice",
+ "records": {
+  "O": "1914–1939"
+ },
+ "points": [
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1919,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

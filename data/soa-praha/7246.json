@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7246",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7246",
+ "signature": "Krchleby 02, N 1746–1772, O 1746–1801, Z 1746–1801",
+ "parish": "Krchleby",
+ "records": {
+  "N": "1746–1801",
+  "O": "1746–1801"
+ },
+ "points": [
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1752,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1754,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 163,
+   "type": "O",
+   "year": 1747,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 168,
+   "type": "O",
+   "year": 1752,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 205,
+   "type": "O",
+   "year": 1772,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

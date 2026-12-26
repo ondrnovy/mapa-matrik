@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5304",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5304",
+ "signature": "Velká nad Veličkou, římskokatolická fara – N 1709–1739, O 1710–1740, Z 1727–1740, kniha č. 5895",
+ "parish": "Velká nad Veličkou",
+ "records": {
+  "N": "1709–1739",
+  "O": "1709–1739"
+ },
+ "points": [
+  {
+   "scan": 220,
+   "type": "N",
+   "year": 1737,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 245,
+   "type": "O",
+   "year": 1711,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 263,
+   "type": "O",
+   "year": 1717,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 308,
+   "type": "O",
+   "year": 1732,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 319,
+   "type": "O",
+   "year": 1736,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 321,
+   "type": "O",
+   "year": 1737,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

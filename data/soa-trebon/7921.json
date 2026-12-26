@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7921",
+ "url": "https://digi.ceskearchivy.cz/7921",
+ "signature": "Těmice 3, narození 1816–1828",
+ "parish": "Těmice",
+ "records": {
+  "N": "1816–1828"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1820,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1822,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1824,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

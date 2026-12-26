@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "4a5decfa-addd-40fe-9307-547409dfffca",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/4a5decfa-addd-40fe-9307-547409dfffca",
+ "signature": "4955",
+ "parish": "Libštát",
+ "records": {
+  "N": "1824–1836"
+ },
+ "points": [
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1827,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1832,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1834,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

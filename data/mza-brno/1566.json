@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1566",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1566",
+ "signature": "Luleč, kniha č. 12802: N 1648–1729, O 1649–1729, Z 1649–1729",
+ "parish": "Luleč",
+ "records": {
+  "N": "1648–1729",
+  "O": "1648–1729",
+  "Z": "1648–1729"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1655,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1694,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 269,
+   "type": "O",
+   "year": 1680,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 324,
+   "type": "Z",
+   "year": 1656,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 360,
+   "type": "Z",
+   "year": 1692,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 399,
+   "type": "Z",
+   "year": 1721,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

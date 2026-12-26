@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4228",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4228",
+ "signature": "Březnice 03, kniha narozených 1814–1819",
+ "parish": "Březnice",
+ "records": {
+  "N": "1814–1819"
+ },
+ "points": [
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1819,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

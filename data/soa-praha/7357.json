@@ -1,0 +1,125 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7357",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7357",
+ "signature": "Křivsoudov 10 – Z 1778–1784",
+ "parish": "Křivsoudov",
+ "records": {
+  "Z": "1778–1784"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1778,
+   "months": "I–III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1778,
+   "months": "III–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1778,
+   "months": "VIII–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1779,
+   "months": "VII–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1780,
+   "months": "II–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1780,
+   "year_to": 1781,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1782,
+   "months": "III–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1782,
+   "year_to": 1783,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1783,
+   "months": "III–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1783,
+   "year_to": 1784,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1784,
+   "months": "V–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1781,
+   "months": "I–VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1781,
+   "year_to": 1782,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1782,
+   "year_to": 1783,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1783,
+   "year_to": 1784,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

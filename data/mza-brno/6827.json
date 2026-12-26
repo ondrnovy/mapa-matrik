@@ -11,6 +11,27 @@
  },
  "points": [
   {
+   "scan": 50,
+   "type": "Z",
+   "year": 1765,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1772,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1773,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 87,
    "type": "Z",
    "year": 1779,
@@ -23,6 +44,10 @@
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ],
  "places": [

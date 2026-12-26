@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10887",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10887",
+ "signature": "Třebsko 11 – Z 1816–1851",
+ "parish": "Třebsko",
+ "records": {
+  "Z": "1816–1851"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1825,
+   "year_to": 1829,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

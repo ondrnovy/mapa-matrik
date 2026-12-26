@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7326",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7326",
+ "signature": "Matriky, kniha č. 16526",
+ "parish": "Vojnův Městec",
+ "records": {
+  "N": "1800–1841",
+  "O": "1800–1841",
+  "Z": "1800–1841"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1833,
+   "year_to": 1835,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1836,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1840,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1804,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1828,
+   "months": "I–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1804,
+   "months": "VII–VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

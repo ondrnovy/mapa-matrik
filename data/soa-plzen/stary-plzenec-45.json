@@ -26,7 +26,8 @@
   "Sedlec": 155144
  },
  "records": {
-  "iO": "1708–1945"
+  "iO": "1708–1945",
+  "O": "1740–1755"
  },
  "scans": 118,
  "order": "chronological",
@@ -197,6 +198,13 @@
   },
   {
    "scan": 28,
+   "type": "O",
+   "year": 1743,
+   "year_to": 1754,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 28,
    "type": "iO",
    "year": 1713,
    "year_to": 1910,
@@ -301,6 +309,13 @@
    "letters": "K",
    "note": "vpravo, začátek písmene",
    "by": "ochaloup"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1740,
+   "year_to": 1755,
+   "by": "pe-pan"
   },
   {
    "scan": 42,
@@ -643,6 +658,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ],
  "language": "čeština",

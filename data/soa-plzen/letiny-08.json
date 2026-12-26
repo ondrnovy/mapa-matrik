@@ -7,9 +7,9 @@
  "signature": "Letiny 08",
  "parish": "Letiny",
  "records": {
-  "N": "1690–1764",
+  "N": "1690–1766",
   "O": "1759–1765",
-  "Z": "1731–1759"
+  "Z": "1731–1760"
  },
  "points": [
   {
@@ -32,6 +32,20 @@
    "year": 1730,
    "months": "I–IX",
    "by": "matriky-index"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1726,
+   "months": "V–VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1748,
+   "months": "V",
+   "by": "pe-pan"
   },
   {
    "scan": 98,
@@ -317,6 +331,13 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 151,
+   "type": "N",
+   "year": 1766,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
    "scan": 158,
    "type": "N",
    "year": 1749,
@@ -416,6 +437,20 @@
    "year": 1758,
    "year_to": 1759,
    "by": "matriky-index"
+  },
+  {
+   "scan": 251,
+   "type": "Z",
+   "year": 1759,
+   "months": "IV–XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 252,
+   "type": "Z",
+   "year": 1759,
+   "year_to": 1760,
+   "by": "pe-pan"
   }
  ],
  "sources": [

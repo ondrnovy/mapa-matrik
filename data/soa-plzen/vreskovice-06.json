@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "vreskovice-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/vreskovice-06",
+ "signature": "Vřeskovice 06",
+ "parish": "Vřeskovice",
+ "records": {
+  "O": "1744–1786"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1744,
+   "months": "VI–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1744,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1744,
+   "year_to": 1745,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1745,
+   "months": "VI–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1745,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1746,
+   "months": "I–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1746,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1746,
+   "year_to": 1747,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1747,
+   "months": "IV–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1747,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1747,
+   "year_to": 1748,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1748,
+   "months": "V–VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1748,
+   "months": "VIII–XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

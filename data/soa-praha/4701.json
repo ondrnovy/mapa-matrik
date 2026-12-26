@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4701",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4701",
+ "signature": "Čechtice 04 – N 1736–1783",
+ "parish": "Čechtice",
+ "records": {
+  "N": "1736–1783"
+ },
+ "points": [
+  {
+   "scan": 397,
+   "type": "N",
+   "year": 1778,
+   "year_to": 1782,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 398,
+   "type": "N",
+   "year": 1781,
+   "year_to": 1784,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 470,
+   "type": "N",
+   "year": 1784,
+   "year_to": 1787,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

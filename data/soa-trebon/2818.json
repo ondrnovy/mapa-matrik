@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2818",
+ "url": "https://digi.ceskearchivy.cz/2818",
+ "signature": "České Budějovice – sv. Mikuláš, kniha zemřelých 1908–1912, kniha 108",
+ "parish": "České Budějovice",
+ "records": {
+  "Z": "1908–1912"
+ },
+ "points": [
+  {
+   "scan": 168,
+   "type": "Z",
+   "year": 1910,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

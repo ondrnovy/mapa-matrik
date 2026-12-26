@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9616",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9616",
+ "signature": "Semtěš-ev 09 – N 1897–1909",
+ "parish": "Semtěš-ev",
+ "records": {
+  "N": "1897–1909"
+ },
+ "points": [
+  {
+   "scan": 187,
+   "type": "N",
+   "year": 1905,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5420",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5420",
+ "signature": "N fara Želetice 1858–1878, kniha č. 6066",
+ "parish": "Želetice",
+ "records": {
+  "N": "1858–1878"
+ },
+ "points": [
+  {
+   "scan": 168,
+   "type": "N",
+   "year": 1858,
+   "months": "II",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

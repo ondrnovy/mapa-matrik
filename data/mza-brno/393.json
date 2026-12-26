@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "393",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/393",
+ "signature": "O Těšnovice 1885–1929",
+ "parish": "Těšnovice",
+ "records": {
+  "O": "1885–1929"
+ },
+ "points": [
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1924,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 250,
+   "type": "O",
+   "year": 1924,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10083",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10083",
+ "signature": "N fara Lovčice 1882–1911, kniha č. 5576",
+ "parish": "Lovčice",
+ "records": {
+  "N": "1882–1911"
+ },
+ "points": [
+  {
+   "scan": 246,
+   "type": "N",
+   "year": 1911,
+   "months": "VIII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

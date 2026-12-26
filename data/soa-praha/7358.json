@@ -1,0 +1,363 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7358",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7358",
+ "signature": "Křivsoudov 11 – Z 1784–1822",
+ "parish": "Křivsoudov",
+ "records": {
+  "Z": "1784–1822"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1785,
+   "months": "V–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1786,
+   "year_to": 1787,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1790,
+   "months": "VI–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1790,
+   "year_to": 1791,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1791,
+   "year_to": 1792,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1793,
+   "year_to": 1794,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1795,
+   "year_to": 1796,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1802,
+   "year_to": 1803,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1805,
+   "months": "I–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1807,
+   "months": "I–V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1807,
+   "months": "V–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1808,
+   "months": "IV–VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1808,
+   "year_to": 1809,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1809,
+   "months": "IV–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1810,
+   "year_to": 1811,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1811,
+   "year_to": 1812,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1812,
+   "months": "III–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1813,
+   "year_to": 1814,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1818,
+   "year_to": 1819,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1793,
+   "year_to": 1795,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1803,
+   "year_to": 1806,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1810,
+   "year_to": 1812,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1812,
+   "year_to": 1814,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1814,
+   "year_to": 1818,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1785,
+   "year_to": 1788,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1788,
+   "year_to": 1791,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1792,
+   "year_to": 1796,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1797,
+   "year_to": 1802,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1803,
+   "year_to": 1808,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1808,
+   "year_to": 1816,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1816,
+   "year_to": 1820,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1804,
+   "year_to": 1806,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1806,
+   "year_to": 1807,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 141,
+   "type": "Z",
+   "year": 1796,
+   "year_to": 1800,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 144,
+   "type": "Z",
+   "year": 1811,
+   "year_to": 1815,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 152,
+   "type": "Z",
+   "year": 1821,
+   "months": "II–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 153,
+   "type": "Z",
+   "year": 1821,
+   "year_to": 1822,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 154,
+   "type": "Z",
+   "year": 1822,
+   "months": "IV–VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1822,
+   "months": "VIII–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 156,
+   "type": "Z",
+   "year": 1822,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 158,
+   "type": "Z",
+   "year": 1784,
+   "months": "VIII–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 159,
+   "type": "Z",
+   "year": 1785,
+   "year_to": 1787,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 161,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1785,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 162,
+   "type": "Z",
+   "year": 1785,
+   "year_to": 1786,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 163,
+   "type": "Z",
+   "year": 1786,
+   "year_to": 1787,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 167,
+   "type": "Z",
+   "year": 1799,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1800,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 171,
+   "type": "Z",
+   "year": 1794,
+   "year_to": 1799,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 172,
+   "type": "Z",
+   "year": 1788,
+   "year_to": 1794,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

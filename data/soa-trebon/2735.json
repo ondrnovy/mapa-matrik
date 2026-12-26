@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2735",
+ "url": "https://digi.ceskearchivy.cz/2735",
+ "signature": "České Budějovice – sv. Mikuláš, kniha narozených 1861–1865, kniha 25",
+ "parish": "České Budějovice",
+ "records": {
+  "N": "1861–1865"
+ },
+ "points": [
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1861,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

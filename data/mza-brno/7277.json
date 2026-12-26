@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7277",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7277",
+ "signature": "Matriky, kniha č. 16466",
+ "parish": "Velké Meziříčí",
+ "records": {
+  "O": "1767–1784"
+ },
+ "points": [
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1771,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

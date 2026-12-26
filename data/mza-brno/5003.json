@@ -17,11 +17,32 @@
  "scans": 1844,
  "points": [
   {
+   "scan": 10,
+   "type": "O",
+   "year": 1813,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
    "scan": 14,
    "type": "O",
    "year": 1818,
    "months": "I",
    "by": "lukinslezak"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1820,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1821,
+   "months": "XI",
+   "by": "matriky-index"
   },
   {
    "scan": 27,
@@ -38,11 +59,53 @@
    "by": "lukinslezak"
   },
   {
+   "scan": 71,
+   "type": "O",
+   "year": 1844,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1806,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1806,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 104,
    "type": "N",
    "year": 1811,
    "months": "I",
    "by": "lukinslezak"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1821,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1823,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1824,
+   "months": "II",
+   "by": "matriky-index"
   },
   {
    "scan": 171,
@@ -66,11 +129,102 @@
    "by": "lukinslezak"
   },
   {
+   "scan": 205,
+   "type": "N",
+   "year": 1841,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 211,
+   "type": "N",
+   "year": 1841,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 224,
+   "type": "N",
+   "year": 1844,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 288,
+   "type": "Z",
+   "year": 1806,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 289,
+   "type": "Z",
+   "year": 1807,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 290,
+   "type": "Z",
+   "year": 1808,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 292,
+   "type": "Z",
+   "year": 1809,
+   "months": "VII–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 293,
+   "type": "Z",
+   "year": 1809,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 299,
+   "type": "Z",
+   "year": 1813,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 303,
    "type": "Z",
    "year": 1816,
    "months": "VI",
    "by": "lukinslezak"
+  },
+  {
+   "scan": 306,
+   "type": "Z",
+   "year": 1818,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 313,
+   "type": "Z",
+   "year": 1822,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 319,
+   "type": "Z",
+   "year": 1825,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 321,
+   "type": "Z",
+   "year": 1827,
+   "months": "I",
+   "by": "matriky-index"
   },
   {
    "scan": 325,
@@ -92,12 +246,65 @@
    "year": 1832,
    "months": "III",
    "by": "lukinslezak"
+  },
+  {
+   "scan": 335,
+   "type": "Z",
+   "year": 1833,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 337,
+   "type": "Z",
+   "year": 1834,
+   "months": "III–V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 338,
+   "type": "Z",
+   "year": 1834,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 348,
+   "type": "Z",
+   "year": 1837,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 354,
+   "type": "Z",
+   "year": 1840,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 369,
+   "type": "Z",
+   "year": 1845,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 370,
+   "type": "Z",
+   "year": 1846,
+   "months": "III",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "lukinslezak",
    "date": "2026-12-21"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2225",
+ "url": "https://digi.ceskearchivy.cz/2225",
+ "signature": "Bílsko, okres Strakonice, matrika narozených, oddaných a zemřelých 1811–1895, kniha 6",
+ "parish": "Bílsko",
+ "records": {
+  "Z": "1811–1895"
+ },
+ "points": [
+  {
+   "scan": 162,
+   "type": "Z",
+   "year": 1813,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

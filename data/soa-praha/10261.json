@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10261",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10261",
+ "signature": "Těchnice 05 – O 1785–1843",
+ "parish": "Těchnice",
+ "records": {
+  "O": "1785–1843"
+ },
+ "points": [
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1806,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1824,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

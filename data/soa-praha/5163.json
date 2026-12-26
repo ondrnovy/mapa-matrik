@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5163",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5163",
+ "signature": "Dolní Kralovice 01",
+ "parish": "Dolní Kralovice",
+ "records": {
+  "N": "1685–1719",
+  "O": "1685–1719"
+ },
+ "points": [
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1691,
+   "months": "II–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1698,
+   "year_to": 1699,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 187,
+   "type": "O",
+   "year": 1702,
+   "months": "V–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 221,
+   "type": "O",
+   "year": 1719,
+   "months": "X–XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

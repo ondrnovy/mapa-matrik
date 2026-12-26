@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14861",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14861",
+ "signature": "Bělá pod Bezdězem 33 – O 1937–1949",
+ "parish": "Bělá pod Bezdězem",
+ "records": {
+  "O": "1937–1949"
+ },
+ "points": [
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1944,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -7,7 +7,8 @@
  "signature": "Plzeň 047",
  "parish": "Plzeň",
  "records": {
-  "iO": "1733–1901"
+  "iO": "1733–1901",
+  "O": "1735–1748"
  },
  "places": [
   "Plzeň"
@@ -47,6 +48,34 @@
    "by": "ochaloup"
   },
   {
+   "scan": 70,
+   "type": "O",
+   "year": 1735,
+   "year_to": 1748,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 111,
+   "type": "O",
+   "year": 1735,
+   "year_to": 1737,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 112,
+   "type": "O",
+   "year": 1738,
+   "year_to": 1745,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 113,
+   "type": "O",
+   "year": 1746,
+   "year_to": 1748,
+   "by": "pe-pan"
+  },
+  {
    "scan": 193,
    "type": "iO",
    "year": 1895,
@@ -71,6 +100,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ],
  "district": "Plzeň-město",

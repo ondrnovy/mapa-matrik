@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4002",
+ "url": "https://digi.ceskearchivy.cz/4002",
+ "signature": "Husinec, okres Prachatice, matrika O 1784–1890, kniha 6",
+ "parish": "Husinec",
+ "records": {
+  "O": "1784–1890"
+ },
+ "points": [
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1822,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -7,8 +7,9 @@
  "signature": "Běšiny 01, Matrika narozených Matrika oddaných Matrika zemřelých",
  "parish": "Běšiny",
  "records": {
-  "N": "1682–1742",
-  "Z": "1682–1742"
+  "N": "1682–1745",
+  "Z": "1682–1742",
+  "O": "1737–1741"
  },
  "points": [
   {
@@ -190,6 +191,13 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 91,
+   "type": "O",
+   "year": 1741,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 97,
    "type": "O",
    "year": 1747,
@@ -229,6 +237,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 138,
+   "type": "N",
+   "year": 1723,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
    "scan": 146,
    "type": "N",
    "year": 1725,
@@ -236,6 +251,20 @@
    "months": "XI–IV",
    "page": "165–166",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1728,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1731,
+   "months": "I",
+   "by": "matriky-index"
   },
   {
    "scan": 186,
@@ -289,6 +318,13 @@
    "months": "II–V",
    "page": "251–252",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 195,
+   "type": "N",
+   "year": 1745,
+   "months": "V",
+   "by": "matriky-index"
   },
   {
    "scan": 199,

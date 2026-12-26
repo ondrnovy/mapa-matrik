@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "392",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/392",
+ "signature": "N Těšnovice 1859–1904, sign. 8421",
+ "parish": "Těšnovice",
+ "records": {
+  "N": "1859–1904"
+ },
+ "points": [
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1872,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1900,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

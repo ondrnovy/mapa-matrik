@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4662",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4662",
+ "signature": "N Židlochovice 1882–1904, tomus VII, kniha č. 2198",
+ "parish": "Židlochovice",
+ "records": {
+  "N": "1882–1904"
+ },
+ "points": [
+  {
+   "scan": 197,
+   "type": "N",
+   "year": 1901,
+   "months": "I",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

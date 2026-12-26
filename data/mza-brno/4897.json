@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4897",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4897",
+ "signature": "Blatnice, římskokatolická fara – N 1861–1890 s indexem, kniha č. 5117",
+ "parish": "Blatnice",
+ "records": {
+  "N": "1861–1890"
+ },
+ "points": [
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1867,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1868,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1873,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1874,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 245,
+   "type": "N",
+   "year": 1888,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

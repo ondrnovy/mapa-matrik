@@ -8,7 +8,8 @@
  "parish": "2233",
  "records": {
   "N": "1824–1847",
-  "O": "1812–1844"
+  "O": "1812–1844",
+  "Z": "1829–1867"
  },
  "points": [
   {
@@ -56,12 +57,30 @@
    "year_to": 1848,
    "page": "fol. 21",
    "by": "schranka"
+  },
+  {
+   "scan": 156,
+   "type": "Z",
+   "year": 1829,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 177,
+   "type": "Z",
+   "year": 1867,
+   "months": "IV",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-11-28"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

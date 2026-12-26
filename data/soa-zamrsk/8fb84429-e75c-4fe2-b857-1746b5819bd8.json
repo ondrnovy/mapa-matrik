@@ -14,12 +14,27 @@
   "Brandýs nad Orlicí": 9270
  },
  "records": {
-  "iN": "1703–1806"
+  "iN": "1703–1806",
+  "N": "1703–1791"
  },
  "scans": 126,
  "language": "čeština",
  "order": "mixed",
  "points": [
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1784,
+   "year_to": 1787,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1787,
+   "year_to": 1791,
+   "by": "pe-pan"
+  },
   {
    "scan": 18,
    "type": "iN",
@@ -72,6 +87,20 @@
    "year_to": 1758,
    "letters": "K",
    "by": "ochaloup"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1711,
+   "year_to": 1736,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1703,
+   "year_to": 1760,
+   "by": "pe-pan"
   },
   {
    "scan": 82,
@@ -192,6 +221,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

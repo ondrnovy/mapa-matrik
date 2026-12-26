@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6275",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6275",
+ "signature": "Kamýk nad Vltavou 07 – N 1832–1860",
+ "parish": "Kamýk nad Vltavou",
+ "records": {
+  "N": "1832–1860"
+ },
+ "points": [
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1840,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

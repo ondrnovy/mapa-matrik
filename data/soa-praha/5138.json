@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5138",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5138",
+ "signature": "Dolní Hbity 16 – O 1871–1918",
+ "parish": "Dolní Hbity",
+ "records": {
+  "O": "1871–1918"
+ },
+ "points": [
+  {
+   "scan": 230,
+   "type": "O",
+   "year": 1911,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

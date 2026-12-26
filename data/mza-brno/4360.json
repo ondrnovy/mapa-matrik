@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4360",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4360",
+ "signature": "O Střelice 1847–1892, tomus IV",
+ "parish": "Střelice",
+ "records": {
+  "O": "1804–1892"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1850,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1852,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1870,
+   "months": "V",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

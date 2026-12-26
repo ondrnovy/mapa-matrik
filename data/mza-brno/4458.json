@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4458",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4458",
+ "signature": "kniha č. 1956, Troubsko, N 1642–1742, O 1650–1742, Z 1667–1742",
+ "parish": "Troubsko",
+ "records": {
+  "O": "1642–1742"
+ },
+ "points": [
+  {
+   "scan": 180,
+   "type": "O",
+   "year": 1678,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 197,
+   "type": "O",
+   "year": 1704,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 222,
+   "type": "O",
+   "year": 1735,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 225,
+   "type": "O",
+   "year": 1738,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

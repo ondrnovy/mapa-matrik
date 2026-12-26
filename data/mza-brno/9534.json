@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9534",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9534",
+ "signature": "O Jalubí 1784–1801, kniha č. 11599",
+ "parish": "Jalubí",
+ "records": {
+  "O": "1801"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1787,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

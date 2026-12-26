@@ -20,12 +20,20 @@
   "Vlčkov": 183831
  },
  "records": {
-  "iO": "1711–1891"
+  "iO": "1711–1891",
+  "O": "1715–1788"
  },
  "scans": 66,
  "language": "čeština, latina",
  "order": "mixed",
  "points": [
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1774,
+   "year_to": 1788,
+   "by": "pe-pan"
+  },
   {
    "scan": 10,
    "type": "iO",
@@ -102,6 +110,13 @@
   },
   {
    "scan": 32,
+   "type": "O",
+   "year": 1715,
+   "year_to": 1786,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 32,
    "type": "iO",
    "year": 1715,
    "year_to": 1786,
@@ -159,6 +174,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

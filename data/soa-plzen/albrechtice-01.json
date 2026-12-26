@@ -1,0 +1,153 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "albrechtice-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/albrechtice-01",
+ "signature": "Albrechtice 01",
+ "parish": "Albrechtice",
+ "records": {
+  "O": "1654–1699"
+ },
+ "points": [
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1662,
+   "year_to": 1663,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1663,
+   "year_to": 1664,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 102,
+   "type": "O",
+   "year": 1664,
+   "year_to": 1665,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 103,
+   "type": "O",
+   "year": 1665,
+   "year_to": 1666,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 104,
+   "type": "O",
+   "year": 1666,
+   "year_to": 1667,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 105,
+   "type": "O",
+   "year": 1667,
+   "year_to": 1669,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1669,
+   "year_to": 1670,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 107,
+   "type": "O",
+   "year": 1671,
+   "year_to": 1673,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 108,
+   "type": "O",
+   "year": 1673,
+   "year_to": 1675,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 109,
+   "type": "O",
+   "year": 1675,
+   "year_to": 1676,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1677,
+   "months": "I–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 111,
+   "type": "O",
+   "year": 1678,
+   "year_to": 1680,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 112,
+   "type": "O",
+   "year": 1680,
+   "year_to": 1683,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 113,
+   "type": "O",
+   "year": 1683,
+   "year_to": 1685,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 114,
+   "type": "O",
+   "year": 1687,
+   "year_to": 1691,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1691,
+   "year_to": 1693,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 116,
+   "type": "O",
+   "year": 1693,
+   "year_to": 1696,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 117,
+   "type": "O",
+   "year": 1696,
+   "year_to": 1698,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1698,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

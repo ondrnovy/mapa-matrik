@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10180",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10180",
+ "signature": "O Staré Město 1922–1939, sign. 12139",
+ "parish": "Staré Město",
+ "records": {
+  "O": "1922–1939"
+ },
+ "points": [
+  {
+   "scan": 181,
+   "type": "O",
+   "year": 1929,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

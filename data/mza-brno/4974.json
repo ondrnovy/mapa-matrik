@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4974",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4974",
+ "signature": "Dubňany kn. 5281 – N 1754–1828",
+ "parish": "Dubňany kn.",
+ "records": {
+  "N": "1754–1828"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1754,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1754,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1759,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1773,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1784,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1786,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1815,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

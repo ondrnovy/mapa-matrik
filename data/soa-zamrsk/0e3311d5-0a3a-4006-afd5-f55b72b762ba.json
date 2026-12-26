@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "0e3311d5-0a3a-4006-afd5-f55b72b762ba",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0e3311d5-0a3a-4006-afd5-f55b72b762ba",
+ "signature": "8365",
+ "parish": "Mladočov",
+ "records": {
+  "Z": "1844–1940"
+ },
+ "points": [
+  {
+   "scan": 158,
+   "type": "Z",
+   "year": 1852,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 167,
+   "type": "Z",
+   "year": 1861,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1871,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1873,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 181,
+   "type": "Z",
+   "year": 1875,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 184,
+   "type": "Z",
+   "year": 1878,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 193,
+   "type": "Z",
+   "year": 1889,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1892,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 214,
+   "type": "Z",
+   "year": 1905,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 292,
+   "type": "Z",
+   "year": 1928,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 363,
+   "type": "Z",
+   "year": 1856,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 364,
+   "type": "Z",
+   "year": 1858,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 390,
+   "type": "Z",
+   "year": 1888,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

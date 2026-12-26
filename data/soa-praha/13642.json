@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13642",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13642",
+ "signature": "Višňová 10 – O 1826–1850",
+ "parish": "Višňová",
+ "records": {
+  "O": "1826–1850"
+ },
+ "points": [
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1835,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

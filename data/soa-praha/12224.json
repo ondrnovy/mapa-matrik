@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12224",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12224",
+ "signature": "Smečno 44, kniha narozených 1877–1897",
+ "parish": "Smečno",
+ "records": {
+  "N": "1877–1897"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1877,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

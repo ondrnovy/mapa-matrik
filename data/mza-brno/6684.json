@@ -8,7 +8,8 @@
  "parish": "Rudíkov",
  "records": {
   "N": "1786–1808",
-  "O": "1786–1808"
+  "O": "1786–1808",
+  "Z": "1793–1801"
  },
  "points": [
   {
@@ -23,6 +24,20 @@
    "type": "N",
    "year": 1804,
    "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 128,
+   "type": "Z",
+   "year": 1793,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 145,
+   "type": "Z",
+   "year": 1801,
+   "months": "XI",
    "by": "matriky-index"
   }
  ],

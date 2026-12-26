@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8194",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8194",
+ "signature": "N Zemská porodnice Brno 1908–1909, kniha č. 17374",
+ "parish": "Zemská porodnice Brno",
+ "records": {
+  "N": "1737–1909"
+ },
+ "points": [
+  {
+   "scan": 228,
+   "type": "N",
+   "year": 1909,
+   "months": "IV",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

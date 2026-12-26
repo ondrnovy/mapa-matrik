@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7250",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7250",
+ "signature": "N 1834–1872, O 1834–1907, Z 1834–1894 Lažínky, kniha č. 10673",
+ "parish": "1834–1872",
+ "records": {
+  "N": "1834–1907",
+  "Z": "1834–1907"
+ },
+ "points": [
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1860,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1847,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1858,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1862,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1890,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

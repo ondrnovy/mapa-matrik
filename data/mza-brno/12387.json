@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "12387",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/12387",
+ "signature": "kniha 13144, oddaní Heršpice 1850–1949",
+ "parish": "Slavkov u Brna",
+ "records": {
+  "O": "1850–1949"
+ },
+ "points": [
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1881,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1886,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

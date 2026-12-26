@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4950",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4950",
+ "signature": "Dolní Bojanovice N 1842–1892",
+ "parish": "Dolní Bojanovice",
+ "records": {
+  "N": "1842–1892"
+ },
+ "points": [
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1860,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1863,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 168,
+   "type": "N",
+   "year": 1874,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

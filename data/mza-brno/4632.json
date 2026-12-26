@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4632",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4632",
+ "signature": "N Zbraslav u Brna 1868–1893, kniha č. 2132",
+ "parish": "Zbraslav u Brna",
+ "records": {
+  "N": "1868–1893"
+ },
+ "points": [
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1879,
+   "months": "II",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

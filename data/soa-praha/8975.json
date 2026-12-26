@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8975",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8975",
+ "signature": "Zbyslav 07 – N 1826–1839",
+ "parish": "Zbyslav",
+ "records": {
+  "N": "1826–1839"
+ },
+ "points": [
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1836,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

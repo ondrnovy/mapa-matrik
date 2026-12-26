@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3755",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3755",
+ "signature": "Bakov nad Jizerou 11 – N 1870–1894",
+ "parish": "Bakov nad Jizerou",
+ "records": {
+  "N": "1870–1894"
+ },
+ "points": [
+  {
+   "scan": 188,
+   "type": "N",
+   "year": 1893,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

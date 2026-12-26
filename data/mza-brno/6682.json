@@ -13,9 +13,44 @@
  },
  "points": [
   {
+   "scan": 29,
+   "type": "N",
+   "year": 1756,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1758,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1761,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1763,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
    "scan": 92,
    "type": "N",
    "year": 1783
+  },
+  {
+   "scan": 104,
+   "type": "O",
+   "year": 1743,
+   "months": "X",
+   "by": "matriky-index"
   },
   {
    "scan": 179,
@@ -27,6 +62,10 @@
   {
    "by": "michal-source",
    "date": "2026-12-02"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

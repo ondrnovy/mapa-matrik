@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4423",
+ "url": "https://digi.ceskearchivy.cz/4423",
+ "signature": "Jinín 8 1784-1810",
+ "parish": "Jinín 8",
+ "records": {
+  "N": "1784–1810"
+ },
+ "points": [
+  {
+   "scan": 151,
+   "type": "N",
+   "year": 1785,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1787,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1788,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1789,
+   "months": "VII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

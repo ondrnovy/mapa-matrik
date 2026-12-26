@@ -1,0 +1,89 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4992",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4992",
+ "signature": "Hodonín O 1690–1792",
+ "parish": "Hodonín",
+ "records": {
+  "O": "1690–1792"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1692,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1702,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1703,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1706,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1707,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1709,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1713,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1721,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 95,
+   "type": "O",
+   "year": 1738,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1742,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

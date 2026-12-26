@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13635",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13635",
+ "signature": "Višňová 03 – N 1807–1821",
+ "parish": "Višňová",
+ "records": {
+  "N": "1807–1821"
+ },
+ "points": [
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1814,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

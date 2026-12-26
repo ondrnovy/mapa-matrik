@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8601",
+ "url": "https://digi.ceskearchivy.cz/8601",
+ "signature": "Státní oblastní archiv v Třeboni, DigiArchiv, vrcholtovice 10, kniha oddaných fary Vrcholtovice 1816–1857",
+ "parish": "Státní oblastní archiv v Třeboni",
+ "records": {
+  "O": "1816–1857"
+ },
+ "points": [
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1824,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

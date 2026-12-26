@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3147",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3147",
+ "signature": "Poštorná, kniha č. 3243: N 1688–1738, O 1688–1738, Z 1688–1738",
+ "parish": "Poštorná",
+ "records": {
+  "N": "1688–1738",
+  "O": "1688–1738"
+ },
+ "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1692,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1716,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1719,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 233,
+   "type": "O",
+   "year": 1737,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

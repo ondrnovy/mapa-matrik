@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6818",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6818",
+ "signature": "N a O Nové Veselí 1634–1698, kniha č. 15949",
+ "parish": "a",
+ "records": {
+  "N": "1634–1698",
+  "O": "1634–1698"
+ },
+ "points": [
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1667,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1696,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1695,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1680,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 96,
+   "type": "O",
+   "year": 1692,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 104,
+   "type": "O",
+   "year": 1684,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 112,
+   "type": "O",
+   "year": 1698,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1664,
+   "year_to": 1666,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1688,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -7,10 +7,17 @@
  "signature": "Kozmice 01 – N O Z 1750–1785/86 (chronologicky; fol. 46–47 = sn. 50",
  "parish": "Kozmice 01 – N O Z 1750–1785/86 (chronologicky; fol. 46–47 = sn.",
  "records": {
-  "N": "1775–1776",
-  "O": "1773"
+  "N": "1767–1776",
+  "O": "1762–1773"
  },
  "points": [
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1767,
+   "months": "IV",
+   "by": "matriky-index"
+  },
   {
    "scan": 49,
    "type": "N",
@@ -24,6 +31,13 @@
    "by": "schranka"
   },
   {
+   "scan": 91,
+   "type": "O",
+   "year": 1762,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 103,
    "type": "O",
    "year": 1773,
@@ -34,6 +48,10 @@
   {
    "by": "schranka",
    "date": "2026-12-21"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

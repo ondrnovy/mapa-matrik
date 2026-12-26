@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6642",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6642",
+ "signature": "Koleč 05, kniha oddaných 1778–1862",
+ "parish": "Koleč",
+ "records": {
+  "O": "1778–1862"
+ },
+ "points": [
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1790,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3127",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3127",
+ "signature": "Doubravice nad Svitavou, kniha narozených 1804–1828, č. 289",
+ "parish": "Doubravice nad Svitavou",
+ "records": {
+  "N": "1804–1828"
+ },
+ "points": [
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1824,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "8aa23d14-eea1-45b2-a9da-10b2adcf2ba5",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/8aa23d14-eea1-45b2-a9da-10b2adcf2ba5",
+ "signature": "9127",
+ "parish": "Nové Hrady",
+ "records": {
+  "Z": "1886–1946"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1903,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1905,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1906,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1921,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1931,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1933,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1934,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1916,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1924,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 175,
+   "type": "Z",
+   "year": 1914,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 184,
+   "type": "Z",
+   "year": 1946,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}
