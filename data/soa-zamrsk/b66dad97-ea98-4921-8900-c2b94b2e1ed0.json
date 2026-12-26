@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "b66dad97-ea98-4921-8900-c2b94b2e1ed0",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/b66dad97-ea98-4921-8900-c2b94b2e1ed0",
+ "signature": "3142",
+ "parish": "Choceň",
+ "records": {
+  "Z": "1860–1897"
+ },
+ "points": [
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1883,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

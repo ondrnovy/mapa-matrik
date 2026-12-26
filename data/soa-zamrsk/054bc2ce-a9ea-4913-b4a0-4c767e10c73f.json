@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "054bc2ce-a9ea-4913-b4a0-4c767e10c73f",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/054bc2ce-a9ea-4913-b4a0-4c767e10c73f",
+ "signature": "2339",
+ "parish": "Krásná Hora",
+ "records": {
+  "Z": "1747–1767"
+ },
+ "points": [
+  {
+   "scan": 326,
+   "type": "Z",
+   "year": 1750,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

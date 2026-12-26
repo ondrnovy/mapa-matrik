@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "merklin-30",
+ "url": "https://www.portafontium.eu/register/soap-pn/merklin-30",
+ "signature": "Merklín 30",
+ "parish": "Merklín",
+ "records": {
+  "O": "1741–1754"
+ },
+ "points": [
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1741,
+   "year_to": 1746,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1741,
+   "year_to": 1754,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

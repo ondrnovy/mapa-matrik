@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5039",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5039",
+ "signature": "Kněždub, římskokatolická fara – N, O, Z 1755–1785, kniha č. 5419",
+ "parish": "Kněždub",
+ "records": {
+  "O": "1755–1785"
+ },
+ "points": [
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1770,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

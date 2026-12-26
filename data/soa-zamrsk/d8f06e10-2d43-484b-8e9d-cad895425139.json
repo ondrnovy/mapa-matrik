@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "d8f06e10-2d43-484b-8e9d-cad895425139",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d8f06e10-2d43-484b-8e9d-cad895425139",
+ "signature": "6490",
+ "parish": "Choceň",
+ "records": {
+  "O": "1905–1920"
+ },
+ "points": [
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1906,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

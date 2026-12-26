@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be88d90e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be88d90e-f13c-102f-8255-0050568c0263",
+ "signature": "Fr VII 4",
+ "parish": "Frýdek",
+ "records": {
+  "N": "1785–1816"
+ },
+ "points": [
+  {
+   "scan": 198,
+   "type": "N",
+   "year": 1810,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 207,
+   "type": "N",
+   "year": 1811,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 225,
+   "type": "N",
+   "year": 1813,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

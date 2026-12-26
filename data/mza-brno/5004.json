@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5004",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5004",
+ "signature": "N Hovorany 1850–1873, kniha č. 5341",
+ "parish": "Hovorany",
+ "records": {
+  "N": "1850–1873"
+ },
+ "points": [
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1853,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1853,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

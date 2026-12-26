@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8985",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8985",
+ "signature": "Zbyslav 17 – O 1826–1856",
+ "parish": "Zbyslav",
+ "records": {
+  "O": "1826–1856"
+ },
+ "points": [
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1835,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

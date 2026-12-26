@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5183",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5183",
+ "signature": "Prušánky, kniha č. 5729: Z 1773–1872",
+ "parish": "Prušánky",
+ "records": {
+  "Z": "1773–1872"
+ },
+ "points": [
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1827,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 217,
+   "type": "Z",
+   "year": 1855,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

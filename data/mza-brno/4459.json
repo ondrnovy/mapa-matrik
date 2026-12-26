@@ -1,0 +1,160 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4459",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4459",
+ "signature": "kniha č. 1957, Troubsko, N 1743–1784, O 1743–1784, Z 1743–1784",
+ "parish": "Troubsko",
+ "records": {
+  "N": "1743–1784",
+  "O": "1743–1784",
+  "Z": "1743–1784"
+ },
+ "points": [
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1765,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1772,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1778,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1780,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1744,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1745,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1749,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1760,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1762,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1764,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1766,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1766,
+   "year_to": 1767,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1769,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1770,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1773,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1780,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1784,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 185,
+   "type": "Z",
+   "year": 1772,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 188,
+   "type": "Z",
+   "year": 1775,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 193,
+   "type": "Z",
+   "year": 1777,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

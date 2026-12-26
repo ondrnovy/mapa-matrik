@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8091",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8091",
+ "signature": "Loukov 03 – N 1701–1784, O 1701–1784, Z 1701–1784",
+ "parish": "Loukov",
+ "records": {
+  "N": "1701–1784",
+  "O": "1701–1784",
+  "Z": "1701–1784"
+ },
+ "points": [
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1718,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 368,
+   "type": "O",
+   "year": 1716,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 512,
+   "type": "Z",
+   "year": 1714,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 531,
+   "type": "Z",
+   "year": 1731,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 555,
+   "type": "Z",
+   "year": 1744,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 556,
+   "type": "Z",
+   "year": 1745,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

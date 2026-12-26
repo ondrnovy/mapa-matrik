@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5354",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5354",
+ "signature": "N/O/Z Věteřov 1789–1856, kniha č. 5947",
+ "parish": "Věteřov",
+ "records": {
+  "N": "1789–1856",
+  "O": "1789–1856",
+  "Z": "1789–1856"
+ },
+ "points": [
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1811,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1836,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1812,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1813,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1838,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 262,
+   "type": "Z",
+   "year": 1832,
+   "months": "XII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

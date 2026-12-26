@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5101",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5101",
+ "signature": "Lipov, římskokatolická fara – N, O, Z 1785–1840 pro obec Louka, kniha č. 5555",
+ "parish": "Lipov",
+ "records": {
+  "N": "1785–1840",
+  "O": "1785–1840"
+ },
+ "points": [
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1804,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1812,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1814,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1838,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 113,
+   "type": "O",
+   "year": 1787,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 114,
+   "type": "O",
+   "year": 1791,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 119,
+   "type": "O",
+   "year": 1802,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1824,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1825,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 138,
+   "type": "O",
+   "year": 1835,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

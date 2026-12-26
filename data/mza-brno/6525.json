@@ -11,43 +11,6 @@
  },
  "points": [
   {
-   "scan": 48,
-   "type": "O",
-   "year": 1764,
-   "year_to": 1765,
-   "months": "X–IX",
-   "page": "94–95",
-   "by": "agentperi1492-cell"
-  },
-  {
-   "scan": 50,
-   "type": "O",
-   "year": 1766,
-   "months": "I–VIII",
-   "page": "98–99",
-   "by": "agentperi1492-cell"
-  },
-  {
-   "scan": 52,
-   "type": "O",
-   "year": 1766,
-   "year_to": 1767,
-   "months": "XII–II",
-   "page": "102–103",
-   "by": "agentperi1492-cell"
-  },
-  {
-   "scan": 69,
-   "type": "O",
-   "year": 1777
-  },
-  {
-   "scan": 75,
-   "type": "O",
-   "year": 1781,
-   "by": "michal-source"
-  },
-  {
    "scan": 25,
    "type": "O",
    "year": 1749,
@@ -76,11 +39,42 @@
    "by": "nvkyrk"
   },
   {
+   "scan": 48,
+   "type": "O",
+   "year": 1764,
+   "year_to": 1765,
+   "months": "X–IX",
+   "page": "94–95",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1766,
+   "months": "I–VIII",
+   "page": "98–99",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1766,
+   "year_to": 1767,
+   "months": "XII–II",
+   "page": "102–103",
+   "by": "agentperi1492-cell"
+  },
+  {
    "scan": 58,
    "type": "O",
    "year": 1770,
    "months": "II",
    "by": "nvkyrk"
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1777
   },
   {
    "scan": 72,
@@ -109,6 +103,12 @@
    "year": 1780,
    "year_to": 1781,
    "by": "nvkyrk"
+  },
+  {
+   "scan": 75,
+   "type": "O",
+   "year": 1781,
+   "by": "michal-source"
   },
   {
    "scan": 76,
@@ -158,6 +158,10 @@
   {
    "by": "nvkyrk",
    "date": "2026-12-23"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

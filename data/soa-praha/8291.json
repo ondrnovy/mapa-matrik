@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8291",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8291",
+ "signature": "Maková 02 – O 1856–1889",
+ "parish": "Maková",
+ "records": {
+  "O": "1856–1889"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1863,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

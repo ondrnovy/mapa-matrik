@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5109",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5109",
+ "signature": "N/O/Z Lovčice 1740–1781, kniha č. 5571",
+ "parish": "Lovčice",
+ "records": {
+  "N": "1740–1781"
+ },
+ "points": [
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1781,
+   "months": "I",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

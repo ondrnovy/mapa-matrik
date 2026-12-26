@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4377",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4377",
+ "signature": "O Syrovice a Sobotovice 1784–1829, kniha č. 1837",
+ "parish": "Syrovice a Sobotovice",
+ "records": {
+  "O": "1784–1837"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1792,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1818,
+   "months": "X",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

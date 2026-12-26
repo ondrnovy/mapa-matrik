@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1031",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1031",
+ "signature": "Matriky, kniha č. 16541",
+ "parish": "Vojnův Městec",
+ "records": {
+  "O": "1842–1919"
+ },
+ "points": [
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1848,
+   "year_to": 1849,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1849,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 147,
+   "type": "O",
+   "year": 1868,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1870,
+   "months": "II–VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 153,
+   "type": "O",
+   "year": 1873,
+   "year_to": 1874,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 158,
+   "type": "O",
+   "year": 1880,
+   "year_to": 1881,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 170,
+   "type": "O",
+   "year": 1899,
+   "year_to": 1900,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 171,
+   "type": "O",
+   "year": 1901,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 177,
+   "type": "O",
+   "year": 1908,
+   "months": "IX–XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

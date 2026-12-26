@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "9487",
+ "url": "https://digi.ceskearchivy.cz/9487",
+ "signature": "České Budějovice – sv. Mikuláš, kniha narozených 1895–1920, kniha 50A",
+ "parish": "České Budějovice",
+ "records": {
+  "N": "1895–1920"
+ },
+ "points": [
+  {
+   "scan": 261,
+   "type": "N",
+   "year": 1920,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

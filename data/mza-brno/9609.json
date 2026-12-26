@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9609",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9609",
+ "signature": "Ostrožská Lhota, římskokatolická fara – N 1785–1833, O 1785–1858, Z 1785–1866, kniha č. 11763",
+ "parish": "Ostrožská Lhota",
+ "records": {
+  "N": "1785–1866",
+  "O": "1785–1866",
+  "Z": "1785–1866"
+ },
+ "points": [
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1791,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1797,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1798,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1799,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1830,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1830,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1786,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1788,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 141,
+   "type": "O",
+   "year": 1789,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 163,
+   "type": "O",
+   "year": 1816,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 165,
+   "type": "O",
+   "year": 1818,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 216,
+   "type": "O",
+   "year": 1849,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 260,
+   "type": "Z",
+   "year": 1798,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

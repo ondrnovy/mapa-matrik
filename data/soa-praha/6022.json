@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6022",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6022",
+ "signature": "Chraštice 03, kniha narozených 1785–1814",
+ "parish": "Chraštice",
+ "records": {
+  "N": "1785–1814"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1797,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

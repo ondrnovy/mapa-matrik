@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be83a9ca-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be83a9ca-f13c-102f-8255-0050568c0263",
+ "signature": "Bi VI 2",
+ "parish": "Klimkovice",
+ "records": {
+  "N": "1717–1757",
+  "O": "1717–1757",
+  "Z": "1717–1757"
+ },
+ "points": [
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1737,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1739,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1740,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1742,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1745,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1748,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1750,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 169,
+   "type": "O",
+   "year": 1736,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 231,
+   "type": "Z",
+   "year": 1739,
+   "year_to": 1740,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 233,
+   "type": "Z",
+   "year": 1741,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 256,
+   "type": "Z",
+   "year": 1756,
+   "months": "VII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

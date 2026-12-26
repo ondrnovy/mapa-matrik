@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "9712",
+ "url": "https://digi.ceskearchivy.cz/9712",
+ "signature": "Dobrá Voda u Českých Budějovic, kniha narozených 1874–1907, kniha 1A",
+ "parish": "Dobrá Voda u Českých Budějovic",
+ "records": {
+  "N": "1874–1907"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1877,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

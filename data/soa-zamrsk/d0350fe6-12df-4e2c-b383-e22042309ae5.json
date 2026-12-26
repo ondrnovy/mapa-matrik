@@ -7,9 +7,31 @@
  "signature": "1262",
  "parish": "Dolní Újezd",
  "records": {
-  "iO": "1652–1806"
+  "iO": "1652–1806",
+  "O": "1686–1788"
  },
  "points": [
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1775,
+   "months": "V–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1775,
+   "year_to": 1783,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1784,
+   "year_to": 1788,
+   "by": "pe-pan"
+  },
   {
    "scan": 56,
    "type": "O",
@@ -57,12 +79,44 @@
    "year_to": 1794,
    "letters": "P",
    "by": "vmachek"
+  },
+  {
+   "scan": 105,
+   "type": "O",
+   "year": 1686,
+   "year_to": 1695,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1703,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 107,
+   "type": "O",
+   "year": 1732,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 108,
+   "type": "O",
+   "year": 1740,
+   "months": "XI",
+   "by": "pe-pan"
   }
  ],
  "sources": [
   {
    "by": "vmachek",
    "date": "2026-12-23"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

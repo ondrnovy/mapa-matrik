@@ -1,0 +1,322 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "meclov-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/meclov-01",
+ "signature": "Meclov 01, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Meclov",
+ "records": {
+  "N": "1599–1659",
+  "O": "1599–1659",
+  "Z": "1599–1659"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1609,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1612,
+   "year_to": 1613,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1601,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1602,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1603,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1602,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1602,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1609,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1609,
+   "months": "VIII–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1611,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1615,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1617,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1618,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1619,
+   "year_to": 1620,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1626,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1642,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1642,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1643,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1644,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1644,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1647,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1648,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1648,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1649,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1650,
+   "months": "III–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1651,
+   "months": "VI–VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1654,
+   "year_to": 1655,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1656,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1656,
+   "year_to": 1657,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1657,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1659,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1659,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1642,
+   "year_to": 1643,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1644,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1650,
+   "year_to": 1651,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1655,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1657,
+   "months": "I–III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1658,
+   "year_to": 1659,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 139,
+   "type": "Z",
+   "year": 1600,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1603,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 141,
+   "type": "Z",
+   "year": 1605,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 145,
+   "type": "Z",
+   "year": 1611,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1613,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

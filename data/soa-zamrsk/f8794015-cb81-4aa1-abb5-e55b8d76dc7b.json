@@ -1,0 +1,100 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "f8794015-cb81-4aa1-abb5-e55b8d76dc7b",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/f8794015-cb81-4aa1-abb5-e55b8d76dc7b",
+ "signature": "1335",
+ "parish": "Litomyšl",
+ "records": {
+  "N": "1622–1784"
+ },
+ "points": [
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1698,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1699,
+   "year_to": 1701,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1702,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1704,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1710,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1711,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1714,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1716,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1717,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1719,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1721,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1723,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1723,
+   "year_to": 1724,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

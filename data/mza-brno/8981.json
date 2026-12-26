@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8981",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8981",
+ "signature": "N Kvasice 1875–1898",
+ "parish": "Kvasice",
+ "records": {
+  "N": "1875–1898"
+ },
+ "points": [
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1875,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 174,
+   "type": "N",
+   "year": 1896,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

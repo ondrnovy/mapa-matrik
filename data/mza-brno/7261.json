@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7261",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7261",
+ "signature": "Matriky, kniha č. 16445",
+ "parish": "Velké Meziříčí",
+ "records": {
+  "N": "1764–1784"
+ },
+ "points": [
+  {
+   "scan": 186,
+   "type": "N",
+   "year": 1776,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 244,
+   "type": "N",
+   "year": 1779,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 284,
+   "type": "N",
+   "year": 1782,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

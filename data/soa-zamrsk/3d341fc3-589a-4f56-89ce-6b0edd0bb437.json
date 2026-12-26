@@ -9,7 +9,7 @@
  "records": {
   "N": "1683–1707",
   "O": "1683–1707",
-  "Z": "1683–1685"
+  "Z": "1683–1696"
  },
  "points": [
   {
@@ -17,6 +17,13 @@
    "type": "N",
    "year": 1686,
    "by": "schranka"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1688,
+   "months": "XII",
+   "by": "matriky-index"
   },
   {
    "scan": 59,
@@ -38,6 +45,20 @@
    "by": "matriky-index"
   },
   {
+   "scan": 136,
+   "type": "N",
+   "year": 1701,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1702,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
    "scan": 158,
    "type": "N",
    "year": 1705,
@@ -45,10 +66,45 @@
    "by": "matriky-index"
   },
   {
+   "scan": 175,
+   "type": "O",
+   "year": 1688,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 177,
+   "type": "O",
+   "year": 1688,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
    "scan": 178,
    "type": "O",
    "year": 1689,
    "by": "schranka"
+  },
+  {
+   "scan": 181,
+   "type": "O",
+   "year": 1690,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 183,
+   "type": "O",
+   "year": 1691,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 193,
+   "type": "O",
+   "year": 1697,
+   "months": "XI",
+   "by": "matriky-index"
   },
   {
    "scan": 194,
@@ -62,6 +118,13 @@
    "type": "O",
    "year": 1703,
    "by": "schranka"
+  },
+  {
+   "scan": 209,
+   "type": "O",
+   "year": 1705,
+   "months": "X",
+   "by": "matriky-index"
   },
   {
    "scan": 214,
@@ -81,6 +144,13 @@
    "type": "Z",
    "year": 1685,
    "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 240,
+   "type": "Z",
+   "year": 1696,
+   "months": "VIII–X",
    "by": "matriky-index"
   }
  ],

@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be93df7a-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be93df7a-f13c-102f-8255-0050568c0263",
+ "signature": "Št I 3",
+ "parish": "Šternberk",
+ "records": {
+  "O": "1731–1784"
+ },
+ "points": [
+  {
+   "scan": 281,
+   "type": "O",
+   "year": 1760,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 283,
+   "type": "O",
+   "year": 1761,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

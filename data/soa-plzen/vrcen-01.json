@@ -1,0 +1,90 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "vrcen-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/vrcen-01",
+ "signature": "Vrcen 01",
+ "parish": "Vrčeň",
+ "records": {
+  "O": "1652–1682"
+ },
+ "points": [
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1670,
+   "year_to": 1673,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1652,
+   "year_to": 1675,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1674,
+   "year_to": 1676,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1676,
+   "year_to": 1677,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 87,
+   "type": "O",
+   "year": 1675,
+   "year_to": 1678,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1678,
+   "year_to": 1679,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1680,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1681,
+   "months": "I–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 91,
+   "type": "O",
+   "year": 1682,
+   "months": "I–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 92,
+   "type": "O",
+   "year": 1682,
+   "months": "IX–XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

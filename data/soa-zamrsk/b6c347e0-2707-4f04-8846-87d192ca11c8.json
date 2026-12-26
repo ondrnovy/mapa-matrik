@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "b6c347e0-2707-4f04-8846-87d192ca11c8",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/b6c347e0-2707-4f04-8846-87d192ca11c8",
+ "signature": "2221",
+ "parish": "Nové Hrady",
+ "records": {
+  "Z": "1837–1865"
+ },
+ "points": [
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1853,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1850,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 133,
+   "type": "Z",
+   "year": 1855,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1857,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1861,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1863,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1852,
+   "year_to": 1853,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9619",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9619",
+ "signature": "Zvoleněves 17, kniha oddaných 1798–1850, narozených 1797–1839 a zemřelých 1797–1872",
+ "parish": "Zvoleněves",
+ "records": {
+  "Z": "1797–1872"
+ },
+ "points": [
+  {
+   "scan": 338,
+   "type": "Z",
+   "year": 1871,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

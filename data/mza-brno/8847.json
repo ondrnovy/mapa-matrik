@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8847",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8847",
+ "signature": "Z Plešovec 1784–1883, sign. 7801",
+ "parish": "Plešovec",
+ "records": {
+  "Z": "1784–1883"
+ },
+ "points": [
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1808,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1816,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1821,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1852,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1862,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

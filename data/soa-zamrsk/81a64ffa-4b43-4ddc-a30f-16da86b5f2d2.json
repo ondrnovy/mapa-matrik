@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "81a64ffa-4b43-4ddc-a30f-16da86b5f2d2",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/81a64ffa-4b43-4ddc-a30f-16da86b5f2d2",
+ "signature": "584",
+ "parish": "Habry",
+ "records": {
+  "Z": "1784–1802"
+ },
+ "points": [
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1795,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1785,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1791,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1799,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1797,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1790,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1794,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1797,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1799,
+   "year_to": 1800,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1785,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1791,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1793,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1796,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

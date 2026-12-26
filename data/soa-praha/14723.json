@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14723",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14723",
+ "signature": "Višňová 25 – N 1893–1922",
+ "parish": "Višňová",
+ "records": {
+  "N": "1893–1922"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1898,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

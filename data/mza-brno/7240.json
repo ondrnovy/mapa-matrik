@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7240",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7240",
+ "signature": "N Moravské Budějovice 1881–1902, kniha č. 10664",
+ "parish": "Moravské Budějovice",
+ "records": {
+  "N": "1902"
+ },
+ "points": [
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1888,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1894,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1899,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

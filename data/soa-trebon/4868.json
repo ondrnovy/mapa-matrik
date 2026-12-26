@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4868",
+ "url": "https://digi.ceskearchivy.cz/4868",
+ "signature": "Kostelní Radouň, okres Jindřichův Hradec, kniha narozených 1883–1901, kniha 15",
+ "parish": "Kostelní Radouň",
+ "records": {
+  "N": "1883–1901"
+ },
+ "points": [
+  {
+   "scan": 342,
+   "type": "N",
+   "year": 1899,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

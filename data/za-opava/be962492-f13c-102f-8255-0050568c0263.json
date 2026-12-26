@@ -27,16 +27,16 @@
   {
    "scan": 76,
    "type": "N",
-   "year": 1812,
+   "year": 1811,
+   "year_to": 1812,
+   "page": "176",
+   "place": "Slavětín",
    "by": "schranka"
   },
   {
    "scan": 76,
    "type": "N",
-   "year": 1811,
-   "year_to": 1812,
-   "page": "176",
-   "place": "Slavětín",
+   "year": 1812,
    "by": "schranka"
   },
   {
@@ -50,6 +50,10 @@
   {
    "by": "schranka",
    "date": "2026-12-23"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

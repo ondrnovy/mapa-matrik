@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9528",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9528",
+ "signature": "N Jalubí 1784–1802, kniha č. 11584",
+ "parish": "Jalubí",
+ "records": {
+  "N": "1802"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1789,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

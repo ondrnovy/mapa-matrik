@@ -7,9 +7,32 @@
  "signature": "Chlístov 03, Matrika narozených, oddaných a zemřelých s indexy 1784–1835",
  "parish": "Chlístov",
  "records": {
-  "O": "1784–1835"
+  "O": "1784–1835",
+  "N": "1785–1796",
+  "Z": "1792"
  },
  "points": [
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1785,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1787,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1795,
+   "months": "VII",
+   "by": "matriky-index"
+  },
   {
    "scan": 25,
    "type": "N",
@@ -19,6 +42,20 @@
    "page": "50–51",
    "place": "Chlistov",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1796,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1792,
+   "months": "III",
+   "by": "matriky-index"
   },
   {
    "scan": 63,

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5080",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5080",
+ "signature": "N fara Kyjov 1884–1889, kniha č. 5506",
+ "parish": "Kyjov",
+ "records": {
+  "N": "1884–1889"
+ },
+ "points": [
+  {
+   "scan": 263,
+   "type": "N",
+   "year": 1884,
+   "months": "II–III",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2760",
+ "url": "https://digi.ceskearchivy.cz/2760",
+ "signature": "České Budějovice – sv. Mikuláš, kniha narozených 1785–1895 pro Mladé",
+ "parish": "České Budějovice",
+ "records": {
+  "N": "1785–1895"
+ },
+ "points": [
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1863,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1891,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1895,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

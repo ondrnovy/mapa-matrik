@@ -7,7 +7,7 @@
  "signature": "Slaný 65",
  "parish": "Slaný",
  "records": {
-  "Z": "1934"
+  "Z": "1934–1940"
  },
  "scans": 307,
  "points": [
@@ -17,6 +17,13 @@
    "year": 1934,
    "months": "III",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 212,
+   "type": "Z",
+   "year": 1940,
+   "months": "IV",
+   "by": "matriky-index"
   }
  ],
  "notes": [
@@ -26,6 +33,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

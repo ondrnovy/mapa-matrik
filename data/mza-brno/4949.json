@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4949",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4949",
+ "signature": "Dolní Bojanovice N 1818–1841",
+ "parish": "Dolní Bojanovice",
+ "records": {
+  "N": "1818–1841"
+ },
+ "points": [
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1826,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1826,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1828,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5110",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5110",
+ "signature": "N Lovčice 1782–1856, kniha č. 5572",
+ "parish": "Lovčice",
+ "records": {
+  "N": "1782–1856"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1783,
+   "months": "VII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

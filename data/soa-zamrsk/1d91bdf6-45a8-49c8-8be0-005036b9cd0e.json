@@ -11,6 +11,20 @@
  },
  "points": [
   {
+   "scan": 7,
+   "type": "N",
+   "year": 1784,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1819,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 39,
    "type": "N",
    "year": 1823,
@@ -20,8 +34,15 @@
   {
    "scan": 40,
    "type": "N",
-   "year": 1827,
-   "months": "I",
+   "year": 1826,
+   "year_to": 1827,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1786,
+   "months": "IX",
    "by": "matriky-index"
   },
   {
@@ -30,6 +51,13 @@
    "year": 1803,
    "months": "V",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1792,
+   "months": "V",
+   "by": "matriky-index"
   },
   {
    "scan": 93,
@@ -44,6 +72,27 @@
    "year": 1789,
    "months": "X",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1790,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1792,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1815,
+   "months": "III",
+   "by": "matriky-index"
   }
  ],
  "sources": [

@@ -19,6 +19,13 @@
  "order": "chronological",
  "points": [
   {
+   "scan": 1,
+   "type": "O",
+   "year": 1788,
+   "months": "I–XI",
+   "by": "pe-pan"
+  },
+  {
    "scan": 2,
    "type": "O",
    "year": 1788,
@@ -31,6 +38,216 @@
    "year": 1793,
    "year_to": 1798,
    "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1799,
+   "year_to": 1802,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1802,
+   "year_to": 1805,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1806,
+   "year_to": 1807,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1807,
+   "year_to": 1810,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1811,
+   "year_to": 1815,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1815,
+   "year_to": 1819,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1820,
+   "year_to": 1822,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1823,
+   "year_to": 1825,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1826,
+   "year_to": 1827,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1828,
+   "year_to": 1830,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1831,
+   "year_to": 1833,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1834,
+   "year_to": 1836,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1836,
+   "year_to": 1837,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1837,
+   "year_to": 1839,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1840,
+   "year_to": 1842,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1842,
+   "year_to": 1843,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1844,
+   "year_to": 1845,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1846,
+   "year_to": 1847,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1847,
+   "year_to": 1848,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1848,
+   "year_to": 1849,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1850,
+   "months": "I–IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1850,
+   "year_to": 1851,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1851,
+   "year_to": 1852,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1852,
+   "year_to": 1853,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1854,
+   "year_to": 1855,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1856,
+   "months": "I–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1857,
+   "year_to": 1858,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1858,
+   "months": "VII–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1859,
+   "months": "I–IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1859,
+   "months": "X",
+   "by": "pe-pan"
   }
  ],
  "notes": [
@@ -40,6 +257,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

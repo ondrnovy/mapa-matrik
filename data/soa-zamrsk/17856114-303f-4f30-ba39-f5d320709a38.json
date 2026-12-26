@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "17856114-303f-4f30-ba39-f5d320709a38",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/17856114-303f-4f30-ba39-f5d320709a38",
+ "signature": "9040",
+ "parish": "Jarošov",
+ "records": {
+  "O": "1656–1752"
+ },
+ "points": [
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1673,
+   "year_to": 1747,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

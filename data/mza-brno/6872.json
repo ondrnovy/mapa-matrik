@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6872",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6872",
+ "signature": "Matriky, kniha č. 16023",
+ "parish": "Osová Bítýška",
+ "records": {
+  "N": "1728–1774"
+ },
+ "points": [
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1748,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8814",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8814",
+ "signature": "Mnichovo Hradiště 03",
+ "parish": "Mnichovo Hradiště",
+ "records": {
+  "N": "1769–1788"
+ },
+ "points": [
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1779,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6645",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6645",
+ "signature": "Koleč 08, kniha zemřelých 1842–1880",
+ "parish": "Koleč",
+ "records": {
+  "Z": "1842–1880"
+ },
+ "points": [
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1876,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

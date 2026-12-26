@@ -29,6 +29,13 @@
  },
  "points": [
   {
+   "scan": 5,
+   "type": "N",
+   "year": 1732,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
    "scan": 7,
    "type": "N",
    "year": 1732,
@@ -52,6 +59,27 @@
    "year": 1736,
    "months": "VIII",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1737,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1739,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1741,
+   "months": "VI",
+   "by": "matriky-index"
   },
   {
    "scan": 32,
@@ -84,10 +112,52 @@
    "by": "schranka"
   },
   {
+   "scan": 70,
+   "type": "O",
+   "year": 1744,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
    "scan": 71,
    "type": "O",
    "year": 1745,
    "by": "schranka"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1752,
+   "months": "II–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1757,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1760,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 81,
+   "type": "O",
+   "year": 1760,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1760,
+   "months": "XI",
+   "by": "pe-pan"
   },
   {
    "scan": 85,
@@ -154,6 +224,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7281",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7281",
+ "signature": "O Moravské Budějovice 1836–1905, kniha č. 10681",
+ "parish": "Moravské Budějovice",
+ "records": {
+  "O": "1905"
+ },
+ "points": [
+  {
+   "scan": 134,
+   "type": "O",
+   "year": 1887,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

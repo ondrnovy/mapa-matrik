@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3758",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3758",
+ "signature": "Bakov nad Jizerou 14 – O 1859–1896",
+ "parish": "Bakov nad Jizerou",
+ "records": {
+  "O": "1859–1896"
+ },
+ "points": [
+  {
+   "scan": 87,
+   "type": "O",
+   "year": 1889,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

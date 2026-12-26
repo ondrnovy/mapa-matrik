@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14189",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14189",
+ "signature": "Semtěš-ev 14 – O 1921–1941",
+ "parish": "Semtěš-ev",
+ "records": {
+  "O": "1921–1941"
+ },
+ "points": [
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1925,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

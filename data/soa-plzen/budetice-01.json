@@ -7,7 +7,7 @@
  "signature": "Budětice 01",
  "parish": "Budětice",
  "records": {
-  "N": "1657",
+  "N": "1645–1674",
   "Z": "1690"
  },
  "points": [
@@ -37,6 +37,48 @@
    "by": "schranka"
   },
   {
+   "scan": 56,
+   "type": "N",
+   "year": 1645,
+   "months": "I–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1647,
+   "year_to": 1651,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1654,
+   "year_to": 1656,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1659,
+   "year_to": 1668,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1669,
+   "year_to": 1671,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1672,
+   "year_to": 1674,
+   "by": "pe-pan"
+  },
+  {
    "scan": 66,
    "type": "Z",
    "year": 1690,
@@ -60,6 +102,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ],
  "scans": 75

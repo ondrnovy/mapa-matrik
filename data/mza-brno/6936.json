@@ -14,6 +14,20 @@
  "scans": 342,
  "points": [
   {
+   "scan": 152,
+   "type": "N",
+   "year": 1755,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 223,
+   "type": "O",
+   "year": 1752,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
    "scan": 236,
    "type": "O",
    "year": 1767,
@@ -26,12 +40,23 @@
    "year": 1777,
    "year_to": 1778,
    "by": "vmachek"
+  },
+  {
+   "scan": 258,
+   "type": "O",
+   "year": 1780,
+   "months": "IX",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "vmachek",
    "date": "2026-12-20"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

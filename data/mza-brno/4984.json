@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4984",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4984",
+ "signature": "N Hodonín 1720–1781, kniha č. 5304",
+ "parish": "Hodonín",
+ "records": {
+  "N": "1720–1781"
+ },
+ "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1721,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1744,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 208,
+   "type": "N",
+   "year": 1745,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 220,
+   "type": "N",
+   "year": 1747,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

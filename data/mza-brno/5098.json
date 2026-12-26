@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5098",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5098",
+ "signature": "Lipov, římskokatolická fara – N, O, Z 1785–1840 pro obec Lipov, kniha č. 5551",
+ "parish": "Lipov",
+ "records": {
+  "O": "1785–1840"
+ },
+ "points": [
+  {
+   "scan": 212,
+   "type": "O",
+   "year": 1830,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

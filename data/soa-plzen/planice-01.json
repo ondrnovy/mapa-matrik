@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "planice-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/planice-01",
+ "signature": "Plánice 01",
+ "parish": "Plánice",
+ "records": {
+  "N": "1630–1645"
+ },
+ "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1639,
+   "year_to": 1641,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1631,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1642,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1631,
+   "year_to": 1632,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1632,
+   "year_to": 1638,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1639,
+   "year_to": 1643,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1642,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1630,
+   "year_to": 1645,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

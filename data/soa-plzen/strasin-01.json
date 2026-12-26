@@ -1,0 +1,246 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "strasin-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/strasin-01",
+ "signature": "Strasin 01",
+ "parish": "Strašín",
+ "records": {
+  "N": "1668–1699",
+  "O": "1668–1699",
+  "Z": "1668–1699"
+ },
+ "points": [
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1676,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1678,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1678,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1680,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1680,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1681,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1682,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1686,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1688,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1689,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1692,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1693,
+   "year_to": 1694,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1697,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1698,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1699,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1672,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1671,
+   "year_to": 1675,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1675,
+   "year_to": 1676,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 75,
+   "type": "O",
+   "year": 1677,
+   "year_to": 1682,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 76,
+   "type": "O",
+   "year": 1682,
+   "year_to": 1683,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1683,
+   "year_to": 1684,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1684,
+   "year_to": 1685,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 79,
+   "type": "O",
+   "year": 1686,
+   "year_to": 1687,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1687,
+   "year_to": 1689,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 81,
+   "type": "O",
+   "year": 1690,
+   "year_to": 1692,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1692,
+   "year_to": 1694,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1695,
+   "year_to": 1696,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1697,
+   "months": "V–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1698,
+   "year_to": 1699,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1699,
+   "year_to": 1700,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1687,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1688,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1694,
+   "year_to": 1696,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

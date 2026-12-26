@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "32",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/32",
+ "signature": "E 67, kniha 6033, oddaní Žarošice 1873–1931",
+ "parish": "Žarošice",
+ "records": {
+  "O": "1873–1931"
+ },
+ "points": [
+  {
+   "scan": 180,
+   "type": "O",
+   "year": 1931,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

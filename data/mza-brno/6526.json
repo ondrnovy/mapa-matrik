@@ -11,6 +11,12 @@
  },
  "points": [
   {
+   "scan": 5,
+   "type": "O",
+   "year": 1790,
+   "by": "michal-source"
+  },
+  {
    "scan": 7,
    "type": "O",
    "year": 1793,
@@ -31,12 +37,6 @@
    "year": 1820,
    "months": "I",
    "by": "nvkyrk"
-  },
-  {
-   "scan": 5,
-   "type": "O",
-   "year": 1790,
-   "by": "michal-source"
   }
  ],
  "sources": [
@@ -51,6 +51,10 @@
   {
    "by": "nvkyrk",
    "date": "2026-12-23"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

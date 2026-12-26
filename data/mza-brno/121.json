@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "121",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/121",
+ "signature": "Z Střelice 1874–1930, tomus V, kniha č. 1808",
+ "parish": "Střelice",
+ "records": {
+  "Z": "1808–1930"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1882,
+   "months": "VI–VII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

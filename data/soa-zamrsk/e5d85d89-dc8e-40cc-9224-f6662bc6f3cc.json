@@ -199,6 +199,13 @@
   },
   {
    "scan": 19,
+   "type": "N",
+   "year": 1685,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 19,
    "type": "O",
    "year": 1685,
    "months": "I–II",
@@ -413,6 +420,13 @@
    "year": 1705,
    "months": "VIII–XI",
    "by": "ochaloup"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1705,
+   "months": "XI",
+   "by": "matriky-index"
   },
   {
    "scan": 84,
@@ -1067,16 +1081,16 @@
   },
   {
    "scan": 292,
-   "type": "Z",
-   "year": 1678,
-   "months": "VI–X",
+   "type": "N",
+   "year": 1701,
+   "months": "I–II",
    "by": "ochaloup"
   },
   {
    "scan": 292,
-   "type": "N",
-   "year": 1701,
-   "months": "I–II",
+   "type": "Z",
+   "year": 1678,
+   "months": "VI–X",
    "by": "ochaloup"
   },
   {
@@ -1769,6 +1783,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-24"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

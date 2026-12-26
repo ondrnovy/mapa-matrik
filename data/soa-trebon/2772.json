@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2772",
+ "url": "https://digi.ceskearchivy.cz/2772",
+ "signature": "České Budějovice – sv. Mikuláš, kniha oddaných 1827–1849, kniha 62",
+ "parish": "České Budějovice",
+ "records": {
+  "O": "1827–1849"
+ },
+ "points": [
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1838,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 321,
+   "type": "O",
+   "year": 1846,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

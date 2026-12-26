@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2736",
+ "url": "https://digi.ceskearchivy.cz/2736",
+ "signature": "České Budějovice – sv. Mikuláš, kniha narozených 1865–1869, kniha 26",
+ "parish": "České Budějovice",
+ "records": {
+  "N": "1865–1869"
+ },
+ "points": [
+  {
+   "scan": 218,
+   "type": "N",
+   "year": 1867,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

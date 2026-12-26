@@ -1,0 +1,104 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7368",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7368",
+ "signature": "Křivsoudov 19 – N 1844–1885",
+ "parish": "Křivsoudov",
+ "records": {
+  "N": "1844–1885"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1844,
+   "year_to": 1845,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1880,
+   "year_to": 1882,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1882,
+   "year_to": 1883,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1885,
+   "months": "I–IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1868,
+   "months": "III–VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1870,
+   "months": "II–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1871,
+   "year_to": 1872,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1874,
+   "months": "V–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1876,
+   "months": "I–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1878,
+   "year_to": 1879,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1844,
+   "months": "VIII–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1846,
+   "year_to": 1847,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

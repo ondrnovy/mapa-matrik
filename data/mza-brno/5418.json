@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5418",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5418",
+ "signature": "N Želetice 1784–1822, kniha č. 6064",
+ "parish": "Želetice",
+ "records": {
+  "N": "1784–1822"
+ },
+ "points": [
+  {
+   "scan": 279,
+   "type": "N",
+   "year": 1792,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 303,
+   "type": "N",
+   "year": 1813,
+   "year_to": 1814,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

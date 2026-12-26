@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8990",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8990",
+ "signature": "Zbyslav 22 – Z 1857–1892, po obcích",
+ "parish": "Zbyslav",
+ "records": {
+  "Z": "1857–1892"
+ },
+ "points": [
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1873,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1889,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

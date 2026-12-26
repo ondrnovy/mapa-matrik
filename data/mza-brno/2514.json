@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2514",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2514",
+ "signature": "Břeclav, kniha č. 2419: N 1724–1747, O 1724–1747, Z 1724–1747",
+ "parish": "Břeclav",
+ "records": {
+  "N": "1724–1747",
+  "O": "1724–1747",
+  "Z": "1724–1747"
+ },
+ "points": [
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1730,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1740,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 114,
+   "type": "O",
+   "year": 1727,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1736,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 134,
+   "type": "O",
+   "year": 1739,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 174,
+   "type": "Z",
+   "year": 1733,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

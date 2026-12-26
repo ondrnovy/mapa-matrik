@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9169",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9169",
+ "signature": "N Vrbka 1784–1869",
+ "parish": "Těšnovice",
+ "records": {
+  "N": "1784–1869"
+ },
+ "points": [
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1838,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1840,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1849,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

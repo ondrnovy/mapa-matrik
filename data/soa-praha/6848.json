@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6848",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6848",
+ "signature": "Kosova Hora 04, narození, oddaní a zemřelí 1733–1749",
+ "parish": "Kosova Hora",
+ "records": {
+  "N": "1733–1749"
+ },
+ "points": [
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1746,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

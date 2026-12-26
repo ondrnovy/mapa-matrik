@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3788",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3788",
+ "signature": "Bělá pod Bezdězem 24 – Z 1863–1921",
+ "parish": "Bělá pod Bezdězem",
+ "records": {
+  "Z": "1863–1921"
+ },
+ "points": [
+  {
+   "scan": 220,
+   "type": "Z",
+   "year": 1915,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 221,
+   "type": "Z",
+   "year": 1915,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

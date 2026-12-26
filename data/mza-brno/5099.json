@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5099",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5099",
+ "signature": "Lipov, římskokatolická fara – N 1841–1873 pro obec Lipov, s indexem, kniha č. 5552",
+ "parish": "Lipov",
+ "records": {
+  "N": "1841–1873"
+ },
+ "points": [
+  {
+   "scan": 196,
+   "type": "N",
+   "year": 1870,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

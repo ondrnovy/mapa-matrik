@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3110",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3110",
+ "signature": "Dlouhá Lhota, kniha oddaných 1785–1841, č. 273",
+ "parish": "Dlouhá Lhota",
+ "records": {
+  "O": "1785–1841"
+ },
+ "points": [
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1818,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

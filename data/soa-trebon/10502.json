@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "10502",
+ "url": "https://digi.ceskearchivy.cz/10502",
+ "signature": "České Budějovice – sv. Jan Nepomucký, kniha zemřelých 1932–1939, kniha 3",
+ "parish": "České Budějovice",
+ "records": {
+  "Z": "1932–1939"
+ },
+ "points": [
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1933,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

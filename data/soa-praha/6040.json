@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6040",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6040",
+ "signature": "Chraštice 21 – O 1875–1923",
+ "parish": "Chraštice",
+ "records": {
+  "O": "1875–1923"
+ },
+ "points": [
+  {
+   "scan": 152,
+   "type": "O",
+   "year": 1897,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

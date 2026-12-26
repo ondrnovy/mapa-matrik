@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5628",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5628",
+ "signature": "N, O, Z Radešín 1772–1900, kniha č. 15624",
+ "parish": "N",
+ "records": {
+  "N": "1772–1900",
+  "O": "1772–1900"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1794,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1784,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

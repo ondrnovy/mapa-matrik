@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10260",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10260",
+ "signature": "Těchnice 04, kniha narozených 1855–1867 s rejstříkem",
+ "parish": "Těchnice",
+ "records": {
+  "N": "1855–1867"
+ },
+ "points": [
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1863,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

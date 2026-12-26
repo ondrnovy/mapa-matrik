@@ -7,9 +7,16 @@
  "signature": "Benešov 05 – N 1719–1736 (chronologicky za celou faru",
  "parish": "Benešov 05 – N 1719–1736 (chronologicky za celou faru",
  "records": {
-  "N": "1722–1735"
+  "N": "1719–1735"
  },
  "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1719,
+   "months": "VI",
+   "by": "matriky-index"
+  },
   {
    "scan": 53,
    "type": "N",
@@ -73,6 +80,10 @@
   {
    "by": "schranka",
    "date": "2026-12-24"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
   }
  ]
 }

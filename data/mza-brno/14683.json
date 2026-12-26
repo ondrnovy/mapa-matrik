@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "14683",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/14683",
+ "signature": "O Kožušice 1876–1949",
+ "parish": "Kožušice",
+ "records": {
+  "O": "1876–1949"
+ },
+ "points": [
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1889,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1890,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1897,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1909,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

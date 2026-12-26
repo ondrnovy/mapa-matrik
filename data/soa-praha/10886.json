@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10886",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10886",
+ "signature": "Třebsko 10 – Z 1785–1815",
+ "parish": "Třebsko",
+ "records": {
+  "Z": "1785–1815"
+ },
+ "points": [
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1793,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

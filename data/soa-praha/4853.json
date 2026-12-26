@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4853",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4853",
+ "signature": "Čestlice 09, narození, oddaní a zemřelí 1811–1836",
+ "parish": "Čestlice",
+ "records": {
+  "N": "1811–1836",
+  "O": "1811–1836"
+ },
+ "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1819,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1819,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 97,
+   "type": "O",
+   "year": 1812,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

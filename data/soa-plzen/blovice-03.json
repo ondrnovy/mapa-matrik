@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "blovice-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/blovice-03",
+ "signature": "Blovice 03",
+ "parish": "Blovice",
+ "records": {
+  "N": "1721–1755"
+ },
+ "points": [
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1746,
+   "months": "VIII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

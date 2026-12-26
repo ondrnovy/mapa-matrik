@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8425",
+ "url": "https://digi.ceskearchivy.cz/8425",
+ "signature": "Vodňany, okres Strakonice, matrika N 1825–1855, kniha 18",
+ "parish": "Vodňany",
+ "records": {
+  "N": "1825–1855"
+ },
+ "points": [
+  {
+   "scan": 264,
+   "type": "N",
+   "year": 1854,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

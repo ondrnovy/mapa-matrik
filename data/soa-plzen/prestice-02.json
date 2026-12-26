@@ -9,7 +9,7 @@
  "records": {
   "N": "1722–1756",
   "O": "1722–1756",
-  "Z": "1725–1741"
+  "Z": "1725–1749"
  },
  "points": [
   {
@@ -142,9 +142,24 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 334,
+   "type": "O",
+   "year": 1743,
+   "year_to": 1744,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 335,
+   "type": "O",
+   "year": 1744,
+   "months": "V–XI",
+   "by": "pe-pan"
+  },
+  {
    "scan": 336,
    "type": "O",
    "year": 1744,
+   "year_to": 1745,
    "by": "pe-pan"
   },
   {
@@ -153,6 +168,83 @@
    "year": 1745,
    "months": "I",
    "by": "BorgDogCZ"
+  },
+  {
+   "scan": 337,
+   "type": "O",
+   "year": 1745,
+   "months": "V–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 338,
+   "type": "O",
+   "year": 1745,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 339,
+   "type": "O",
+   "year": 1745,
+   "year_to": 1746,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 340,
+   "type": "O",
+   "year": 1746,
+   "months": "IX–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 341,
+   "type": "O",
+   "year": 1746,
+   "year_to": 1747,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 342,
+   "type": "O",
+   "year": 1747,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 343,
+   "type": "O",
+   "year": 1748,
+   "months": "I–VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 344,
+   "type": "O",
+   "year": 1748,
+   "months": "VII–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 345,
+   "type": "O",
+   "year": 1748,
+   "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 346,
+   "type": "O",
+   "year": 1748,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 347,
+   "type": "O",
+   "year": 1749,
+   "months": "II–IX",
+   "by": "pe-pan"
   },
   {
    "scan": 350,
@@ -185,6 +277,13 @@
    "by": "BorgDogCZ"
   },
   {
+   "scan": 375,
+   "type": "N",
+   "year": 1755,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 385,
    "type": "Z",
    "year": 1723,
@@ -205,6 +304,13 @@
    "year": 1729,
    "months": "IV",
    "by": "BorgDogCZ"
+  },
+  {
+   "scan": 415,
+   "type": "Z",
+   "year": 1732,
+   "months": "I",
+   "by": "matriky-index"
   },
   {
    "scan": 423,
@@ -232,6 +338,13 @@
    "type": "Z",
    "year": 1741,
    "by": "schranka"
+  },
+  {
+   "scan": 471,
+   "type": "Z",
+   "year": 1749,
+   "months": "X",
+   "by": "matriky-index"
   }
  ],
  "sources": [

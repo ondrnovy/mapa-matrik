@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6687",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6687",
+ "signature": "Matriky, kniha č. 10871",
+ "parish": "Rudíkov",
+ "records": {
+  "O": "1808–1850"
+ },
+ "points": [
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1850,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

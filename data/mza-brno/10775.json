@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10775",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10775",
+ "signature": "Z Dolní Bojanovice 1850–1939, kniha č. 5243",
+ "parish": "Dolní Bojanovice",
+ "records": {
+  "Z": "1850–1939"
+ },
+ "points": [
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1874,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1874,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1875,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1884,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1889,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1890,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1899,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 145,
+   "type": "Z",
+   "year": 1906,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

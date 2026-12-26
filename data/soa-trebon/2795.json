@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2795",
+ "url": "https://digi.ceskearchivy.cz/2795",
+ "signature": "České Budějovice – sv. Mikuláš, kniha oddaných 1787–1920 pro Mladé, kniha 85",
+ "parish": "České Budějovice",
+ "records": {
+  "O": "1787–1920"
+ },
+ "points": [
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1882,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1920,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

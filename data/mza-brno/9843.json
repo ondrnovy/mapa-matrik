@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9843",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9843",
+ "signature": "Uherský Ostroh – N, O, Z 1741–1767, latinsky, kniha č. 12218",
+ "parish": "Uherský Ostroh –",
+ "records": {
+  "Z": "1741–1767"
+ },
+ "points": [
+  {
+   "scan": 206,
+   "type": "Z",
+   "year": 1764,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

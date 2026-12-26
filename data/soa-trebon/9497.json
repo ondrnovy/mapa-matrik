@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "9497",
+ "url": "https://digi.ceskearchivy.cz/9497",
+ "signature": "České Budějovice – sv. Mikuláš, kniha narozených 1918–1921, kniha 40F",
+ "parish": "České Budějovice",
+ "records": {
+  "N": "1918–1921"
+ },
+ "points": [
+  {
+   "scan": 269,
+   "type": "N",
+   "year": 1920,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

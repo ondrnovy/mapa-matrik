@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5255",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5255",
+ "signature": "N O Z Šardice 1735–1791, kniha č. 5865",
+ "parish": "Šardice",
+ "records": {
+  "N": "1735–1791",
+  "O": "1735–1791",
+  "Z": "1735–1791"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1735,
+   "months": "IV–VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1738,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1738,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1740,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1752,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 146,
+   "type": "O",
+   "year": 1741,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 147,
+   "type": "O",
+   "year": 1743,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 148,
+   "type": "O",
+   "year": 1744,
+   "year_to": 1745,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 151,
+   "type": "O",
+   "year": 1750,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 152,
+   "type": "O",
+   "year": 1750,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 208,
+   "type": "Z",
+   "year": 1741,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 213,
+   "type": "Z",
+   "year": 1745,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

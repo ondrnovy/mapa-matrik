@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2947",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2947",
+ "signature": "Boskovice, kniha oddaných 1848–1869, č. 187",
+ "parish": "Boskovice",
+ "records": {
+  "O": "1848–1869"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1848,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -7,14 +7,28 @@
  "signature": "Bílsko 12 1811-1895",
  "parish": "Bílsko 12",
  "records": {
-  "Z": "1811–1895"
+  "Z": "1811–1895",
+  "N": "1853"
  },
  "points": [
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1853,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1854,
+   "months": "I",
+   "by": "matriky-index"
+  },
   {
    "scan": 189,
    "type": "Z",
    "year": 1882,
-   "months": "XI",
+   "months": "II–XI",
    "by": "pe-pan"
   },
   {

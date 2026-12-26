@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13651",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13651",
+ "signature": "Višňová 19 – N 1859–1892",
+ "parish": "Višňová",
+ "records": {
+  "N": "1859–1892"
+ },
+ "points": [
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1867,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

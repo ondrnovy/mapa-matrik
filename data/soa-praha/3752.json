@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3752",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3752",
+ "signature": "Bakov nad Jizerou 08 – N 1835–1871, město Bakov",
+ "parish": "Bakov nad Jizerou",
+ "records": {
+  "N": "1835–1871"
+ },
+ "points": [
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1852,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

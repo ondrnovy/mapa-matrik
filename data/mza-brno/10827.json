@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10827",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10827",
+ "signature": "Z Milonice 1899–1939, sign. 12843",
+ "parish": "Milonice",
+ "records": {
+  "Z": "1899–1939"
+ },
+ "points": [
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1932,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1932,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

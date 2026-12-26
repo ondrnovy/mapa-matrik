@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klatovy-57",
+ "url": "https://www.portafontium.eu/register/soap-pn/klatovy-57",
+ "signature": "Klatovy 57",
+ "parish": "Klatovy",
+ "records": {
+  "O": "1648–1748"
+ },
+ "points": [
+  {
+   "scan": 103,
+   "type": "O",
+   "year": 1735,
+   "year_to": 1740,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1735,
+   "year_to": 1740,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 111,
+   "type": "O",
+   "year": 1741,
+   "year_to": 1749,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

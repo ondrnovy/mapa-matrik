@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8650b2-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8650b2-f13c-102f-8255-0050568c0263",
+ "signature": "M I 33",
+ "parish": "Místek",
+ "records": {
+  "N": "1784–1851"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1791,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1815,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}

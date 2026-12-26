@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12855",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12855",
+ "signature": "Šlapánov 7, kniha narozených fary Šlapánov 1800–1856",
+ "parish": "Šlapánov",
+ "records": {
+  "N": "1800–1856"
+ },
+ "points": [
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1842,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1843,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1851,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-26"
+  }
+ ]
+}
