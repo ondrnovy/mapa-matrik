@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "89e725fd-c3ca-4ad0-ad2d-c3a13646dfc0",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/89e725fd-c3ca-4ad0-ad2d-c3a13646dfc0",
+ "signature": "8327",
+ "parish": "Krucemburk",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Ransko"
+ ],
+ "records": {
+  "N": "1784–1837",
+  "O": "1785–1846",
+  "Z": "1784–1936"
+ },
+ "scans": 185,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1845,
+   "year_to": 1846,
+   "page": "168",
+   "place": "Ransko",
+   "by": "VitZak"
+  },
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1842,
+   "months": "VII–XI",
+   "page": "228",
+   "place": "Ransko",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-26"
+  }
+ ]
+}

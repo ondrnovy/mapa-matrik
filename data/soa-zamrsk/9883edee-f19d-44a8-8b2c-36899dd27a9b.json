@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "9883edee-f19d-44a8-8b2c-36899dd27a9b",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/9883edee-f19d-44a8-8b2c-36899dd27a9b",
+ "signature": "9942",
+ "parish": "Krucemburk",
+ "places": [
+  "Krucemburk"
+ ],
+ "place_codes": {
+  "Krucemburk": 76627
+ },
+ "records": {
+  "O": "1885–1948"
+ },
+ "scans": 163,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1894,
+   "months": "VI–X",
+   "page": "17",
+   "place": "Krucemburk",
+   "by": "VitZak"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1915,
+   "year_to": 1916,
+   "page": "62",
+   "place": "Krucemburk",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-26"
+  }
+ ]
+}

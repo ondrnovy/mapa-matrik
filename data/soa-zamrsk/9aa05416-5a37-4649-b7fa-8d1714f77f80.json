@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "9aa05416-5a37-4649-b7fa-8d1714f77f80",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/9aa05416-5a37-4649-b7fa-8d1714f77f80",
+ "signature": "R 13-3",
+ "parish": "Krouna (evangelická)",
+ "district": "Chrudim",
+ "places": [
+  "Krouna",
+  "Miřetín",
+  "Rychnov",
+  "Kladno",
+  "Františky",
+  "Pustá Kamenice",
+  "Česká Rybná",
+  "Čachnov",
+  "Hlinsko",
+  "Otradov",
+  "Oldřiš"
+ ],
+ "place_codes": {
+  "Krouna": 75078,
+  "Miřetín": 95940,
+  "Rychnov": 144088,
+  "Kladno": 65269,
+  "Františky": 34703,
+  "Česká Rybná": 21661,
+  "Čachnov": 18171,
+  "Hlinsko": 409944,
+  "Otradov": 116629,
+  "Oldřiš": 110078
+ },
+ "records": {
+  "N": "1823–1838"
+ },
+ "scans": 266,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1831,
+   "months": "III",
+   "page": "96",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-26"
+  }
+ ]
+}

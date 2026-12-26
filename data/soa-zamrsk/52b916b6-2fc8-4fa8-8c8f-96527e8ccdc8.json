@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "52b916b6-2fc8-4fa8-8c8f-96527e8ccdc8",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/52b916b6-2fc8-4fa8-8c8f-96527e8ccdc8",
+ "signature": "711",
+ "parish": "Krucemburk",
+ "places": [
+  "Nové Ransko",
+  "Staré Ransko"
+ ],
+ "place_codes": {
+  "Nové Ransko": 195634,
+  "Staré Ransko": 154636
+ },
+ "records": {
+  "N": "1837–1856"
+ },
+ "scans": 197,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1843,
+   "months": "VI",
+   "page": "71",
+   "place": "Ransko",
+   "by": "VitZak"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1846,
+   "months": "I–II",
+   "page": "102",
+   "place": "Ransko",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-26"
+  }
+ ]
+}
