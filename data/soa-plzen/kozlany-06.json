@@ -53,9 +53,90 @@
   {
    "by": "schranka",
    "date": "2026-12-21"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-26"
   }
  ],
  "points": [
+  {
+   "type": "N",
+   "year": 1801,
+   "months": "V–VIII",
+   "note": "levá strana prázdná, začátek knihy narozených",
+   "scan": 3,
+   "by": "ondrnovy"
+  },
+  {
+   "type": "N",
+   "year": 1801,
+   "year_to": 1802,
+   "months": "IX 1801 – II 1802",
+   "scan": 4,
+   "by": "ondrnovy"
+  },
+  {
+   "type": "N",
+   "year": 1802,
+   "months": "I–IX",
+   "scan": 5,
+   "by": "ondrnovy"
+  },
+  {
+   "type": "N",
+   "year": 1802,
+   "year_to": 1803,
+   "months": "X 1802 – VI 1803",
+   "scan": 6,
+   "by": "ondrnovy"
+  },
+  {
+   "type": "N",
+   "year": 1803,
+   "months": "VI–XII",
+   "scan": 7,
+   "by": "ondrnovy"
+  },
+  {
+   "type": "N",
+   "year": 1804,
+   "months": "I–IX",
+   "scan": 8,
+   "by": "ondrnovy"
+  },
+  {
+   "type": "N",
+   "year": 1804,
+   "year_to": 1805,
+   "months": "X 1804 – V 1805",
+   "scan": 9,
+   "by": "ondrnovy"
+  },
+  {
+   "type": "N",
+   "year": 1805,
+   "year_to": 1806,
+   "months": "V 1805 – I 1806",
+   "note": "levá strana s nalepeným listem",
+   "scan": 10,
+   "by": "ondrnovy"
+  },
+  {
+   "type": "N",
+   "year": 1806,
+   "months": "II–X",
+   "scan": 11,
+   "by": "ondrnovy"
+  },
+  {
+   "type": "N",
+   "year": 1806,
+   "year_to": 1807,
+   "months": "XI 1806 – V 1807",
+   "scan": 12,
+   "by": "ondrnovy"
+  },
   {
    "scan": 13,
    "type": "N",
@@ -110,6 +191,30 @@
    "type": "N",
    "year": 1816,
    "page": "62",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1816,
+   "months": "V – VI",
+   "page": "64–65",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1816,
+   "months": "VI – VIII",
+   "page": "66–67",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1816,
+   "months": "VIII – IX",
+   "page": "68–69",
    "by": "ondrnovy"
   },
   {
@@ -213,6 +318,16 @@
    "by": "kosarlukascz"
   },
   {
+   "type": "O",
+   "year": 1801,
+   "year_to": 1802,
+   "months": "II 1801 – VI 1802",
+   "page": "177",
+   "note": "začátek oddílu oddaných, levá strana prázdná",
+   "scan": 91,
+   "by": "ondrnovy"
+  },
+  {
    "scan": 92,
    "type": "O",
    "year": 1802,
@@ -301,6 +416,14 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 126,
+   "type": "Z",
+   "year": 1806,
+   "year_to": 1807,
+   "place": "Kožlany",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 131,
    "type": "Z",
    "year": 1812,
@@ -331,10 +454,37 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 141,
+   "type": "Z",
+   "year": 1819,
+   "year_to": 1820,
+   "months": "IX 1819 – X 1820",
+   "page": "274–275",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 142,
    "type": "Z",
    "year": 1821,
    "page": "276",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 142,
+   "type": "Z",
+   "year": 1820,
+   "year_to": 1821,
+   "months": "XII 1820 – VII 1821",
+   "page": "276–277",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 143,
+   "type": "Z",
+   "year": 1821,
+   "year_to": 1822,
+   "months": "VII 1821 – X 1822",
+   "page": "278–279",
    "by": "ondrnovy"
   },
   {
@@ -347,6 +497,15 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 144,
+   "type": "Z",
+   "year": 1822,
+   "year_to": 1824,
+   "months": "XI 1822 – II 1824",
+   "page": "280–281",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 145,
    "type": "Z",
    "year": 1824,
@@ -355,10 +514,36 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 145,
+   "type": "Z",
+   "year": 1824,
+   "months": "III – XII",
+   "page": "282–283",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 146,
    "type": "Z",
    "year": 1825,
    "page": "284",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 146,
+   "type": "Z",
+   "year": 1824,
+   "year_to": 1825,
+   "months": "XII 1824 – IX 1825",
+   "page": "284–285",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1825,
+   "year_to": 1826,
+   "months": "IX 1825 – VI 1826",
+   "page": "286–287",
    "by": "ondrnovy"
   },
   {
@@ -370,10 +555,54 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 148,
+   "type": "Z",
+   "year": 1826,
+   "year_to": 1827,
+   "months": "VI 1826 – I 1827",
+   "page": "288–289",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 149,
+   "type": "Z",
+   "year": 1827,
+   "months": "I – XII",
+   "page": "290–291",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 150,
    "type": "Z",
    "year": 1828,
    "page": "292",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1827,
+   "year_to": 1828,
+   "months": "XII 1827 – VI 1828",
+   "page": "292–293",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 151,
+   "type": "Z",
+   "year": 1828,
+   "year_to": 1829,
+   "months": "VI 1828 – V 1829",
+   "page": "294–295",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 152,
+   "type": "Z",
+   "year": 1829,
+   "year_to": 1830,
+   "months": "V 1829 – VI 1830",
+   "page": "296–297",
    "by": "ondrnovy"
   },
   {

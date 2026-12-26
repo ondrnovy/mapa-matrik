@@ -1,0 +1,74 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "radnice-ro-22",
+ "url": "https://www.portafontium.eu/register/soap-pn/radnice-ro-22",
+ "signature": "Radnice (RO) 22",
+ "parish": "Radnice (RO)",
+ "district": "Rokycany",
+ "places": [
+  "Radnice",
+  "Chomle",
+  "Kamenec",
+  "Lhotka u Radnic",
+  "Mostiště",
+  "Němčovice",
+  "Přívětice",
+  "Skomelno",
+  "Újezd u Svatého Kříže"
+ ],
+ "place_codes": {
+  "Radnice": 138100,
+  "Chomle": 177580,
+  "Kamenec": 62405,
+  "Lhotka u Radnic": 81361,
+  "Mostiště": 39462,
+  "Němčovice": 103080,
+  "Přívětice": 136352,
+  "Skomelno": 138118,
+  "Újezd u Svatého Kříže": 138126
+ },
+ "records": {
+  "iN": "1790–1821",
+  "iO": "1790–1821",
+  "iZ": "1790–1821"
+ },
+ "scans": 78,
+ "language": "němčina, čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "type": "iN",
+   "letters": "W",
+   "note": "konec indexu narozených",
+   "scan": 30,
+   "by": "ondrnovy"
+  },
+  {
+   "type": "iO",
+   "letters": "E",
+   "note": "index oddaných po písmenech ženicha, 1 písmeno na stranu",
+   "scan": 37,
+   "by": "ondrnovy"
+  },
+  {
+   "type": "iO",
+   "letters": "K",
+   "scan": 42,
+   "by": "ondrnovy"
+  },
+  {
+   "type": "iO",
+   "letters": "N",
+   "scan": 45,
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-26"
+  }
+ ]
+}

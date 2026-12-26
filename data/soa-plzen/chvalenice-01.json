@@ -39,6 +39,12 @@
    "by": "ochaloup"
   },
   {
+   "scan": 6,
+   "type": "N",
+   "year": 1717,
+   "by": "ondrnovy"
+  },
+  {
    "scan": 7,
    "type": "N",
    "year": 1717,
@@ -102,11 +108,24 @@
    "by": "ochaloup"
   },
   {
+   "scan": 14,
+   "type": "N",
+   "year": 1718,
+   "place": "Nezvěstice",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 15,
    "type": "N",
    "year": 1718,
    "months": "IX–X",
    "by": "ochaloup"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1718,
+   "by": "ondrnovy"
   },
   {
    "scan": 16,
@@ -305,6 +324,13 @@
    "by": "ochaloup"
   },
   {
+   "scan": 42,
+   "type": "N",
+   "year": 1721,
+   "place": "Nezvěstice",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 43,
    "type": "N",
    "year": 1721,
@@ -317,6 +343,13 @@
    "year": 1721,
    "months": "VI–VII",
    "by": "ochaloup"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1721,
+   "place": "Šťáhlavice",
+   "by": "ondrnovy"
   },
   {
    "scan": 45,
@@ -592,6 +625,12 @@
    "by": "ochaloup"
   },
   {
+   "scan": 81,
+   "type": "N",
+   "year": 1724,
+   "by": "ondrnovy"
+  },
+  {
    "scan": 82,
    "type": "N",
    "year": 1724,
@@ -625,6 +664,13 @@
    "year": 1725,
    "months": "II–III",
    "by": "ochaloup"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1725,
+   "place": "Nezvěstice",
+   "by": "ondrnovy"
   },
   {
    "scan": 87,
@@ -760,6 +806,12 @@
    "by": "ochaloup"
   },
   {
+   "scan": 105,
+   "type": "N",
+   "year": 1727,
+   "by": "ondrnovy"
+  },
+  {
    "scan": 106,
    "type": "N",
    "year": 1727,
@@ -774,6 +826,13 @@
    "by": "ochaloup"
   },
   {
+   "scan": 107,
+   "type": "N",
+   "year": 1727,
+   "place": "Nezvěstice",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 108,
    "type": "N",
    "year": 1727,
@@ -786,6 +845,13 @@
    "year": 1727,
    "months": "VII–VIII",
    "by": "ochaloup"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1727,
+   "place": "Želčany",
+   "by": "ondrnovy"
   },
   {
    "scan": 110,
@@ -1346,6 +1412,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-21"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-26"
   }
  ],
  "notes": [
@@ -1381,5 +1451,15 @@
   "Žákava",
   "Želčany"
  ],
+ "place_codes": {
+  "Chválenice": 54950,
+  "Chouzovy": 54941,
+  "Losiná": 86843,
+  "Nebílovský Borek": 24040,
+  "Nezbavětice": 163139,
+  "Nezvěstice": 104477,
+  "Šťáhlavice": 163147,
+  "Želčany": 54968
+ },
  "scans": 170
 }
