@@ -8,7 +8,7 @@
  "parish": "Sbírka matrik Východočeského kraje",
  "records": {
   "O": "1811",
-  "N": "1794"
+  "N": "1794–1795"
  },
  "points": [
   {
@@ -22,12 +22,22 @@
    "type": "N",
    "year": 1794,
    "by": "schranka"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1795,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-26"
   }
  ],
  "scans": 46
