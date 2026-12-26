@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "388730",
+ "url": "https://digi.ceskearchivy.cz/388730",
+ "signature": "Kostelní Vydří 9",
+ "parish": "Kostelní Vydří",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Kostelní Vydří"
+ ],
+ "place_codes": {
+  "Kostelní Vydří": 70556
+ },
+ "records": {
+  "iO": "1790–1818"
+ },
+ "points": [
+  {
+   "scan": 19,
+   "type": "iO",
+   "letters": "S",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
+  }
+ ]
+}

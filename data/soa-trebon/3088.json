@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3088",
+ "url": "https://digi.ceskearchivy.cz/3088",
+ "signature": "Dačice 3",
+ "places": [
+  "Dačice",
+  "Budíškovice",
+  "Hradišťko",
+  "Chlumec",
+  "Bílkov"
+ ],
+ "place_codes": {
+  "Budíškovice": 15458,
+  "Hradišťko": 51772,
+  "Chlumec": 51781,
+  "Bílkov": 4375
+ },
+ "records": {
+  "N": "1725–1744"
+ },
+ "language": "latina",
+ "order": "chronological",
+ "index": {
+  "volume": "soa-trebon/3104"
+ },
+ "parish": "Dačice",
+ "district": "Jindřichův Hradec",
+ "points": [
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1735,
+   "months": "XI–XII",
+   "page": "154–155",
+   "by": "xerus"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1736,
+   "months": "III–IV",
+   "page": "160–161",
+   "by": "xerus"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1737,
+   "months": "V–VII",
+   "page": "176–177",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
+  }
+ ]
+}

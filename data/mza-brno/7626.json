@@ -4,10 +4,10 @@
  "portal": "actapublica",
  "portal_id": "7626",
  "url": "https://www.mza.cz/actapublica/matrika/detail/7626",
- "signature": "Matrika, MZA Acta Publica detail 7626",
- "parish": "Matrika",
+ "signature": "6674",
+ "parish": "Luka nad Jihlavou",
  "records": {
-  "O": "1893"
+  "O": "1854–1905"
  },
  "points": [
   {
@@ -16,12 +16,38 @@
    "year": 1893,
    "months": "VI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 251,
+   "type": "O",
+   "year": 1869,
+   "year_to": 1870,
+   "page": "518–519",
+   "place": "Otín",
+   "note": "Otín a Loudilka",
+   "by": "xerus"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
   }
- ]
+ ],
+ "places": [
+  "Luka nad Jihlavou",
+  "Otín",
+  "Loudilka"
+ ],
+ "place_codes": {
+  "Luka nad Jihlavou": 88706,
+  "Otín": 88714
+ },
+ "district": "Jihlava",
+ "scans": 260,
+ "order": "by_village"
 }

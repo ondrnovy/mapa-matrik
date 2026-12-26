@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4878",
+ "url": "https://digi.ceskearchivy.cz/4878",
+ "signature": "Kostelní Vydří 1",
+ "parish": "Kostelní Vydří",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Kostelní Vydří",
+  "Prostřední Vydří",
+  "Řečice",
+  "Velký Pěčín"
+ ],
+ "place_codes": {
+  "Kostelní Vydří": 70556,
+  "Prostřední Vydří": 70564,
+  "Řečice": 144819,
+  "Velký Pěčín": 179698
+ },
+ "records": {
+  "N": "1754–1790"
+ },
+ "scans": 54,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1768,
+   "note": "od II.",
+   "by": "xerus"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1771,
+   "note": "do IX.",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
+  }
+ ]
+}

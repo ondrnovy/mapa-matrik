@@ -1,0 +1,152 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3879",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3879",
+ "signature": "1117",
+ "records": {
+  "O": "1800–1847"
+ },
+ "order": "by_village",
+ "places": [
+  "Deblín",
+  "Úsuší",
+  "Čížky",
+  "Braníškov",
+  "Heroltice",
+  "Kuřimská Nová Ves",
+  "Nelepeč",
+  "Pejškov",
+  "Žernůvka",
+  "Blahoňov",
+  "Jestřabí",
+  "Prosatín"
+ ],
+ "place_codes": {
+  "Deblín": 24856,
+  "Úsuší": 175463,
+  "Čížky": 175455,
+  "Braníškov": 9342,
+  "Heroltice": 38415,
+  "Kuřimská Nová Ves": 77682,
+  "Nelepeč": 102814,
+  "Pejškov": 118842,
+  "Žernůvka": 102822,
+  "Blahoňov": 4944,
+  "Prosatín": 4952
+ },
+ "sections": [
+  {
+   "scans": "1–95",
+   "type": "O",
+   "place": "Deblín"
+  },
+  {
+   "scans": "96–109",
+   "type": "O",
+   "place": "Úsuší"
+  },
+  {
+   "scans": "109–117",
+   "type": "O",
+   "place": "Čížky"
+  },
+  {
+   "scans": "118–133",
+   "type": "O",
+   "place": "Braníškov"
+  },
+  {
+   "scans": "134–153",
+   "type": "O",
+   "place": "Heroltice"
+  },
+  {
+   "scans": "154–172",
+   "type": "O",
+   "place": "Kuřimská Nová Ves"
+  },
+  {
+   "scans": "173–181",
+   "type": "O",
+   "place": "Nelepeč"
+  },
+  {
+   "scans": "182–197",
+   "type": "O",
+   "place": "Pejškov"
+  },
+  {
+   "scans": "198–207",
+   "type": "O",
+   "place": "Žernůvka"
+  },
+  {
+   "scans": "208–212",
+   "type": "O",
+   "place": "Blahoňov"
+  },
+  {
+   "scans": "213–230",
+   "type": "O",
+   "place": "Jestřabí"
+  },
+  {
+   "scans": "230–241",
+   "type": "O",
+   "place": "Prosatín"
+  }
+ ],
+ "parish": "Deblín",
+ "district": "Brno-venkov",
+ "points": [
+  {
+   "scan": 157,
+   "type": "O",
+   "year": 1819,
+   "year_to": 1822,
+   "page": "124–125",
+   "place": "Kuřimská Nová Ves",
+   "by": "xerus"
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1828,
+   "page": "130–131",
+   "place": "Kuřimská Nová Ves",
+   "by": "xerus"
+  },
+  {
+   "scan": 169,
+   "type": "O",
+   "year": 1842,
+   "page": "148–149",
+   "place": "Kuřimská Nová Ves",
+   "by": "xerus"
+  },
+  {
+   "scan": 170,
+   "type": "O",
+   "year": 1842,
+   "year_to": 1843,
+   "place": "Kuřimská Nová Ves",
+   "by": "xerus"
+  },
+  {
+   "scan": 171,
+   "type": "O",
+   "year": 1843,
+   "year_to": 1845,
+   "place": "Kuřimská Nová Ves",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
+  }
+ ]
+}

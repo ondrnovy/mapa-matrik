@@ -15,12 +15,55 @@
    "type": "N",
    "year": 1853,
    "by": "schranka"
+  },
+  {
+   "scan": 191,
+   "type": "N",
+   "year": 1846,
+   "page": "1",
+   "place": "Kuřimská Nová Ves",
+   "note": "vpravo, začátek oddílu, vlevo konec Heroltic (1877)",
+   "by": "xerus"
+  },
+  {
+   "scan": 192,
+   "type": "N",
+   "year": 1846,
+   "year_to": 1847,
+   "page": "2–3",
+   "place": "Kuřimská Nová Ves",
+   "by": "xerus"
+  },
+  {
+   "scan": 193,
+   "type": "N",
+   "year": 1847,
+   "year_to": 1848,
+   "page": "4–5",
+   "place": "Kuřimská Nová Ves",
+   "by": "xerus"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-11-13"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
   }
- ]
+ ],
+ "places": [
+  "Úsuší",
+  "Heroltice",
+  "Kuřimská Nová Ves"
+ ],
+ "place_codes": {
+  "Úsuší": 175463,
+  "Heroltice": 38415,
+  "Kuřimská Nová Ves": 77682
+ },
+ "district": "Brno-venkov",
+ "order": "by_village"
 }

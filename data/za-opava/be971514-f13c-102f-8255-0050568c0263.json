@@ -17,13 +17,48 @@
   ]
  },
  "records": {
-  "O": "1785–1872"
+  "N": "1785–1872",
+  "O": "1785–1872",
+  "Z": "1785–1872"
  },
  "points": [
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1810,
+   "page": "28–29",
+   "place": "Vojnovice (Libavá)",
+   "by": "xerus"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1810,
+   "page": "10–11",
+   "place": "Vojnovice (Libavá)",
+   "by": "xerus"
+  },
+  {
+   "scan": 96,
+   "type": "O",
+   "year": 1835,
+   "year_to": 1836,
+   "page": "36–37",
+   "place": "Vojnovice (Libavá)",
+   "by": "xerus"
+  },
   {
    "scan": 97,
    "type": "O",
    "year": 1838,
+   "by": "xerus"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1837,
+   "page": "42–43",
+   "place": "Vojnovice (Libavá)",
    "by": "xerus"
   }
  ],
@@ -35,6 +70,14 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
   }
+ ],
+ "scans": 156,
+ "notes": [
+  "Narození, oddaní i zemřelí mají vlastní stránkování."
  ]
 }

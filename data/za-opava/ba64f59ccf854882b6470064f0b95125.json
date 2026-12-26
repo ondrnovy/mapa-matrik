@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "ba64f59ccf854882b6470064f0b95125",
+ "url": "https://digi.archives.cz/da/permalink?xid=ba64f59ccf854882b6470064f0b95125",
+ "kind": "land_book",
+ "signature": "NAD 1547, inv. č. 304, sign. 18270",
+ "years": "1715–1799",
+ "scans": 502,
+ "places": [
+  "Moravská Huzová",
+  "Dědinka",
+  "Benátky"
+ ],
+ "place_codes": {
+  "Moravská Huzová": 98752
+ },
+ "language": "čeština, němčina",
+ "notes": [
+  "Rejstřík po gruntech sn. 4–16. Benátky listy 537–601."
+ ],
+ "parish": "Velkostatek Šternberk",
+ "district": "Olomouc",
+ "points": [
+  {
+   "scan": 14,
+   "place": "Benátky",
+   "note": "vpravo, rejstřík po gruntech",
+   "by": "xerus"
+  },
+  {
+   "scan": 369,
+   "page": "fol. 467",
+   "by": "xerus"
+  },
+  {
+   "scan": 417,
+   "page": "fol. 538",
+   "place": "Benátky",
+   "by": "xerus"
+  },
+  {
+   "scan": 418,
+   "page": "fol. 539",
+   "place": "Benátky",
+   "by": "xerus"
+  },
+  {
+   "scan": 419,
+   "page": "fol. 540",
+   "place": "Benátky",
+   "by": "xerus"
+  },
+  {
+   "scan": 420,
+   "page": "fol. 541",
+   "place": "Benátky",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
+  }
+ ]
+}

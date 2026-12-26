@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be970e66-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be970e66-f13c-102f-8255-0050568c0263",
+ "signature": "Bu XII 3",
+ "parish": "Staré Oldřůvky",
+ "district": "Opava",
+ "places": [
+  "Staré Oldřůvky"
+ ],
+ "place_codes": {
+  "Staré Oldřůvky": 154628
+ },
+ "records": {
+  "Z": "1784–1889"
+ },
+ "scans": 102,
+ "language": "němčina",
+ "points": [
+  {
+   "scan": 1,
+   "type": "Z",
+   "year": 1784,
+   "page": "fol. 1",
+   "place": "Staré Oldřůvky",
+   "by": "xerus"
+  },
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1785,
+   "year_to": 1787,
+   "page": "fol. 2",
+   "place": "Staré Oldřůvky",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
+  }
+ ]
+}

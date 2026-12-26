@@ -1,0 +1,101 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "9672",
+ "url": "https://digi.ceskearchivy.cz/9672",
+ "signature": "Dačice 9B",
+ "places": [
+  "Chlumec"
+ ],
+ "place_codes": {
+  "Chlumec": 51781
+ },
+ "records": {
+  "N": "1789–1914",
+  "O": "1789–1914",
+  "Z": "1789–1914"
+ },
+ "order": "mixed",
+ "sections": [
+  {
+   "scans": "2–39",
+   "type": "O",
+   "place": "Chlumec"
+  },
+  {
+   "scans": "40–55",
+   "type": "N",
+   "place": "Chlumec",
+   "years": "1898–1914"
+  },
+  {
+   "scans": "56–116",
+   "type": "N",
+   "place": "Chlumec",
+   "years": "1790–1897"
+  },
+  {
+   "scans": "117–146",
+   "type": "Z",
+   "place": "Chlumec"
+  }
+ ],
+ "parish": "Dačice",
+ "district": "Jindřichův Hradec",
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1808,
+   "year_to": 1814,
+   "months": "VII–VI",
+   "page": "5–6",
+   "place": "Chlumec",
+   "by": "xerus"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1790,
+   "page": "fol. 60",
+   "place": "Chlumec",
+   "note": "začátek narozených",
+   "by": "xerus"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1790,
+   "year_to": 1791,
+   "months": "V–II",
+   "place": "Chlumec",
+   "by": "xerus"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1791,
+   "year_to": 1792,
+   "months": "VI–III",
+   "place": "Chlumec",
+   "by": "xerus"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1792,
+   "year_to": 1793,
+   "months": "VII–III",
+   "page": "fol. 63",
+   "place": "Chlumec",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
+  }
+ ]
+}

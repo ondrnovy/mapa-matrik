@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be93b7ac-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be93b7ac-f13c-102f-8255-0050568c0263",
+ "signature": "Št IV 16",
+ "places": [
+  "Hnojice",
+  "Moravská Huzová",
+  "Žerotín",
+  "Krnov",
+  "Liboš",
+  "Benátky",
+  "Jílkov"
+ ],
+ "place_codes": {
+  "Hnojice": 40169,
+  "Moravská Huzová": 98752,
+  "Žerotín": 196622,
+  "Liboš": 83275
+ },
+ "records": {
+  "Z": "1784–1843"
+ },
+ "scans": 359,
+ "language": "němčina",
+ "order": "by_village",
+ "notes": [
+  "Zápis jde přes obě strany. Hnojice fol. 1–167, Moravská Huzová fol. 168–213, Žerotín fol. 238–277, Krnov fol. 278–300, Liboš fol. 301–350, Benátky fol. 351–360, Jílkov fol. 362–380."
+ ],
+ "parish": "Hnojice",
+ "district": "Olomouc",
+ "points": [
+  {
+   "scan": 331,
+   "type": "Z",
+   "year": 1790,
+   "year_to": 1793,
+   "page": "fol. 352",
+   "place": "Benátky",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
+  }
+ ]
+}

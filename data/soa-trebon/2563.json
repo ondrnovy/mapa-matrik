@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2563",
+ "url": "https://digi.ceskearchivy.cz/2563",
+ "signature": "Cizkrajov 19",
+ "parish": "Cizkrajov",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Cizkrajov"
+ ],
+ "place_codes": {
+  "Cizkrajov": 17868
+ },
+ "records": {
+  "iO": "1784–1825"
+ },
+ "points": [
+  {
+   "scan": 20,
+   "type": "iO",
+   "letters": "M",
+   "by": "xerus"
+  },
+  {
+   "scan": 22,
+   "type": "iO",
+   "letters": "S",
+   "note": "vpravo, začátek písmene",
+   "by": "xerus"
+  },
+  {
+   "scan": 23,
+   "type": "iO",
+   "year": 1795,
+   "year_to": 1811,
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
+   "scan": 24,
+   "type": "iO",
+   "year": 1812,
+   "year_to": 1825,
+   "letters": "S",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
+  }
+ ]
+}

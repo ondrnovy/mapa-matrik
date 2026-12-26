@@ -14,8 +14,9 @@
   "Borek": 7536
  },
  "records": {
-  "Z": "1789–1925",
-  "O": "1794"
+  "N": "1789–1925",
+  "O": "1789–1925",
+  "Z": "1789–1925"
  },
  "points": [
   {
@@ -68,9 +69,53 @@
    "by": "xerus"
   },
   {
+   "scan": 65,
+   "type": "N",
+   "year": 1868,
+   "year_to": 1869,
+   "page": "110–111",
+   "place": "Borek",
+   "by": "xerus"
+  },
+  {
    "scan": 88,
    "type": "Z",
    "year": 1791,
+   "by": "xerus"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1792,
+   "page": "fol. 91v–92",
+   "place": "Borek",
+   "note": "od X.",
+   "by": "xerus"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1806,
+   "year_to": 1809,
+   "page": "fol. 95–96",
+   "place": "Borek",
+   "by": "xerus"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1811,
+   "page": "fol. 97–98",
+   "place": "Borek",
+   "by": "xerus"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1814,
+   "year_to": 1818,
+   "page": "fol. 99–100",
+   "place": "Borek",
    "by": "xerus"
   }
  ],
@@ -86,6 +131,11 @@
   {
    "by": "xerus",
    "date": "2026-12-25"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
   }
- ]
+ ],
+ "scans": 129
 }

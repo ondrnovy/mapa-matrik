@@ -15,13 +15,98 @@
    "type": "N",
    "year": 1850,
    "by": "schranka"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1853,
+   "year_to": 1854,
+   "page": "144–145",
+   "place": "Horní Loučky",
+   "by": "xerus"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1855,
+   "year_to": 1856,
+   "page": "148–149",
+   "place": "Horní Loučky",
+   "by": "xerus"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-18"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
   }
  ],
- "scans": 209
+ "scans": 209,
+ "places": [
+  "Dolní Loučky",
+  "Střemchoví",
+  "Horní Loučky",
+  "Jilmoví",
+  "Boudy",
+  "Újezd",
+  "Řikonín",
+  "Tišnovská Nová Ves"
+ ],
+ "place_codes": {
+  "Dolní Loučky": 29661,
+  "Střemchoví": 29670,
+  "Horní Loučky": 43419,
+  "Jilmoví": 119342,
+  "Boudy": 412961,
+  "Řikonín": 145572,
+  "Tišnovská Nová Ves": 167533
+ },
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "1–84",
+   "type": "N",
+   "place": "Dolní Loučky"
+  },
+  {
+   "scans": "85–93",
+   "type": "N",
+   "place": "Střemchoví"
+  },
+  {
+   "scans": "94–122",
+   "type": "N",
+   "place": "Horní Loučky"
+  },
+  {
+   "scans": "123–136",
+   "type": "N",
+   "place": "Jilmoví"
+  },
+  {
+   "scans": "137–148",
+   "type": "N",
+   "place": "Boudy"
+  },
+  {
+   "scans": "149–165",
+   "type": "N",
+   "place": "Újezd"
+  },
+  {
+   "scans": "165–181",
+   "type": "N",
+   "place": "Řikonín"
+  },
+  {
+   "scans": "182–209",
+   "type": "N",
+   "place": "Tišnovská Nová Ves"
+  }
+ ],
+ "district": "Brno-venkov"
 }

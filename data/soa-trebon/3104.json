@@ -11,19 +11,95 @@
   "Dačice"
  ],
  "records": {
-  "N": "1757–1765"
+  "iN": "1735–1796"
  },
  "points": [
   {
    "scan": 30,
    "year": 1757,
    "year_to": 1765,
-   "by": "xerus"
+   "by": "xerus",
+   "type": "iN"
   },
   {
    "scan": 31,
    "year": 1765,
    "year_to": 1774,
+   "by": "xerus",
+   "type": "iN"
+  },
+  {
+   "scan": 35,
+   "type": "iN",
+   "year": 1735,
+   "year_to": 1741,
+   "letters": "M",
+   "by": "xerus"
+  },
+  {
+   "scan": 36,
+   "type": "iN",
+   "year": 1741,
+   "year_to": 1753,
+   "letters": "M",
+   "by": "xerus"
+  },
+  {
+   "scan": 41,
+   "type": "iN",
+   "year": 1742,
+   "year_to": 1754,
+   "letters": "N",
+   "by": "xerus"
+  },
+  {
+   "scan": 42,
+   "type": "iN",
+   "year": 1754,
+   "year_to": 1778,
+   "months": "VIII–IV",
+   "letters": "N",
+   "by": "xerus"
+  },
+  {
+   "scan": 55,
+   "type": "iN",
+   "year": 1792,
+   "year_to": 1796,
+   "letters": "K",
+   "note": "konec písmene",
+   "by": "xerus"
+  },
+  {
+   "scan": 58,
+   "type": "iN",
+   "year": 1735,
+   "year_to": 1737,
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
+   "scan": 59,
+   "type": "iN",
+   "year": 1737,
+   "year_to": 1743,
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
+   "scan": 60,
+   "type": "iN",
+   "year": 1743,
+   "year_to": 1749,
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
+   "scan": 61,
+   "type": "iN",
+   "year": 1750,
+   "year_to": 1757,
+   "letters": "S",
    "by": "xerus"
   }
  ],
@@ -31,6 +107,10 @@
   {
    "by": "xerus",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
   }
  ]
 }

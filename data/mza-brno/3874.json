@@ -1,0 +1,159 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3874",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3874",
+ "signature": "1105",
+ "records": {
+  "N": "1784–1795"
+ },
+ "order": "by_village",
+ "places": [
+  "Deblín",
+  "Žernůvka",
+  "Čížky",
+  "Maršov",
+  "Nelepeč",
+  "Úsuší",
+  "Braníškov",
+  "Pejškov",
+  "Heroltice",
+  "Holasice",
+  "Prosatín",
+  "Blahoňov",
+  "Jestřabí",
+  "Kuřimská Nová Ves",
+  "Lažánky",
+  "Šmelcovna"
+ ],
+ "place_codes": {
+  "Deblín": 24856,
+  "Žernůvka": 102822,
+  "Čížky": 175455,
+  "Maršov": 91944,
+  "Nelepeč": 102814,
+  "Úsuší": 175463,
+  "Braníškov": 9342,
+  "Pejškov": 118842,
+  "Heroltice": 38415,
+  "Holasice": 79464,
+  "Prosatín": 4952,
+  "Blahoňov": 4944,
+  "Kuřimská Nová Ves": 77682,
+  "Lažánky": 79472
+ },
+ "sections": [
+  {
+   "scans": "11–23",
+   "type": "N",
+   "place": "Deblín"
+  },
+  {
+   "scans": "23–25",
+   "type": "N",
+   "place": "Žernůvka"
+  },
+  {
+   "scans": "26–28",
+   "type": "N",
+   "place": "Čížky"
+  },
+  {
+   "scans": "29–30",
+   "type": "N",
+   "place": "Maršov"
+  },
+  {
+   "scans": "31–33",
+   "type": "N",
+   "place": "Nelepeč"
+  },
+  {
+   "scans": "34–36",
+   "type": "N",
+   "place": "Úsuší"
+  },
+  {
+   "scans": "37–41",
+   "type": "N",
+   "place": "Braníškov"
+  },
+  {
+   "scans": "42–45",
+   "type": "N",
+   "place": "Pejškov"
+  },
+  {
+   "scans": "46–52",
+   "type": "N",
+   "place": "Heroltice"
+  },
+  {
+   "scans": "53",
+   "type": "N",
+   "place": "Holasice"
+  },
+  {
+   "scans": "54–55",
+   "type": "N",
+   "place": "Prosatín"
+  },
+  {
+   "scans": "56–57",
+   "type": "N",
+   "place": "Blahoňov"
+  },
+  {
+   "scans": "58–64",
+   "type": "N",
+   "place": "Jestřabí"
+  },
+  {
+   "scans": "65–69",
+   "type": "N",
+   "place": "Kuřimská Nová Ves"
+  },
+  {
+   "scans": "70–71",
+   "type": "N",
+   "place": "Lažánky"
+  },
+  {
+   "scans": "72",
+   "type": "N",
+   "place": "Šmelcovna"
+  }
+ ],
+ "notes": [
+  "Sn. 1–10 celá farnost dohromady."
+ ],
+ "parish": "Deblín",
+ "district": "Brno-venkov",
+ "points": [
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1789,
+   "year_to": 1791,
+   "page": "191–192",
+   "place": "Kuřimská Nová Ves",
+   "by": "xerus"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1791,
+   "year_to": 1794,
+   "page": "193–194",
+   "place": "Kuřimská Nová Ves",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
+  }
+ ]
+}

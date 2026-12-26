@@ -1,0 +1,104 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be93b91e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be93b91e-f13c-102f-8255-0050568c0263",
+ "signature": "Št IV 13",
+ "places": [
+  "Hnojice",
+  "Žerotín",
+  "Moravská Huzová",
+  "Liboš",
+  "Benátky",
+  "Pňovice",
+  "Štarnov"
+ ],
+ "place_codes": {
+  "Hnojice": 40169,
+  "Žerotín": 196622,
+  "Moravská Huzová": 98752,
+  "Liboš": 83275,
+  "Pňovice": 122858,
+  "Štarnov": 163163
+ },
+ "records": {
+  "O": "1751–1787",
+  "Z": "1751–1787"
+ },
+ "language": "latina",
+ "order": "mixed",
+ "notes": [
+  "Oddaní všech vsí společně podle data, čísla domů od ledna 1771. Na snímku dvě strany."
+ ],
+ "parish": "Hnojice",
+ "district": "Olomouc",
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1751,
+   "months": "I–II",
+   "page": "5",
+   "by": "xerus"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1751,
+   "months": "V–XI",
+   "page": "7",
+   "by": "xerus"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1769,
+   "year_to": 1770,
+   "months": "XI–I",
+   "page": "101",
+   "by": "xerus"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1770,
+   "year_to": 1771,
+   "months": "X–II",
+   "page": "105",
+   "by": "xerus"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1771,
+   "year_to": 1772,
+   "months": "VIII–III",
+   "page": "109",
+   "by": "xerus"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1774,
+   "months": "VI–XI",
+   "page": "119",
+   "by": "xerus"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1774,
+   "year_to": 1775,
+   "months": "XI–I",
+   "page": "121",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
+  }
+ ]
+}

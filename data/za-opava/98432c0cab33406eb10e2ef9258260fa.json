@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "98432c0cab33406eb10e2ef9258260fa",
+ "url": "https://digi.archives.cz/da/permalink?xid=98432c0cab33406eb10e2ef9258260fa",
+ "kind": "land_book",
+ "signature": "NAD 1547, inv. č. 366, sign. 18286",
+ "years": "1799–1877",
+ "scans": 341,
+ "places": [
+  "Štarnov"
+ ],
+ "place_codes": {
+  "Štarnov": 163163
+ },
+ "language": "němčina",
+ "notes": [
+  "Dvoustrana na snímek, řazeno po domech."
+ ],
+ "parish": "Velkostatek Šternberk",
+ "district": "Olomouc",
+ "points": [
+  {
+   "scan": 4,
+   "page": "fol. 1",
+   "by": "xerus"
+  },
+  {
+   "scan": 202,
+   "page": "fol. 205",
+   "house": "46",
+   "by": "xerus"
+  },
+  {
+   "scan": 203,
+   "page": "fol. 206",
+   "by": "xerus"
+  },
+  {
+   "scan": 206,
+   "page": "fol. 209",
+   "by": "xerus"
+  },
+  {
+   "scan": 218,
+   "page": "fol. 221",
+   "by": "xerus"
+  },
+  {
+   "scan": 259,
+   "page": "fol. 262",
+   "house": "50",
+   "by": "xerus"
+  },
+  {
+   "scan": 282,
+   "page": "fol. 285",
+   "by": "xerus"
+  },
+  {
+   "scan": 318,
+   "letters": "B",
+   "note": "rejstřík podle příjmení držitelů",
+   "by": "xerus"
+  },
+  {
+   "scan": 319,
+   "letters": "C",
+   "note": "rejstřík podle příjmení držitelů",
+   "by": "xerus"
+  },
+  {
+   "scan": 321,
+   "letters": "F",
+   "note": "rejstřík podle příjmení držitelů",
+   "by": "xerus"
+  },
+  {
+   "scan": 322,
+   "letters": "G",
+   "note": "rejstřík podle příjmení držitelů",
+   "by": "xerus"
+  },
+  {
+   "scan": 323,
+   "letters": "H",
+   "note": "rejstřík podle příjmení držitelů",
+   "by": "xerus"
+  },
+  {
+   "scan": 325,
+   "letters": "K",
+   "note": "rejstřík podle příjmení držitelů",
+   "by": "xerus"
+  },
+  {
+   "scan": 334,
+   "letters": "O",
+   "note": "rejstřík podle příjmení držitelů",
+   "by": "xerus"
+  },
+  {
+   "scan": 335,
+   "letters": "P",
+   "note": "rejstřík podle příjmení držitelů",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "38fae5e91eb84607b6cd735e31f4e757",
+ "url": "https://digi.archives.cz/da/permalink?xid=38fae5e91eb84607b6cd735e31f4e757",
+ "kind": "land_book",
+ "signature": "NAD 1547, inv. č. 306, sign. 18285",
+ "years": "1770–1799",
+ "scans": 211,
+ "places": [
+  "Štarnov"
+ ],
+ "place_codes": {
+  "Štarnov": 163163
+ },
+ "language": "čeština",
+ "notes": [
+  "Listy mají dvojí číslo, původní nahoře a novější tužkou dole. Prázdné listy nejsou snímkované."
+ ],
+ "parish": "Velkostatek Šternberk",
+ "district": "Olomouc",
+ "points": [
+  {
+   "scan": 190,
+   "page": "fol. 737",
+   "house": "35",
+   "by": "xerus"
+  },
+  {
+   "scan": 198,
+   "page": "fol. 772",
+   "by": "xerus"
+  },
+  {
+   "scan": 199,
+   "page": "fol. 778",
+   "house": "46",
+   "by": "xerus"
+  },
+  {
+   "scan": 200,
+   "page": "fol. 784",
+   "house": "33",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
+  }
+ ]
+}

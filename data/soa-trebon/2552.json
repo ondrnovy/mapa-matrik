@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2552",
+ "url": "https://digi.ceskearchivy.cz/2552",
+ "signature": "Cizkrajov 8",
+ "parish": "Cizkrajov",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Cizkrajov"
+ ],
+ "place_codes": {
+  "Cizkrajov": 17868
+ },
+ "records": {
+  "N": "1790–1833",
+  "O": "1790–1833",
+  "Z": "1790–1833"
+ },
+ "language": "němčina",
+ "index": {
+  "volume": "soa-trebon/2563"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1799,
+   "year_to": 1802,
+   "months": "XI–XI",
+   "page": "6–7",
+   "place": "Cizkrajov",
+   "by": "xerus"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1803,
+   "year_to": 1804,
+   "page": "8",
+   "place": "Cizkrajov",
+   "by": "xerus"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1830,
+   "page": "140–141",
+   "place": "Cizkrajov",
+   "by": "xerus"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1833,
+   "place": "Cizkrajov",
+   "note": "konec narozených",
+   "by": "xerus"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1790,
+   "place": "Cizkrajov",
+   "note": "začátek zemřelých",
+   "by": "xerus"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1818,
+   "year_to": 1821,
+   "page": "182–183",
+   "place": "Cizkrajov",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
+  }
+ ]
+}

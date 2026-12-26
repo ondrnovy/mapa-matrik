@@ -26,6 +26,68 @@
  "order": "mixed",
  "points": [
   {
+   "scan": 5,
+   "type": "N",
+   "year": 1720,
+   "year_to": 1724,
+   "place": "Horní Slatina",
+   "by": "xerus"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1727,
+   "year_to": 1730,
+   "page": "8–9",
+   "place": "Horní Slatina",
+   "by": "xerus"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1733,
+   "year_to": 1736,
+   "page": "12–13",
+   "place": "Horní Slatina",
+   "by": "xerus"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1739,
+   "year_to": 1742,
+   "page": "16–17",
+   "place": "Horní Slatina",
+   "by": "xerus"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1746,
+   "year_to": 1749,
+   "page": "20–21",
+   "place": "Horní Slatina",
+   "note": "rok 1748 chybí",
+   "by": "xerus"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1752,
+   "year_to": 1754,
+   "page": "24–25",
+   "place": "Horní Slatina",
+   "by": "xerus"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1756,
+   "year_to": 1757,
+   "place": "Horní Slatina",
+   "by": "xerus"
+  },
+  {
    "scan": 28,
    "type": "N",
    "year": 1770,
@@ -49,6 +111,42 @@
    "year_to": 1768,
    "page": "22–23",
    "place": "Jersice",
+   "by": "xerus"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1718,
+   "year_to": 1723,
+   "by": "xerus"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1727,
+   "year_to": 1732,
+   "by": "xerus"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1735,
+   "year_to": 1738,
+   "by": "xerus"
+  },
+  {
+   "scan": 76,
+   "type": "O",
+   "year": 1742,
+   "year_to": 1745,
+   "by": "xerus"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1755,
+   "year_to": 1756,
+   "page": "20–21",
    "by": "xerus"
   },
   {
@@ -94,6 +192,62 @@
    "year": 1767,
    "year_to": 1770,
    "by": "xerus"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1748,
+   "year_to": 1754,
+   "page": "12–13",
+   "by": "xerus"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1754,
+   "year_to": 1756,
+   "months": "IX–I",
+   "page": "14–15",
+   "note": "sn. 95 je tatáž dvoustrana",
+   "by": "xerus"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1757,
+   "year_to": 1758,
+   "by": "xerus"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1759,
+   "year_to": 1760,
+   "page": "24–25",
+   "by": "xerus"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1763,
+   "year_to": 1764,
+   "by": "xerus"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1767,
+   "year_to": 1768,
+   "page": "38–39",
+   "by": "xerus"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1717,
+   "year_to": 1749,
+   "note": "nemanželské děti",
+   "by": "xerus"
   }
  ],
  "notes": [
@@ -103,6 +257,10 @@
   {
    "by": "xerus",
    "date": "2026-12-23"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
   }
  ]
 }

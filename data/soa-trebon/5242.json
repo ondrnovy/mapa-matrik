@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5242",
+ "url": "https://digi.ceskearchivy.cz/5242",
+ "signature": "Lipolec 3",
+ "parish": "Lipolec",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Lipolec",
+  "Hostkovice",
+  "Lidéřovice",
+  "Peč",
+  "Urbaneč"
+ ],
+ "place_codes": {
+  "Lipolec": 84328,
+  "Hostkovice": 29858,
+  "Lidéřovice": 118711,
+  "Peč": 118729,
+  "Urbaneč": 118737
+ },
+ "records": {
+  "N": "1725–1771",
+  "O": "1725–1771",
+  "Z": "1725–1771"
+ },
+ "points": [
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1770,
+   "months": "VI–X",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
+  }
+ ]
+}

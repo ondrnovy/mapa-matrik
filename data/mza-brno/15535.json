@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "15535",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/15535",
+ "signature": "6685",
+ "places": [
+  "Luka nad Jihlavou"
+ ],
+ "place_codes": {
+  "Luka nad Jihlavou": 88706
+ },
+ "records": {
+  "iO": "1785–1949"
+ },
+ "scans": 90,
+ "parish": "Luka nad Jihlavou",
+ "district": "Jihlava",
+ "points": [
+  {
+   "scan": 60,
+   "type": "iO",
+   "year": 1869,
+   "year_to": 1895,
+   "letters": "B, P",
+   "by": "xerus"
+  },
+  {
+   "scan": 63,
+   "type": "iO",
+   "year": 1805,
+   "year_to": 1857,
+   "letters": "R",
+   "by": "xerus"
+  },
+  {
+   "scan": 64,
+   "type": "iO",
+   "year": 1858,
+   "year_to": 1907,
+   "letters": "R",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
+  }
+ ]
+}

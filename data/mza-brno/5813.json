@@ -9,6 +9,9 @@
  "places": [
   "Domamyslice"
  ],
+ "place_codes": {
+  "Domamyslice": 18864
+ },
  "records": {
   "N": "1785–1818",
   "O": "1785–1857",
@@ -48,6 +51,32 @@
    "year_to": 1795,
    "page": "8–9",
    "by": "gadamcz"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1812,
+   "year_to": 1813,
+   "page": "24–25",
+   "place": "Domamyslice",
+   "by": "xerus"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1790,
+   "page": "12–13",
+   "place": "Domamyslice",
+   "by": "xerus"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1791,
+   "year_to": 1792,
+   "page": "16–17",
+   "place": "Domamyslice",
+   "by": "xerus"
   },
   {
    "scan": 62,
@@ -97,6 +126,29 @@
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
+  }
+ ],
+ "district": "Prostějov",
+ "order": "mixed",
+ "sections": [
+  {
+   "scans": "2–50",
+   "type": "O",
+   "place": "Domamyslice"
+  },
+  {
+   "scans": "51–97",
+   "type": "N",
+   "place": "Domamyslice"
+  },
+  {
+   "scans": "98–140",
+   "type": "Z",
+   "place": "Domamyslice"
   }
  ]
 }

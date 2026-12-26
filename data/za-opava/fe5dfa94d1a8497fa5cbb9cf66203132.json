@@ -1,0 +1,88 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "fe5dfa94d1a8497fa5cbb9cf66203132",
+ "url": "https://digi.archives.cz/da/permalink?xid=fe5dfa94d1a8497fa5cbb9cf66203132",
+ "kind": "land_book",
+ "signature": "NAD 508, kniha 33, sign. 5678",
+ "years": "1726–1790",
+ "scans": 1007,
+ "notes": [
+  "Každý grunt má jedno číslo listu, pod kterým je několik stran."
+ ],
+ "parish": "Velkostatek Budišov nad Budišovkou",
+ "district": "Opava",
+ "places": [
+  "Staré Oldřůvky"
+ ],
+ "place_codes": {
+  "Staré Oldřůvky": 154628
+ },
+ "aliases": {
+  "Staré Oldřůvky": [
+   "Altendorf"
+  ]
+ },
+ "language": "němčina",
+ "points": [
+  {
+   "scan": 4,
+   "letters": "A",
+   "note": "rejstřík podle křestního jména kupce",
+   "by": "xerus"
+  },
+  {
+   "scan": 5,
+   "letters": "A",
+   "note": "rejstřík podle křestního jména kupce",
+   "by": "xerus"
+  },
+  {
+   "scan": 6,
+   "letters": "B",
+   "note": "rejstřík podle křestního jména kupce",
+   "by": "xerus"
+  },
+  {
+   "scan": 28,
+   "letters": "P",
+   "note": "rejstřík podle křestního jména kupce",
+   "by": "xerus"
+  },
+  {
+   "scan": 30,
+   "letters": "T",
+   "note": "rejstřík podle křestního jména kupce",
+   "by": "xerus"
+  },
+  {
+   "scan": 193,
+   "page": "fol. 17",
+   "by": "xerus"
+  },
+  {
+   "scan": 222,
+   "page": "fol. 20",
+   "note": "sn. 222–230",
+   "by": "xerus"
+  },
+  {
+   "scan": 925,
+   "page": "fol. 113",
+   "by": "xerus"
+  },
+  {
+   "scan": 931,
+   "page": "fol. 114",
+   "note": "sn. 931–939",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
+  }
+ ]
+}

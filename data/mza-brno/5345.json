@@ -21,6 +21,32 @@
    "type": "O",
    "year": 1884,
    "by": "schranka"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1842,
+   "year_to": 1844,
+   "page": "116–117",
+   "place": "Horní Loučky",
+   "by": "xerus"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1862,
+   "year_to": 1865,
+   "page": "138–139",
+   "place": "Horní Loučky",
+   "by": "xerus"
+  },
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1868,
+   "page": "144–145",
+   "place": "Horní Loučky",
+   "by": "xerus"
   }
  ],
  "sources": [
@@ -31,6 +57,76 @@
   {
    "by": "schranka",
    "date": "2026-12-18"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
   }
- ]
+ ],
+ "places": [
+  "Dolní Loučky",
+  "Střemchoví",
+  "Horní Loučky",
+  "Jilmoví",
+  "Boudy",
+  "Újezd",
+  "Řikonín",
+  "Tišnovská Nová Ves"
+ ],
+ "place_codes": {
+  "Dolní Loučky": 29661,
+  "Střemchoví": 29670,
+  "Horní Loučky": 43419,
+  "Jilmoví": 119342,
+  "Boudy": 412961,
+  "Řikonín": 145572,
+  "Tišnovská Nová Ves": 167533
+ },
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "1–63",
+   "type": "O",
+   "place": "Dolní Loučky"
+  },
+  {
+   "scans": "64–71",
+   "type": "O",
+   "place": "Střemchoví"
+  },
+  {
+   "scans": "73–100",
+   "type": "O",
+   "place": "Horní Loučky"
+  },
+  {
+   "scans": "101–112",
+   "type": "O",
+   "place": "Jilmoví"
+  },
+  {
+   "scans": "113–119",
+   "type": "O",
+   "place": "Boudy"
+  },
+  {
+   "scans": "120–138",
+   "type": "O",
+   "place": "Újezd"
+  },
+  {
+   "scans": "139–150",
+   "type": "O",
+   "place": "Řikonín"
+  },
+  {
+   "scans": "151–173",
+   "type": "O",
+   "place": "Tišnovská Nová Ves"
+  }
+ ],
+ "notes": [
+  "Oddíl Újezd (sn. 120–138) obsahuje i Chytálky."
+ ],
+ "district": "Brno-venkov"
 }

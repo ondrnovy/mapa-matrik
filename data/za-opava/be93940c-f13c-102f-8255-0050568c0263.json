@@ -14,13 +14,91 @@
   "Štarnov": 163163
  },
  "records": {
-  "N": "1784–1863"
+  "N": "1784–1863",
+  "iN": "1784–1863"
  },
  "points": [
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1809,
+   "page": "60–61",
+   "place": "Štarnov",
+   "by": "xerus"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1812,
+   "year_to": 1813,
+   "page": "70–71",
+   "place": "Štarnov",
+   "by": "xerus"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1815,
+   "page": "76–77",
+   "place": "Štarnov",
+   "by": "xerus"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1832,
+   "page": "fol. 118",
+   "place": "Štarnov",
+   "by": "xerus"
+  },
   {
    "scan": 103,
    "type": "N",
    "year": 1843,
+   "by": "xerus"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1850,
+   "page": "fol. 188–189",
+   "place": "Štarnov",
+   "by": "xerus"
+  },
+  {
+   "scan": 126,
+   "type": "iN",
+   "place": "Štarnov",
+   "letters": "B",
+   "note": "začátek rejstříku",
+   "by": "xerus"
+  },
+  {
+   "scan": 127,
+   "type": "iN",
+   "place": "Štarnov",
+   "letters": "C",
+   "by": "xerus"
+  },
+  {
+   "scan": 140,
+   "type": "iN",
+   "place": "Štarnov",
+   "letters": "R",
+   "by": "xerus"
+  },
+  {
+   "scan": 141,
+   "type": "iN",
+   "place": "Štarnov",
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
+   "scan": 142,
+   "type": "iN",
+   "place": "Štarnov",
+   "letters": "S",
    "by": "xerus"
   }
  ],
@@ -32,6 +110,12 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
   }
- ]
+ ],
+ "scans": 193,
+ "language": "němčina"
 }

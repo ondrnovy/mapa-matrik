@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7656",
+ "url": "https://digi.ceskearchivy.cz/7656",
+ "signature": "Studená 16",
+ "parish": "Studená",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Studená"
+ ],
+ "place_codes": {
+  "Studená": 158194
+ },
+ "records": {
+  "iO": "1784–1907"
+ },
+ "points": [
+  {
+   "scan": 40,
+   "type": "iO",
+   "letters": "N",
+   "by": "xerus"
+  },
+  {
+   "scan": 45,
+   "type": "iO",
+   "year": 1784,
+   "year_to": 1791,
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
+   "scan": 46,
+   "type": "iO",
+   "year": 1791,
+   "year_to": 1814,
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
+   "scan": 47,
+   "type": "iO",
+   "year": 1815,
+   "year_to": 1834,
+   "letters": "S",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
+  }
+ ]
+}

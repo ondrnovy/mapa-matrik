@@ -4,10 +4,10 @@
  "portal": "actapublica",
  "portal_id": "7625",
  "url": "https://www.mza.cz/actapublica/matrika/detail/7625",
- "signature": "Matrika, MZA Acta Publica detail 7625",
- "parish": "Matrika",
+ "signature": "6673",
+ "parish": "Luka nad Jihlavou",
  "records": {
-  "O": "1805–1827"
+  "O": "1784–1853"
  },
  "points": [
   {
@@ -16,6 +16,16 @@
    "year": 1827,
    "months": "X",
    "by": "matriky-index"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1829,
+   "year_to": 1830,
+   "months": "X–I",
+   "page": "9–10",
+   "place": "Předboř",
+   "by": "xerus"
   },
   {
    "scan": 184,
@@ -29,6 +39,83 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
   }
+ ],
+ "places": [
+  "Luka nad Jihlavou",
+  "Velký Beranov",
+  "Bítovčice",
+  "Bradlo",
+  "Jeclov",
+  "Petrovice",
+  "Předboř",
+  "Puklice",
+  "Svatoslav",
+  "Otín",
+  "Loudilka"
+ ],
+ "place_codes": {
+  "Luka nad Jihlavou": 88706,
+  "Velký Beranov": 179493,
+  "Bítovčice": 412350,
+  "Bradlo": 179469,
+  "Jeclov": 179477,
+  "Petrovice": 136751,
+  "Předboř": 88722,
+  "Puklice": 136760,
+  "Svatoslav": 88731,
+  "Otín": 88714
+ },
+ "district": "Jihlava",
+ "scans": 201,
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "4–57",
+   "type": "O",
+   "place": "Luka nad Jihlavou"
+  },
+  {
+   "scans": "58–89",
+   "type": "O",
+   "place": "Velký Beranov"
+  },
+  {
+   "scans": "90–111",
+   "type": "O",
+   "place": "Bítovčice"
+  },
+  {
+   "scans": "112–113",
+   "type": "O",
+   "place": "Bradlo"
+  },
+  {
+   "scans": "125–130",
+   "type": "O",
+   "place": "Petrovice"
+  },
+  {
+   "scans": "131–139",
+   "type": "O",
+   "place": "Předboř"
+  },
+  {
+   "scans": "143–183",
+   "type": "O",
+   "place": "Puklice"
+  },
+  {
+   "scans": "184–188",
+   "type": "O",
+   "place": "Svatoslav"
+  }
+ ],
+ "notes": [
+  "Každá obec má vlastní stránkování. Jeclov a Bradlo sn. 114–124 a 140–142, Otín a Loudilka sn. 189–199."
  ]
 }

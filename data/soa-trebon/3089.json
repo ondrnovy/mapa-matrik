@@ -23,6 +23,22 @@
  },
  "points": [
   {
+   "scan": 12,
+   "type": "N",
+   "year": 1747,
+   "months": "IV–IX",
+   "page": "20–21",
+   "by": "xerus"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1763,
+   "months": "VIII–IX",
+   "page": "208–209",
+   "by": "xerus"
+  },
+  {
    "scan": 143,
    "type": "N",
    "year": 1767,
@@ -61,6 +77,14 @@
    "year": 1775,
    "months": "VIII",
    "by": "xerus"
+  },
+  {
+   "scan": 227,
+   "type": "N",
+   "year": 1777,
+   "months": "V–VII",
+   "page": "444–445",
+   "by": "xerus"
   }
  ],
  "sources": [
@@ -71,6 +95,10 @@
   {
    "by": "xerus",
    "date": "2026-12-23"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
   }
  ]
 }

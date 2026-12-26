@@ -1,0 +1,81 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be9392ae-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be9392ae-f13c-102f-8255-0050568c0263",
+ "signature": "Št XII 4",
+ "parish": "Štarnov",
+ "district": "Olomouc",
+ "places": [
+  "Štarnov"
+ ],
+ "place_codes": {
+  "Štarnov": 163163
+ },
+ "records": {
+  "Z": "1784–1890",
+  "iZ": "1784–1890"
+ },
+ "scans": 149,
+ "language": "němčina",
+ "points": [
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1825,
+   "year_to": 1826,
+   "page": "69–70",
+   "place": "Štarnov",
+   "by": "xerus"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1827,
+   "year_to": 1828,
+   "page": "73–74",
+   "place": "Štarnov",
+   "by": "xerus"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1849,
+   "page": "121–122",
+   "place": "Štarnov",
+   "by": "xerus"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1890,
+   "page": "217",
+   "place": "Štarnov",
+   "note": "konec zemřelých",
+   "by": "xerus"
+  },
+  {
+   "scan": 128,
+   "type": "iZ",
+   "place": "Štarnov",
+   "letters": "B",
+   "note": "vpravo",
+   "by": "xerus"
+  },
+  {
+   "scan": 129,
+   "type": "iZ",
+   "place": "Štarnov",
+   "letters": "B–C",
+   "note": "vlevo B, vpravo C",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
+  }
+ ]
+}

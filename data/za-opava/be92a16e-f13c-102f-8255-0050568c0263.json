@@ -1,0 +1,194 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be92a16e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be92a16e-f13c-102f-8255-0050568c0263",
+ "signature": "VB I 3",
+ "parish": "Velká Bystřice",
+ "district": "Olomouc",
+ "places": [
+  "Velká Bystřice",
+  "Hlubočky",
+  "Bukovany",
+  "Přáslavice",
+  "Mrsklesy",
+  "Lošov",
+  "Svésedlice",
+  "Bystrovany",
+  "Posluchov"
+ ],
+ "place_codes": {
+  "Velká Bystřice": 178284,
+  "Hlubočky": 39527,
+  "Bukovany": 15920,
+  "Přáslavice": 134112,
+  "Mrsklesy": 100153,
+  "Lošov": 86878,
+  "Svésedlice": 160318,
+  "Bystrovany": 16691,
+  "Posluchov": 126101
+ },
+ "records": {
+  "N": "1743–1784",
+  "O": "1743–1784",
+  "Z": "1743–1784"
+ },
+ "scans": 407,
+ "language": "latina",
+ "order": "mixed",
+ "notes": [
+  "Křty všech obcí společně podle data s. 3–411, oddaní s. 431–588, zemřelí s. 597–804, dodatky křtů 1759–1768 s. 813–833."
+ ],
+ "points": [
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1756,
+   "months": "X–XI",
+   "page": "120–121",
+   "by": "xerus"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1757,
+   "months": "V–VI",
+   "page": "128–129",
+   "by": "xerus"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1758,
+   "months": "I–II",
+   "page": "136–137",
+   "by": "xerus"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1765,
+   "months": "III–V",
+   "page": "210–211",
+   "by": "xerus"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1765,
+   "months": "V–VIII",
+   "page": "212–213",
+   "by": "xerus"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1765,
+   "months": "VIII–X",
+   "page": "214–215",
+   "by": "xerus"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1765,
+   "months": "X–XII",
+   "page": "216–217",
+   "by": "xerus"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1766,
+   "months": "I–III",
+   "page": "218–219",
+   "by": "xerus"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1766,
+   "months": "III–V",
+   "page": "220–221",
+   "by": "xerus"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1766,
+   "months": "V–VIII",
+   "page": "222–223",
+   "by": "xerus"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1766,
+   "year_to": 1767,
+   "months": "XII–I",
+   "page": "228–229",
+   "by": "xerus"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1767,
+   "year_to": 1768,
+   "months": "XII–I",
+   "page": "238–239",
+   "by": "xerus"
+  },
+  {
+   "scan": 208,
+   "type": "O",
+   "year": 1743,
+   "months": "I",
+   "page": "431",
+   "note": "začátek oddaných",
+   "by": "xerus"
+  },
+  {
+   "scan": 209,
+   "type": "O",
+   "page": "432–433",
+   "by": "xerus"
+  },
+  {
+   "scan": 210,
+   "type": "O",
+   "year": 1744,
+   "page": "434–435",
+   "by": "xerus"
+  },
+  {
+   "scan": 211,
+   "type": "O",
+   "page": "436–437",
+   "by": "xerus"
+  },
+  {
+   "scan": 212,
+   "type": "O",
+   "year": 1745,
+   "year_to": 1746,
+   "months": "X–II",
+   "page": "438–439",
+   "by": "xerus"
+  },
+  {
+   "scan": 215,
+   "type": "O",
+   "year": 1747,
+   "year_to": 1748,
+   "page": "444–445",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
+  }
+ ]
+}

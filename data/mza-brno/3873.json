@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3873",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3873",
+ "signature": "1104",
+ "records": {
+  "N": "1751–1784",
+  "O": "1751–1784",
+  "Z": "1751–1784"
+ },
+ "language": "latina",
+ "order": "mixed",
+ "places": [
+  "Deblín",
+  "Kuřimská Nová Ves"
+ ],
+ "place_codes": {
+  "Deblín": 24856,
+  "Kuřimská Nová Ves": 77682
+ },
+ "sections": [
+  {
+   "scans": "2–100",
+   "type": "N"
+  },
+  {
+   "scans": "101–131",
+   "type": "O"
+  },
+  {
+   "scans": "133–187",
+   "type": "Z"
+  },
+  {
+   "scans": "192–195",
+   "type": "N"
+  }
+ ],
+ "notes": [
+  "Celá farnost dohromady podle data. Sn. 188–191 záznam užitků 1762, sn. 192–195 nemanželské děti."
+ ],
+ "parish": "Deblín",
+ "district": "Brno-venkov",
+ "points": [
+  {
+   "scan": 102,
+   "type": "O",
+   "year": 1752,
+   "year_to": 1753,
+   "months": "VII–II",
+   "by": "xerus"
+  },
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1782,
+   "months": "III–XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1783,
+   "months": "I–V",
+   "by": "xerus"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1783,
+   "year_to": 1784,
+   "months": "V–IV",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
+  }
+ ]
+}

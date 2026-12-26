@@ -1,0 +1,144 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "37b3fb9a08664c9193bcbdc41bb33462",
+ "url": "https://digi.archives.cz/da/permalink?xid=37b3fb9a08664c9193bcbdc41bb33462",
+ "kind": "land_book",
+ "signature": "NAD 508, kniha 32, sign. 5677",
+ "years": "1651–1754",
+ "scans": 1098,
+ "notes": [
+  "Smlouvy od sn. 16, zhruba podle let, začínají na pravé straně."
+ ],
+ "parish": "Velkostatek Budišov nad Budišovkou",
+ "district": "Opava",
+ "places": [
+  "Staré Oldřůvky"
+ ],
+ "place_codes": {
+  "Staré Oldřůvky": 154628
+ },
+ "aliases": {
+  "Staré Oldřůvky": [
+   "Altendorf"
+  ]
+ },
+ "language": "němčina",
+ "points": [
+  {
+   "scan": 4,
+   "letters": "L",
+   "note": "rejstřík podle křestního jména kupce",
+   "by": "xerus"
+  },
+  {
+   "scan": 6,
+   "letters": "M",
+   "note": "rejstřík podle křestního jména kupce",
+   "by": "xerus"
+  },
+  {
+   "scan": 7,
+   "letters": "M",
+   "note": "rejstřík podle křestního jména kupce",
+   "by": "xerus"
+  },
+  {
+   "scan": 10,
+   "letters": "P",
+   "note": "rejstřík podle křestního jména kupce",
+   "by": "xerus"
+  },
+  {
+   "scan": 12,
+   "letters": "T",
+   "note": "rejstřík podle křestního jména kupce",
+   "by": "xerus"
+  },
+  {
+   "scan": 262,
+   "year": 1671,
+   "page": "fol. 36",
+   "by": "xerus"
+  },
+  {
+   "scan": 270,
+   "year": 1674,
+   "page": "fol. 38",
+   "by": "xerus"
+  },
+  {
+   "scan": 318,
+   "year": 1676,
+   "page": "fol. 48",
+   "by": "xerus"
+  },
+  {
+   "scan": 328,
+   "year": 1678,
+   "page": "fol. 49",
+   "by": "xerus"
+  },
+  {
+   "scan": 612,
+   "year": 1695,
+   "page": "fol. 92",
+   "by": "xerus"
+  },
+  {
+   "scan": 624,
+   "year": 1697,
+   "page": "fol. 93",
+   "by": "xerus"
+  },
+  {
+   "scan": 636,
+   "year": 1697,
+   "page": "fol. 94",
+   "by": "xerus"
+  },
+  {
+   "scan": 652,
+   "year": 1697,
+   "page": "fol. 95",
+   "by": "xerus"
+  },
+  {
+   "scan": 670,
+   "year": 1699,
+   "page": "fol. 98",
+   "by": "xerus"
+  },
+  {
+   "scan": 700,
+   "year": 1702,
+   "page": "fol. 99",
+   "by": "xerus"
+  },
+  {
+   "scan": 872,
+   "year": 1712,
+   "page": "fol. 117",
+   "by": "xerus"
+  },
+  {
+   "scan": 884,
+   "year": 1715,
+   "page": "fol. 118",
+   "by": "xerus"
+  },
+  {
+   "scan": 894,
+   "year": 1715,
+   "page": "fol. 119",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
+  }
+ ]
+}

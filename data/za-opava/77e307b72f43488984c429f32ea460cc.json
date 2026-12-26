@@ -1,0 +1,90 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "77e307b72f43488984c429f32ea460cc",
+ "url": "https://digi.archives.cz/da/permalink?xid=77e307b72f43488984c429f32ea460cc",
+ "kind": "land_book",
+ "signature": "NAD 2549, inv. č. 70, sign. 5727",
+ "years": "1584–1790",
+ "scans": 296,
+ "notes": [
+  "Bez rejstříku, začátek poškozený. Přední část po gruntech od roku 1584, zadní podle času koupě."
+ ],
+ "parish": "Velkostatek Město Libavá",
+ "district": "Olomouc",
+ "places": [
+  "Vojnovice (Libavá)"
+ ],
+ "aliases": {
+  "Vojnovice (Libavá)": [
+   "Kriegsdorf"
+  ]
+ },
+ "language": "němčina",
+ "points": [
+  {
+   "scan": 203,
+   "year": 1672,
+   "by": "xerus"
+  },
+  {
+   "scan": 209,
+   "year": 1675,
+   "by": "xerus"
+  },
+  {
+   "scan": 226,
+   "year": 1704,
+   "by": "xerus"
+  },
+  {
+   "scan": 233,
+   "year": 1720,
+   "by": "xerus"
+  },
+  {
+   "scan": 237,
+   "year": 1726,
+   "by": "xerus"
+  },
+  {
+   "scan": 243,
+   "year": 1734,
+   "by": "xerus"
+  },
+  {
+   "scan": 262,
+   "year": 1744,
+   "by": "xerus"
+  },
+  {
+   "scan": 271,
+   "year": 1748,
+   "by": "xerus"
+  },
+  {
+   "scan": 272,
+   "year": 1749,
+   "page": "fol. 305",
+   "note": "listy číslované tužkou dole",
+   "by": "xerus"
+  },
+  {
+   "scan": 278,
+   "year": 1751,
+   "by": "xerus"
+  },
+  {
+   "scan": 293,
+   "year": 1759,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
+  }
+ ]
+}

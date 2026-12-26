@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5250",
+ "url": "https://digi.ceskearchivy.cz/5250",
+ "signature": "Lipolec 11",
+ "parish": "Lipolec",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Lipolec"
+ ],
+ "place_codes": {
+  "Lipolec": 84328
+ },
+ "records": {
+  "iO": "1784–1881"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "iO",
+   "letters": "K, D–T",
+   "by": "xerus"
+  },
+  {
+   "scan": 29,
+   "type": "iO",
+   "year": 1871,
+   "year_to": 1881,
+   "letters": "N",
+   "by": "xerus"
+  },
+  {
+   "scan": 32,
+   "type": "iO",
+   "year": 1784,
+   "year_to": 1789,
+   "letters": "S",
+   "note": "vpravo",
+   "by": "xerus"
+  },
+  {
+   "scan": 33,
+   "type": "iO",
+   "year": 1790,
+   "year_to": 1817,
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
+   "scan": 34,
+   "type": "iO",
+   "year": 1817,
+   "year_to": 1850,
+   "letters": "S",
+   "note": "pokračuje i po roce 1850",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
+  }
+ ]
+}

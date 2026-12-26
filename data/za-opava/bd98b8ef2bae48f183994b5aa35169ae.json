@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "bd98b8ef2bae48f183994b5aa35169ae",
+ "url": "https://digi.archives.cz/da/permalink?xid=bd98b8ef2bae48f183994b5aa35169ae",
+ "kind": "land_book",
+ "signature": "NAD 2549, inv. č. 71, sign. 5728",
+ "years": "1764–1863",
+ "scans": 270,
+ "notes": [
+  "Řazeno po smlouvách, ne po domech; číslo listu = číslo smlouvy. Rejstřík sn. 4–7."
+ ],
+ "parish": "Velkostatek Město Libavá",
+ "district": "Olomouc",
+ "places": [
+  "Vojnovice (Libavá)"
+ ],
+ "aliases": {
+  "Vojnovice (Libavá)": [
+   "Kriegsdorf"
+  ]
+ },
+ "language": "němčina",
+ "points": [
+  {
+   "scan": 5,
+   "letters": "F",
+   "note": "rejstřík podle křestního jména kupce",
+   "by": "xerus"
+  },
+  {
+   "scan": 7,
+   "page": "fol. 1",
+   "letters": "S",
+   "note": "rejstřík podle křestního jména kupce",
+   "by": "xerus"
+  },
+  {
+   "scan": 36,
+   "page": "fol. 12",
+   "note": "sn. 36–37",
+   "by": "xerus"
+  },
+  {
+   "scan": 61,
+   "page": "fol. 20",
+   "note": "sn. 61–62",
+   "by": "xerus"
+  },
+  {
+   "scan": 77,
+   "year": 1783,
+   "page": "fol. 24",
+   "house": "2",
+   "note": "sn. 77–79",
+   "by": "xerus"
+  },
+  {
+   "scan": 218,
+   "page": "fol. 136",
+   "by": "xerus"
+  },
+  {
+   "scan": 227,
+   "page": "fol. 142",
+   "by": "xerus"
+  },
+  {
+   "scan": 230,
+   "page": "fol. 145",
+   "by": "xerus"
+  },
+  {
+   "scan": 235,
+   "page": "fol. 150",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-27"
+  }
+ ]
+}
