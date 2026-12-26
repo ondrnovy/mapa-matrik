@@ -1,0 +1,152 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4460",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4460",
+ "signature": "1958",
+ "parish": "Troubsko",
+ "places": [
+  "Troubsko",
+  "Bosonohy",
+  "Ostopovice",
+  "Popůvky"
+ ],
+ "place_codes": {
+  "Troubsko": 168718,
+  "Bosonohy": 411680,
+  "Ostopovice": 113395,
+  "Popůvky": 125873
+ },
+ "records": {
+  "N": "1784–1832"
+ },
+ "scans": 276,
+ "order": "by_village",
+ "notes": [
+  "Troubsko na sn. 2–84, na prvních listech také ostatní obce farnosti. Bosonohy na sn. 85–166."
+ ],
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1784,
+   "months": "IX",
+   "page": "fol. 5",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1784,
+   "months": "XI–XII",
+   "page": "fol. 7",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1788,
+   "months": "I",
+   "page": "fol. 21",
+   "place": "Troubsko",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1785,
+   "page": "fol. 3",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1786,
+   "months": "VIII",
+   "page": "fol. 5",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1787,
+   "months": "X",
+   "page": "fol. 10",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1789,
+   "months": "I",
+   "page": "fol. 15",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1789,
+   "months": "X",
+   "page": "fol. 19",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1791,
+   "months": "VI–VII",
+   "page": "fol. 25",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1791,
+   "months": "X",
+   "page": "fol. 26",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1794,
+   "months": "XI",
+   "page": "fol. 35",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1794,
+   "months": "XII",
+   "page": "fol. 36",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1817,
+   "year_to": 1818,
+   "months": "IX–I",
+   "page": "fol. 92",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  }
+ ],
+ "sources": [
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
+  }
+ ]
+}

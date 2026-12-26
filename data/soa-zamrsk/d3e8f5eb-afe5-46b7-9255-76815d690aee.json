@@ -15,6 +15,7 @@
  ],
  "place_codes": {
   "Lučice": 88285,
+  "Dobrá Voda": 409553,
   "Malčín": 90433,
   "Veselý Žďár": 180963
  },
@@ -23,6 +24,14 @@
  },
  "scans": 34,
  "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1806,
+   "months": "V",
+   "place": "Lučice",
+   "by": "RadekSourek"
+  },
   {
    "scan": 9,
    "type": "O",
@@ -102,6 +111,10 @@
   {
    "by": "mikerCZ",
    "date": "2026-12-24"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

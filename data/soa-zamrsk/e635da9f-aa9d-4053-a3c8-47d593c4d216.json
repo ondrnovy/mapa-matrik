@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "e635da9f-aa9d-4053-a3c8-47d593c4d216",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e635da9f-aa9d-4053-a3c8-47d593c4d216",
+ "signature": "1977",
+ "parish": "Dolní Dobrouč",
+ "places": [
+  "Dolní Dobrouč"
+ ],
+ "place_codes": {
+  "Dolní Dobrouč": 28916
+ },
+ "records": {
+  "N": "1792–1834"
+ },
+ "scans": 334,
+ "points": [
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1803,
+   "months": "XI",
+   "place": "Dolní Dobrouč",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1808,
+   "months": "I",
+   "place": "Dolní Dobrouč",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

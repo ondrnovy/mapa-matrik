@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4638",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4638",
+ "signature": "2145",
+ "parish": "Zbraslav u Brna",
+ "places": [
+  "Litostrov"
+ ],
+ "place_codes": {
+  "Litostrov": 85839
+ },
+ "records": {
+  "iN": "1784–1836"
+ },
+ "scans": 49,
+ "notes": [
+  "Rejstřík odkazuje na strany matriky. Dodatky B/P jsou na sn. 47 vpravo a 48, dodatek C/K na sn. 49 vlevo."
+ ],
+ "points": [
+  {
+   "scan": 2,
+   "type": "iN",
+   "letters": "B/P",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 6,
+   "type": "iN",
+   "letters": "B/P, C/K",
+   "by": "Jenik5",
+   "note": "Vlevo B/P, vpravo C/K."
+  },
+  {
+   "scan": 13,
+   "type": "iN",
+   "letters": "C/K",
+   "by": "Jenik5",
+   "note": "Vlevo."
+  },
+  {
+   "scan": 24,
+   "type": "iN",
+   "letters": "L",
+   "by": "Jenik5",
+   "note": "Vpravo, dodatky do roku 1827."
+  },
+  {
+   "scan": 47,
+   "type": "iN",
+   "letters": "B/P",
+   "by": "Jenik5",
+   "note": "Dodatek vpravo."
+  },
+  {
+   "scan": 48,
+   "type": "iN",
+   "year": 1831,
+   "letters": "B/P",
+   "note": "Vlevo rok 1831, Litostrov, odkaz na stranu 37.",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 49,
+   "type": "iN",
+   "letters": "C/K",
+   "by": "Jenik5",
+   "note": "Dodatek vlevo."
+  }
+ ],
+ "sources": [
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
+  }
+ ]
+}

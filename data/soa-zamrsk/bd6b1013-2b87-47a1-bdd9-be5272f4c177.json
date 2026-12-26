@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "bd6b1013-2b87-47a1-bdd9-be5272f4c177",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/bd6b1013-2b87-47a1-bdd9-be5272f4c177",
+ "signature": "268",
+ "parish": "Předhradí",
+ "district": "Chrudim",
+ "places": [
+  "Předhradí",
+  "Perálec",
+  "Hluboká",
+  "Miřetín",
+  "Zhoř",
+  "Brdo",
+  "Střítež",
+  "Kutřín",
+  "Lešany",
+  "Hněvětice",
+  "Chlum",
+  "Rabouň",
+  "Hlubočice",
+  "Přední Borek",
+  "Rvasice",
+  "Zadní Borek"
+ ],
+ "place_codes": {
+  "Předhradí": 134244,
+  "Perálec": 119229,
+  "Miřetín": 95940,
+  "Zhoř": 40045,
+  "Brdo": 30511,
+  "Kutřín": 119211,
+  "Lešany": 80411,
+  "Hněvětice": 40037,
+  "Rabouň": 30538
+ },
+ "records": {
+  "N": "1806–1827",
+  "iN": "1806–1827"
+ },
+ "scans": 297,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 288,
+   "type": "iN",
+   "year": 1806,
+   "year_to": 1817,
+   "letters": "O–P",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-26"
+  }
+ ]
+}

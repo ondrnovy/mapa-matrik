@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "6347a13b-37d6-4190-b119-2ddc4fd30822",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/6347a13b-37d6-4190-b119-2ddc4fd30822",
+ "signature": "6-6134",
+ "parish": "Bílý Újezd",
+ "places": [
+  "Bílý Újezd",
+  "Ještětice",
+  "Roudné",
+  "Boroviny",
+  "Hroška",
+  "Ostrov",
+  "Masty",
+  "Polom",
+  "Lhota u Dobrušky",
+  "Skalka",
+  "Chábory",
+  "Víska",
+  "Podbřezí"
+ ],
+ "place_codes": {
+  "Bílý Újezd": 4715,
+  "Ještětice": 152412,
+  "Roudné": 4740,
+  "Hroška": 4723,
+  "Masty": 4731,
+  "Chábory": 123374,
+  "Podbřezí": 123391
+ },
+ "records": {
+  "O": "1876–1908"
+ },
+ "scans": 316,
+ "points": [
+  {
+   "scan": 104,
+   "type": "O",
+   "year": 1883,
+   "months": "XI",
+   "place": "Hroška",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 179,
+   "type": "O",
+   "year": 1894,
+   "months": "VII",
+   "place": "Podbřezí",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

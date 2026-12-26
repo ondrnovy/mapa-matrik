@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "49f63ba5-c0e6-4f3b-a9fd-24920ec6775f",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/49f63ba5-c0e6-4f3b-a9fd-24920ec6775f",
+ "signature": "555",
+ "parish": "Běstvina",
+ "places": [
+  "Javorka",
+  "Ostružno",
+  "Horní Počátky",
+  "Dolní Počátky",
+  "Spačice"
+ ],
+ "place_codes": {
+  "Javorka": 123081,
+  "Spačice": 3280
+ },
+ "records": {
+  "O": "1824–1858"
+ },
+ "scans": 193,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 126,
+   "type": "O",
+   "year": 1843,
+   "months": "VIII",
+   "place": "Horní Počátky",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

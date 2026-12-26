@@ -60,6 +60,13 @@
   {
    "scan": 5,
    "type": "O",
+   "year": 1794,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 5,
+   "type": "O",
    "place": "Bílý Újezd",
    "year": 1792,
    "year_to": 1795,
@@ -68,11 +75,20 @@
    "by": "kosarlukascz"
   },
   {
-   "scan": 5,
+   "scan": 6,
    "type": "O",
-   "year": 1794,
+   "year": 1799,
    "months": "I",
-   "by": "matriky-index"
+   "place": "Bílý Újezd",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1804,
+   "months": "II",
+   "place": "Bílý Újezd",
+   "by": "RadekSourek"
   },
   {
    "scan": 16,
@@ -88,19 +104,19 @@
   {
    "scan": 17,
    "type": "O",
+   "year": 1796,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 17,
+   "type": "O",
    "place": "Hroška",
    "year": 1792,
    "year_to": 1796,
    "months": "IX–II",
    "page": "fol. 20",
    "by": "kosarlukascz"
-  },
-  {
-   "scan": 17,
-   "type": "O",
-   "year": 1796,
-   "months": "II",
-   "by": "matriky-index"
   },
   {
    "scan": 18,
@@ -161,6 +177,10 @@
   {
    "by": "bammalus",
    "date": "2026-12-17"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

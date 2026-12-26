@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "db582e70-cda9-4123-a07b-825830a0409e",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/db582e70-cda9-4123-a07b-825830a0409e",
+ "signature": "1984",
+ "parish": "Dolní Dobrouč",
+ "places": [
+  "Dolní Dobrouč"
+ ],
+ "place_codes": {
+  "Dolní Dobrouč": 28916
+ },
+ "records": {
+  "Z": "1796–1838"
+ },
+ "scans": 200,
+ "points": [
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1797,
+   "months": "IX",
+   "place": "Dolní Dobrouč",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1800,
+   "months": "III",
+   "place": "Dolní Dobrouč",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1805,
+   "months": "IV",
+   "place": "Dolní Dobrouč",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1809,
+   "months": "I",
+   "place": "Dolní Dobrouč",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1811,
+   "months": "I",
+   "place": "Dolní Dobrouč",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1811,
+   "months": "II",
+   "place": "Dolní Dobrouč",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1825,
+   "months": "I",
+   "place": "Dolní Dobrouč",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1829,
+   "months": "XII",
+   "place": "Dolní Dobrouč",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

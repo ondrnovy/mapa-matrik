@@ -221,12 +221,38 @@
    "year": 1776,
    "months": "IX",
    "by": "matriky-index"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1740,
+   "months": "X",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1750,
+   "months": "X",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1753,
+   "months": "VIII",
+   "by": "Jenik5"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-29"
+  },
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
   }
- ]
+ ],
+ "scans": 295
 }

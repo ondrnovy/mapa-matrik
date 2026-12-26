@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "787dec72-f5cc-4858-874f-ee8936cb2794",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/787dec72-f5cc-4858-874f-ee8936cb2794",
+ "signature": "4954",
+ "parish": "Libštát",
+ "places": [
+  "Libštát",
+  "Bystrá nad Jizerou",
+  "Čikvásky",
+  "Košťálov",
+  "Pohoří",
+  "Svojek",
+  "Valdice"
+ ],
+ "place_codes": {
+  "Libštát": 83500,
+  "Bystrá nad Jizerou": 16632,
+  "Čikvásky": 70921,
+  "Košťálov": 70939,
+  "Svojek": 161152,
+  "Valdice": 70955
+ },
+ "records": {
+  "N": "1784–1824"
+ },
+ "scans": 304,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1785,
+   "months": "IV",
+   "place": "Bystrá nad Jizerou",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

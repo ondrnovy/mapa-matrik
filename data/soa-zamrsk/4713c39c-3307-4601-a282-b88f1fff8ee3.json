@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "4713c39c-3307-4601-a282-b88f1fff8ee3",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/4713c39c-3307-4601-a282-b88f1fff8ee3",
+ "signature": "6-9",
+ "parish": "Bílý Újezd",
+ "places": [
+  "Bílý Újezd",
+  "Byzhradec",
+  "Chábory",
+  "Ještětice",
+  "Domašín",
+  "Hlinné",
+  "Hroška",
+  "Kamenice",
+  "Lhota u Dobrušky",
+  "Masty"
+ ],
+ "place_codes": {
+  "Bílý Újezd": 4715,
+  "Byzhradec": 17264,
+  "Ještětice": 152412,
+  "Hlinné": 27201,
+  "Hroška": 4723,
+  "Kamenice": 27227,
+  "Masty": 4731
+ },
+ "records": {
+  "O": "1784–1790"
+ },
+ "scans": 38,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1785,
+   "months": "I",
+   "place": "Bílý Újezd",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -11,16 +11,34 @@
  },
  "points": [
   {
+   "scan": 11,
+   "type": "Z",
+   "year": 1850,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 49,
    "type": "Z",
    "year": 1863,
    "by": "schranka"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1880,
+   "months": "XII",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ],
  "scans": 192

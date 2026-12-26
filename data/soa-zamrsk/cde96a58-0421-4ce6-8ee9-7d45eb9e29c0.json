@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "cde96a58-0421-4ce6-8ee9-7d45eb9e29c0",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/cde96a58-0421-4ce6-8ee9-7d45eb9e29c0",
+ "signature": "18-4",
+ "parish": "Černilov",
+ "places": [
+  "Černilov",
+  "Dolní Černilov",
+  "Horní Černilov",
+  "Bukovina",
+  "Divec",
+  "Lejšovka",
+  "Librantice",
+  "Libřice"
+ ],
+ "place_codes": {
+  "Černilov": 20231,
+  "Dolní Černilov": 187666,
+  "Horní Černilov": 83062,
+  "Bukovina": 16047,
+  "Divec": 26255,
+  "Lejšovka": 79880,
+  "Librantice": 83488,
+  "Libřice": 83496
+ },
+ "records": {
+  "N": "1808–1834"
+ },
+ "scans": 266,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1831,
+   "months": "VI",
+   "place": "Horní Černilov",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

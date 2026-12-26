@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "ef348a8c-e35a-4810-9d80-38f623e60d84",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ef348a8c-e35a-4810-9d80-38f623e60d84",
+ "signature": "6-7",
+ "parish": "Bílý Újezd",
+ "records": {
+  "N": "1833–1845"
+ },
+ "scans": 212,
+ "order": "by_village",
+ "places": [
+  "Bílý Újezd"
+ ],
+ "points": [
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1836,
+   "months": "VIII",
+   "place": "Bílý Újezd",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1838,
+   "months": "VI",
+   "place": "Bílý Újezd",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

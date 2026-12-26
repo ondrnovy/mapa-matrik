@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "ab0f8187-78c2-4e72-8bbd-8f107258150b",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ab0f8187-78c2-4e72-8bbd-8f107258150b",
+ "signature": "1026",
+ "parish": "Seč",
+ "places": [
+  "Kraskov",
+  "Oheb",
+  "Seč",
+  "Žďárec u Seče"
+ ],
+ "place_codes": {
+  "Kraskov": 73245,
+  "Seč": 146463,
+  "Žďárec u Seče": 195499
+ },
+ "records": {
+  "N": "1784–1793",
+  "O": "1784–1793",
+  "Z": "1784–1793"
+ },
+ "scans": 49,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1785,
+   "months": "VI",
+   "place": "Žďárec u Seče",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "965a4ff4-fb8f-499d-ad46-faf3e66dad4f",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/965a4ff4-fb8f-499d-ad46-faf3e66dad4f",
+ "signature": "166-5",
+ "parish": "Úbislavice",
+ "places": [
+  "Stav"
+ ],
+ "place_codes": {
+  "Stav": 172499
+ },
+ "records": {
+  "N": "1787–1830",
+  "O": "1787–1830",
+  "Z": "1787–1830"
+ },
+ "scans": 86,
+ "points": [
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1796,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1796,
+   "months": "XI",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

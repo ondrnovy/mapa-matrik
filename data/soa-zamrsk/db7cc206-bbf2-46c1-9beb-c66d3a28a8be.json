@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "db7cc206-bbf2-46c1-9beb-c66d3a28a8be",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/db7cc206-bbf2-46c1-9beb-c66d3a28a8be",
+ "signature": "145-4017",
+ "parish": "Skuhrov nad Bělou",
+ "records": {
+  "N": "1834–1897"
+ },
+ "scans": 200,
+ "places": [
+  "Skuhrov nad Bělou"
+ ],
+ "place_codes": {
+  "Skuhrov nad Bělou": 149101
+ },
+ "points": [
+  {
+   "scan": 187,
+   "type": "N",
+   "year": 1894,
+   "months": "XII",
+   "place": "Skuhrov nad Bělou",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

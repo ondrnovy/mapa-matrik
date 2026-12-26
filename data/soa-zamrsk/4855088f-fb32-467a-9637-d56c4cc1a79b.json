@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "4855088f-fb32-467a-9637-d56c4cc1a79b",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/4855088f-fb32-467a-9637-d56c4cc1a79b",
+ "signature": "65-3",
+ "parish": "Jamné nad Orlicí",
+ "places": [
+  "Jamné nad Orlicí"
+ ],
+ "place_codes": {
+  "Jamné nad Orlicí": 56626
+ },
+ "records": {
+  "O": "1784–1865"
+ },
+ "scans": 190,
+ "points": [
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1800,
+   "months": "II",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

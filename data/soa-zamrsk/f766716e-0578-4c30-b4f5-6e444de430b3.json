@@ -1,0 +1,78 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "f766716e-0578-4c30-b4f5-6e444de430b3",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/f766716e-0578-4c30-b4f5-6e444de430b3",
+ "signature": "166-1",
+ "parish": "Úbislavice",
+ "places": [
+  "Úbislavice"
+ ],
+ "place_codes": {
+  "Úbislavice": 172511
+ },
+ "records": {
+  "N": "1787–1830",
+  "O": "1787–1830",
+  "Z": "1787–1830"
+ },
+ "scans": 154,
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1787,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1789,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1820,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1822,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1787,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1819,
+   "months": "I–V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 149,
+   "type": "Z",
+   "year": 1829,
+   "months": "III",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

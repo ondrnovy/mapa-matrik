@@ -7,9 +7,17 @@
  "signature": "Ledce 29, Matrika narozených Matrika oddaných Matrika zemřelých Index narozených Index oddaných Index zemřelých",
  "parish": "Ledce",
  "records": {
-  "O": "1916"
+  "O": "1916",
+  "N": "1909"
  },
  "points": [
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1909,
+   "months": "XII",
+   "by": "Jenik5"
+  },
   {
    "scan": 366,
    "type": "O",
@@ -22,9 +30,14 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
   }
  ],
  "notes": [
   "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
- ]
+ ],
+ "scans": 554
 }

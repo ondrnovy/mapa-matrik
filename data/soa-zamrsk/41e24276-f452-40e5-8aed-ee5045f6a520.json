@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "41e24276-f452-40e5-8aed-ee5045f6a520",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/41e24276-f452-40e5-8aed-ee5045f6a520",
+ "signature": "167-4579",
+ "parish": "Úpice",
+ "places": [
+  "Velké Svatoňovice"
+ ],
+ "place_codes": {
+  "Velké Svatoňovice": 179388
+ },
+ "records": {
+  "N": "1860–1895"
+ },
+ "scans": 386,
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1860,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1862,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1864,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1866,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 295,
+   "type": "N",
+   "year": 1886,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 300,
+   "type": "N",
+   "year": 1887,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 337,
+   "type": "N",
+   "year": 1891,
+   "months": "I",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

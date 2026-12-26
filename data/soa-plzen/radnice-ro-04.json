@@ -7,10 +7,24 @@
  "signature": "Radnice (RO) 04",
  "parish": "Radnice (RO)",
  "records": {
-  "Z": "1748–1761"
+  "Z": "1745–1772"
  },
  "scans": 132,
  "points": [
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1745,
+   "months": "XI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1747,
+   "months": "VI",
+   "by": "Jenik5"
+  },
   {
    "scan": 15,
    "type": "Z",
@@ -26,10 +40,66 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 35,
+   "type": "Z",
+   "year": 1760,
+   "months": "II",
+   "by": "Jenik5"
+  },
+  {
    "scan": 38,
    "type": "Z",
    "year": 1761,
    "by": "schranka"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1763,
+   "months": "VI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1764,
+   "months": "VII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1765,
+   "months": "II",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1767,
+   "months": "XII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1769,
+   "months": "V",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1772,
+   "months": "III",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1772,
+   "months": "V",
+   "by": "Jenik5"
   },
   {
    "scan": 118,
@@ -42,6 +112,13 @@
    "type": "Z",
    "year": 1772,
    "by": "proseo"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1772,
+   "months": "VII",
+   "by": "Jenik5"
   }
  ],
  "notes": [
@@ -58,6 +135,10 @@
   },
   {
    "by": "proseo",
+   "date": "2026-12-26"
+  },
+  {
+   "by": "Jenik5",
    "date": "2026-12-26"
   }
  ]

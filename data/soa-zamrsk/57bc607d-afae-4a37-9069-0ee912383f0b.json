@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "57bc607d-afae-4a37-9069-0ee912383f0b",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/57bc607d-afae-4a37-9069-0ee912383f0b",
+ "signature": "6014",
+ "parish": "Sázavka",
+ "places": [
+  "Sázavka",
+  "Ovesná Lhota",
+  "Vrbice",
+  "Leština u Světlé",
+  "Štěpánov",
+  "Lubno",
+  "Bačkov",
+  "Zboží"
+ ],
+ "place_codes": {
+  "Sázavka": 146285,
+  "Ovesná Lhota": 117129,
+  "Vrbice": 80560,
+  "Leština u Světlé": 80543,
+  "Štěpánov": 80551,
+  "Lubno": 795,
+  "Bačkov": 787,
+  "Zboží": 809
+ },
+ "records": {
+  "Z": "1847–1907"
+ },
+ "scans": 326,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 277,
+   "type": "Z",
+   "year": 1850,
+   "year_to": 1851,
+   "place": "Zboží",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 283,
+   "type": "Z",
+   "year": 1863,
+   "months": "V",
+   "place": "Zboží",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

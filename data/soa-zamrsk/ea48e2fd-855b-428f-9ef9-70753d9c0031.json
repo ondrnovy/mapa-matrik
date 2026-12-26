@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "ea48e2fd-855b-428f-9ef9-70753d9c0031",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ea48e2fd-855b-428f-9ef9-70753d9c0031",
+ "signature": "552",
+ "parish": "Běstvina",
+ "places": [
+  "Javorka",
+  "Horní Počátky",
+  "Kubíkovy Duby",
+  "Spačice"
+ ],
+ "place_codes": {
+  "Javorka": 123081,
+  "Kubíkovy Duby": 170721,
+  "Spačice": 3280
+ },
+ "records": {
+  "N": "1800–1849"
+ },
+ "scans": 347,
+ "points": [
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1815,
+   "months": "I",
+   "place": "Javorka",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1807,
+   "months": "II",
+   "place": "Kubíkovy Duby",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 265,
+   "type": "N",
+   "year": 1800,
+   "months": "I",
+   "place": "Spačice",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

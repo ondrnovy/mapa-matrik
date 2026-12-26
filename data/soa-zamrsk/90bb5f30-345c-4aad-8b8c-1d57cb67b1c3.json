@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "90bb5f30-345c-4aad-8b8c-1d57cb67b1c3",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/90bb5f30-345c-4aad-8b8c-1d57cb67b1c3",
+ "signature": "4905",
+ "parish": "Horní Štěpanice",
+ "places": [
+  "Dolní Štěpanice"
+ ],
+ "place_codes": {
+  "Dolní Štěpanice": 2143
+ },
+ "records": {
+  "Z": "1808–1867"
+ },
+ "scans": 93,
+ "points": [
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1839,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1848,
+   "months": "III",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

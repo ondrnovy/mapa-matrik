@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "4d833a67-0ee3-4780-b466-9d5a868b766e",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/4d833a67-0ee3-4780-b466-9d5a868b766e",
+ "signature": "167-4600",
+ "parish": "Úpice",
+ "places": [
+  "Velké Svatoňovice"
+ ],
+ "place_codes": {
+  "Velké Svatoňovice": 179388
+ },
+ "records": {
+  "Z": "1835–1880"
+ },
+ "scans": 102,
+ "points": [
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1871,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1874,
+   "months": "X",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

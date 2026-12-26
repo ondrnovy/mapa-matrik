@@ -55,10 +55,31 @@
  "order": "mixed",
  "points": [
   {
+   "scan": 69,
+   "type": "N",
+   "year": 1743,
+   "months": "VII",
+   "by": "Jenik5"
+  },
+  {
    "scan": 79,
    "type": "N",
    "year": 1745,
    "page": "150–151",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1746,
+   "months": "IX",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1748,
+   "months": "II",
    "by": "Jenik5"
   },
   {
@@ -73,6 +94,33 @@
    "type": "N",
    "year": 1748,
    "page": "178–179",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1750,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1750,
+   "months": "VII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1751,
+   "months": "IX",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1754,
+   "months": "VI",
    "by": "Jenik5"
   },
   {
@@ -98,6 +146,13 @@
    "by": "Jenik5"
   },
   {
+   "scan": 138,
+   "type": "N",
+   "year": 1757,
+   "months": "VII",
+   "by": "Jenik5"
+  },
+  {
    "scan": 148,
    "type": "N",
    "year": 1759,
@@ -111,6 +166,33 @@
    "year": 1760,
    "months": "VII",
    "by": "pe-pan"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1762,
+   "months": "IX",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 194,
+   "type": "O",
+   "year": 1733,
+   "months": "XI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 200,
+   "type": "O",
+   "year": 1735,
+   "months": "XI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 213,
+   "type": "O",
+   "year": 1743,
+   "by": "Jenik5"
   },
   {
    "scan": 214,
@@ -161,6 +243,61 @@
    "type": "O",
    "year": 1759,
    "year_to": 1760,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 246,
+   "type": "Z",
+   "year": 1732,
+   "note": "Vpravo začínají pohřby roku 1732.",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 260,
+   "type": "Z",
+   "year": 1735,
+   "months": "VII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 265,
+   "type": "Z",
+   "year": 1736,
+   "months": "X",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 266,
+   "type": "Z",
+   "year": 1737,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 285,
+   "type": "Z",
+   "year": 1744,
+   "months": "XII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 287,
+   "type": "Z",
+   "year": 1746,
+   "months": "IV",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 290,
+   "type": "Z",
+   "year": 1747,
+   "months": "IV",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 292,
+   "type": "Z",
+   "year": 1747,
+   "months": "VI",
    "by": "Jenik5"
   },
   {
@@ -258,6 +395,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
   }
  ]
 }

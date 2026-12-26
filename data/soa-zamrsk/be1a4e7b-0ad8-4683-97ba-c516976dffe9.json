@@ -25,6 +25,14 @@
    "by": "pe-pan"
   },
   {
+   "scan": 11,
+   "type": "Z",
+   "year": 1820,
+   "months": "III",
+   "place": "Brtva",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 21,
    "type": "Z",
    "year": 1808,
@@ -85,6 +93,13 @@
   {
    "scan": 46,
    "type": "Z",
+   "year": 1842,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
    "place": "Křovice",
    "year": 1841,
    "year_to": 1843,
@@ -93,11 +108,20 @@
    "by": "kosarlukascz"
   },
   {
-   "scan": 46,
+   "scan": 49,
    "type": "Z",
-   "year": 1842,
+   "year": 1828,
+   "months": "I",
+   "place": "Mělčany",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1831,
    "months": "V",
-   "by": "matriky-index"
+   "place": "Mělčany",
+   "by": "RadekSourek"
   },
   {
    "scan": 53,
@@ -128,6 +152,14 @@
    "by": "pe-pan"
   },
   {
+   "scan": 77,
+   "type": "Z",
+   "year": 1816,
+   "months": "III",
+   "place": "Pulice",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 78,
    "type": "Z",
    "year": 1818,
@@ -147,6 +179,14 @@
    "year": 1843,
    "months": "IV",
    "by": "pe-pan"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1843,
+   "months": "V",
+   "place": "Val",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
@@ -157,6 +197,10 @@
   {
    "by": "kosarlukascz",
    "date": "2026-11-28"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

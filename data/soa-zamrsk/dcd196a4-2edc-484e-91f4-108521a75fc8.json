@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "dcd196a4-2edc-484e-91f4-108521a75fc8",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/dcd196a4-2edc-484e-91f4-108521a75fc8",
+ "signature": "94-4",
+ "parish": "Lužany",
+ "places": [
+  "Lužany"
+ ],
+ "records": {
+  "N": "1784–1837",
+  "O": "1784–1837",
+  "Z": "1784–1837"
+ },
+ "scans": 291,
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1794,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 239,
+   "type": "Z",
+   "year": 1800,
+   "months": "IV",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

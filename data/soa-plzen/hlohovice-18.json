@@ -7,10 +7,24 @@
  "signature": "Hlohovice 18",
  "parish": "Hlohovice",
  "records": {
-  "Z": "1855–1873"
+  "Z": "1855–1878"
  },
  "scans": 268,
  "points": [
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1864,
+   "months": "X",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1878,
+   "months": "VI",
+   "by": "Jenik5"
+  },
   {
    "scan": 127,
    "type": "Z",
@@ -33,6 +47,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
   }
  ]
 }

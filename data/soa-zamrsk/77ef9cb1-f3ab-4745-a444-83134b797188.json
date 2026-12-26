@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "77ef9cb1-f3ab-4745-a444-83134b797188",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/77ef9cb1-f3ab-4745-a444-83134b797188",
+ "signature": "1099",
+ "parish": "Dolní Čermná",
+ "places": [
+  "Ostrov"
+ ],
+ "place_codes": {
+  "Ostrov": 115991
+ },
+ "records": {
+  "N": "1771–1784",
+  "O": "1771–1784",
+  "Z": "1771–1784"
+ },
+ "scans": 51,
+ "points": [
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1779,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1781,
+   "months": "III",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

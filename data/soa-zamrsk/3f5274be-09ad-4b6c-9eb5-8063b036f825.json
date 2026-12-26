@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "3f5274be-09ad-4b6c-9eb5-8063b036f825",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/3f5274be-09ad-4b6c-9eb5-8063b036f825",
+ "signature": "166-3465",
+ "parish": "Úbislavice",
+ "places": [
+  "Stav"
+ ],
+ "place_codes": {
+  "Stav": 172499
+ },
+ "records": {
+  "N": "1839–1871",
+  "O": "1839–1871",
+  "Z": "1839–1871"
+ },
+ "scans": 211,
+ "points": [
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1851,
+   "months": "VII",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

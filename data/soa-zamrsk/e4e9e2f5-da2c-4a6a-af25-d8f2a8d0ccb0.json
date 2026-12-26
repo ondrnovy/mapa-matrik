@@ -12,6 +12,14 @@
  },
  "points": [
   {
+   "scan": 42,
+   "type": "N",
+   "year": 1799,
+   "months": "XII",
+   "place": "Brtva",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 45,
    "type": "N",
    "year": 1799,
@@ -39,6 +47,22 @@
    "months": "I",
    "page": "fol. 78",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1802,
+   "months": "IV",
+   "place": "Brtva",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1802,
+   "months": "VIII",
+   "place": "Mělčany",
+   "by": "RadekSourek"
   },
   {
    "scan": 106,
@@ -82,6 +106,14 @@
    "year": 1804,
    "months": "VII",
    "by": "pe-pan"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1804,
+   "months": "IX",
+   "place": "Brtva",
+   "by": "RadekSourek"
   },
   {
    "scan": 145,
@@ -166,6 +198,14 @@
    "year": 1804,
    "months": "XI",
    "by": "pe-pan"
+  },
+  {
+   "scan": 187,
+   "type": "Z",
+   "year": 1806,
+   "months": "II",
+   "place": "Brtva",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
@@ -176,6 +216,10 @@
   {
    "by": "kosarlukascz",
    "date": "2026-11-28"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

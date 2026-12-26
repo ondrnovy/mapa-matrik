@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "385636f9-3459-49ab-81b5-5637ff41e665",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/385636f9-3459-49ab-81b5-5637ff41e665",
+ "signature": "1253",
+ "parish": "Dolní Újezd",
+ "district": "Svitavy",
+ "places": [
+  "Dolní Újezd",
+  "Horní Újezd",
+  "Jiříkov",
+  "Osík",
+  "Pohodlí",
+  "Vidlatá Seč",
+  "Václavky"
+ ],
+ "place_codes": {
+  "Dolní Újezd": 30295,
+  "Horní Újezd": 44504,
+  "Jiříkov": 30309,
+  "Osík": 113107,
+  "Pohodlí": 124753,
+  "Vidlatá Seč": 181692,
+  "Václavky": 30317
+ },
+ "records": {
+  "N": "1825–1837",
+  "iN": "1825–1837"
+ },
+ "scans": 416,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 365,
+   "type": "N",
+   "year": 1835,
+   "year_to": 1836,
+   "page": "356",
+   "place": "Václavky",
+   "by": "VitZak"
+  },
+  {
+   "scan": 397,
+   "type": "iN",
+   "year": 1830,
+   "year_to": 1837,
+   "letters": "N",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-26"
+  }
+ ]
+}

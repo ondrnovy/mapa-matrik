@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "9dccf0ee-f4e5-4a37-8eb3-f22520391f08",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/9dccf0ee-f4e5-4a37-8eb3-f22520391f08",
+ "signature": "5318",
+ "parish": "Studenec",
+ "places": [
+  "Zálesní Lhota",
+  "Dolní Branná",
+  "Horní Branná",
+  "Studenec"
+ ],
+ "place_codes": {
+  "Zálesní Lhota": 190594,
+  "Dolní Branná": 28746,
+  "Horní Branná": 42587,
+  "Studenec": 158275
+ },
+ "records": {
+  "N": "1760–1840",
+  "O": "1760–1840",
+  "Z": "1760–1840"
+ },
+ "scans": 440,
+ "points": [
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1766,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1767,
+   "months": "XI",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

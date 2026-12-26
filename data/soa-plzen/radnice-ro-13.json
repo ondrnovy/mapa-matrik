@@ -7,9 +7,16 @@
  "signature": "Radnice",
  "parish": "Radnice",
  "records": {
-  "O": "1838"
+  "O": "1823–1872"
  },
  "points": [
+  {
+   "scan": 239,
+   "type": "O",
+   "year": 1823,
+   "months": "I",
+   "by": "Jenik5"
+  },
   {
    "scan": 247,
    "type": "O",
@@ -32,9 +39,14 @@
   {
    "by": "proseo",
    "date": "2026-12-26"
+  },
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
   }
  ],
  "notes": [
   "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
- ]
+ ],
+ "scans": 394
 }

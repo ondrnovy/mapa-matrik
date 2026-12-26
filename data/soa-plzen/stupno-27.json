@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stupno-27",
+ "url": "https://www.portafontium.eu/register/soap-pn/stupno-27",
+ "signature": "Stupno 27",
+ "parish": "Stupno",
+ "district": "Rokycany",
+ "places": [
+  "Bezděkov",
+  "Březina",
+  "Kříše",
+  "Sklená Huť",
+  "Střapole",
+  "Stupno",
+  "Vranov",
+  "Vranovice",
+  "Všenice"
+ ],
+ "records": {
+  "O": "1908–1923",
+  "iO": "1908–1923"
+ },
+ "scans": 347,
+ "points": [
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1908,
+   "months": "II",
+   "page": "3",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 227,
+   "type": "O",
+   "year": 1919,
+   "months": "VI",
+   "page": "223",
+   "by": "Jenik5"
+  }
+ ],
+ "sources": [
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
+  }
+ ],
+ "place_codes": {
+  "Bezděkov": 136344,
+  "Březina": 14061,
+  "Kříše": 13536,
+  "Sklená Huť": 136361,
+  "Střapole": 16365,
+  "Stupno": 13552,
+  "Vranovice": 13579,
+  "Všenice": 16373
+ },
+ "notes": [
+  "Podle katalogu oddaní na fol. 1–301, rejstřík na fol. 302–335. Dvě vlepené přílohy."
+ ]
+}

@@ -11,6 +11,22 @@
  },
  "points": [
   {
+   "scan": 29,
+   "type": "Z",
+   "year": 1791,
+   "months": "XI",
+   "place": "Bačetín",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1802,
+   "months": "XII",
+   "place": "Bačetín",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 61,
    "type": "Z",
    "year": 1785,
@@ -44,6 +60,14 @@
    "year": 1800,
    "year_to": 1808,
    "by": "pe-pan"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1804,
+   "months": "VI",
+   "place": "Sudín",
+   "by": "RadekSourek"
   },
   {
    "scan": 66,
@@ -202,6 +226,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-13"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

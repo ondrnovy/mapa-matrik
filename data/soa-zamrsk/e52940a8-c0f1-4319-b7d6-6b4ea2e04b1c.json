@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "e52940a8-c0f1-4319-b7d6-6b4ea2e04b1c",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e52940a8-c0f1-4319-b7d6-6b4ea2e04b1c",
+ "signature": "123-3368",
+ "parish": "Ostružno",
+ "places": [
+  "Ostružno",
+  "Brada",
+  "Březina",
+  "Čejkovice",
+  "Holín"
+ ],
+ "place_codes": {
+  "Ostružno": 116262,
+  "Brada": 124524,
+  "Březina": 38873,
+  "Čejkovice": 123731,
+  "Holín": 41246
+ },
+ "records": {
+  "O": "1861–1881",
+  "Z": "1861–1881"
+ },
+ "scans": 222,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1880,
+   "months": "III",
+   "place": "Čejkovice",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

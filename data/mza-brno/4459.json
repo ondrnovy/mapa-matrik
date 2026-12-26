@@ -1,0 +1,653 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4459",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4459",
+ "signature": "1957",
+ "parish": "Troubsko",
+ "places": [
+  "Troubsko",
+  "Bosonohy",
+  "Ostopovice",
+  "Popůvky"
+ ],
+ "place_codes": {
+  "Troubsko": 168718,
+  "Bosonohy": 411680,
+  "Ostopovice": 113395,
+  "Popůvky": 125873
+ },
+ "records": {
+  "N": "1743–1784",
+  "O": "1743–1784",
+  "Z": "1743–1784"
+ },
+ "scans": 226,
+ "notes": [
+  "Oddaní na sn. 3–38, narození na sn. 43–139, zemřelí na sn. 140–207."
+ ],
+ "points": [
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1745,
+   "months": "V",
+   "page": "str. 6",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1747,
+   "months": "V–VII",
+   "page": "str. 8",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1748,
+   "year_to": 1750,
+   "months": "I–I",
+   "page": "str. 10–11",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1750,
+   "months": "II–X",
+   "page": "str. 12–13",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1757,
+   "months": "II",
+   "page": "str. 25",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1758,
+   "months": "V–VIII",
+   "page": "str. 27",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1760,
+   "months": "V",
+   "page": "str. 29",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1762,
+   "months": "I–VII",
+   "page": "str. 33",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1762,
+   "months": "VII–XI",
+   "page": "str. 34",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1764,
+   "months": "II",
+   "page": "str. 37",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1766,
+   "months": "I",
+   "page": "str. 41",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1767,
+   "months": "IX",
+   "page": "str. 44",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1772,
+   "months": "II",
+   "page": "str. 51",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1772,
+   "months": "VI–XI",
+   "page": "str. 52–53",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1773,
+   "months": "VIII",
+   "page": "str. 54",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1775,
+   "year_to": 1776,
+   "months": "II–XI",
+   "page": "str. 56–57",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1778,
+   "months": "VII",
+   "page": "str. 61",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1780,
+   "months": "I–VI",
+   "page": "str. 62–63",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1782,
+   "year_to": 1783,
+   "page": "str. 67",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1743,
+   "months": "V–VII",
+   "page": "str. 2",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1746,
+   "months": "V",
+   "page": "str. 13",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1747,
+   "months": "X",
+   "page": "str. 17",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1749,
+   "months": "VI–VII",
+   "page": "str. 22–23",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1751,
+   "months": "I",
+   "page": "str. 29",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1751,
+   "months": "III",
+   "page": "str. 30",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1751,
+   "months": "VII–XI",
+   "page": "str. 32–33",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1752,
+   "year_to": 1753,
+   "months": "X–I",
+   "page": "str. 38–39",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1753,
+   "months": "IX",
+   "page": "str. 41",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1753,
+   "year_to": 1754,
+   "months": "XI–I",
+   "page": "str. 42–43",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1754,
+   "months": "VIII",
+   "page": "str. 46",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1757,
+   "months": "X–XII",
+   "page": "str. 58–59",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1759,
+   "months": "V",
+   "page": "str. 63",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1762,
+   "months": "II",
+   "page": "str. 76",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1765,
+   "months": "III",
+   "page": "str. 90",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1766,
+   "months": "XI",
+   "page": "str. 99",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1767,
+   "months": "I",
+   "page": "str. 100",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1770,
+   "months": "IX",
+   "page": "str. 120",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1774,
+   "months": "IV",
+   "page": "str. 135",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1777,
+   "months": "IX",
+   "page": "str. 152",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1780,
+   "months": "VIII",
+   "page": "str. 167",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1780,
+   "months": "IX–XII",
+   "page": "str. 168–169",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1781,
+   "months": "XI",
+   "page": "str. 174",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1783,
+   "page": "str. 189",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 141,
+   "type": "Z",
+   "year": 1743,
+   "year_to": 1744,
+   "months": "III–V",
+   "page": "str. 3",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 142,
+   "type": "Z",
+   "year": 1744,
+   "year_to": 1745,
+   "months": "VIII–III",
+   "page": "str. 4–5",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 144,
+   "type": "Z",
+   "year": 1747,
+   "months": "II–III",
+   "page": "str. 9",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 146,
+   "type": "Z",
+   "year": 1749,
+   "months": "I–VI",
+   "page": "str. 13",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1752,
+   "months": "VI",
+   "page": "str. 20",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 154,
+   "type": "Z",
+   "year": 1755,
+   "months": "VI",
+   "page": "str. 28",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1756,
+   "months": "III",
+   "page": "str. 30",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 157,
+   "type": "Z",
+   "year": 1758,
+   "months": "I",
+   "page": "str. 35",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 158,
+   "type": "Z",
+   "year": 1758,
+   "months": "IV",
+   "page": "str. 37",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1758,
+   "months": "XII",
+   "page": "str. 40",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 161,
+   "type": "Z",
+   "year": 1759,
+   "months": "VII",
+   "page": "str. 42",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 162,
+   "type": "Z",
+   "year": 1760,
+   "months": "VII",
+   "page": "str. 44",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 163,
+   "type": "Z",
+   "year": 1761,
+   "months": "VI–VII",
+   "page": "str. 47",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 164,
+   "type": "Z",
+   "year": 1761,
+   "year_to": 1762,
+   "months": "IX–I",
+   "page": "str. 48–49",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 165,
+   "type": "Z",
+   "year": 1762,
+   "months": "III–VIII",
+   "page": "str. 50–51",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 166,
+   "type": "Z",
+   "year": 1762,
+   "year_to": 1763,
+   "months": "XI–II",
+   "page": "str. 52",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1766,
+   "months": "III",
+   "page": "str. 60",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 172,
+   "type": "Z",
+   "year": 1767,
+   "months": "III–VIII",
+   "page": "str. 64–65",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 173,
+   "type": "Z",
+   "year": 1767,
+   "months": "XII",
+   "page": "str. 66",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 177,
+   "type": "Z",
+   "year": 1771,
+   "months": "I",
+   "page": "str. 75",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 178,
+   "type": "Z",
+   "year": 1771,
+   "months": "III",
+   "page": "str. 76",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1771,
+   "months": "VII",
+   "page": "str. 78",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 181,
+   "type": "Z",
+   "year": 1772,
+   "months": "IV",
+   "page": "str. 83",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 182,
+   "type": "Z",
+   "year": 1772,
+   "months": "V",
+   "page": "str. 84–85",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 185,
+   "type": "Z",
+   "year": 1772,
+   "months": "XII",
+   "page": "str. 91",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 188,
+   "type": "Z",
+   "year": 1774,
+   "months": "III",
+   "page": "str. 96",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 189,
+   "type": "Z",
+   "year": 1775,
+   "months": "II–IV",
+   "page": "str. 98",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1778,
+   "months": "XI",
+   "page": "str. 109",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 195,
+   "type": "Z",
+   "year": 1779,
+   "months": "III",
+   "page": "str. 111",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1779,
+   "months": "VII",
+   "page": "str. 113",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1779,
+   "months": "XI",
+   "page": "str. 116",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1780,
+   "months": "XI",
+   "page": "str. 120",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 203,
+   "type": "Z",
+   "year": 1783,
+   "months": "IV",
+   "page": "str. 129",
+   "by": "Jenik5"
+  }
+ ],
+ "sources": [
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "0686cc7d-8f6d-404d-921b-1a8a5b2a7193",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0686cc7d-8f6d-404d-921b-1a8a5b2a7193",
+ "signature": "860",
+ "parish": "Heřmanův Městec",
+ "places": [
+  "Morašice",
+  "Chotěnice",
+  "Úherčice"
+ ],
+ "place_codes": {
+  "Morašice": 98361,
+  "Chotěnice": 38741,
+  "Úherčice": 172791
+ },
+ "records": {
+  "N": "1784–1799",
+  "O": "1784–1799",
+  "Z": "1784–1799"
+ },
+ "scans": 126,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1792,
+   "months": "II",
+   "place": "Úherčice",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

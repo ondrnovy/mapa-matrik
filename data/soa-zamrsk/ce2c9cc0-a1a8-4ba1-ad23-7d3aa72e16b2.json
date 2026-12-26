@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "ce2c9cc0-a1a8-4ba1-ad23-7d3aa72e16b2",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ce2c9cc0-a1a8-4ba1-ad23-7d3aa72e16b2",
+ "signature": "14-3862",
+ "parish": "Bystré",
+ "places": [
+  "Bačetín",
+  "Kounov",
+  "Sudín"
+ ],
+ "place_codes": {
+  "Bačetín": 744,
+  "Kounov": 71170,
+  "Sudín": 752
+ },
+ "records": {
+  "N": "1828–1889"
+ },
+ "scans": 306,
+ "points": [
+  {
+   "scan": 157,
+   "type": "N",
+   "year": 1834,
+   "months": "VII",
+   "place": "Kounov",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1836,
+   "months": "VI",
+   "place": "Kounov",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

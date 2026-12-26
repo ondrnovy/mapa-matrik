@@ -11,10 +11,98 @@
  },
  "points": [
   {
+   "scan": 7,
+   "type": "Z",
+   "year": 1833,
+   "months": "II",
+   "place": "Mlázovice",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 8,
    "type": "Z",
    "year": 1833,
    "by": "proseo"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1836,
+   "months": "III",
+   "place": "Mlázovice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1844,
+   "months": "V",
+   "place": "Mlázovice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1846,
+   "months": "XI",
+   "place": "Mlázovice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1855,
+   "months": "V",
+   "place": "Mlázovice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1866,
+   "months": "VIII",
+   "place": "Mlázovice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1868,
+   "months": "I",
+   "place": "Mlázovice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1869,
+   "months": "II",
+   "place": "Mlázovice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 128,
+   "type": "Z",
+   "year": 1887,
+   "months": "V",
+   "place": "Mlázovice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 178,
+   "type": "Z",
+   "year": 1854,
+   "months": "VI",
+   "place": "Šárovcova Lhota",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 183,
+   "type": "Z",
+   "year": 1863,
+   "months": "III",
+   "place": "Šárovcova Lhota",
+   "by": "RadekSourek"
   },
   {
    "scan": 215,
@@ -31,6 +119,10 @@
   },
   {
    "by": "proseo",
+   "date": "2026-12-26"
+  },
+  {
+   "by": "RadekSourek",
    "date": "2026-12-26"
   }
  ]

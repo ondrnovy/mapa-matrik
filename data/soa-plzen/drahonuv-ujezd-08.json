@@ -7,7 +7,7 @@
  "signature": "Drahoňův Újezd 08",
  "parish": "Drahoňův Újezd",
  "records": {
-  "O": "1803–1822"
+  "O": "1794–1835"
  },
  "points": [
   {
@@ -71,6 +71,13 @@
    "year": 1833,
    "months": "I",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1835,
+   "months": "II",
+   "by": "Jenik5"
   }
  ],
  "sources": [
@@ -85,6 +92,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
   }
  ],
  "scans": 174

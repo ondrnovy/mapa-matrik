@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "f7274db1-784e-4065-b302-842a13e18994",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/f7274db1-784e-4065-b302-842a13e18994",
+ "signature": "224",
+ "parish": "Hlinsko",
+ "district": "Chrudim",
+ "places": [
+  "Horní Babákov",
+  "Blatno",
+  "Hamry",
+  "Hamřík",
+  "Medkovy Kopce",
+  "Srní",
+  "Stan",
+  "Studnice",
+  "Vítanov",
+  "Kouty",
+  "Zalíbené"
+ ],
+ "place_codes": {
+  "Horní Babákov": 409952,
+  "Blatno": 39349,
+  "Hamry": 37087,
+  "Medkovy Kopce": 139254,
+  "Srní": 39390,
+  "Stan": 182613,
+  "Studnice": 158496,
+  "Vítanov": 182621,
+  "Kouty": 303534,
+  "Zalíbené": 158500
+ },
+ "records": {
+  "N": "1837–1859",
+  "iN": "1837–1859"
+ },
+ "scans": 440,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1844,
+   "year_to": 1845,
+   "page": "27",
+   "place": "Blatno",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-26"
+  }
+ ]
+}

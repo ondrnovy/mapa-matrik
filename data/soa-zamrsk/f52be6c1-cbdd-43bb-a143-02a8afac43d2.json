@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "f52be6c1-cbdd-43bb-a143-02a8afac43d2",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/f52be6c1-cbdd-43bb-a143-02a8afac43d2",
+ "signature": "2377",
+ "parish": "Lipnice nad Sázavou",
+ "records": {
+  "Z": "1823–1835"
+ },
+ "scans": 132,
+ "places": [
+  "Broumova Lhota"
+ ],
+ "place_codes": {
+  "Broumova Lhota": 12831
+ },
+ "points": [
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1834,
+   "months": "V",
+   "place": "Broumova Lhota",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

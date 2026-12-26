@@ -11,10 +11,74 @@
  },
  "points": [
   {
+   "scan": 4,
+   "type": "Z",
+   "year": 1806,
+   "months": "I",
+   "place": "Bílý Újezd",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1806,
+   "months": "VII",
+   "place": "Bílý Újezd",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1807,
+   "months": "VI",
+   "place": "Hroška",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1809,
+   "months": "V",
+   "place": "Bílý Újezd",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1815,
+   "months": "IX",
+   "place": "Bílý Újezd",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 48,
    "type": "Z",
    "year": 1816,
    "by": "schranka"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1816,
+   "months": "VI",
+   "place": "Bílý Újezd",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1816,
+   "months": "VI",
+   "place": "Ještětice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1817,
+   "months": "III",
+   "place": "Hroška",
+   "by": "RadekSourek"
   },
   {
    "scan": 53,
@@ -22,6 +86,86 @@
    "year": 1818,
    "months": "I",
    "by": "matriky-index"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1818,
+   "months": "VI",
+   "place": "Hroška",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1819,
+   "months": "VI",
+   "place": "Bílý Újezd",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1820,
+   "months": "VI",
+   "place": "Hroška",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1822,
+   "months": "III",
+   "place": "Bílý Újezd",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1826,
+   "months": "XII",
+   "place": "Bílý Újezd",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1828,
+   "months": "XI",
+   "place": "Bílý Újezd",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1830,
+   "months": "V",
+   "place": "Skalka",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1839,
+   "year_to": 1840,
+   "place": "Ještětice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1836,
+   "months": "VIII",
+   "place": "Hroška",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1839,
+   "months": "X",
+   "place": "Hroška",
+   "by": "RadekSourek"
   },
   {
    "scan": 149,
@@ -38,6 +182,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ],
  "scans": 185

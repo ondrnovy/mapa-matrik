@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "52a5fcf4-9e5b-4c26-92bb-2e04f75aa700",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/52a5fcf4-9e5b-4c26-92bb-2e04f75aa700",
+ "signature": "167-9",
+ "parish": "Úpice",
+ "places": [
+  "Batňovice"
+ ],
+ "place_codes": {
+  "Batňovice": 1155
+ },
+ "records": {
+  "N": "1785–1834",
+  "O": "1785–1834",
+  "Z": "1785–1834"
+ },
+ "scans": 109,
+ "points": [
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1832,
+   "months": "VI",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

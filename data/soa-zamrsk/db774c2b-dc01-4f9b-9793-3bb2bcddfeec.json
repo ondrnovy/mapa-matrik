@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "db774c2b-dc01-4f9b-9793-3bb2bcddfeec",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/db774c2b-dc01-4f9b-9793-3bb2bcddfeec",
+ "signature": "1030",
+ "parish": "Seč",
+ "places": [
+  "Seč",
+  "Kraskov",
+  "Žďárec u Seče",
+  "Oheb",
+  "Ústupky"
+ ],
+ "place_codes": {
+  "Seč": 146463,
+  "Kraskov": 73245,
+  "Žďárec u Seče": 195499,
+  "Ústupky": 146471
+ },
+ "records": {
+  "O": "1808–1848"
+ },
+ "scans": 105,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1841,
+   "months": "VIII",
+   "place": "Kraskov",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

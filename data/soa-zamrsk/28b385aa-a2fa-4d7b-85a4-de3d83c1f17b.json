@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "28b385aa-a2fa-4d7b-85a4-de3d83c1f17b",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/28b385aa-a2fa-4d7b-85a4-de3d83c1f17b",
+ "signature": "2374",
+ "parish": "Lipnice nad Sázavou",
+ "places": [
+  "Budíkov",
+  "Bystrá",
+  "Dobrá Voda Lipnická",
+  "Dolní Město",
+  "Koňkovice",
+  "Malé Křepiny",
+  "Velké Křepiny"
+ ],
+ "place_codes": {
+  "Dobrá Voda Lipnická": 140015,
+  "Dolní Město": 29742,
+  "Koňkovice": 168793
+ },
+ "records": {
+  "O": "1848–1875"
+ },
+ "scans": 275,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 170,
+   "type": "O",
+   "year": 1860,
+   "months": "II",
+   "place": "Koňkovice",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

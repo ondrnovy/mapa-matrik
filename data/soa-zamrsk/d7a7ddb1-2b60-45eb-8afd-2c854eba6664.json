@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "d7a7ddb1-2b60-45eb-8afd-2c854eba6664",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d7a7ddb1-2b60-45eb-8afd-2c854eba6664",
+ "signature": "94-1",
+ "parish": "Lužany",
+ "places": [
+  "Lužany",
+  "Pustá Proseč",
+  "Konecchlumí",
+  "Vojice",
+  "Třtěnice"
+ ],
+ "place_codes": {
+  "Lužany": 89231,
+  "Pustá Proseč": 176559,
+  "Konecchlumí": 69001,
+  "Vojice": 123676,
+  "Třtěnice": 171140
+ },
+ "records": {
+  "N": "1662–1737",
+  "O": "1662–1737",
+  "Z": "1662–1737"
+ },
+ "scans": 381,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1713,
+   "months": "XI",
+   "place": "Lužany",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 254,
+   "type": "O",
+   "year": 1736,
+   "months": "I",
+   "place": "Lužany",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

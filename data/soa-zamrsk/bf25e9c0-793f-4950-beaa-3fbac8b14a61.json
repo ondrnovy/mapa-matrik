@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "bf25e9c0-793f-4950-beaa-3fbac8b14a61",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/bf25e9c0-793f-4950-beaa-3fbac8b14a61",
+ "signature": "2485",
+ "parish": "Číhošť",
+ "places": [
+  "Číhošť",
+  "Tunochody",
+  "Kynice",
+  "Hroznětín",
+  "Zdeslavice",
+  "Nezdín",
+  "Horní Prosíčka",
+  "Dolní Prosíčka",
+  "Vlkanov"
+ ],
+ "place_codes": {
+  "Číhošť": 23663,
+  "Tunochody": 23698,
+  "Kynice": 78573,
+  "Hroznětín": 23680,
+  "Zdeslavice": 23701,
+  "Nezdín": 133451,
+  "Horní Prosíčka": 133442,
+  "Dolní Prosíčka": 133434,
+  "Vlkanov": 183997
+ },
+ "records": {
+  "N": "1785–1795"
+ },
+ "scans": 77,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1787,
+   "months": "IV",
+   "place": "Vlkanov",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1789,
+   "months": "XII",
+   "place": "Vlkanov",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1793,
+   "months": "IV",
+   "place": "Vlkanov",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

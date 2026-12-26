@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "61241826-e034-488e-86a8-45002c0aaa1d",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/61241826-e034-488e-86a8-45002c0aaa1d",
+ "signature": "6-3954",
+ "parish": "Solnice",
+ "places": [
+  "Ještětice"
+ ],
+ "place_codes": {
+  "Ještětice": 152412
+ },
+ "records": {
+  "N": "1837–1893"
+ },
+ "scans": 103,
+ "points": [
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1854,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1858,
+   "months": "VI",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

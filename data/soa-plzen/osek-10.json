@@ -7,9 +7,16 @@
  "signature": "Osek 10, Matrika zemřelých Index zemřelých",
  "parish": "Osek",
  "records": {
-  "Z": "1827–1846"
+  "Z": "1825–1846"
  },
  "points": [
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1825,
+   "months": "XI",
+   "by": "Jenik5"
+  },
   {
    "scan": 29,
    "type": "Z",
@@ -65,6 +72,13 @@
    "year": 1838,
    "months": "I",
    "by": "pe-pan"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1839,
+   "months": "II",
+   "by": "Jenik5"
   },
   {
    "scan": 87,
@@ -123,6 +137,13 @@
    "by": "pe-pan"
   },
   {
+   "scan": 125,
+   "type": "Z",
+   "year": 1845,
+   "months": "XII",
+   "by": "Jenik5"
+  },
+  {
    "scan": 129,
    "type": "Z",
    "year": 1846,
@@ -134,9 +155,14 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
   }
  ],
  "notes": [
   "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
- ]
+ ],
+ "scans": 167
 }

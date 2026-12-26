@@ -11,16 +11,108 @@
  },
  "points": [
   {
+   "scan": 12,
+   "type": "Z",
+   "year": 1880,
+   "months": "VII",
+   "place": "Bílý Újezd",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1894,
+   "months": "V",
+   "place": "Bílý Újezd",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1897,
+   "months": "I",
+   "place": "Bílý Újezd",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1903,
+   "months": "VI",
+   "place": "Bílý Újezd",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1911,
+   "months": "III",
+   "place": "Bílý Újezd",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 49,
    "type": "Z",
    "year": 1895,
    "by": "schranka"
+  },
+  {
+   "scan": 171,
+   "type": "Z",
+   "year": 1892,
+   "months": "VI",
+   "place": "Podbřezí",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 191,
+   "type": "Z",
+   "year": 1910,
+   "months": "XI",
+   "place": "Podbřezí",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 193,
+   "type": "Z",
+   "year": 1912,
+   "months": "XI",
+   "place": "Podbřezí",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1883,
+   "months": "I",
+   "place": "Chábory",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 202,
+   "type": "Z",
+   "year": 1917,
+   "months": "IV",
+   "place": "Chábory",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 206,
+   "type": "Z",
+   "year": 1915,
+   "months": "I",
+   "place": "Podbřezí",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-01"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ],
  "scans": 335

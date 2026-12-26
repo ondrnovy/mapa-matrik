@@ -7,7 +7,7 @@
  "signature": "Stupno 33",
  "parish": "Stupno",
  "records": {
-  "Z": "1915–1933"
+  "Z": "1915–1940"
  },
  "scans": 326,
  "points": [
@@ -19,11 +19,25 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 118,
+   "type": "Z",
+   "year": 1923,
+   "months": "V",
+   "by": "Jenik5"
+  },
+  {
    "scan": 184,
    "type": "Z",
    "year": 1933,
    "months": "XII",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 219,
+   "type": "Z",
+   "year": 1940,
+   "months": "II",
+   "by": "Jenik5"
   }
  ],
  "notes": [
@@ -33,6 +47,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
   }
  ]
 }

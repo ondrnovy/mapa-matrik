@@ -16,12 +16,56 @@
    "year": 1785,
    "months": "IV",
    "by": "matriky-index"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1797,
+   "months": "VIII",
+   "place": "Dolní Město",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 183,
+   "type": "Z",
+   "year": 1806,
+   "months": "IV",
+   "place": "Kejžlice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 221,
+   "type": "Z",
+   "year": 1810,
+   "months": "IV",
+   "place": "Koňkovice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 266,
+   "type": "Z",
+   "year": 1818,
+   "months": "XI",
+   "place": "Broumova Lhota",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 277,
+   "type": "Z",
+   "year": 1821,
+   "months": "XII",
+   "place": "Řečice",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

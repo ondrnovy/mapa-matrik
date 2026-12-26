@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "3534fa9d-4ca4-4670-bc91-1cd2f0c079e2",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/3534fa9d-4ca4-4670-bc91-1cd2f0c079e2",
+ "signature": "130-18",
+ "parish": "Police nad Metují",
+ "places": [
+  "Ledhuje"
+ ],
+ "records": {
+  "N": "1814–1841",
+  "O": "1814–1841",
+  "Z": "1814–1841"
+ },
+ "scans": 76,
+ "points": [
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1834,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1815,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1815,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1824,
+   "months": "II",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

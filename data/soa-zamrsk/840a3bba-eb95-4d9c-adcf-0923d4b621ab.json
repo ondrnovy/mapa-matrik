@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "840a3bba-eb95-4d9c-adcf-0923d4b621ab",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/840a3bba-eb95-4d9c-adcf-0923d4b621ab",
+ "signature": "5058",
+ "parish": "Mříčná",
+ "records": {
+  "Z": "1771–1868"
+ },
+ "scans": 67,
+ "points": [
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1772,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1778,
+   "months": "IX",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

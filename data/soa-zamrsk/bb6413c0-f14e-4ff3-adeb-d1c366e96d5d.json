@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "bb6413c0-f14e-4ff3-adeb-d1c366e96d5d",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/bb6413c0-f14e-4ff3-adeb-d1c366e96d5d",
+ "signature": "3717",
+ "parish": "Raná",
+ "district": "Chrudim",
+ "places": [
+  "Horní Holetín",
+  "Dolní Holetín"
+ ],
+ "place_codes": {
+  "Horní Holetín": 41131,
+  "Dolní Holetín": 41122
+ },
+ "records": {
+  "N": "1854–1878",
+  "iN": "1854–1878"
+ },
+ "scans": 206,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1869,
+   "months": "XII",
+   "page": "136",
+   "place": "Dolní Holetín",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-26"
+  }
+ ]
+}

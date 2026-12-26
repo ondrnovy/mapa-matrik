@@ -11,6 +11,30 @@
  },
  "points": [
   {
+   "scan": 223,
+   "type": "N",
+   "year": 1818,
+   "months": "V",
+   "place": "Nový Hrádek",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 237,
+   "type": "N",
+   "year": 1821,
+   "months": "IX",
+   "place": "Nový Hrádek",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 248,
+   "type": "N",
+   "year": 1824,
+   "months": "XI",
+   "place": "Nový Hrádek",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 348,
    "type": "N",
    "year": 1788,
@@ -176,6 +200,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-13"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

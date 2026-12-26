@@ -11,6 +11,22 @@
  },
  "points": [
   {
+   "scan": 50,
+   "type": "Z",
+   "year": 1826,
+   "months": "VII",
+   "place": "Miletín",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1846,
+   "months": "VIII",
+   "place": "Miletín",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 203,
    "type": "Z",
    "year": 1835,
@@ -58,6 +74,10 @@
   {
    "by": "schranka",
    "date": "2026-12-19"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

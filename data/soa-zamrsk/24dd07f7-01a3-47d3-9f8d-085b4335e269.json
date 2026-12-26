@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "24dd07f7-01a3-47d3-9f8d-085b4335e269",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/24dd07f7-01a3-47d3-9f8d-085b4335e269",
+ "signature": "5169",
+ "parish": "Roztoky u Jilemnice",
+ "places": [
+  "Karlov",
+  "Kruh",
+  "Martinice v Krkonoších",
+  "Roztoky u Jilemnice",
+  "Tample"
+ ],
+ "place_codes": {
+  "Kruh": 75191,
+  "Martinice v Krkonoších": 158259,
+  "Roztoky u Jilemnice": 142565,
+  "Tample": 161161
+ },
+ "records": {
+  "O": "1768–1829"
+ },
+ "scans": 198,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1783,
+   "months": "III",
+   "place": "Roztoky u Jilemnice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 104,
+   "type": "O",
+   "year": 1781,
+   "months": "II",
+   "place": "Martinice v Krkonoších",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1785,
+   "months": "II",
+   "place": "Martinice v Krkonoších",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

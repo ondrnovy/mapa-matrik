@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "d40d8900-a078-4c7f-ba35-a8df6c6fac2b",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d40d8900-a078-4c7f-ba35-a8df6c6fac2b",
+ "signature": "117-6",
+ "parish": "Nový Hrádek",
+ "places": [
+  "Nový Hrádek"
+ ],
+ "place_codes": {
+  "Nový Hrádek": 107344
+ },
+ "records": {
+  "N": "1843–1858"
+ },
+ "scans": 209,
+ "points": [
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1846,
+   "months": "II",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -7,7 +7,7 @@
  "signature": "Drahoňův Újezd 40",
  "parish": "Drahoňův Újezd",
  "records": {
-  "Z": "1842"
+  "Z": "1842–1900"
  },
  "scans": 74,
  "points": [
@@ -17,6 +17,34 @@
    "year": 1842,
    "months": "IV",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1844,
+   "months": "XII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1864,
+   "months": "X",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1896,
+   "months": "XII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1900,
+   "months": "III",
+   "by": "Jenik5"
   }
  ],
  "notes": [
@@ -26,6 +54,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
   }
  ]
 }

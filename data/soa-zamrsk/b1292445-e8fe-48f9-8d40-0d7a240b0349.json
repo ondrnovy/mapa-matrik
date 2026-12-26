@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "b1292445-e8fe-48f9-8d40-0d7a240b0349",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/b1292445-e8fe-48f9-8d40-0d7a240b0349",
+ "signature": "26-2",
+ "parish": "Dobruška",
+ "places": [
+  "Dobruška",
+  "Chábory"
+ ],
+ "place_codes": {
+  "Dobruška": 410705,
+  "Chábory": 27596
+ },
+ "records": {
+  "N": "1806–1839"
+ },
+ "scans": 296,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 291,
+   "type": "N",
+   "year": 1835,
+   "months": "X",
+   "place": "Chábory",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 293,
+   "type": "N",
+   "year": 1837,
+   "months": "I",
+   "place": "Chábory",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

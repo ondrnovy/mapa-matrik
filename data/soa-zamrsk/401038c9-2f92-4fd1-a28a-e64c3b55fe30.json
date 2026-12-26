@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "401038c9-2f92-4fd1-a28a-e64c3b55fe30",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/401038c9-2f92-4fd1-a28a-e64c3b55fe30",
+ "signature": "3037",
+ "parish": "Světlá nad Sázavou",
+ "places": [
+  "Horní Březinka",
+  "Dolní Březinka",
+  "Opatovice",
+  "Mrzkovice",
+  "Žebrákov"
+ ],
+ "place_codes": {
+  "Horní Březinka": 28789,
+  "Dolní Březinka": 28771,
+  "Opatovice": 183989,
+  "Mrzkovice": 100196,
+  "Žebrákov": 160547
+ },
+ "records": {
+  "N": "1826–1879"
+ },
+ "scans": 234,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1862,
+   "months": "VII",
+   "place": "Žebrákov",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

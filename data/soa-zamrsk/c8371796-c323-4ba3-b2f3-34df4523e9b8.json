@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "c8371796-c323-4ba3-b2f3-34df4523e9b8",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c8371796-c323-4ba3-b2f3-34df4523e9b8",
+ "signature": "5143",
+ "parish": "Roprachtice",
+ "places": [
+  "Roprachtice",
+  "Přívlaka",
+  "Helkovice"
+ ],
+ "place_codes": {
+  "Roprachtice": 141178,
+  "Helkovice": 38237
+ },
+ "records": {
+  "O": "1840–1855"
+ },
+ "scans": 98,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1848,
+   "months": "III",
+   "place": "Roprachtice",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

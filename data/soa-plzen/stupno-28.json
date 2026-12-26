@@ -7,7 +7,7 @@
  "signature": "Stupno 28",
  "parish": "Stupno",
  "records": {
-  "Z": "1915"
+  "Z": "1898–1915"
  },
  "scans": 322,
  "points": [
@@ -18,10 +18,38 @@
    "by": "proseo"
   },
   {
+   "scan": 115,
+   "type": "Z",
+   "year": 1900,
+   "months": "III",
+   "by": "Jenik5"
+  },
+  {
    "scan": 179,
    "type": "Z",
    "year": 1905,
    "by": "proseo"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1906,
+   "months": "VI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 233,
+   "type": "Z",
+   "year": 1909,
+   "months": "IV",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 266,
+   "type": "Z",
+   "year": 1912,
+   "months": "I",
+   "by": "Jenik5"
   },
   {
    "scan": 300,
@@ -41,6 +69,10 @@
   },
   {
    "by": "proseo",
+   "date": "2026-12-26"
+  },
+  {
+   "by": "Jenik5",
    "date": "2026-12-26"
   }
  ]

@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7750",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7750",
+ "signature": "17755",
+ "parish": "Žebětín",
+ "places": [
+  "Žebětín",
+  "Kohoutovice"
+ ],
+ "place_codes": {
+  "Žebětín": 195677,
+  "Kohoutovice": 411779
+ },
+ "records": {
+  "N": "1662–1733",
+  "O": "1690–1733",
+  "Z": "1688–1730"
+ },
+ "scans": 79,
+ "notes": [
+  "Narození na sn. 2–47, oddaní na sn. 48–61, zemřelí na sn. 62–79. Ve křtech jsou mezery mezi lety 1664 a 1688 a mezi lety 1716 a 1719."
+ ],
+ "points": [
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1709,
+   "months": "V",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1710,
+   "months": "XI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1722,
+   "months": "II",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1708,
+   "months": "X",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1721,
+   "months": "V",
+   "by": "Jenik5"
+  }
+ ],
+ "sources": [
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
+  }
+ ]
+}

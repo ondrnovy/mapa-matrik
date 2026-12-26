@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "643d7922-932e-410e-8384-bed866724ecd",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/643d7922-932e-410e-8384-bed866724ecd",
+ "signature": "166-3464",
+ "parish": "Úbislavice",
+ "places": [
+  "Úbislavice"
+ ],
+ "place_codes": {
+  "Úbislavice": 172511
+ },
+ "records": {
+  "N": "1839–1871",
+  "O": "1839–1871",
+  "Z": "1839–1871"
+ },
+ "scans": 406,
+ "points": [
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1853,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 373,
+   "type": "Z",
+   "year": 1854,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 405,
+   "type": "Z",
+   "year": 1870,
+   "months": "II",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

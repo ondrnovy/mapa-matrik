@@ -20,6 +20,14 @@
    "by": "matriky-index"
   },
   {
+   "scan": 33,
+   "type": "N",
+   "year": 1781,
+   "months": "III",
+   "place": "Kejžlice",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 45,
    "type": "N",
    "year": 1782,
@@ -32,6 +40,22 @@
    "year": 1783,
    "months": "VII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1783,
+   "months": "IX",
+   "place": "Kejžlice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1783,
+   "months": "XII",
+   "place": "Kejžlice",
+   "by": "RadekSourek"
   },
   {
    "scan": 56,
@@ -52,6 +76,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

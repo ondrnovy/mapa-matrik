@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7998",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7998",
+ "signature": "17128",
+ "parish": "Staré Brno",
+ "places": [
+  "Staré Brno",
+  "Starý Lískovec"
+ ],
+ "place_codes": {
+  "Staré Brno": 411591,
+  "Starý Lískovec": 411906
+ },
+ "records": {
+  "N": "1779–1784",
+  "O": "1779–1784",
+  "Z": "1779–1784",
+  "iN": "1735–1784",
+  "iZ": "1735–1784"
+ },
+ "scans": 219,
+ "notes": [
+  "Rejstříky na sn. 43–177 zahrnují i předchozí knihu 17127. Oddaní na sn. 183–197."
+ ],
+ "points": [
+  {
+   "scan": 80,
+   "type": "iN",
+   "year": 1750,
+   "letters": "S",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 166,
+   "type": "iZ",
+   "year": 1771,
+   "letters": "S",
+   "by": "Jenik5"
+  }
+ ],
+ "sources": [
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
+  }
+ ]
+}

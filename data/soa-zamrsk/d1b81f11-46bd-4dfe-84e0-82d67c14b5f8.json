@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "d1b81f11-46bd-4dfe-84e0-82d67c14b5f8",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d1b81f11-46bd-4dfe-84e0-82d67c14b5f8",
+ "signature": "6-6132",
+ "parish": "Bílý Újezd",
+ "places": [
+  "Bílý Újezd",
+  "Roudné",
+  "Hroška",
+  "Ostrov"
+ ],
+ "place_codes": {
+  "Bílý Újezd": 4715,
+  "Roudné": 4740,
+  "Hroška": 4723
+ },
+ "records": {
+  "N": "1873–1902"
+ },
+ "scans": 382,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1874,
+   "months": "I",
+   "place": "Bílý Újezd",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1882,
+   "months": "IX",
+   "place": "Bílý Újezd",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 243,
+   "type": "N",
+   "year": 1884,
+   "months": "III",
+   "place": "Hroška",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stupno-24",
+ "url": "https://www.portafontium.eu/register/soap-pn/stupno-24",
+ "signature": "Stupno 24",
+ "parish": "Stupno",
+ "district": "Rokycany",
+ "places": [
+  "Bezděkov",
+  "Břasy",
+  "Březina",
+  "Kříše",
+  "Sklená Huť",
+  "Střapole",
+  "Stupno",
+  "Vranov",
+  "Vranovice",
+  "Všenice"
+ ],
+ "records": {
+  "iN": "1873–1881"
+ },
+ "scans": 35,
+ "points": [
+  {
+   "scan": 24,
+   "type": "iN",
+   "letters": "N–O",
+   "note": "Vlevo konec N, vpravo O. Čísla odkazují na listy matriky Stupno 17.",
+   "by": "Jenik5"
+  }
+ ],
+ "sources": [
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
+  }
+ ],
+ "place_codes": {
+  "Bezděkov": 136344,
+  "Břasy": 13510,
+  "Březina": 14061,
+  "Kříše": 13536,
+  "Sklená Huť": 136361,
+  "Střapole": 16365,
+  "Stupno": 13552,
+  "Vranovice": 13579,
+  "Všenice": 16373
+ },
+ "notes": [
+  "Rejstřík narozených odkazuje na listy matriky Stupno 17."
+ ]
+}

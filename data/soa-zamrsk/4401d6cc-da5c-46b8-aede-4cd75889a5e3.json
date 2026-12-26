@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "4401d6cc-da5c-46b8-aede-4cd75889a5e3",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/4401d6cc-da5c-46b8-aede-4cd75889a5e3",
+ "signature": "5625",
+ "parish": "Roztoky u Jilemnice",
+ "records": {
+  "O": "1785–1797"
+ },
+ "scans": 28,
+ "places": [
+  "Martinice v Krkonoších"
+ ],
+ "place_codes": {
+  "Martinice v Krkonoších": 158259
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1785,
+   "months": "II",
+   "place": "Martinice v Krkonoších",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1786,
+   "months": "X",
+   "place": "Martinice v Krkonoších",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

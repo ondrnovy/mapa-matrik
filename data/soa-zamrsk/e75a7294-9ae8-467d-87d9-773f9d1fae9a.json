@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e75a7294-9ae8-467d-87d9-773f9d1fae9a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e75a7294-9ae8-467d-87d9-773f9d1fae9a",
+ "signature": "6915",
+ "parish": "Raná",
+ "district": "Chrudim",
+ "places": [
+  "Raná",
+  "Dolní Holetín",
+  "Vojtěchov"
+ ],
+ "place_codes": {
+  "Raná": 139262,
+  "Dolní Holetín": 41122,
+  "Vojtěchov": 184659
+ },
+ "records": {
+  "O": "1866–1906",
+  "iO": "1866–1906"
+ },
+ "scans": 397,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 109,
+   "type": "O",
+   "year": 1867,
+   "page": "127",
+   "place": "Dolní Holetín",
+   "by": "VitZak"
+  },
+  {
+   "scan": 149,
+   "type": "O",
+   "year": 1889,
+   "page": "167",
+   "place": "Dolní Holetín",
+   "by": "VitZak"
+  },
+  {
+   "scan": 324,
+   "type": "O",
+   "year": 1867,
+   "year_to": 1868,
+   "page": "364",
+   "place": "Vojtěchov",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-26"
+  }
+ ]
+}

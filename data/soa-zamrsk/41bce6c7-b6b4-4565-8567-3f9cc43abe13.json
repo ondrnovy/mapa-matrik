@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "41bce6c7-b6b4-4565-8567-3f9cc43abe13",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/41bce6c7-b6b4-4565-8567-3f9cc43abe13",
+ "signature": "154-7111",
+ "parish": "Starý Rokytník",
+ "places": [
+  "Nový Sedloňov"
+ ],
+ "records": {
+  "N": "1784–1899",
+  "O": "1784–1899",
+  "Z": "1784–1899"
+ },
+ "scans": 137,
+ "points": [
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1866,
+   "months": "X",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

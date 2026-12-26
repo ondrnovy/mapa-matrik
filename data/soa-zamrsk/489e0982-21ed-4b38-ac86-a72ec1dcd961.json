@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "489e0982-21ed-4b38-ac86-a72ec1dcd961",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/489e0982-21ed-4b38-ac86-a72ec1dcd961",
+ "signature": "101-3",
+ "parish": "Miletín",
+ "places": [
+  "Bezník",
+  "Borek",
+  "Želejov",
+  "Chroustov",
+  "Rohoznice",
+  "Trotinka",
+  "Červená Třemešná",
+  "Miletín"
+ ],
+ "place_codes": {
+  "Bezník": 3816,
+  "Borek": 7561,
+  "Želejov": 7579,
+  "Chroustov": 54259,
+  "Rohoznice": 140503,
+  "Červená Třemešná": 20729,
+  "Miletín": 94668
+ },
+ "records": {
+  "N": "1678–1688",
+  "O": "1678–1688",
+  "Z": "1678–1688"
+ },
+ "scans": 138,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1679,
+   "months": "VI",
+   "place": "Miletín",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1684,
+   "months": "II",
+   "place": "Rohoznice",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

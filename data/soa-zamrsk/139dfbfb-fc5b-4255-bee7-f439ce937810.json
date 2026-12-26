@@ -1,0 +1,125 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "139dfbfb-fc5b-4255-bee7-f439ce937810",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/139dfbfb-fc5b-4255-bee7-f439ce937810",
+ "signature": "5170",
+ "parish": "Roztoky u Jilemnice",
+ "places": [
+  "Karlov",
+  "Kruh",
+  "Martinice v Krkonoších",
+  "Rovnáčov",
+  "Roztoky u Jilemnice",
+  "Tample"
+ ],
+ "place_codes": {
+  "Kruh": 75191,
+  "Martinice v Krkonoších": 158259,
+  "Rovnáčov": 158267,
+  "Roztoky u Jilemnice": 142565,
+  "Tample": 161161
+ },
+ "records": {
+  "Z": "1768–1821"
+ },
+ "scans": 284,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1772,
+   "months": "III",
+   "place": "Roztoky u Jilemnice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1772,
+   "months": "III",
+   "place": "Roztoky u Jilemnice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1772,
+   "months": "V",
+   "place": "Roztoky u Jilemnice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1774,
+   "months": "V",
+   "place": "Roztoky u Jilemnice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1775,
+   "months": "VIII",
+   "place": "Roztoky u Jilemnice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1802,
+   "months": "II",
+   "place": "Roztoky u Jilemnice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1810,
+   "months": "V",
+   "place": "Roztoky u Jilemnice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1814,
+   "months": "X",
+   "place": "Roztoky u Jilemnice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1816,
+   "months": "IV–VI",
+   "place": "Roztoky u Jilemnice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1817,
+   "months": "III",
+   "place": "Roztoky u Jilemnice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 151,
+   "type": "Z",
+   "year": 1798,
+   "months": "I",
+   "place": "Martinice v Krkonoších",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

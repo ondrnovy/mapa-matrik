@@ -268,6 +268,13 @@
   {
    "scan": 93,
    "type": "N",
+   "year": 1788,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 93,
+   "type": "N",
    "place": "Houdkovice",
    "year": 1787,
    "year_to": 1789,
@@ -275,13 +282,6 @@
    "page": "214–215",
    "note": "v oddílu Houdkovice pag. 4–5",
    "by": "kosarlukascz"
-  },
-  {
-   "scan": 93,
-   "type": "N",
-   "year": 1788,
-   "months": "VI",
-   "by": "matriky-index"
   },
   {
    "scan": 96,
@@ -342,6 +342,22 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 151,
+   "type": "N",
+   "year": 1784,
+   "months": "VIII",
+   "place": "Nová Ves",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1795,
+   "months": "II",
+   "place": "Nová Ves",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 158,
    "type": "N",
    "year": 1798,
@@ -398,6 +414,14 @@
    "by": "matriky-index"
   },
   {
+   "scan": 239,
+   "type": "N",
+   "year": 1793,
+   "months": "IV",
+   "place": "Vyhnanice",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 240,
    "type": "N",
    "year": 1795,
@@ -424,6 +448,14 @@
    "year": 1806,
    "months": "XII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 253,
+   "type": "N",
+   "year": 1828,
+   "months": "X",
+   "place": "Vyhnanice",
+   "by": "RadekSourek"
   },
   {
    "scan": 265,
@@ -516,6 +548,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-30"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

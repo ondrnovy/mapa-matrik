@@ -1,0 +1,105 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4543",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4543",
+ "signature": "2059",
+ "parish": "Veverské Knínice",
+ "places": [
+  "Veverské Knínice"
+ ],
+ "place_codes": {
+  "Veverské Knínice": 181315
+ },
+ "records": {
+  "N": "1656–1783",
+  "O": "1656–1783",
+  "Z": "1682–1783"
+ },
+ "scans": 205,
+ "notes": [
+  "Narození na sn. 4–111, oddaní na sn. 112–147, zemřelí na sn. 148–204. Na začátku jsou také výpisy ze sousedních matrik. Ve sňatcích chybí léta 1669–1681."
+ ],
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1656,
+   "months": "I",
+   "page": "str. 1",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1674,
+   "months": "V",
+   "page": "str. 12",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1696,
+   "months": "XI",
+   "page": "str. 24",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1696,
+   "year_to": 1698,
+   "months": "IX–I",
+   "page": "str. 44–45",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 116,
+   "type": "O",
+   "year": 1694,
+   "months": "I",
+   "page": "str. 10",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 152,
+   "type": "Z",
+   "year": 1693,
+   "months": "IX",
+   "page": "str. 11",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1703,
+   "months": "IX",
+   "page": "str. 17",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 164,
+   "type": "Z",
+   "year": 1719,
+   "months": "IV",
+   "page": "str. 35",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 166,
+   "type": "Z",
+   "year": 1720,
+   "months": "IX",
+   "page": "str. 38",
+   "by": "Jenik5"
+  }
+ ],
+ "sources": [
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
+  }
+ ]
+}

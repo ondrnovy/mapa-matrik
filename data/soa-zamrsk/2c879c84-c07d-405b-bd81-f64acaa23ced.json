@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "2c879c84-c07d-405b-bd81-f64acaa23ced",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/2c879c84-c07d-405b-bd81-f64acaa23ced",
+ "signature": "17-4",
+ "parish": "Černíkovice",
+ "places": [
+  "Byzhradec",
+  "Černíkovice",
+  "Domašín",
+  "Třebešov"
+ ],
+ "place_codes": {
+  "Byzhradec": 17264,
+  "Černíkovice": 20206,
+  "Domašín": 20214,
+  "Třebešov": 169676
+ },
+ "records": {
+  "O": "1784–1798"
+ },
+ "scans": 28,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1792,
+   "months": "I",
+   "place": "Byzhradec",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

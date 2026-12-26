@@ -14,6 +14,22 @@
  "scans": 149,
  "points": [
   {
+   "scan": 9,
+   "type": "O",
+   "year": 1692,
+   "months": "VI",
+   "place": "Miletín",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1700,
+   "months": "IX",
+   "place": "Miletín",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 16,
    "type": "O",
    "year": 1702,
@@ -28,11 +44,27 @@
    "by": "bammalus"
   },
   {
+   "scan": 47,
+   "type": "N",
+   "year": 1704,
+   "months": "IV",
+   "place": "Miletín",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 92,
    "type": "N",
    "year": 1708,
    "months": "V",
    "by": "matriky-index"
+  },
+  {
+   "scan": 141,
+   "type": "Z",
+   "year": 1708,
+   "months": "V",
+   "place": "Miletín",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
@@ -43,6 +75,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-19"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

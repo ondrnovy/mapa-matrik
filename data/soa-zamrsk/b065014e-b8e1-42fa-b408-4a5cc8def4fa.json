@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "b065014e-b8e1-42fa-b408-4a5cc8def4fa",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/b065014e-b8e1-42fa-b408-4a5cc8def4fa",
+ "signature": "2570",
+ "parish": "Světlá nad Sázavou",
+ "places": [
+  "Pohleď",
+  "Služátky",
+  "Dolní Dlužiny",
+  "Horní Bohušice"
+ ],
+ "place_codes": {
+  "Služátky": 136255,
+  "Dolní Dlužiny": 26719
+ },
+ "records": {
+  "O": "1784–1836"
+ },
+ "scans": 103,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1799,
+   "months": "VII",
+   "place": "Horní Bohušice",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

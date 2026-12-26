@@ -46,6 +46,22 @@
  "scans": 44,
  "points": [
   {
+   "scan": 29,
+   "type": "iN",
+   "year": 1738,
+   "year_to": 1744,
+   "letters": "P",
+   "by": "VitZak"
+  },
+  {
+   "scan": 31,
+   "type": "iN",
+   "year": 1756,
+   "year_to": 1767,
+   "letters": "P",
+   "by": "VitZak"
+  },
+  {
    "scan": 40,
    "type": "iN",
    "year": 1738,
@@ -64,6 +80,10 @@
   {
    "by": "VitZak",
    "date": "2026-12-23"
+  },
+  {
+   "by": "VitZak",
+   "date": "2026-12-26"
   }
  ]
 }

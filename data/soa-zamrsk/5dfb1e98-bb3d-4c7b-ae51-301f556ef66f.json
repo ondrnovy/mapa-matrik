@@ -11,6 +11,38 @@
  },
  "points": [
   {
+   "scan": 9,
+   "type": "Z",
+   "year": 1853,
+   "months": "X",
+   "place": "Bílý Újezd",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1855,
+   "months": "III–XI",
+   "place": "Bílý Újezd",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1857,
+   "months": "X",
+   "place": "Bílý Újezd",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1872,
+   "months": "X",
+   "place": "Ještětice",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 35,
    "type": "Z",
    "year": 1854,
@@ -21,12 +53,32 @@
    "type": "Z",
    "year": 1863,
    "by": "schranka"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1849,
+   "months": "III",
+   "place": "Hroška",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1866,
+   "months": "X",
+   "place": "Hroška",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-01"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ],
  "scans": 196

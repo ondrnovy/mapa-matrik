@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "3c5279e8-bbee-4718-82f4-c740243b5c1f",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/3c5279e8-bbee-4718-82f4-c740243b5c1f",
+ "signature": "6819",
+ "parish": "Libštát",
+ "places": [
+  "Bystrá nad Jizerou",
+  "Čikvásky"
+ ],
+ "place_codes": {
+  "Bystrá nad Jizerou": 16632,
+  "Čikvásky": 70921
+ },
+ "records": {
+  "Z": "1844–1914"
+ },
+ "scans": 134,
+ "points": [
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1844,
+   "months": "XII",
+   "place": "Bystrá nad Jizerou",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -15,6 +15,7 @@
  ],
  "place_codes": {
   "Krásná Hora": 73482,
+  "Bezděkov": 3557,
   "Bratroňov": 73440,
   "Březinka": 123412
  },
@@ -59,12 +60,40 @@
    "page": "69",
    "place": "Březinka",
    "by": "mikerCZ"
+  },
+  {
+   "scan": 240,
+   "type": "Z",
+   "year": 1810,
+   "months": "I",
+   "place": "Volichov",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 247,
+   "type": "Z",
+   "year": 1831,
+   "months": "XI",
+   "place": "Volichov",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 248,
+   "type": "Z",
+   "year": 1835,
+   "months": "II",
+   "place": "Volichov",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
   {
    "by": "mikerCZ",
    "date": "2026-12-24"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

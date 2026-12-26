@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "676b4a95-a8c4-4146-9737-23e611e85dd4",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/676b4a95-a8c4-4146-9737-23e611e85dd4",
+ "signature": "1173",
+ "parish": "Ostrov",
+ "places": [
+  "Ostrov"
+ ],
+ "records": {
+  "Z": "1785–1838"
+ },
+ "scans": 175,
+ "points": [
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1800,
+   "months": "IX",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

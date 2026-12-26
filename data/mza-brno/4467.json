@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4467",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4467",
+ "signature": "1972",
+ "parish": "Troubsko",
+ "places": [
+  "Troubsko",
+  "Bosonohy",
+  "Ostopovice",
+  "Popůvky"
+ ],
+ "place_codes": {
+  "Troubsko": 168718,
+  "Bosonohy": 411680,
+  "Ostopovice": 113395,
+  "Popůvky": 125873
+ },
+ "records": {
+  "O": "1833–1882"
+ },
+ "scans": 218,
+ "order": "by_village",
+ "notes": [
+  "Bosonohy na sn. 65–141. Číslování folií se v jednotlivých oddílech opakuje."
+ ],
+ "points": [
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1838,
+   "months": "IX",
+   "page": "fol. 16",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 119,
+   "type": "O",
+   "year": 1869,
+   "months": "VI",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  }
+ ],
+ "sources": [
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
+  }
+ ]
+}

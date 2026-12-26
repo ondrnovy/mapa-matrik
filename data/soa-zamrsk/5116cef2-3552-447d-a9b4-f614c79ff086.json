@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "5116cef2-3552-447d-a9b4-f614c79ff086",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5116cef2-3552-447d-a9b4-f614c79ff086",
+ "signature": "104-6",
+ "parish": "Mlázovice",
+ "places": [
+  "Mlázovice",
+  "Šárovcova Lhota",
+  "Mezihoří"
+ ],
+ "place_codes": {
+  "Mlázovice": 97241,
+  "Šárovcova Lhota": 97268,
+  "Mezihoří": 97233
+ },
+ "records": {
+  "O": "1784–1836"
+ },
+ "scans": 63,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1792,
+   "months": "VIII",
+   "place": "Mlázovice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1800,
+   "months": "IX",
+   "place": "Mlázovice",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

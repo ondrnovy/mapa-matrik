@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "be9e3ac1-8ee2-405c-8b95-b49416d8ffa3",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/be9e3ac1-8ee2-405c-8b95-b49416d8ffa3",
+ "signature": "1167",
+ "parish": "Ostrov",
+ "places": [
+  "Ostrov u Lanškrouna",
+  "Ostrov"
+ ],
+ "records": {
+  "N": "1785–1817"
+ },
+ "scans": 197,
+ "points": [
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1786,
+   "months": "XI",
+   "place": "Ostrov",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

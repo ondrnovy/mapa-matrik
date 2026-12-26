@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "14964c9c-7d37-4287-a101-0d1f9ea57fb1",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/14964c9c-7d37-4287-a101-0d1f9ea57fb1",
+ "signature": "9943",
+ "parish": "Krucemburk",
+ "places": [
+  "Kohoutov"
+ ],
+ "place_codes": {
+  "Kohoutov": 195626
+ },
+ "records": {
+  "N": "1784–1946",
+  "O": "1784–1946",
+  "Z": "1784–1946"
+ },
+ "scans": 153,
+ "points": [
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1817,
+   "months": "XI",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

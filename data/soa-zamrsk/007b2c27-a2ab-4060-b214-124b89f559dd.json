@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "007b2c27-a2ab-4060-b214-124b89f559dd",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/007b2c27-a2ab-4060-b214-124b89f559dd",
+ "signature": "558",
+ "parish": "Běstvina",
+ "places": [
+  "Běstvina",
+  "Javorka",
+  "Horní Počátky",
+  "Spačice",
+  "Kubíkovy Duby"
+ ],
+ "place_codes": {
+  "Běstvina": 3247,
+  "Javorka": 123081,
+  "Spačice": 3280,
+  "Kubíkovy Duby": 170721
+ },
+ "records": {
+  "Z": "1820–1862"
+ },
+ "scans": 196,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1821,
+   "months": "IV",
+   "place": "Kubíkovy Duby",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1824,
+   "months": "VII",
+   "place": "Kubíkovy Duby",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1834,
+   "months": "VIII–X",
+   "place": "Kubíkovy Duby",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1858,
+   "months": "IV",
+   "place": "Kubíkovy Duby",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

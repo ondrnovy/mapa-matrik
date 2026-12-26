@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "b6d9c294-063c-4863-a9b4-f387b15e879e",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/b6d9c294-063c-4863-a9b4-f387b15e879e",
+ "signature": "2365",
+ "parish": "Lipnice nad Sázavou",
+ "records": {
+  "N": "1823–1835"
+ },
+ "scans": 298,
+ "places": [
+  "Dolní Město"
+ ],
+ "place_codes": {
+  "Dolní Město": 29742
+ },
+ "points": [
+  {
+   "scan": 232,
+   "type": "N",
+   "year": 1833,
+   "months": "XII",
+   "place": "Dolní Město",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

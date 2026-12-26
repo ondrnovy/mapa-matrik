@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "0f4b4c83-fac7-4008-abf0-9c066a31c032",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0f4b4c83-fac7-4008-abf0-9c066a31c032",
+ "signature": "3669",
+ "parish": "Žumberk",
+ "district": "Chrudim",
+ "places": [
+  "Bošov",
+  "Částkov",
+  "Lukavička",
+  "Podlíšťany"
+ ],
+ "place_codes": {
+  "Bošov": 164658,
+  "Částkov": 197815,
+  "Lukavička": 88919,
+  "Podlíšťany": 124001
+ },
+ "records": {
+  "N": "1857–1866"
+ },
+ "scans": 349,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1866,
+   "page": "137",
+   "place": "Bošov",
+   "note": "pokračování Bošova ze sn. 63, mezi Lukavičkou a Podlejšťany",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-26"
+  }
+ ]
+}

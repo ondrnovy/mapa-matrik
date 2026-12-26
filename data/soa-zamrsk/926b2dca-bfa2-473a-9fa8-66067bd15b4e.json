@@ -15,6 +15,13 @@
  "scans": 234,
  "points": [
   {
+   "scan": 10,
+   "type": "O",
+   "year": 1791,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 37,
    "type": "O",
    "year": 1831,
@@ -33,6 +40,10 @@
   {
    "by": "upoutnika",
    "date": "2026-12-24"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

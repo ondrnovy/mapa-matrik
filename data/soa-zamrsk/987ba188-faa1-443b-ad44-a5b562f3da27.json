@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "987ba188-faa1-443b-ad44-a5b562f3da27",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/987ba188-faa1-443b-ad44-a5b562f3da27",
+ "signature": "2367",
+ "parish": "Lipnice nad Sázavou",
+ "places": [
+  "Bystrá",
+  "Budíkov",
+  "Dolní Město",
+  "Dobrá Voda Lipnická",
+  "Koňkovice",
+  "Malé Křepiny",
+  "Velké Křepiny",
+  "Broumova Lhota",
+  "Pusté Lhotsko",
+  "Kejžlice"
+ ],
+ "place_codes": {
+  "Dolní Město": 29742,
+  "Dobrá Voda Lipnická": 140015,
+  "Koňkovice": 168793,
+  "Broumova Lhota": 12831
+ },
+ "records": {
+  "N": "1836–1845"
+ },
+ "scans": 271,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1838,
+   "months": "XII",
+   "place": "Kejžlice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 172,
+   "type": "N",
+   "year": 1837,
+   "months": "IX",
+   "place": "Koňkovice",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

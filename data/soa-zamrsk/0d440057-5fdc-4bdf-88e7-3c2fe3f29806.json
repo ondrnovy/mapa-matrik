@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "0d440057-5fdc-4bdf-88e7-3c2fe3f29806",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0d440057-5fdc-4bdf-88e7-3c2fe3f29806",
+ "signature": "4900",
+ "parish": "Horní Štěpanice",
+ "places": [
+  "Benecko",
+  "Dolní Štěpanice",
+  "Horní Štěpanice",
+  "Mrklov",
+  "Rychlov",
+  "Štěpanická Lhota",
+  "Zákoutí",
+  "Žalý"
+ ],
+ "place_codes": {
+  "Benecko": 2135,
+  "Dolní Štěpanice": 2143,
+  "Horní Štěpanice": 2151,
+  "Mrklov": 2160,
+  "Rychlov": 2178,
+  "Štěpanická Lhota": 2186,
+  "Zákoutí": 410811,
+  "Žalý": 410829
+ },
+ "records": {
+  "O": "1776–1835"
+ },
+ "scans": 198,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 153,
+   "type": "O",
+   "year": 1823,
+   "months": "X",
+   "place": "Dolní Štěpanice",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

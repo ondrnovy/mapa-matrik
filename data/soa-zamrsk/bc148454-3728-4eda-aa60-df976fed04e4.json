@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "bc148454-3728-4eda-aa60-df976fed04e4",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/bc148454-3728-4eda-aa60-df976fed04e4",
+ "signature": "4877",
+ "parish": "Horní Branná",
+ "places": [
+  "Víchová",
+  "Jilemnice"
+ ],
+ "place_codes": {
+  "Jilemnice": 410888
+ },
+ "records": {
+  "N": "1676–1699",
+  "O": "1676–1699",
+  "Z": "1676–1699"
+ },
+ "scans": 409,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1690,
+   "months": "II",
+   "place": "Jilemnice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1691,
+   "months": "XI",
+   "place": "Jilemnice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1694,
+   "months": "IX",
+   "place": "Jilemnice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1696,
+   "months": "II",
+   "place": "Jilemnice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1698,
+   "months": "IV",
+   "place": "Jilemnice",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

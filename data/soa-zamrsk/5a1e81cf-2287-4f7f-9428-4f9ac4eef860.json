@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "5a1e81cf-2287-4f7f-9428-4f9ac4eef860",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5a1e81cf-2287-4f7f-9428-4f9ac4eef860",
+ "signature": "2349",
+ "parish": "Krásná Hora",
+ "places": [
+  "Babice",
+  "Březinka",
+  "Čekánov",
+  "Chlístov",
+  "Krásná Hora",
+  "Kvasetice",
+  "Mozolov",
+  "Vadín",
+  "Vítonín",
+  "Jedouchov",
+  "Leština",
+  "Věž"
+ ],
+ "place_codes": {
+  "Babice": 109622,
+  "Březinka": 123412,
+  "Čekánov": 73458,
+  "Chlístov": 409561,
+  "Krásná Hora": 73482,
+  "Kvasetice": 78255,
+  "Vadín": 109673,
+  "Vítonín": 198064,
+  "Jedouchov": 58114,
+  "Leština": 80471,
+  "Věž": 181323
+ },
+ "records": {
+  "Z": "1784–1792"
+ },
+ "scans": 48,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1785,
+   "months": "II",
+   "place": "Vítonín",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

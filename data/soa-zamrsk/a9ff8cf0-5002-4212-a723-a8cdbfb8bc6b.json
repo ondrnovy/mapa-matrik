@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "a9ff8cf0-5002-4212-a723-a8cdbfb8bc6b",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a9ff8cf0-5002-4212-a723-a8cdbfb8bc6b",
+ "signature": "3044",
+ "parish": "Světlá nad Sázavou",
+ "places": [
+  "Nová Ves u Světlé",
+  "Závidkovice",
+  "Lipnička",
+  "Kochánov",
+  "Remuta",
+  "Smrčná",
+  "Kunemil",
+  "Příseka",
+  "Pohleď",
+  "Druhanov",
+  "Žebrákov"
+ ],
+ "place_codes": {
+  "Nová Ves u Světlé": 105988,
+  "Závidkovice": 160539,
+  "Lipnička": 84221,
+  "Kochánov": 84212,
+  "Remuta": 409600,
+  "Smrčná": 409618,
+  "Kunemil": 146277,
+  "Příseka": 136247,
+  "Druhanov": 32662,
+  "Žebrákov": 160547
+ },
+ "records": {
+  "O": "1837–1874"
+ },
+ "scans": 213,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 164,
+   "type": "O",
+   "year": 1846,
+   "months": "II",
+   "place": "Žebrákov",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

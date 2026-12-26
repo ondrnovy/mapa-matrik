@@ -7,9 +7,23 @@
  "signature": "Planá",
  "parish": "Planá",
  "records": {
-  "O": "1828–1850"
+  "O": "1826–1850"
  },
  "points": [
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1826,
+   "months": "VI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 76,
+   "type": "O",
+   "year": 1834,
+   "months": "V",
+   "by": "Jenik5"
+  },
   {
    "scan": 91,
    "type": "O",
@@ -29,9 +43,14 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
   }
  ],
  "notes": [
   "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
- ]
+ ],
+ "scans": 363
 }

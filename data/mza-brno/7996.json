@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7996",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7996",
+ "signature": "17126",
+ "parish": "Staré Brno",
+ "places": [
+  "Staré Brno",
+  "Starý Lískovec"
+ ],
+ "place_codes": {
+  "Staré Brno": 411591,
+  "Starý Lískovec": 411906
+ },
+ "records": {
+  "N": "1650–1698",
+  "O": "1650–1698",
+  "Z": "1666–1698"
+ },
+ "scans": 170,
+ "notes": [
+  "Křty na sn. 2–117, sňatky na sn. 117–147, úmrtí na sn. 148–170. V křtech chybí rok 1673. V úmrtích je mezera mezi roky 1688 a 1695."
+ ],
+ "points": [
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1685,
+   "months": "X",
+   "page": "str. 161",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1687,
+   "months": "IX",
+   "page": "str. 171",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1692,
+   "months": "VI",
+   "page": "str. 200",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1696,
+   "months": "XII",
+   "page": "str. 224",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1677,
+   "months": "IX",
+   "page": "str. 251",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1684,
+   "months": "XI",
+   "page": "str. 268",
+   "by": "Jenik5"
+  }
+ ],
+ "sources": [
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
+  }
+ ]
+}

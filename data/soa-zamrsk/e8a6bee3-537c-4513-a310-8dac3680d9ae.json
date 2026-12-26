@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "e8a6bee3-537c-4513-a310-8dac3680d9ae",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e8a6bee3-537c-4513-a310-8dac3680d9ae",
+ "signature": "77-18",
+ "parish": "Kostelec nad Orlicí",
+ "places": [
+  "Kostelec nad Orlicí",
+  "Tutleky",
+  "Kostelecká Lhota",
+  "Koryta",
+  "Kozodry",
+  "Doudleby nad Orlicí",
+  "Vyhnánov",
+  "Příkazy",
+  "Slemeno"
+ ],
+ "place_codes": {
+  "Kostelec nad Orlicí": 70190,
+  "Tutleky": 171964,
+  "Kostelecká Lhota": 70335,
+  "Koryta": 70327,
+  "Kozodry": 70343,
+  "Doudleby nad Orlicí": 31429,
+  "Vyhnánov": 31445,
+  "Slemeno": 161802
+ },
+ "records": {
+  "Z": "1804–1826"
+ },
+ "scans": 141,
+ "points": [
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1806,
+   "months": "V–IX",
+   "place": "Slemeno",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1818,
+   "months": "IV",
+   "place": "Slemeno",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

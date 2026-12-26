@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "266d5ec4-fc25-4a2e-9d12-ad0deb6afc41",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/266d5ec4-fc25-4a2e-9d12-ad0deb6afc41",
+ "signature": "3046",
+ "parish": "Světlá nad Sázavou",
+ "records": {
+  "Z": "1858–1890"
+ },
+ "scans": 96,
+ "places": [
+  "Žebrákov"
+ ],
+ "place_codes": {
+  "Žebrákov": 160547
+ },
+ "points": [
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1886,
+   "months": "IX",
+   "place": "Žebrákov",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

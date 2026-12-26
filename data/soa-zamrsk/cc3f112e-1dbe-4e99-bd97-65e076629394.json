@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "cc3f112e-1dbe-4e99-bd97-65e076629394",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/cc3f112e-1dbe-4e99-bd97-65e076629394",
+ "signature": "83-32",
+ "parish": "Letohrad",
+ "places": [
+  "Mistrovice"
+ ],
+ "place_codes": {
+  "Mistrovice": 96067
+ },
+ "records": {
+  "Z": "1784–1869"
+ },
+ "scans": 119,
+ "points": [
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1791,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1800,
+   "year_to": 1801,
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1808,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1816,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1817,
+   "year_to": 1818,
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1821,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1822,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1825,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1828,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1829,
+   "year_to": 1830,
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1836,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1838,
+   "months": "XI",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

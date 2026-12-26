@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "4b8890c4-0dfe-40a4-943a-30f19bda2ef7",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/4b8890c4-0dfe-40a4-943a-30f19bda2ef7",
+ "signature": "5623",
+ "parish": "Roztoky u Jilemnice",
+ "places": [
+  "Roztoky u Jilemnice"
+ ],
+ "place_codes": {
+  "Roztoky u Jilemnice": 142565
+ },
+ "records": {
+  "Z": "1784–1797"
+ },
+ "scans": 54,
+ "points": [
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1785,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1786,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1787,
+   "months": "VI",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

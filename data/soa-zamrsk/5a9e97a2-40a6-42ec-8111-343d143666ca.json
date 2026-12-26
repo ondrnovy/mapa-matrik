@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "5a9e97a2-40a6-42ec-8111-343d143666ca",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5a9e97a2-40a6-42ec-8111-343d143666ca",
+ "signature": "167-7254",
+ "parish": "Úpice",
+ "places": [
+  "Batňovice",
+  "Kvíčala"
+ ],
+ "place_codes": {
+  "Batňovice": 1155
+ },
+ "records": {
+  "Z": "1881–1908"
+ },
+ "scans": 62,
+ "points": [
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1882,
+   "months": "V",
+   "place": "Batňovice",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

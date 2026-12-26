@@ -7,10 +7,17 @@
  "signature": "Hlohovice 17",
  "parish": "Hlohovice",
  "records": {
-  "O": "1853"
+  "O": "1853–1865"
  },
  "scans": 262,
  "points": [
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1865,
+   "months": "V",
+   "by": "Jenik5"
+  },
   {
    "scan": 126,
    "type": "O",
@@ -26,6 +33,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
   }
  ]
 }

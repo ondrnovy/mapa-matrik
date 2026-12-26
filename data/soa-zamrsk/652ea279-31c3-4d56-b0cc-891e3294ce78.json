@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "652ea279-31c3-4d56-b0cc-891e3294ce78",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/652ea279-31c3-4d56-b0cc-891e3294ce78",
+ "signature": "18-3",
+ "parish": "Černilov",
+ "records": {
+  "N": "1784–1808"
+ },
+ "scans": 210,
+ "order": "by_village",
+ "places": [
+  "Horní Černilov"
+ ],
+ "place_codes": {
+  "Horní Černilov": 83062
+ },
+ "points": [
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1799,
+   "months": "XI",
+   "place": "Horní Černilov",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

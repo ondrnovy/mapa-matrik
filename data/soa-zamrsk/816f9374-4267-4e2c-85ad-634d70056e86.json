@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "816f9374-4267-4e2c-85ad-634d70056e86",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/816f9374-4267-4e2c-85ad-634d70056e86",
+ "signature": "77-14",
+ "parish": "Kostelec nad Orlicí",
+ "records": {
+  "O": "1804–1826"
+ },
+ "scans": 107,
+ "order": "by_village",
+ "places": [
+  "Slemeno"
+ ],
+ "place_codes": {
+  "Slemeno": 161802
+ },
+ "points": [
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1806,
+   "months": "XI",
+   "place": "Slemeno",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "90e63ab6-b181-43ca-a27c-bb3e631b0bca",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/90e63ab6-b181-43ca-a27c-bb3e631b0bca",
+ "signature": "869",
+ "parish": "Heřmanův Městec",
+ "records": {
+  "N": "1812–1829"
+ },
+ "scans": 376,
+ "places": [
+  "Úherčice"
+ ],
+ "place_codes": {
+  "Úherčice": 172791
+ },
+ "points": [
+  {
+   "scan": 278,
+   "type": "N",
+   "year": 1827,
+   "months": "XI",
+   "place": "Úherčice",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

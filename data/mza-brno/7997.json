@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7997",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7997",
+ "signature": "17127",
+ "parish": "Staré Brno",
+ "places": [
+  "Staré Brno",
+  "Starý Lískovec"
+ ],
+ "place_codes": {
+  "Staré Brno": 411591,
+  "Starý Lískovec": 411906
+ },
+ "records": {
+  "N": "1735–1778",
+  "O": "1735–1778",
+  "Z": "1735–1778"
+ },
+ "scans": 567,
+ "index": {
+  "volume": "mza-brno/7998"
+ },
+ "notes": [
+  "Narození na sn. 2–271, nemanželské děti na sn. 272–281, oddaní na sn. 282–384, zemřelí na sn. 385–567. Rejstříky v knize 17128 nejsou úplné."
+ ],
+ "points": [
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1750,
+   "months": "XI",
+   "page": "str. 147",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 288,
+   "type": "O",
+   "year": 1739,
+   "months": "I",
+   "page": "str. 13",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 406,
+   "type": "Z",
+   "year": 1744,
+   "months": "I",
+   "page": "str. 43",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 442,
+   "type": "Z",
+   "year": 1755,
+   "months": "IX",
+   "page": "str. 115",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 502,
+   "type": "Z",
+   "year": 1769,
+   "months": "XII",
+   "page": "str. 245",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 510,
+   "type": "Z",
+   "year": 1771,
+   "months": "VII",
+   "page": "str. 260",
+   "by": "Jenik5"
+  }
+ ],
+ "sources": [
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
+  }
+ ]
+}

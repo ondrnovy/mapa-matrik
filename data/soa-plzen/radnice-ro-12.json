@@ -7,24 +7,43 @@
  "signature": "Radnice",
  "parish": "Radnice",
  "records": {
-  "N": "1839"
+  "N": "1835–1841"
  },
  "points": [
+  {
+   "scan": 220,
+   "type": "N",
+   "year": 1835,
+   "months": "XI",
+   "by": "Jenik5"
+  },
   {
    "scan": 227,
    "type": "N",
    "year": 1839,
    "months": "VIII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 231,
+   "type": "N",
+   "year": 1841,
+   "months": "IV",
+   "by": "Jenik5"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
   }
  ],
  "notes": [
   "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
- ]
+ ],
+ "scans": 335
 }

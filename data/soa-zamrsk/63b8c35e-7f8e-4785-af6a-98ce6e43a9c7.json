@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "63b8c35e-7f8e-4785-af6a-98ce6e43a9c7",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/63b8c35e-7f8e-4785-af6a-98ce6e43a9c7",
+ "signature": "5067",
+ "parish": "Nová Ves nad Popelkou",
+ "places": [
+  "Nová Ves nad Popelkou",
+  "Bělá",
+  "Syřenov",
+  "Žďár u Kumburku",
+  "Ústí"
+ ],
+ "place_codes": {
+  "Nová Ves nad Popelkou": 105805,
+  "Syřenov": 161853,
+  "Žďár u Kumburku": 161870
+ },
+ "records": {
+  "N": "1787–1799"
+ },
+ "scans": 148,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1798,
+   "months": "X",
+   "place": "Syřenov",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

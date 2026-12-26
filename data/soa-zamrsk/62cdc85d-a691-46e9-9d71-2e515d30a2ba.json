@@ -19,6 +19,13 @@
  "scans": 111,
  "points": [
   {
+   "scan": 6,
+   "type": "N",
+   "year": 1784,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 10,
    "type": "N",
    "year": 1786,
@@ -46,6 +53,10 @@
   {
    "by": "mikerCZ",
    "date": "2026-12-24"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

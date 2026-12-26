@@ -1,0 +1,114 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8401",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8401",
+ "signature": "17756",
+ "parish": "Žebětín",
+ "places": [
+  "Žebětín",
+  "Kohoutovice"
+ ],
+ "place_codes": {
+  "Žebětín": 195677,
+  "Kohoutovice": 411779
+ },
+ "records": {
+  "N": "1734–1784",
+  "O": "1734–1784",
+  "Z": "1734–1784"
+ },
+ "scans": 136,
+ "notes": [
+  "Narození na sn. 2–73, nemanželské děti na sn. 74–76, oddaní na sn. 77–96, zemřelí na sn. 97–135. Snímek 124 opakuje dvojstranu ze snímku 123."
+ ],
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1736,
+   "months": "XI",
+   "page": "str. 8",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1759,
+   "months": "III",
+   "page": "str. 61",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1762,
+   "months": "VIII",
+   "page": "str. 71",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1780,
+   "months": "I",
+   "page": "str. 129",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1735,
+   "months": "II",
+   "page": "str. 2",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1757,
+   "months": "XI",
+   "page": "str. 16",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 92,
+   "type": "O",
+   "year": 1778,
+   "months": "I",
+   "page": "str. 31",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1762,
+   "months": "VII",
+   "page": "str. 31",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 123,
+   "type": "Z",
+   "year": 1773,
+   "months": "II",
+   "page": "str. 52",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1776,
+   "months": "VI",
+   "page": "str. 59",
+   "by": "Jenik5"
+  }
+ ],
+ "sources": [
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
+  }
+ ]
+}

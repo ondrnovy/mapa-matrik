@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "61ff7115-83d0-4db2-ac23-65af3e680dfc",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/61ff7115-83d0-4db2-ac23-65af3e680dfc",
+ "signature": "117-12",
+ "parish": "Nový Hrádek",
+ "places": [
+  "Nový Hrádek",
+  "Borová",
+  "Bydlo",
+  "Dlouhé",
+  "Rzy",
+  "Sněžné",
+  "Tis"
+ ],
+ "place_codes": {
+  "Nový Hrádek": 107344,
+  "Borová": 7714,
+  "Dlouhé": 107310,
+  "Rzy": 107352
+ },
+ "records": {
+  "Z": "1848–1869"
+ },
+ "scans": 232,
+ "points": [
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1856,
+   "months": "VII",
+   "place": "Nový Hrádek",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

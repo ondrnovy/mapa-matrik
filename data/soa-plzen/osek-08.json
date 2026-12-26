@@ -7,10 +7,24 @@
  "signature": "Osek 08",
  "parish": "Osek",
  "records": {
-  "Z": "1776–1819"
+  "Z": "1772–1819"
  },
  "scans": 171,
  "points": [
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1772,
+   "months": "II",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1785,
+   "months": "III",
+   "by": "Jenik5"
+  },
   {
    "scan": 41,
    "type": "Z",
@@ -33,11 +47,31 @@
    "by": "pe-pan"
   },
   {
+   "scan": 88,
+   "type": "Z",
+   "year": 1787,
+   "months": "II",
+   "by": "Jenik5"
+  },
+  {
    "scan": 96,
    "type": "Z",
    "year": 1794,
    "months": "VII",
    "by": "pe-pan"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1795,
+   "months": "V",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1797,
+   "by": "Jenik5"
   },
   {
    "scan": 103,
@@ -61,6 +95,13 @@
    "by": "pe-pan"
   },
   {
+   "scan": 113,
+   "type": "Z",
+   "year": 1806,
+   "months": "XII",
+   "by": "Jenik5"
+  },
+  {
    "scan": 115,
    "type": "Z",
    "year": 1808,
@@ -73,6 +114,13 @@
    "year": 1808,
    "months": "IX",
    "by": "pe-pan"
+  },
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1809,
+   "months": "VIII",
+   "by": "Jenik5"
   },
   {
    "scan": 121,
@@ -142,6 +190,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
   }
  ]
 }

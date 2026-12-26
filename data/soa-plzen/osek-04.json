@@ -9,7 +9,7 @@
  "records": {
   "N": "1761–1771",
   "O": "1761–1771",
-  "Z": "1761–1771"
+  "Z": "1761–1776"
  },
  "points": [
   {
@@ -27,11 +27,39 @@
    "by": "pe-pan"
   },
   {
+   "scan": 38,
+   "type": "N",
+   "year": 1770,
+   "months": "VII",
+   "by": "Jenik5"
+  },
+  {
    "scan": 77,
    "type": "O",
    "year": 1764,
    "months": "V",
    "by": "pe-pan"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1764,
+   "months": "XI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1766,
+   "months": "XI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1769,
+   "months": "XI",
+   "by": "Jenik5"
   },
   {
    "scan": 86,
@@ -41,6 +69,13 @@
    "by": "pe-pan"
   },
   {
+   "scan": 116,
+   "type": "Z",
+   "year": 1765,
+   "months": "X",
+   "by": "Jenik5"
+  },
+  {
    "scan": 117,
    "type": "Z",
    "year": 1766,
@@ -48,20 +83,53 @@
    "by": "pe-pan"
   },
   {
+   "scan": 123,
+   "type": "Z",
+   "year": 1769,
+   "months": "VII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 124,
+   "type": "Z",
+   "year": 1769,
+   "months": "X",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1770,
+   "months": "VII",
+   "by": "Jenik5"
+  },
+  {
    "scan": 127,
    "type": "Z",
    "year": 1771,
    "months": "IX",
    "by": "pe-pan"
+  },
+  {
+   "scan": 141,
+   "type": "Z",
+   "year": 1776,
+   "months": "VI",
+   "by": "Jenik5"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
   }
  ],
  "notes": [
   "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
- ]
+ ],
+ "scans": 144
 }

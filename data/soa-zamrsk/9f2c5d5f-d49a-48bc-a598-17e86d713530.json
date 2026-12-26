@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "9f2c5d5f-d49a-48bc-a598-17e86d713530",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/9f2c5d5f-d49a-48bc-a598-17e86d713530",
+ "signature": "2398",
+ "parish": "Lučice",
+ "places": [
+  "Janovec",
+  "Dobrá Voda",
+  "Veselý Žďár",
+  "Lučice"
+ ],
+ "place_codes": {
+  "Veselý Žďár": 180963,
+  "Lučice": 88285
+ },
+ "records": {
+  "Z": "1787–1823"
+ },
+ "scans": 76,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1820,
+   "months": "XII",
+   "place": "Lučice",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

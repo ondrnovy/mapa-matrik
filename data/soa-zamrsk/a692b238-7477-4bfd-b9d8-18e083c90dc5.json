@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "a692b238-7477-4bfd-b9d8-18e083c90dc5",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a692b238-7477-4bfd-b9d8-18e083c90dc5",
+ "signature": "2569",
+ "parish": "Světlá nad Sázavou",
+ "places": [
+  "Závidkovice",
+  "Lipnička",
+  "Remuta",
+  "Smrčná",
+  "Nová Ves u Světlé"
+ ],
+ "place_codes": {
+  "Závidkovice": 160539,
+  "Lipnička": 84221,
+  "Remuta": 409600,
+  "Smrčná": 409618,
+  "Nová Ves u Světlé": 105988
+ },
+ "records": {
+  "O": "1784–1836"
+ },
+ "scans": 62,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1790,
+   "months": "I",
+   "place": "Nová Ves u Světlé",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1813,
+   "months": "II",
+   "place": "Nová Ves u Světlé",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

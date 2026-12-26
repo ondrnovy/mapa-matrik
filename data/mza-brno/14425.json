@@ -1,0 +1,185 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "14425",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/14425",
+ "signature": "1977",
+ "parish": "Troubsko",
+ "places": [
+  "Troubsko",
+  "Bosonohy",
+  "Ostopovice",
+  "Popůvky"
+ ],
+ "place_codes": {
+  "Troubsko": 168718,
+  "Bosonohy": 411680,
+  "Ostopovice": 113395,
+  "Popůvky": 125873
+ },
+ "records": {
+  "Z": "1866–1949"
+ },
+ "scans": 404,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1866,
+   "months": "VIII",
+   "page": "fol. 3",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 128,
+   "type": "Z",
+   "year": 1867,
+   "months": "VII",
+   "page": "fol. 8",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 131,
+   "type": "Z",
+   "year": 1869,
+   "months": "XI",
+   "page": "fol. 13",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1873,
+   "months": "III",
+   "page": "fol. 25",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 139,
+   "type": "Z",
+   "year": 1874,
+   "months": "II",
+   "page": "fol. 28",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 142,
+   "type": "Z",
+   "year": 1876,
+   "months": "I",
+   "page": "fol. 35",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1879,
+   "months": "III",
+   "page": "fol. 45",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 162,
+   "type": "Z",
+   "year": 1887,
+   "months": "II",
+   "page": "fol. 75",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 164,
+   "type": "Z",
+   "year": 1888,
+   "months": "III",
+   "page": "fol. 78",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 189,
+   "type": "Z",
+   "year": 1901,
+   "months": "XII",
+   "page": "fol. 129",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1903,
+   "months": "V",
+   "page": "fol. 134",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 195,
+   "type": "Z",
+   "year": 1904,
+   "months": "VI",
+   "page": "str. 139",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 199,
+   "type": "Z",
+   "year": 1906,
+   "months": "VII",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 215,
+   "type": "Z",
+   "year": 1914,
+   "months": "VII",
+   "page": "str. 178",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 233,
+   "type": "Z",
+   "year": 1924,
+   "months": "III",
+   "page": "str. 214",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 235,
+   "type": "Z",
+   "year": 1925,
+   "months": "IX",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 271,
+   "type": "Z",
+   "year": 1947,
+   "months": "V",
+   "page": "str. 288",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  }
+ ],
+ "sources": [
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
+  }
+ ]
+}

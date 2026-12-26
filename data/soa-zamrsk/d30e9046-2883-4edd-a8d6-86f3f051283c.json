@@ -51,6 +51,23 @@
  "order": "by_village",
  "points": [
   {
+   "scan": 25,
+   "type": "O",
+   "year": 1836,
+   "year_to": 1840,
+   "page": "42",
+   "place": "Bošov",
+   "by": "VitZak"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1842,
+   "page": "48",
+   "place": "Bošov",
+   "by": "VitZak"
+  },
+  {
    "scan": 111,
    "type": "O",
    "year": 1822,
@@ -88,6 +105,10 @@
   },
   {
    "by": "schranka",
+   "date": "2026-12-26"
+  },
+  {
+   "by": "VitZak",
    "date": "2026-12-26"
   }
  ]

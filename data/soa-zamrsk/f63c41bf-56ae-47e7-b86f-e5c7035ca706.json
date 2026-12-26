@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "f63c41bf-56ae-47e7-b86f-e5c7035ca706",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/f63c41bf-56ae-47e7-b86f-e5c7035ca706",
+ "signature": "2578",
+ "parish": "Světlá nad Sázavou",
+ "places": [
+  "Pohleď",
+  "Služátky",
+  "Dolní Dlužiny",
+  "Příseka"
+ ],
+ "place_codes": {
+  "Služátky": 136255,
+  "Dolní Dlužiny": 26719,
+  "Příseka": 136247
+ },
+ "records": {
+  "Z": "1784–1805"
+ },
+ "scans": 107,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1787,
+   "months": "III",
+   "place": "Příseka",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

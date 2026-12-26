@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4461",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4461",
+ "signature": "1959",
+ "parish": "Troubsko",
+ "places": [
+  "Bosonohy"
+ ],
+ "place_codes": {
+  "Bosonohy": 411680
+ },
+ "records": {
+  "N": "1833–1868"
+ },
+ "scans": 119,
+ "points": [
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1841,
+   "months": "IX",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1846,
+   "months": "XI",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1853,
+   "months": "XII",
+   "page": "fol. 110",
+   "place": "Bosonohy",
+   "by": "Jenik5"
+  }
+ ],
+ "sources": [
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
+  }
+ ]
+}

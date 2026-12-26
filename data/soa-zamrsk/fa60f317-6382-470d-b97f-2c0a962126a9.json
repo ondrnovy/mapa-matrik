@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "fa60f317-6382-470d-b97f-2c0a962126a9",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/fa60f317-6382-470d-b97f-2c0a962126a9",
+ "signature": "83-12",
+ "parish": "Letohrad",
+ "places": [
+  "Kunčice"
+ ],
+ "place_codes": {
+  "Kunčice": 80659
+ },
+ "records": {
+  "N": "1851–1870"
+ },
+ "scans": 161,
+ "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1852,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1859,
+   "months": "VI",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

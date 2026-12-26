@@ -7,7 +7,7 @@
  "signature": "Radnice (RO) 08",
  "parish": "Radnice (RO)",
  "records": {
-  "O": "1786",
+  "O": "1786–1799",
   "N": "1811"
  },
  "scans": 153,
@@ -18,6 +18,13 @@
    "year": 1811,
    "months": "IX",
    "by": "matriky-index"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1799,
+   "months": "IV",
+   "by": "Jenik5"
   },
   {
    "scan": 149,
@@ -38,6 +45,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
   }
  ]
 }

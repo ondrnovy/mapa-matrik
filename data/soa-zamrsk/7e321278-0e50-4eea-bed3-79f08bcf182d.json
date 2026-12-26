@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "7e321278-0e50-4eea-bed3-79f08bcf182d",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7e321278-0e50-4eea-bed3-79f08bcf182d",
+ "signature": "6924",
+ "parish": "Vápenný Podol",
+ "places": [
+  "Vápenný Podol"
+ ],
+ "place_codes": {
+  "Vápenný Podol": 176940
+ },
+ "records": {
+  "N": "1884–1915",
+  "O": "1884–1915",
+  "Z": "1884–1915"
+ },
+ "scans": 137,
+ "points": [
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1913,
+   "months": "I",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

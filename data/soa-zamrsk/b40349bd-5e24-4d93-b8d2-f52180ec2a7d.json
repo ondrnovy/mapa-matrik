@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "b40349bd-5e24-4d93-b8d2-f52180ec2a7d",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/b40349bd-5e24-4d93-b8d2-f52180ec2a7d",
+ "signature": "285",
+ "parish": "Raná",
+ "district": "Chrudim",
+ "places": [
+  "Raná",
+  "Vojtěchov",
+  "Pokřikov",
+  "Oldřetice",
+  "Horní Holetín",
+  "Dolní Holetín",
+  "Mrákotín",
+  "Oflenda",
+  "Kladno"
+ ],
+ "place_codes": {
+  "Raná": 139262,
+  "Vojtěchov": 184659,
+  "Pokřikov": 125024,
+  "Oldřetice": 109941,
+  "Horní Holetín": 41131,
+  "Dolní Holetín": 41122,
+  "Mrákotín": 100021,
+  "Oflenda": 100030,
+  "Kladno": 65269
+ },
+ "records": {
+  "N": "1809–1843",
+  "iN": "1809–1843"
+ },
+ "scans": 370,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 227,
+   "type": "N",
+   "year": 1822,
+   "year_to": 1823,
+   "page": "246",
+   "place": "Dolní Holetín",
+   "by": "VitZak"
+  },
+  {
+   "scan": 265,
+   "type": "N",
+   "year": 1841,
+   "year_to": 1842,
+   "page": "284",
+   "place": "Dolní Holetín",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-26"
+  }
+ ]
+}

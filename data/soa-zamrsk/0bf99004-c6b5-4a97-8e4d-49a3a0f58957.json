@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "0bf99004-c6b5-4a97-8e4d-49a3a0f58957",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0bf99004-c6b5-4a97-8e4d-49a3a0f58957",
+ "signature": "75-5",
+ "parish": "Kohoutov",
+ "places": [
+  "Kohoutov",
+  "Nový Kohoutov",
+  "Rabiš",
+  "Kladruby"
+ ],
+ "records": {
+  "Z": "1786–1850"
+ },
+ "scans": 76,
+ "points": [
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1804,
+   "months": "XI",
+   "place": "Kladruby",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1817,
+   "months": "XII",
+   "place": "Kladruby",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "c1eee62f-ab7e-41ec-bc85-ac4d437aefcf",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c1eee62f-ab7e-41ec-bc85-ac4d437aefcf",
+ "signature": "3694",
+ "parish": "Heřmanův Městec",
+ "records": {
+  "O": "1841–1870"
+ },
+ "scans": 284,
+ "places": [
+  "Radlín"
+ ],
+ "place_codes": {
+  "Radlín": 38776
+ },
+ "points": [
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1850,
+   "months": "V",
+   "place": "Radlín",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

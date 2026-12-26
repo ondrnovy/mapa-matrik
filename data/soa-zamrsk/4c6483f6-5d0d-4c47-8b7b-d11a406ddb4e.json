@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "4c6483f6-5d0d-4c47-8b7b-d11a406ddb4e",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/4c6483f6-5d0d-4c47-8b7b-d11a406ddb4e",
+ "signature": "25-7691",
+ "parish": "Dobré",
+ "places": [
+  "Chmeliště"
+ ],
+ "place_codes": {
+  "Chmeliště": 27219
+ },
+ "records": {
+  "Z": "1839–1928"
+ },
+ "scans": 35,
+ "points": [
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1841,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1880,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1887,
+   "months": "IV",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

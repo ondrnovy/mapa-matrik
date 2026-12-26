@@ -7,10 +7,66 @@
  "signature": "Osek 01, Matrika narozených Matrika oddaných Matrika zemřelých",
  "parish": "Osek",
  "records": {
-  "N": "1705–1714",
-  "O": "1705–1714"
+  "N": "1676–1726",
+  "O": "1675–1725"
  },
  "points": [
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1676,
+   "note": "Vlevo strana 8.",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1678,
+   "months": "VIII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1679,
+   "note": "Vpravo strana 21.",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1703,
+   "months": "X",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1707,
+   "months": "I",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1708,
+   "months": "VI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1710,
+   "months": "II",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1712,
+   "months": "IX",
+   "by": "Jenik5"
+  },
   {
    "scan": 67,
    "type": "N",
@@ -26,6 +82,69 @@
    "by": "pe-pan"
   },
   {
+   "scan": 76,
+   "type": "N",
+   "year": 1716,
+   "months": "IV",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1716,
+   "months": "V",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1717,
+   "months": "VIII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1719,
+   "months": "VII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1722,
+   "months": "III",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1723,
+   "months": "III",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1726,
+   "months": "XII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1675,
+   "months": "XI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 147,
+   "type": "O",
+   "year": 1701,
+   "months": "XI",
+   "by": "Jenik5"
+  },
+  {
    "scan": 151,
    "type": "O",
    "year": 1705,
@@ -33,20 +152,60 @@
    "by": "pe-pan"
   },
   {
+   "scan": 154,
+   "type": "O",
+   "year": 1708,
+   "months": "V",
+   "by": "Jenik5"
+  },
+  {
    "scan": 155,
    "type": "O",
    "year": 1709,
    "months": "X",
    "by": "pe-pan"
+  },
+  {
+   "scan": 156,
+   "type": "O",
+   "year": 1710,
+   "months": "XI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 158,
+   "type": "O",
+   "year": 1713,
+   "months": "X",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 162,
+   "type": "O",
+   "year": 1717,
+   "months": "X",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 170,
+   "type": "O",
+   "year": 1725,
+   "months": "XI",
+   "by": "Jenik5"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
   }
  ],
  "notes": [
   "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
- ]
+ ],
+ "scans": 203
 }

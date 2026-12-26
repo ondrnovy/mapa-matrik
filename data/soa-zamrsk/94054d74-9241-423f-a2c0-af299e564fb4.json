@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "94054d74-9241-423f-a2c0-af299e564fb4",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/94054d74-9241-423f-a2c0-af299e564fb4",
+ "signature": "3692",
+ "parish": "Heřmanův Městec",
+ "places": [
+  "Úherčice",
+  "Chotěnice",
+  "Radlín",
+  "Zdechovice"
+ ],
+ "place_codes": {
+  "Úherčice": 172791,
+  "Chotěnice": 38741,
+  "Radlín": 38776
+ },
+ "records": {
+  "N": "1843–1893"
+ },
+ "scans": 333,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1855,
+   "months": "I",
+   "place": "Úherčice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1880,
+   "months": "X",
+   "place": "Úherčice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 249,
+   "type": "N",
+   "year": 1851,
+   "months": "I",
+   "place": "Radlín",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

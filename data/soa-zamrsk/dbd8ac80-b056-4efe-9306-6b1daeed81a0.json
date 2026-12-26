@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "dbd8ac80-b056-4efe-9306-6b1daeed81a0",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/dbd8ac80-b056-4efe-9306-6b1daeed81a0",
+ "signature": "6-6133",
+ "parish": "Bílý Újezd",
+ "places": [
+  "Lhota u Dobrušky",
+  "Masty",
+  "Polom",
+  "Chábory",
+  "Podbřezí"
+ ],
+ "place_codes": {
+  "Masty": 4731,
+  "Chábory": 123374,
+  "Podbřezí": 123391
+ },
+ "records": {
+  "N": "1873–1902"
+ },
+ "scans": 306,
+ "points": [
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1898,
+   "months": "III",
+   "place": "Podbřezí",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1897,
+   "months": "V",
+   "place": "Chábory",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

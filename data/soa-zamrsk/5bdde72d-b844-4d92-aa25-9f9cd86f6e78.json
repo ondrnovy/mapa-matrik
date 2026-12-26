@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "5bdde72d-b844-4d92-aa25-9f9cd86f6e78",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5bdde72d-b844-4d92-aa25-9f9cd86f6e78",
+ "signature": "5057",
+ "parish": "Mříčná",
+ "records": {
+  "N": "1787–1869"
+ },
+ "scans": 126,
+ "places": [
+  "Horní Sytová"
+ ],
+ "place_codes": {
+  "Horní Sytová": 181773
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1788,
+   "months": "XI",
+   "place": "Horní Sytová",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1791,
+   "months": "VII",
+   "place": "Horní Sytová",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1796,
+   "months": "III",
+   "place": "Horní Sytová",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

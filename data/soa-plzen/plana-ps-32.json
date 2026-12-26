@@ -7,7 +7,7 @@
  "signature": "Planá",
  "parish": "Planá",
  "records": {
-  "Z": "1869"
+  "Z": "1869–1882"
  },
  "points": [
   {
@@ -16,15 +16,34 @@
    "year": 1869,
    "months": "I",
    "by": "pe-pan"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1870,
+   "months": "II",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 146,
+   "type": "Z",
+   "year": 1882,
+   "months": "VII",
+   "by": "Jenik5"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
   }
  ],
  "notes": [
   "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
- ]
+ ],
+ "scans": 386
 }

@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "33f103df-ccd7-4fd7-b55d-a53653a2513a",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/33f103df-ccd7-4fd7-b55d-a53653a2513a",
+ "signature": "2594",
+ "parish": "Přibyslav",
+ "places": [
+  "Nové Dvory"
+ ],
+ "records": {
+  "N": "1784–1864",
+  "O": "1784–1864",
+  "Z": "1784–1864"
+ },
+ "scans": 112,
+ "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1793,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1818,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1813,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1796,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1819,
+   "months": "VII",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

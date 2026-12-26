@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stupno-16",
+ "url": "https://www.portafontium.eu/register/soap-pn/stupno-16",
+ "signature": "Stupno 16",
+ "parish": "Stupno",
+ "district": "Rokycany",
+ "places": [
+  "Bezděkov",
+  "Břasy",
+  "Březina",
+  "Kříše",
+  "Sklená Huť",
+  "Střapole",
+  "Stupno",
+  "Vranov",
+  "Vranovice",
+  "Všenice"
+ ],
+ "records": {
+  "N": "1868–1873"
+ },
+ "scans": 289,
+ "points": [
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1869,
+   "months": "VIII",
+   "page": "73",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1870,
+   "months": "IX",
+   "page": "123",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 220,
+   "type": "N",
+   "year": 1872,
+   "months": "VIII",
+   "by": "Jenik5"
+  }
+ ],
+ "sources": [
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
+  }
+ ],
+ "place_codes": {
+  "Bezděkov": 136344,
+  "Břasy": 13510,
+  "Březina": 14061,
+  "Kříše": 13536,
+  "Sklená Huť": 136361,
+  "Střapole": 16365,
+  "Stupno": 13552,
+  "Vranovice": 13579,
+  "Všenice": 16373
+ }
+}

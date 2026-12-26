@@ -7,17 +7,175 @@
  "signature": "Planá",
  "parish": "Planá",
  "records": {
-  "N": "1698–1708",
-  "O": "1698–1708",
-  "Z": "1698–1708"
+  "N": "1644–1708",
+  "O": "1683–1708",
+  "Z": "1685–1708"
  },
  "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1644,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1649,
+   "months": "I",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1650,
+   "months": "II",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1653,
+   "months": "IV",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1658,
+   "months": "I",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1660,
+   "months": "II",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1660,
+   "months": "VIII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1662,
+   "months": "V",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1664,
+   "months": "VI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1665,
+   "months": "II",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1667,
+   "months": "X",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1669,
+   "months": "VI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1671,
+   "months": "VI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1674,
+   "months": "IX",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1675,
+   "by": "Jenik5"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1678,
+   "months": "VI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1679,
+   "months": "XI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1680,
+   "months": "V",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1680,
+   "months": "XI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1691,
+   "months": "VII",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1693,
+   "months": "III",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1695,
+   "months": "I",
+   "by": "Jenik5"
+  },
   {
    "scan": 182,
    "type": "N",
    "year": 1698,
    "months": "V",
    "by": "matriky-index"
+  },
+  {
+   "scan": 186,
+   "type": "N",
+   "year": 1699,
+   "by": "Jenik5"
   },
   {
    "scan": 190,
@@ -27,6 +185,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 195,
+   "type": "N",
+   "year": 1700,
+   "months": "IX",
+   "by": "Jenik5"
+  },
+  {
    "scan": 201,
    "type": "N",
    "year": 1701,
@@ -34,11 +199,60 @@
    "by": "matriky-index"
   },
   {
+   "scan": 214,
+   "type": "N",
+   "year": 1703,
+   "months": "XII",
+   "by": "Jenik5"
+  },
+  {
    "scan": 217,
    "type": "N",
    "year": 1704,
    "months": "IV",
    "by": "matriky-index"
+  },
+  {
+   "scan": 239,
+   "type": "N",
+   "year": 1707,
+   "months": "IX",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 247,
+   "type": "O",
+   "year": 1684,
+   "months": "X",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 254,
+   "type": "O",
+   "year": 1692,
+   "months": "XI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 261,
+   "type": "O",
+   "year": 1697,
+   "months": "XI",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 265,
+   "type": "O",
+   "year": 1700,
+   "months": "X",
+   "by": "Jenik5"
+  },
+  {
+   "scan": 275,
+   "type": "O",
+   "year": 1706,
+   "months": "X",
+   "by": "Jenik5"
   },
   {
    "scan": 277,
@@ -59,9 +273,14 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "Jenik5",
+   "date": "2026-12-26"
   }
  ],
  "notes": [
-  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
- ]
+  "Rozsahy zápisů podle katalogu Porta fontium."
+ ],
+ "scans": 314
 }

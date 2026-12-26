@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "5a61be8e-a268-4837-afef-40538135ec7b",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5a61be8e-a268-4837-afef-40538135ec7b",
+ "signature": "150-9327",
+ "parish": "Solnice",
+ "places": [
+  "Solnice",
+  "Kvasiny",
+  "Litohrady",
+  "Ještětice"
+ ],
+ "place_codes": {
+  "Solnice": 152421,
+  "Kvasiny": 78191,
+  "Litohrady": 84735,
+  "Ještětice": 152412
+ },
+ "records": {
+  "Z": "1854–1944"
+ },
+ "scans": 315,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 258,
+   "type": "Z",
+   "year": 1863,
+   "months": "III",
+   "place": "Ještětice",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 260,
+   "type": "Z",
+   "year": 1867,
+   "months": "I",
+   "place": "Ještětice",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}
