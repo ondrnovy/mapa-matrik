@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5606",
+ "url": "https://digi.ceskearchivy.cz/5606",
+ "signature": "Mirovice 3",
+ "parish": "Mirovice",
+ "records": {
+  "N": "1745–1748"
+ },
+ "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1745,
+   "months": "I",
+   "by": "schranka"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1745,
+   "months": "VIII–XI",
+   "by": "schranka"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1745,
+   "year_to": 1746,
+   "months": "XI–I",
+   "by": "schranka"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1746,
+   "months": "I–III",
+   "by": "schranka"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1746,
+   "months": "III–V",
+   "by": "schranka"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1746,
+   "months": "V–VI",
+   "by": "schranka"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1746,
+   "months": "VII–IX",
+   "by": "schranka"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1746,
+   "months": "IX–XI",
+   "by": "schranka"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1748,
+   "months": "VII",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-27"
+  }
+ ]
+}

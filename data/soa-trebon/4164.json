@@ -1,0 +1,108 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4164",
+ "url": "https://digi.ceskearchivy.cz/4164",
+ "signature": "Chřešťovice 2",
+ "parish": "Chřešťovice",
+ "records": {
+  "Z": "1722–1745"
+ },
+ "points": [
+  {
+   "scan": 241,
+   "type": "Z",
+   "year": 1722,
+   "year_to": 1723,
+   "months": "X–I",
+   "by": "schranka"
+  },
+  {
+   "scan": 242,
+   "type": "Z",
+   "year": 1723,
+   "by": "schranka"
+  },
+  {
+   "scan": 243,
+   "type": "Z",
+   "year": 1724,
+   "months": "I–III",
+   "by": "schranka"
+  },
+  {
+   "scan": 244,
+   "type": "Z",
+   "year": 1724,
+   "by": "schranka"
+  },
+  {
+   "scan": 245,
+   "type": "Z",
+   "year": 1724,
+   "year_to": 1725,
+   "months": "XI–IV",
+   "by": "schranka"
+  },
+  {
+   "scan": 246,
+   "type": "Z",
+   "year": 1725,
+   "by": "schranka"
+  },
+  {
+   "scan": 266,
+   "type": "Z",
+   "year": 1736,
+   "by": "schranka"
+  },
+  {
+   "scan": 267,
+   "type": "Z",
+   "year": 1737,
+   "year_to": 1738,
+   "months": "III–I",
+   "by": "schranka"
+  },
+  {
+   "scan": 269,
+   "type": "Z",
+   "year": 1739,
+   "months": "VII–XII",
+   "by": "schranka"
+  },
+  {
+   "scan": 278,
+   "type": "Z",
+   "year": 1743,
+   "months": "VII–XII",
+   "by": "schranka"
+  },
+  {
+   "scan": 279,
+   "type": "Z",
+   "year": 1744,
+   "months": "I–III",
+   "by": "schranka"
+  },
+  {
+   "scan": 280,
+   "type": "Z",
+   "year": 1744,
+   "by": "schranka"
+  },
+  {
+   "scan": 282,
+   "type": "Z",
+   "year": 1745,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-27"
+  }
+ ]
+}

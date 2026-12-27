@@ -1,0 +1,132 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4238",
+ "url": "https://digi.ceskearchivy.cz/4238",
+ "signature": "Chýnov 21",
+ "parish": "Chýnov",
+ "records": {
+  "Z": "1722–1733"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1722,
+   "months": "I–VIII",
+   "by": "schranka"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1722,
+   "year_to": 1723,
+   "months": "IX–VI",
+   "by": "schranka"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1723,
+   "year_to": 1724,
+   "months": "VII–I",
+   "by": "schranka"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1724,
+   "months": "II–VI",
+   "by": "schranka"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1724,
+   "months": "VI–XII",
+   "by": "schranka"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1725,
+   "months": "I–IV",
+   "by": "schranka"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1725,
+   "months": "V–XII",
+   "by": "schranka"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1726,
+   "months": "I–IV",
+   "by": "schranka"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1726,
+   "months": "V–XII",
+   "by": "schranka"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1727,
+   "year_to": 1728,
+   "months": "IX–III",
+   "by": "schranka"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1728,
+   "months": "VII–XII",
+   "by": "schranka"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1729,
+   "by": "schranka"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1730,
+   "months": "VI–XII",
+   "by": "schranka"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1731,
+   "months": "VI–XII",
+   "by": "schranka"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1732,
+   "by": "schranka"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1733,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-27"
+  }
+ ]
+}

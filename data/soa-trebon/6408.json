@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6408",
+ "url": "https://digi.ceskearchivy.cz/6408",
+ "signature": "Písek 50",
+ "parish": "Písek",
+ "records": {
+  "Z": "1758–1759"
+ },
+ "points": [
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1758,
+   "months": "V–VIII",
+   "by": "schranka"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1758,
+   "by": "schranka"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1759,
+   "months": "III–IV",
+   "by": "schranka"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1759,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-27"
+  }
+ ]
+}

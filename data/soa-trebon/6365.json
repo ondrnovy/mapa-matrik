@@ -1,0 +1,97 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6365",
+ "url": "https://digi.ceskearchivy.cz/6365",
+ "signature": "Písek 7",
+ "parish": "Písek",
+ "records": {
+  "N": "1730–1742"
+ },
+ "points": [
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1730,
+   "months": "VIII",
+   "by": "schranka"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1731,
+   "months": "X",
+   "by": "schranka"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1733,
+   "months": "I",
+   "by": "schranka"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1733,
+   "months": "XI",
+   "by": "schranka"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1734,
+   "months": "XI",
+   "by": "schranka"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1736,
+   "months": "I",
+   "by": "schranka"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1737,
+   "months": "I",
+   "by": "schranka"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1739,
+   "months": "II",
+   "by": "schranka"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1740,
+   "months": "I",
+   "by": "schranka"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1741,
+   "months": "II",
+   "by": "schranka"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1742,
+   "months": "II",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-27"
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6406",
+ "url": "https://digi.ceskearchivy.cz/6406",
+ "signature": "Písek 48",
+ "parish": "Písek",
+ "records": {
+  "Z": "1732–1744"
+ },
+ "points": [
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1732,
+   "months": "VIII–XII",
+   "by": "schranka"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1733,
+   "months": "I–II",
+   "by": "schranka"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1733,
+   "year_to": 1734,
+   "months": "X–I",
+   "by": "schranka"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1734,
+   "months": "IV–VI",
+   "by": "schranka"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1735,
+   "months": "II–V",
+   "by": "schranka"
+  },
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1735,
+   "year_to": 1736,
+   "months": "XI–III",
+   "by": "schranka"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1736,
+   "year_to": 1737,
+   "months": "XI–II",
+   "by": "schranka"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1737,
+   "months": "VII–XI",
+   "by": "schranka"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1739,
+   "months": "IV–VII",
+   "by": "schranka"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1739,
+   "year_to": 1740,
+   "months": "XI–II",
+   "by": "schranka"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1740,
+   "months": "II–IV",
+   "by": "schranka"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1740,
+   "months": "IX–XII",
+   "by": "schranka"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1741,
+   "months": "VI–IX",
+   "by": "schranka"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1742,
+   "months": "I",
+   "by": "schranka"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1742,
+   "months": "III",
+   "by": "schranka"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1742,
+   "months": "VII",
+   "by": "schranka"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1743,
+   "months": "II–III",
+   "by": "schranka"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1743,
+   "year_to": 1744,
+   "months": "X–I",
+   "by": "schranka"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1744,
+   "year_to": 1745,
+   "months": "XII–I",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-27"
+  }
+ ]
+}
