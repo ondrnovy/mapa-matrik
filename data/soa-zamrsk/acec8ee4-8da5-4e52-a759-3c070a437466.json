@@ -70,10 +70,43 @@
    "by": "RadekSourek"
   },
   {
+   "scan": 21,
+   "type": "N",
+   "year": 1776,
+   "months": "III-VIII",
+   "page": "fol. 17v-18",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 32,
    "type": "N",
    "year": 1779,
    "by": "bchts"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1780,
+   "months": "III-VI",
+   "page": "fol. 32v-33",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1781,
+   "year_to": 1782,
+   "months": "XII-III",
+   "page": "fol. 40v-41",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1782,
+   "months": "III-V",
+   "page": "fol. 41v-42",
+   "by": "ondrnovy"
   },
   {
    "scan": 47,
@@ -82,11 +115,83 @@
    "by": "bchts"
   },
   {
+   "scan": 63,
+   "type": "O",
+   "year": 1772,
+   "months": "II-IX",
+   "page": "fol. 3",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1772,
+   "year_to": 1773,
+   "months": "X-V",
+   "page": "fol. 4",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1773,
+   "months": "V-XI",
+   "page": "fol. 5",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 66,
    "type": "O",
    "year": 1774,
    "months": "X",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1774,
+   "year_to": 1775,
+   "page": "fol. 7",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 68,
+   "type": "O",
+   "year": 1775,
+   "year_to": 1776,
+   "page": "fol. 8",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1776,
+   "year_to": 1777,
+   "page": "fol. 9",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1777,
+   "page": "fol. 10",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1777,
+   "year_to": 1779,
+   "page": "fol. 11",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1784,
+   "months": "I-VIII",
+   "page": "fol. 18",
+   "by": "ondrnovy"
   },
   {
    "scan": 81,
@@ -101,12 +206,70 @@
    "year": 1772,
    "months": "IV",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1774,
+   "months": "III-XII",
+   "page": "fol. 13v-14",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1779,
+   "months": "I-II",
+   "page": "fol. 20",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1779,
+   "months": "II-VIII",
+   "page": "fol. 21",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1780,
+   "months": "I-IV",
+   "page": "fol. 21v-22",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1780,
+   "year_to": 1781,
+   "months": "V-II",
+   "page": "fol. 22v-23",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1782,
+   "year_to": 1783,
+   "page": "fol. 27",
+   "note": "Z X 1782 – V 1783",
+   "by": "ondrnovy"
   }
  ],
  "sources": [
   {
    "by": "RadekSourek",
    "date": "2026-12-26"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-26"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
   }
  ]
 }

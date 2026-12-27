@@ -14,10 +14,101 @@
  "scans": 666,
  "points": [
   {
+   "scan": 8,
+   "type": "N",
+   "year": 1744,
+   "months": "II–III",
+   "page": "fol. 2v–3",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1744,
+   "months": "V–VI",
+   "page": "fol. 5v–6",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1744,
+   "months": "XI–XII",
+   "page": "fol. 10v–11",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1745,
+   "months": "III–IV",
+   "page": "fol. 15v–16",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1753,
+   "months": "V–VI",
+   "page": "fol. 121v–122",
+   "note": "pokřtění V–VI 1753",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1753,
+   "months": "VI–VII",
+   "page": "fol. 122v–123",
+   "note": "pokřtění VI–VII 1753",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1753,
+   "months": "IX–X",
+   "page": "fol. 125v–126",
+   "note": "pokřtění IX–X 1753",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 289,
+   "type": "N",
+   "year": 1768,
+   "months": "IV",
+   "page": "fol. 279v-280",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 290,
+   "type": "N",
+   "year": 1768,
+   "months": "IV-VI",
+   "page": "fol. 280v-281",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 376,
    "type": "N",
    "year": 1775,
    "by": "bchts"
+  },
+  {
+   "scan": 422,
+   "type": "O",
+   "year": 1744,
+   "months": "VII–X",
+   "page": "fol. 3v–4",
+   "note": "oddaní VII–X 1744",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 463,
+   "type": "O",
+   "year": 1759,
+   "page": "fol. 45",
+   "by": "ondrnovy"
   },
   {
    "scan": 474,
@@ -27,10 +118,34 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 487,
+   "type": "O",
+   "year": 1767,
+   "months": "II-VI",
+   "page": "fol. 68v-69",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 491,
+   "type": "O",
+   "year": 1768,
+   "months": "X-XI",
+   "page": "fol. 72v-73",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 508,
    "type": "O",
    "year": 1773,
    "by": "bchts"
+  },
+  {
+   "scan": 548,
+   "type": "Z",
+   "year": 1755,
+   "months": "I-IV",
+   "page": "fol. 29",
+   "by": "ondrnovy"
   }
  ],
  "notes": [
@@ -40,6 +155,14 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-26"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
   }
  ]
 }

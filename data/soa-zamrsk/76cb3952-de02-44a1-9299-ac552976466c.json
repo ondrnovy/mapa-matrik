@@ -21,6 +21,54 @@
  "scans": 67,
  "points": [
   {
+   "scan": 21,
+   "type": "N",
+   "year": 1771,
+   "year_to": 1778,
+   "page": "rejstřík N, K",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1778,
+   "year_to": 1784,
+   "page": "rejstřík N, K",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 24,
+   "type": "iN",
+   "year": 1750,
+   "year_to": 1764,
+   "letters": "M",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 25,
+   "type": "iN",
+   "year": 1764,
+   "year_to": 1780,
+   "letters": "M",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 27,
+   "type": "iN",
+   "year": 1745,
+   "year_to": 1753,
+   "note": "P",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 28,
+   "type": "iN",
+   "year": 1753,
+   "year_to": 1765,
+   "note": "P",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 32,
    "type": "iN",
    "year": 1759,
@@ -47,12 +95,59 @@
    "type": "iN",
    "note": "nemanželské děti, dál oddaní",
    "by": "mikerCZ"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1745,
+   "year_to": 1784,
+   "note": "rejstřík oddaných – písmeno B (L 1763–1774, P 1774–1784) a C (1745–)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1745,
+   "page": "rejstřík O, J/K",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 44,
+   "type": "iO",
+   "year": 1755,
+   "year_to": 1777,
+   "note": "K",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 59,
+   "type": "iZ",
+   "year": 1762,
+   "year_to": 1774,
+   "note": "rejstřík Z, K",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1774,
+   "year_to": 1784,
+   "page": "rejstřík Z, K/L/M",
+   "by": "ondrnovy"
   }
  ],
  "sources": [
   {
    "by": "mikerCZ",
    "date": "2026-12-24"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-26"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
   }
  ]
 }

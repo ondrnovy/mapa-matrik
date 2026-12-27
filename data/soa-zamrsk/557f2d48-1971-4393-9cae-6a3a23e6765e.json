@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "557f2d48-1971-4393-9cae-6a3a23e6765e",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/557f2d48-1971-4393-9cae-6a3a23e6765e",
+ "signature": "2343",
+ "parish": "Krásná Hora",
+ "places": [
+  "Hlavňov",
+  "Kvasetice",
+  "Na Horkách",
+  "Svitalka",
+  "Květinov",
+  "Malá Lípa",
+  "Hurtova Lhota",
+  "Michalovice"
+ ],
+ "place_codes": {
+  "Hlavňov": 3565,
+  "Kvasetice": 78255,
+  "Květinov": 78263,
+  "Hurtova Lhota": 123447,
+  "Michalovice": 93971
+ },
+ "records": {
+  "N": "1792–1835"
+ },
+ "scans": 178,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1792,
+   "year_to": 1793,
+   "page": "str. 1",
+   "place": "Kvasetice",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1794,
+   "year_to": 1796,
+   "page": "str. 3",
+   "place": "Kvasetice",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1806,
+   "page": "str. 10",
+   "place": "Kvasetice",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

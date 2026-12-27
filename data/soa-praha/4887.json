@@ -40,6 +40,37 @@
  "order": "chronological",
  "points": [
   {
+   "scan": 2,
+   "type": "N",
+   "year": 1687,
+   "months": "VI–VII",
+   "note": "začátek knihy, levá strana prázdná; mikrofilm",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1687,
+   "months": "VII–X",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1687,
+   "year_to": 1689,
+   "months": "X–III",
+   "note": "„Anno 1688“ vlevo dole, vpravo už 1689",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1689,
+   "months": "III–VI",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 45,
    "type": "N",
    "year": 1698,
@@ -229,6 +260,10 @@
   {
    "by": "ondrnovy",
    "date": "2026-12-16"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
   }
  ]
 }

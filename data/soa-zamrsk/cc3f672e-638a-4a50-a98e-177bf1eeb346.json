@@ -11,10 +11,45 @@
  },
  "points": [
   {
+   "scan": 3,
+   "type": "O",
+   "year": 1784,
+   "year_to": 1788,
+   "page": "fol. 1",
+   "place": "Suchá",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1788,
+   "year_to": 1805,
+   "page": "fol. 1v–2",
+   "place": "Suchá",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 5,
    "type": "O",
    "year": 1816,
    "by": "bchts"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1806,
+   "year_to": 1816,
+   "page": "fol. 3v–4",
+   "place": "Suchá",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1836,
+   "page": "fol. 5v–6",
+   "place": "Suchá",
+   "by": "ondrnovy"
   },
   {
    "scan": 10,
@@ -27,7 +62,22 @@
   {
    "by": "bchts",
    "date": "2026-12-27"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-26"
   }
  ],
- "scans": 46
+ "scans": 46,
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Suchá",
+  "Petrkov"
+ ],
+ "place_codes": {
+  "Suchá": 158968,
+  "Petrkov": 83917
+ },
+ "language": "čeština, němčina",
+ "order": "chronological"
 }

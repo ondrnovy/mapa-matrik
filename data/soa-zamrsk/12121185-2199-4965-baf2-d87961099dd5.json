@@ -19,6 +19,54 @@
  "scans": 97,
  "points": [
   {
+   "scan": 6,
+   "type": "O",
+   "year": 1669,
+   "year_to": 1695,
+   "note": "rejstřík O – písmeno B 1669–1695",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1695,
+   "year_to": 1743,
+   "note": "rejstřík O – písmeno B 1695–1743",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1743,
+   "year_to": 1786,
+   "note": "rejstřík O – písmeno B 1743–1786",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1714,
+   "year_to": 1803,
+   "note": "rejstřík O – písmeno C 1714–1803",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1867,
+   "year_to": 1908,
+   "note": "rejstřík O – písmeno C 1867–1908",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1669,
+   "year_to": 1737,
+   "note": "rejstřík O – písmeno D 1669–1737",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 30,
    "type": "iO",
    "year": 1756,
@@ -41,6 +89,22 @@
    "year_to": 1886,
    "letters": "H",
    "by": "mikerCZ"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1667,
+   "year_to": 1687,
+   "note": "rejstřík O – písmeno K 1667–1687",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 40,
+   "type": "iO",
+   "year": 1687,
+   "year_to": 1721,
+   "note": "K",
+   "by": "ondrnovy"
   },
   {
    "scan": 55,
@@ -81,12 +145,32 @@
    "year_to": 1908,
    "letters": "N",
    "by": "mikerCZ"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1671,
+   "year_to": 1894,
+   "note": "rejstřík O – písmeno O",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1667,
+   "year_to": 1694,
+   "note": "rejstřík O – písmeno P 1667–1694",
+   "by": "ondrnovy"
   }
  ],
  "sources": [
   {
    "by": "mikerCZ",
    "date": "2026-12-24"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
   }
  ]
 }

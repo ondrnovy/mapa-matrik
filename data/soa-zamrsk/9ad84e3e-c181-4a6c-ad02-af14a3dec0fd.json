@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "9ad84e3e-c181-4a6c-ad02-af14a3dec0fd",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/9ad84e3e-c181-4a6c-ad02-af14a3dec0fd",
+ "signature": "2447",
+ "parish": "Okrouhlička (Štoky)",
+ "records": {
+  "O": "1784–1854"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1784,
+   "year_to": 1788,
+   "page": "pag. 1",
+   "place": "Okrouhlička",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1788,
+   "year_to": 1793,
+   "page": "pag. 2–3",
+   "place": "Okrouhlička",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-26"
+  }
+ ]
+}

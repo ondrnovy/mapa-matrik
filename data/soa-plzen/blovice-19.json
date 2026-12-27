@@ -1,0 +1,132 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "blovice-19",
+ "url": "https://www.portafontium.eu/register/soap-pn/blovice-19",
+ "signature": "Blovice 19, Matrika oddaných a zemřelých",
+ "parish": "Blovice",
+ "district": "Plzeň-jih",
+ "places": [
+  "Blovice",
+  "Bohušov",
+  "Hradiště",
+  "Hradišťská Lhotka",
+  "Hradišťský Újezd",
+  "Chlumánky",
+  "Chocenice",
+  "Chocenická Lhota",
+  "Komorno",
+  "Kotousov",
+  "Louňová",
+  "Stará Huť",
+  "Struhaře",
+  "Štítov",
+  "Vlčice",
+  "Vlčtejn",
+  "Zdemyslice",
+  "Žďár"
+ ],
+ "place_codes": {
+  "Blovice": 406457,
+  "Bohušov": 5762,
+  "Hradiště": 5754,
+  "Hradišťská Lhotka": 47571,
+  "Hradišťský Újezd": 47589,
+  "Chlumánky": 406490,
+  "Chocenice": 51985,
+  "Chocenická Lhota": 52001,
+  "Komorno": 68845,
+  "Kotousov": 51993,
+  "Louňová": 87343,
+  "Stará Huť": 183741,
+  "Struhaře": 157023,
+  "Štítov": 163988,
+  "Vlčice": 183750,
+  "Vlčtejn": 183911,
+  "Zdemyslice": 192279,
+  "Žďár": 195561
+ },
+ "records": {
+  "O": "1668–1720",
+  "Z": "1668–1720"
+ },
+ "language": "latina, čeština",
+ "order": "chronological",
+ "scans": 114,
+ "points": [
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1693,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1697,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1706,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1711,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1719,
+   "place": "Chlumánky",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1719,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1719,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1671,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1680,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1697,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1718,
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-26"
+  }
+ ]
+}

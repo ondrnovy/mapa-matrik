@@ -36,6 +36,58 @@
  "district": "Klatovy",
  "points": [
   {
+   "scan": 16,
+   "type": "O",
+   "year": 1767,
+   "year_to": 1768,
+   "months": "XI-I",
+   "page": "fol. 12-13 (Anno 1768 fol. 13)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1768,
+   "year_to": 1769,
+   "months": "XI-II",
+   "page": "fol. 15-16 (Anno 1769 fol. 15)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1769,
+   "year_to": 1770,
+   "months": "XI-VIII",
+   "page": "fol. 20-21 (Anno 1770 fol. 21)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1770,
+   "months": "X-XII",
+   "page": "fol. 22-23 (od XI 1770 tabulka)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1771,
+   "months": "I-X",
+   "page": "fol. 23-24 (Anno 1771)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1771,
+   "year_to": 1772,
+   "months": "XI-I",
+   "page": "fol. 24-25 (Anno 1772 fol. 25)",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 35,
    "type": "O",
    "year": 1775,
@@ -118,6 +170,10 @@
   {
    "by": "schranka",
    "date": "2026-12-25"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
   }
  ]
 }

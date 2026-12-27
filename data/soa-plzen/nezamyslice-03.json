@@ -19,6 +19,27 @@
    "by": "schranka"
   },
   {
+   "scan": 28,
+   "type": "N",
+   "year": 1760,
+   "note": "Narození Nezamyslice V 1760 – V 1761",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1761,
+   "note": "Narození Nezamyslice VI – XII 1761",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1762,
+   "note": "Narození Nezamyslice IX – XI 1762, konec svazku („à 1. Januarii 1763 in nova matricula“)",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 35,
    "type": "N",
    "year": 1736,
@@ -219,10 +240,53 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 168,
+   "type": "Z",
+   "year": 1738,
+   "year_to": 1739,
+   "place": "Nezamyslice",
+   "note": "Z Nezamyslice 1738–1739 (p. 313)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 172,
+   "type": "Z",
+   "year": 1743,
+   "year_to": 1744,
+   "place": "Nezamyslice",
+   "note": "Z Nezamyslice 1743–1744 (p. 317)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 174,
+   "type": "Z",
+   "year": 1746,
+   "place": "Nezamyslice",
+   "note": "zemřelí Nezamyslic X 1746 – III 1748 (fol. 312v–313)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 175,
+   "type": "Z",
+   "year": 1748,
+   "place": "Nezamyslice",
+   "note": "zemřelí Nezamyslic VI 1748 – V 1751 (fol. 313v–314)",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 176,
    "type": "Z",
    "year": 1754,
    "by": "schranka"
+  },
+  {
+   "scan": 176,
+   "type": "Z",
+   "year": 1751,
+   "year_to": 1755,
+   "place": "Nezamyslice",
+   "note": "Z Nezamyslice 1751–1755",
+   "by": "ondrnovy"
   },
   {
    "scan": 177,
@@ -231,11 +295,29 @@
    "by": "schranka"
   },
   {
+   "scan": 177,
+   "type": "Z",
+   "year": 1755,
+   "year_to": 1757,
+   "place": "Nezamyslice",
+   "note": "Z Nezamyslice 1755–1757",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 178,
    "type": "Z",
    "year": 1762,
    "months": "III",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 178,
+   "type": "Z",
+   "year": 1757,
+   "year_to": 1759,
+   "place": "Nezamyslice",
+   "note": "Z Nezamyslice 1757–1759",
+   "by": "ondrnovy"
   },
   {
    "scan": 181,
@@ -267,6 +349,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
   }
  ]
 }

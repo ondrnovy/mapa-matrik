@@ -21,27 +21,11 @@
  "scans": 44,
  "points": [
   {
-   "scan": 30,
+   "scan": 2,
    "type": "Z",
-   "year": 1819,
-   "year_to": 1820,
-   "page": "29",
-   "by": "ondrnovy"
-  },
-  {
-   "scan": 37,
-   "type": "Z",
-   "year": 1826,
-   "year_to": 1827,
-   "page": "36",
-   "by": "ondrnovy"
-  },
-  {
-   "scan": 44,
-   "type": "Z",
-   "year": 1836,
-   "page": "43",
-   "note": "konec knihy, dál Nezamyslice 18 fol. 120",
+   "year": 1787,
+   "place": "Hejná",
+   "note": "fol. 1: Hejná VI 1787 – VI 1788 (začátek knihy)",
    "by": "ondrnovy"
   },
   {
@@ -73,6 +57,14 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 30,
+   "type": "Z",
+   "year": 1819,
+   "year_to": 1820,
+   "page": "29",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 36,
    "type": "Z",
    "year": 1826,
@@ -80,11 +72,27 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 37,
+   "type": "Z",
+   "year": 1826,
+   "year_to": 1827,
+   "page": "36",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 42,
    "type": "Z",
    "year": 1833,
    "months": "X",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1836,
+   "page": "43",
+   "note": "konec knihy, dál Nezamyslice 18 fol. 120",
+   "by": "ondrnovy"
   }
  ],
  "sources": [
@@ -95,6 +103,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
   }
  ]
 }

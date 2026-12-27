@@ -21,6 +21,21 @@
  "scans": 37,
  "points": [
   {
+   "scan": 4,
+   "type": "iN",
+   "year": 1722,
+   "year_to": 1725,
+   "note": "rejstřík N po letech, pag. 1722-37",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 5,
+   "type": "iN",
+   "year": 1725,
+   "year_to": 1729,
+   "by": "ondrnovy"
+  },
+  {
    "scan": 6,
    "type": "iN",
    "year": 1729,
@@ -56,6 +71,49 @@
    "by": "mikerCZ"
   },
   {
+   "scan": 11,
+   "type": "N",
+   "year": 1744,
+   "year_to": 1747,
+   "page": "rejstřík N",
+   "note": "chronologický rejstřík N 1744–1747",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1747,
+   "year_to": 1748,
+   "page": "rejstřík N",
+   "note": "chronologický rejstřík N 1747–1748",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1749,
+   "year_to": 1750,
+   "page": "rejstřík N",
+   "note": "chronologický rejstřík N 1749–1750",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1750,
+   "year_to": 1753,
+   "page": "rejstřík N",
+   "note": "rejstřík narozených 1750–1753 (pag. 277–308)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 19,
+   "type": "iN",
+   "year": 1765,
+   "year_to": 1766,
+   "by": "ondrnovy"
+  },
+  {
    "scan": 21,
    "type": "iO",
    "year": 1721,
@@ -82,6 +140,30 @@
    "year": 1758,
    "year_to": 1766,
    "by": "mikerCZ"
+  },
+  {
+   "scan": 25,
+   "type": "iZ",
+   "year": 1721,
+   "year_to": 1725,
+   "note": "Extractus Matriculae Mortuorum, začátek rejstříku Z",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 26,
+   "type": "iZ",
+   "year": 1725,
+   "year_to": 1728,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1736,
+   "year_to": 1740,
+   "page": "rejstřík Z",
+   "note": "rejstřík zemřelých 1736–1740",
+   "by": "ondrnovy"
   },
   {
    "scan": 30,
@@ -117,12 +199,25 @@
    "year": 1755,
    "year_to": 1758,
    "by": "mikerCZ"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1758,
+   "year_to": 1761,
+   "page": "rejstřík Z",
+   "note": "rejstřík zemřelých 1758–1761",
+   "by": "ondrnovy"
   }
  ],
  "sources": [
   {
    "by": "mikerCZ",
    "date": "2026-12-24"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
   }
  ]
 }

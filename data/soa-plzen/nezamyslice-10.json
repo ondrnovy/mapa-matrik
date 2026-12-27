@@ -19,6 +19,33 @@
  },
  "points": [
   {
+   "scan": 2,
+   "type": "N",
+   "year": 1787,
+   "year_to": 1788,
+   "place": "Hejná",
+   "note": "str. 1, začátek knihy X 1787",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1788,
+   "year_to": 1789,
+   "place": "Hejná",
+   "note": "str. 3",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1790,
+   "year_to": 1791,
+   "place": "Hejná",
+   "note": "str. 5",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 8,
    "type": "N",
    "year": 1792,
@@ -33,6 +60,10 @@
   {
    "by": "ondrnovy",
    "date": "2026-11-23"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
   }
  ]
 }

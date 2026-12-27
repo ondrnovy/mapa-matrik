@@ -1,0 +1,266 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "blovice-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/blovice-02",
+ "signature": "Blovice 02, Matrika narozených",
+ "parish": "Blovice",
+ "district": "Plzeň-jih",
+ "places": [
+  "Blovice",
+  "Bohušov",
+  "Drahkov",
+  "Hradiště",
+  "Hradišťská Lhotka",
+  "Hradišťský Újezd",
+  "Chlum",
+  "Chlumánky",
+  "Chocenice",
+  "Chocenická Lhota",
+  "Chocenický Újezd",
+  "Komorno",
+  "Kotousov",
+  "Louňová",
+  "Seč",
+  "Smederov",
+  "Stará Huť",
+  "Struhaře",
+  "Štítov",
+  "Únětice",
+  "Vlčice",
+  "Vlčtejn",
+  "Zdemyslice",
+  "Žďár",
+  "Ždírec"
+ ],
+ "place_codes": {
+  "Blovice": 406457,
+  "Bohušov": 5762,
+  "Drahkov": 31585,
+  "Hradiště": 5754,
+  "Hradišťská Lhotka": 47571,
+  "Hradišťský Újezd": 47589,
+  "Chlum": 51519,
+  "Chlumánky": 406490,
+  "Chocenice": 51985,
+  "Chocenická Lhota": 52001,
+  "Chocenický Újezd": 52019,
+  "Komorno": 68845,
+  "Kotousov": 51993,
+  "Louňová": 87343,
+  "Seč": 146439,
+  "Smederov": 195553,
+  "Stará Huť": 183741,
+  "Struhaře": 157023,
+  "Štítov": 163988,
+  "Únětice": 174424,
+  "Vlčice": 183750,
+  "Vlčtejn": 183911,
+  "Zdemyslice": 192279,
+  "Žďár": 195561,
+  "Ždírec": 195570
+ },
+ "records": {
+  "N": "1688–1720"
+ },
+ "scans": 137,
+ "language": "čeština, latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1696,
+   "page": "74",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1698,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1699,
+   "page": "106",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1715,
+   "months": "VII–XII",
+   "page": "228–229",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1716,
+   "months": "I–III",
+   "page": "230–231",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1716,
+   "months": "III–VI",
+   "page": "232–233",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1716,
+   "months": "VI–VIII",
+   "page": "234–235",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1716,
+   "months": "IX–XII",
+   "page": "236–237",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1717,
+   "months": "I–III",
+   "page": "238–239",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1717,
+   "months": "III–VI",
+   "page": "240–241",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1717,
+   "months": "VI–VIII",
+   "page": "242–243",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1717,
+   "months": "VIII–XI",
+   "page": "244–245",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1718,
+   "months": "I–II",
+   "page": "246–247",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1718,
+   "months": "II–V",
+   "page": "248–249",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1718,
+   "months": "V–VIII",
+   "page": "250–251",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1718,
+   "months": "VIII–XI",
+   "page": "252–253",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1719,
+   "months": "I–II",
+   "page": "254–255",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1719,
+   "months": "II–VI",
+   "page": "256–257",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1719,
+   "months": "VI–IX",
+   "page": "258–259",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1720,
+   "months": "I–II",
+   "page": "260–261",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1720,
+   "months": "II–VI",
+   "page": "262–263",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1720,
+   "months": "VII–IX",
+   "page": "264–265",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1720,
+   "months": "X–XI",
+   "page": "266–267",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1720,
+   "months": "XII",
+   "page": "268–269",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -19,6 +19,22 @@
  "scans": 57,
  "points": [
   {
+   "scan": 28,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1794,
+   "letters": "K",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 29,
+   "type": "iN",
+   "year": 1795,
+   "year_to": 1804,
+   "letters": "K",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 52,
    "type": "iN",
    "letters": "T–U",
@@ -37,6 +53,10 @@
   {
    "by": "mikerCZ",
    "date": "2026-12-24"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
   }
  ]
 }

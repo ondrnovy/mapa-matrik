@@ -1,0 +1,255 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "blovice-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/blovice-01",
+ "signature": "Blovice 01",
+ "parish": "Blovice",
+ "district": "Plzeň-jih",
+ "places": [
+  "Blovice",
+  "Bohušov",
+  "Drahkov",
+  "Hradiště",
+  "Hradišťská Lhotka",
+  "Hradišťský Újezd",
+  "Chlum",
+  "Chlumánky",
+  "Chocenice",
+  "Chocenická Lhota",
+  "Chocenický Újezd",
+  "Jarov",
+  "Komorno",
+  "Kotousov",
+  "Letiny",
+  "Libákovice",
+  "Louňová",
+  "Seč",
+  "Smederov",
+  "Stará Huť",
+  "Struhaře",
+  "Štítov",
+  "Únětice",
+  "Vlčice",
+  "Vlčtejn",
+  "Zdemyslice",
+  "Žďár",
+  "Ždírec"
+ ],
+ "place_codes": {
+  "Blovice": 406457,
+  "Bohušov": 5762,
+  "Drahkov": 31585,
+  "Hradiště": 5754,
+  "Hradišťská Lhotka": 47571,
+  "Hradišťský Újezd": 47589,
+  "Chlum": 51519,
+  "Chlumánky": 406490,
+  "Chocenice": 51985,
+  "Chocenická Lhota": 52001,
+  "Chocenický Újezd": 52019,
+  "Jarov": 57606,
+  "Komorno": 68845,
+  "Kotousov": 51993,
+  "Letiny": 80608,
+  "Libákovice": 145084,
+  "Louňová": 87343,
+  "Seč": 146439,
+  "Smederov": 195553,
+  "Stará Huť": 183741,
+  "Struhaře": 157023,
+  "Štítov": 163988,
+  "Únětice": 174424,
+  "Vlčice": 183750,
+  "Vlčtejn": 183911,
+  "Zdemyslice": 192279,
+  "Žďár": 195561,
+  "Ždírec": 195570
+ },
+ "records": {
+  "N": "1647–1685"
+ },
+ "scans": 158,
+ "language": "latina, čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1647,
+   "months": "IX",
+   "page": "pag. 1-? (začátek knihy 8. 9. 1647)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1647,
+   "year_to": 1648,
+   "months": "IX-VIII",
+   "page": "str. 6-7",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1649,
+   "months": "I-II",
+   "page": "pag. 12-13 (Initium anni 1649)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1649,
+   "year_to": 1650,
+   "months": "XII-VIII",
+   "page": "pag. 26-29 (1650 od 28. 6.; I-VI 1650 chybí)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1651,
+   "months": "I-III",
+   "page": "pag. 34-35 (Anno 1651)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1651,
+   "year_to": 1652,
+   "months": "VIII-I",
+   "page": "pag. 42-43 (1652 na str. 43 dole)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1652,
+   "year_to": 1653,
+   "months": "XII-II",
+   "page": "pag. 48-49 (1653 str. 49)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1653,
+   "months": "VII-XI",
+   "page": "pag. 52-53",
+   "place": "Domyslice",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1653,
+   "year_to": 1654,
+   "months": "XI-II",
+   "page": "pag. 54-55 (1654 od 6. 1., str. 55)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1654,
+   "year_to": 1655,
+   "months": "XII-II",
+   "page": "pag. 62-63 (1655 od 13. 1., str. 62)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1655,
+   "year_to": 1656,
+   "months": "XI-V",
+   "page": "pag. 68-69 (1656 od 9. 1., str. 68)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1656,
+   "year_to": 1657,
+   "months": "XI-I",
+   "page": "pag. 72-73 (1657 od 6. 1., str. 73)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1657,
+   "months": "X-XII",
+   "page": "pag. 78-79",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1657,
+   "year_to": 1658,
+   "months": "XII-III",
+   "page": "80–81",
+   "note": "„Letha 1658“ vlevo dole",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1658,
+   "year_to": 1659,
+   "months": "XII-IV",
+   "page": "86–87",
+   "note": "„Anno 1659“ vlevo nahoře",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1659,
+   "year_to": 1660,
+   "months": "VIII-II",
+   "page": "90–91",
+   "note": "„Anno 1660“ vpravo uprostřed",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1660,
+   "year_to": 1661,
+   "months": "XI-II",
+   "page": "96–97",
+   "note": "„Incipit 1661“ vlevo dole",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1661,
+   "year_to": 1662,
+   "months": "XII-V",
+   "page": "102–103",
+   "note": "„Letha 1662“ vlevo nahoře",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1662,
+   "months": "VI-XI",
+   "page": "104–105",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

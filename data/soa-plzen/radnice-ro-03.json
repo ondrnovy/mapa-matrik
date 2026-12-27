@@ -33,10 +33,31 @@
  },
  "points": [
   {
+   "scan": 6,
+   "type": "N",
+   "year": 1745,
+   "note": "vlevo „Anno 1745“ 7. 1. (sn. 5 vpravo pokračuje 22. 1.)",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 8,
    "type": "N",
    "year": 1745,
    "by": "proseo"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1746,
+   "note": "vlevo „1746“ 1. 1.",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1747,
+   "note": "vpravo „1747“ 4. 1.",
+   "by": "ondrnovy"
   },
   {
    "scan": 19,
@@ -54,6 +75,27 @@
    "by": "Jenik5"
   },
   {
+   "scan": 20,
+   "type": "N",
+   "year": 1748,
+   "note": "6. 12. 1747 – 6. 3. 1748",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1749,
+   "note": "11. 12. 1748 – 27. 2. 1749",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1750,
+   "note": "4. 12. 1749 – 31. 3. 1750",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 30,
    "type": "N",
    "year": 1750,
@@ -69,6 +111,34 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 33,
+   "type": "N",
+   "year": 1751,
+   "note": "29. 1. – 6. 5. 1751",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1752,
+   "note": "vpravo „1752“ 1. 1.",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1753,
+   "note": "vpravo „1753“ 2. 1.; od VII 1753 už bez Bujesil (fara Liblín)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1754,
+   "note": "17. 12. 1753 – 17. 2. 1754",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 43,
    "type": "N",
    "year": 1754,
@@ -80,6 +150,13 @@
    "year": 1755,
    "months": "I",
    "by": "Jenik5"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1755,
+   "note": "vpravo „Anno 1755“ od 1. 1.",
+   "by": "ondrnovy"
   },
   {
    "scan": 47,
@@ -369,6 +446,10 @@
   {
    "by": "Jenik5",
    "date": "2026-12-26"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
   }
  ]
 }

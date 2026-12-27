@@ -12,6 +12,133 @@
  "scans": 468,
  "points": [
   {
+   "scan": 45,
+   "type": "N",
+   "year": 1709,
+   "months": "V-VI",
+   "page": "fol. 40",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1709,
+   "months": "VI-VIII",
+   "page": "fol. 41",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1717,
+   "months": "II–III",
+   "page": "fol. 91v–92",
+   "note": "pokřtění II–III 1717",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1717,
+   "months": "III–IV",
+   "page": "fol. 92v–93",
+   "note": "pokřtění III–IV 1717",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1717,
+   "months": "VIII–X",
+   "page": "fol. 96v–97",
+   "note": "pokřtění VIII–X 1717",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1717,
+   "months": "X–XII",
+   "page": "fol. 97v–98",
+   "note": "pokřtění X–XII 1717",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1720,
+   "months": "IX-XI",
+   "page": "fol. 121",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1724,
+   "months": "III–V",
+   "page": "fol. 147v–148",
+   "note": "pokřtění III–V 1724",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 172,
+   "type": "N",
+   "year": 1726,
+   "months": "VIII-IX",
+   "page": 167,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1727,
+   "months": "VI–VIII",
+   "page": "fol. 174v–175",
+   "note": "pokřtění VI–VIII 1727",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 181,
+   "type": "N",
+   "year": 1727,
+   "months": "VIII–IX",
+   "page": "fol. 175v–176",
+   "note": "pokřtění VIII–IX 1727",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 188,
+   "type": "N",
+   "year": 1728,
+   "months": "VII-VIII",
+   "page": 183,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 260,
+   "type": "N",
+   "year": 1735,
+   "months": "I",
+   "page": "fol. 254v–255",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 278,
+   "type": "N",
+   "year": 1736,
+   "months": "VIII",
+   "page": 273,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 284,
+   "type": "N",
+   "year": 1737,
+   "months": "III",
+   "page": "fol. 278v–279",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 296,
    "type": "N",
    "year": 1738,
@@ -19,17 +146,127 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 303,
+   "type": "N",
+   "year": 1738,
+   "year_to": 1739,
+   "months": "XII 1738 – I 1739",
+   "page": "fol. 297v–298",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 315,
+   "type": "N",
+   "year": 1740,
+   "months": "I",
+   "page": "fol. 309v–310",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 316,
+   "type": "N",
+   "year": 1740,
+   "months": "I–II",
+   "page": "fol. 310v–311",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 326,
+   "type": "N",
+   "year": 1740,
+   "months": "XII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 329,
+   "type": "N",
+   "year": 1741,
+   "months": "III–IV",
+   "page": "fol. 323v–324",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 332,
+   "type": "N",
+   "year": 1741,
+   "months": "VI–VII",
+   "page": "fol. 326v–327",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 334,
+   "type": "N",
+   "year": 1741,
+   "months": "VIII–X",
+   "page": "fol. 328v–329",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 336,
    "type": "N",
    "year": 1741,
    "months": "XI",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 338,
+   "type": "N",
+   "year": 1742,
+   "months": "I",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 348,
+   "type": "N",
+   "year": 1742,
+   "year_to": 1743,
+   "months": "XII 1742 – I 1743",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 360,
+   "type": "N",
+   "year": 1743,
+   "months": "XII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 428,
+   "type": "Z",
+   "year": 1737,
+   "months": "I-IV",
+   "page": 67,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 435,
+   "type": "Z",
+   "year": 1739,
+   "months": "I-IV",
+   "page": 74,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 450,
+   "type": "Z",
+   "year": 1740,
+   "months": "II-III",
+   "page": 89,
+   "by": "ondrnovy"
   }
  ],
  "sources": [
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-26"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
   }
  ]
 }

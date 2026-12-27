@@ -13,6 +13,14 @@
  },
  "points": [
   {
+   "scan": 3,
+   "type": "N",
+   "year": 1708,
+   "months": "I–II",
+   "page": "3",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 17,
    "type": "N",
    "year": 1710,
@@ -55,6 +63,14 @@
    "by": "ochaloup"
   },
   {
+   "scan": 41,
+   "type": "N",
+   "year": 1712,
+   "months": "X–XI",
+   "page": "78–79",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 44,
    "type": "N",
    "year": 1713,
@@ -69,6 +85,14 @@
    "months": "III–IV",
    "note": "rok není na stránce, určen podle strany a rejstříku",
    "by": "ochaloup"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1715,
+   "months": "IV–VII",
+   "page": "118–119",
+   "by": "ondrnovy"
   },
   {
    "scan": 71,
@@ -394,6 +418,10 @@
   },
   {
    "by": "proseo",
+   "date": "2026-12-26"
+  },
+  {
+   "by": "ondrnovy",
    "date": "2026-12-26"
   }
  ],

@@ -11,10 +11,46 @@
  },
  "points": [
   {
+   "scan": 5,
+   "type": "N",
+   "year": 1788,
+   "year_to": 1791,
+   "page": "fol. 2v–3",
+   "place": "Suchá",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 6,
    "type": "N",
    "year": 1793,
    "by": "bchts"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1791,
+   "year_to": 1794,
+   "page": "fol. 3v–4",
+   "place": "Suchá",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1794,
+   "year_to": 1796,
+   "page": "fol. 4v–5",
+   "place": "Suchá",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1797,
+   "year_to": 1800,
+   "page": "fol. 5v–6",
+   "place": "Suchá",
+   "by": "ondrnovy"
   },
   {
    "scan": 14,
@@ -33,6 +69,10 @@
   {
    "by": "bchts",
    "date": "2026-12-27"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-26"
   }
  ],
  "scans": 47

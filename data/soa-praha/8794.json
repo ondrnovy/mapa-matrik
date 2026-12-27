@@ -49,6 +49,15 @@
    "by": "pe-pan"
   },
   {
+   "scan": 173,
+   "type": "O",
+   "year": 1726,
+   "year_to": 1727,
+   "months": "I 1726 – II 1727",
+   "note": "fol. 170, vpravo začátek roku 1727",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 186,
    "type": "O",
    "year": 1731,
@@ -324,6 +333,14 @@
    "by": "pe-pan"
   },
   {
+   "scan": 380,
+   "type": "Z",
+   "year": 1762,
+   "months": "X–XII",
+   "note": "fol. 382v–383; konec roku 1762, poznámka vizitace",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 382,
    "type": "Z",
    "year": 1763,
@@ -364,6 +381,12 @@
    "year": 1765,
    "months": "V",
    "by": "pe-pan"
+  },
+  {
+   "scan": 421,
+   "type": "iN",
+   "note": "rejstřík N S (Baptiz.)",
+   "by": "ondrnovy"
   }
  ],
  "sources": [
@@ -374,6 +397,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
   }
  ],
  "notes": [

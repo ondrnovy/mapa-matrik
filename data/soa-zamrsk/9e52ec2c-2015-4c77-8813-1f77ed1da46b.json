@@ -12,17 +12,85 @@
  "scans": 166,
  "points": [
   {
+   "scan": 39,
+   "type": "O",
+   "year": 1715,
+   "months": "II",
+   "page": "fol. 41v–42",
+   "note": "oddaní II 1715 (fol. 42 – ve svazku třikrát: 42, 42a, 42b)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1715,
+   "months": "II–X",
+   "page": "fol. 42a",
+   "note": "oddaní II–X 1715",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1715,
+   "months": "X–XI",
+   "page": "fol. 42b",
+   "note": "oddaní X–XI 1715, konec děkanátu Seidl",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1716,
+   "page": "fol. 45v–46",
+   "note": "oddaní 1716 (VII)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1719,
+   "months": "V–X",
+   "page": "fol. 59v–60",
+   "note": "oddaní V–X 1719",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 67,
    "type": "O",
    "year": 1721,
    "months": "X",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1737,
+   "months": "I",
+   "page": 129,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1737,
+   "months": "X",
+   "page": 135,
+   "by": "ondrnovy"
   }
  ],
  "sources": [
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-26"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
   }
  ]
 }

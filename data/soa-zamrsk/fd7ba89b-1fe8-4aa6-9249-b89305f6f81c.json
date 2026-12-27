@@ -19,6 +19,15 @@
  "scans": 70,
  "points": [
   {
+   "scan": 19,
+   "type": "N",
+   "year": 1784,
+   "year_to": 1797,
+   "page": "index G",
+   "note": "index N, písmeno G (Gr…) 1784–1797",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 20,
    "type": "iN",
    "year": 1798,
@@ -42,6 +51,15 @@
    "letters": "H",
    "note": "vpravo začíná J",
    "by": "mikerCZ"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1784,
+   "year_to": 1792,
+   "page": "index K",
+   "note": "index N, písmeno K 1784–1792",
+   "by": "ondrnovy"
   },
   {
    "scan": 48,
@@ -78,6 +96,10 @@
   {
    "by": "mikerCZ",
    "date": "2026-12-24"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
   }
  ]
 }

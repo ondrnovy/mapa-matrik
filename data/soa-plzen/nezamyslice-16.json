@@ -19,12 +19,91 @@
  },
  "points": [
   {
+   "scan": 2,
+   "type": "O",
+   "year": 1787,
+   "months": "X",
+   "by": "rudakvapil"
+  },
+  {
    "scan": 3,
    "type": "O",
    "year": 1790,
    "year_to": 1791,
    "page": "2",
    "place": "Hejná",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1815,
+   "place": "Hejná",
+   "note": "str. 9: I 1815 – VI 1816 (Hejná a Karlovce)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1817,
+   "place": "Hejná",
+   "note": "str. 10: I 1817 – VI 1818 (Hejná a Karlovce)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1818,
+   "place": "Hejná",
+   "note": "str. 11: XI 1818 – III 1821 (Hejná a Karlovce)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1821,
+   "place": "Hejná",
+   "note": "str. 12: XI 1821 – V 1823 (Hejná a Karlovce)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1823,
+   "place": "Hejná",
+   "note": "str. 13: VI 1823 – V 1825 (Hejná a Karlovce)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1825,
+   "place": "Hejná",
+   "note": "str. 14: V 1825 – VIII 1826 (Hejná a Karlovce)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1826,
+   "place": "Hejná",
+   "note": "str. 15: IX 1826 – II 1827 (Hejná a Karlovce)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1827,
+   "place": "Hejná",
+   "note": "str. 16: IX 1827 – XI 1828 (Hejná a Karlovce)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1829,
+   "place": "Hejná",
+   "note": "str. 17: I – XI 1829 (Hejná a Karlovce)",
    "by": "ondrnovy"
   },
   {
@@ -35,6 +114,13 @@
    "page": "str. 23",
    "place": "Hejná",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1842,
+   "months": "XI",
+   "by": "rudakvapil"
   },
   {
    "scan": 28,
@@ -72,20 +158,6 @@
    "page": "str. 38",
    "place": "Hejná",
    "by": "ondrnovy"
-  },
-  {
-   "scan": 2,
-   "type": "O",
-   "year": 1787,
-   "months": "X",
-   "by": "rudakvapil"
-  },
-  {
-   "scan": 26,
-   "type": "O",
-   "year": 1842,
-   "months": "XI",
-   "by": "rudakvapil"
   }
  ],
  "sources": [
@@ -104,6 +176,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
   }
  ]
 }

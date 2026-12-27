@@ -11,6 +11,21 @@
  },
  "points": [
   {
+   "scan": 13,
+   "type": "Z",
+   "year": 1853,
+   "year_to": 1854,
+   "note": "str. 21–22, IX 1853 – IV 1854, celá fara chronologicky",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1866,
+   "note": "str. 71–72, XI 1866",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 53,
    "type": "Z",
    "year": 1872,
@@ -51,12 +66,24 @@
    "year": 1906,
    "months": "V",
    "by": "matriky-index"
+  },
+  {
+   "scan": 275,
+   "type": "Z",
+   "year": 1847,
+   "year_to": 1908,
+   "note": "rejstřík R (a P), str. 545–546",
+   "by": "ondrnovy"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
   }
  ],
  "notes": [

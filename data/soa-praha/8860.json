@@ -1,0 +1,265 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8860",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8860",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/8860/{scan}",
+ "signature": "Zbečno 15",
+ "parish": "Zbečno",
+ "district": "Rakovník",
+ "places": [
+  "Zbečno",
+  "Roztoky",
+  "Kalubice",
+  "Městečko",
+  "Nezabudice",
+  "Sýkořice",
+  "Velká Buková",
+  "Bratronice",
+  "Křivoklát"
+ ],
+ "place_codes": {
+  "Zbečno": 191370,
+  "Roztoky": 142557,
+  "Kalubice": 62316,
+  "Městečko": 93319,
+  "Nezabudice": 104370,
+  "Sýkořice": 161730,
+  "Velká Buková": 178250,
+  "Křivoklát": 76392
+ },
+ "records": {
+  "Z": "1767–1784"
+ },
+ "language": "latina",
+ "order": "chronological",
+ "notes": [
+  "Do 1770 latinsky po vsích (nadpis vsi nad zápisem, Roztoky = Rostoka), asi 3 snímky na rok; od 1771 tabulkový formulář."
+ ],
+ "points": [
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1767,
+   "months": "IV–VI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1769,
+   "months": "X 1769 – I 1770",
+   "year_to": 1770,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1770,
+   "months": "I–IV",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1770,
+   "months": "X–XII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1771,
+   "months": "I–III",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1771,
+   "months": "VI–VII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1771,
+   "months": "VIII–X",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1771,
+   "year_to": 1772,
+   "months": "XII 1771 – I 1772",
+   "note": "vpravo začátek roku 1772",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1772,
+   "months": "II–III",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1772,
+   "months": "IV",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1772,
+   "months": "V–VI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1772,
+   "months": "VII–XI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1772,
+   "year_to": 1773,
+   "months": "XI 1772 – I 1773",
+   "note": "vlevo začátek roku 1773",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1773,
+   "months": "I–IV",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1773,
+   "year_to": 1774,
+   "months": "X 1773 – III 1774",
+   "note": "začátek roku 1774",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1775,
+   "months": "I–III",
+   "note": "začátek roku 1775",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1775,
+   "months": "VIII–IX",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1776,
+   "months": "I–IV",
+   "note": "vlevo začátek roku 1776",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1776,
+   "year_to": 1777,
+   "months": "X 1776 – III 1777",
+   "note": "vpravo začátek roku 1777",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1778,
+   "months": "I–V",
+   "note": "vlevo začátek roku 1778",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1778,
+   "year_to": 1779,
+   "months": "XII 1778 – V 1779",
+   "note": "vlevo začátek roku 1779",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1779,
+   "year_to": 1780,
+   "months": "XI 1779 – I 1780",
+   "note": "vpravo začátek roku 1780",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1780,
+   "year_to": 1781,
+   "months": "IX 1780 – II 1781",
+   "note": "vpravo začátek roku 1781",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1781,
+   "year_to": 1782,
+   "months": "IX 1781 – II 1782",
+   "note": "vpravo začátek roku 1782",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1783,
+   "months": "I–III",
+   "note": "vlevo začátek roku 1783",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1783,
+   "year_to": 1784,
+   "months": "XI 1783 – I 1784",
+   "note": "vpravo začátek roku 1784",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1784,
+   "months": "III–V",
+   "note": "konec knihy; od 1. 5. 1784 nová německá matrika",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-26"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

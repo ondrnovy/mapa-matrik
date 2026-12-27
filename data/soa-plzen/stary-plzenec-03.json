@@ -26,7 +26,8 @@
   "Tymákov": 172103,
   "Koterov": 71056,
   "Letkov": 80624,
-  "Černice": 490326
+  "Černice": 490326,
+  "Štáhlavice": 163147
  },
  "records": {
   "O": "1661–1707"
@@ -215,6 +216,14 @@
    "by": "ochaloup"
   },
   {
+   "scan": 81,
+   "type": "O",
+   "year": 1692,
+   "place": "Starý Plzenec",
+   "note": "Letha 1692 (P)",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 82,
    "type": "O",
    "year": 1692,
@@ -255,6 +264,14 @@
    "by": "ochaloup"
   },
   {
+   "scan": 86,
+   "type": "O",
+   "year": 1693,
+   "place": "Starý Plzenec",
+   "note": "Letha 1693 (L)",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 87,
    "type": "O",
    "year": 1693,
@@ -272,6 +289,14 @@
    "type": "O",
    "year": 1694,
    "by": "ochaloup"
+  },
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1694,
+   "place": "Starý Plzenec",
+   "note": "Letha 1694 (P)",
+   "by": "ondrnovy"
   },
   {
    "scan": 89,
@@ -293,6 +318,14 @@
    "year": 1695,
    "months": "V–X",
    "by": "ochaloup"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1695,
+   "place": "Starý Plzenec",
+   "note": "Anno 1695 (P)",
+   "by": "ondrnovy"
   },
   {
    "scan": 91,
@@ -337,6 +370,14 @@
    "by": "ochaloup"
   },
   {
+   "scan": 94,
+   "type": "O",
+   "year": 1697,
+   "place": "Starý Plzenec",
+   "note": "Anno 1697 (P)",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 95,
    "type": "O",
    "year": 1697,
@@ -356,6 +397,14 @@
    "year": 1698,
    "months": "I",
    "by": "ochaloup"
+  },
+  {
+   "scan": 96,
+   "type": "O",
+   "year": 1698,
+   "place": "Starý Plzenec",
+   "note": "Anno 1698 (P)",
+   "by": "ondrnovy"
   },
   {
    "scan": 97,
@@ -379,6 +428,14 @@
    "by": "ochaloup"
   },
   {
+   "scan": 98,
+   "type": "O",
+   "year": 1699,
+   "place": "Starý Plzenec",
+   "note": "Annus 1699 (L)",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 99,
    "type": "O",
    "year": 1699,
@@ -391,6 +448,14 @@
    "year": 1700,
    "months": "I–II",
    "by": "ochaloup"
+  },
+  {
+   "scan": 99,
+   "type": "O",
+   "year": 1700,
+   "place": "Starý Plzenec",
+   "note": "Annus 1700 (P)",
+   "by": "ondrnovy"
   },
   {
    "scan": 100,
@@ -414,6 +479,14 @@
    "by": "ochaloup"
   },
   {
+   "scan": 102,
+   "type": "O",
+   "year": 1701,
+   "place": "Starý Plzenec",
+   "note": "Annus 1701 (L)",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 103,
    "type": "O",
    "year": 1701,
@@ -426,6 +499,14 @@
    "year": 1702,
    "months": "I–X",
    "by": "ochaloup"
+  },
+  {
+   "scan": 103,
+   "type": "O",
+   "year": 1702,
+   "place": "Starý Plzenec",
+   "note": "Letha Páně 1702 (L)",
+   "by": "ondrnovy"
   },
   {
    "scan": 104,
@@ -449,6 +530,14 @@
    "by": "ochaloup"
   },
   {
+   "scan": 105,
+   "type": "O",
+   "year": 1703,
+   "place": "Starý Plzenec",
+   "note": "Anno 1703 (P)",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 106,
    "type": "O",
    "year": 1703,
@@ -461,6 +550,38 @@
    "year": 1704,
    "months": "I–II",
    "by": "ochaloup"
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1704,
+   "place": "Starý Plzenec",
+   "note": "Letha Páně 1704 (L)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1705,
+   "place": "Starý Plzenec",
+   "note": "Anno 1705 (P)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1706,
+   "place": "Starý Plzenec",
+   "note": "Letha Páně 1706 (L)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1707,
+   "place": "Starý Plzenec",
+   "note": "Roce 1707 (L)",
+   "by": "ondrnovy"
   }
  ],
  "notes": [
@@ -472,6 +593,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
   }
  ]
 }

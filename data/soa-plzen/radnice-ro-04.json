@@ -12,11 +12,35 @@
  "scans": 132,
  "points": [
   {
+   "scan": 4,
+   "type": "Z",
+   "year": 1745,
+   "place": "Radnice",
+   "note": "s. 1, začátek Z 1745",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 6,
    "type": "Z",
    "year": 1745,
    "months": "XI",
    "by": "Jenik5"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1745,
+   "place": "Radnice",
+   "note": "s. 5, Z XI–XII 1745",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1746,
+   "place": "Radnice",
+   "note": "s. 10–11, Z VIII 1746 – I 1747, na s. 11 začátek 1747",
+   "by": "ondrnovy"
   },
   {
    "scan": 13,
@@ -40,11 +64,43 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 18,
+   "type": "Z",
+   "year": 1747,
+   "place": "Radnice",
+   "note": "s. 28–29, Z III–VI 1747",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1754,
+   "place": "Radnice",
+   "note": "s. 42, Z 1754",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1756,
+   "place": "Radnice",
+   "note": "s. 50–51, Z 1756, na s. 51 začátek 1757",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 35,
    "type": "Z",
    "year": 1760,
    "months": "II",
    "by": "Jenik5"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1761,
+   "place": "Radnice",
+   "note": "s. 66, začátek Z 1761",
+   "by": "ondrnovy"
   },
   {
    "scan": 38,
@@ -140,6 +196,10 @@
   {
    "by": "Jenik5",
    "date": "2026-12-26"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
   }
  ]
 }

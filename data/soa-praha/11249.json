@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11249",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11249",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/11249/{scan}",
+ "signature": "Petrovice-RA 08",
+ "parish": "Petrovice",
+ "district": "Rakovník",
+ "places": [
+  "Petrovice"
+ ],
+ "place_codes": {
+  "Petrovice": 119920
+ },
+ "records": {
+  "N": "1805–1865"
+ },
+ "language": "latina",
+ "order": "chronological",
+ "notes": [
+  "Jen ves Petrovice; snímek ≈ fol. + 2; rejstřík podle příjmení na konci (U, W = sn. 160, Z = sn. 161)."
+ ],
+ "points": [
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1825,
+   "year_to": 1826,
+   "months": "XII 1825 – V 1826",
+   "page": "fol. 37v–38",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1826,
+   "months": "VII–XI",
+   "page": "fol. 38v–39",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1826,
+   "year_to": 1827,
+   "months": "XI 1826 – III 1827",
+   "page": "fol. 39v–40",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1827,
+   "months": "III–VII",
+   "page": "fol. 40v–41",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1828,
+   "months": "II–VIII",
+   "page": "fol. 41v–42",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-26"
+  }
+ ]
+}
