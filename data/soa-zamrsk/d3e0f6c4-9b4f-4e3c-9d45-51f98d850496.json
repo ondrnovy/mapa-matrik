@@ -1,0 +1,350 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "d3e0f6c4-9b4f-4e3c-9d45-51f98d850496",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d3e0f6c4-9b4f-4e3c-9d45-51f98d850496",
+ "signature": "2336",
+ "parish": "Krásná Hora",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Babice",
+  "Bezděkov",
+  "Boňkov",
+  "Bratroňov",
+  "Březinka",
+  "Chlístov",
+  "Hurtova Lhota",
+  "Jedouchov",
+  "Klanečná",
+  "Kojkovice",
+  "Kojkovičky",
+  "Krásná Hora",
+  "Kvasetice",
+  "Květinov",
+  "Leština",
+  "Michalovice",
+  "Mozolov",
+  "Okrouhlice",
+  "Pelestrov",
+  "Radňov",
+  "Skála",
+  "Vadín",
+  "Veselsko",
+  "Vilémovec",
+  "Volichov",
+  "Vítonín",
+  "Věž",
+  "Zdislavice",
+  "Čekánov"
+ ],
+ "place_codes": {
+  "Babice": 109622,
+  "Bezděkov": 3557,
+  "Boňkov": 38288,
+  "Bratroňov": 73440,
+  "Březinka": 123412,
+  "Chlístov": 409561,
+  "Hurtova Lhota": 123447,
+  "Jedouchov": 58114,
+  "Klanečná": 123455,
+  "Kojkovičky": 73474,
+  "Krásná Hora": 73482,
+  "Kvasetice": 78255,
+  "Květinov": 78263,
+  "Leština": 80471,
+  "Michalovice": 93971,
+  "Okrouhlice": 109657,
+  "Radňov": 138169,
+  "Skála": 147851,
+  "Vadín": 109673,
+  "Vilémovec": 84204,
+  "Volichov": 73504,
+  "Vítonín": 198064,
+  "Věž": 181323,
+  "Zdislavice": 192601,
+  "Čekánov": 73458
+ },
+ "records": {
+  "N": "1652–1676",
+  "O": "1652–1675",
+  "Z": "1652–1660"
+ },
+ "scans": 145,
+ "language": "čeština, latina",
+ "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1658,
+   "year_to": 1669,
+   "page": "L",
+   "note": "Klanečná – pokřtění (1658–1663 L, 1663–1669 P)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1653,
+   "page": "P",
+   "note": "Vadín – začátek oddílu",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1654,
+   "page": "P",
+   "note": "Hurtova Lhota (Wes Wolesna Lhota) – začátek oddílu",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1660,
+   "year_to": 1664,
+   "note": "Hurtova Lhota, pokřtění 1660–1664",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1665,
+   "year_to": 1668,
+   "note": "Hurtova Lhota 1665–1668",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1669,
+   "year_to": 1672,
+   "note": "Hurtova Lhota 1669–1672",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1672,
+   "year_to": 1674,
+   "note": "Hurtova Lhota 1672–1674",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1675,
+   "year_to": 1676,
+   "note": "Hurtova Lhota 1675–1676",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1652,
+   "page": "P",
+   "note": "Michalovice – začátek oddílu",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1653,
+   "year_to": 1659,
+   "note": "Michalovice: XII 1653 – X 1654 (L), XI 1658 – III 1659 (P)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1661,
+   "year_to": 1664,
+   "note": "Michalovice 1661–1664",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1664,
+   "year_to": 1666,
+   "note": "Michalovice IX 1664 – I 1666 (L), Květinov od 1656 (P)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1652,
+   "year_to": 1675,
+   "page": "P",
+   "note": "Kvasetice – začátek oddílu (do sn. 39)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1666,
+   "year_to": 1667,
+   "note": "Michalovice od 1666 (nadpis Ves Michalowicze vpravo)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1668,
+   "year_to": 1669,
+   "note": "Michalovice 1668–1669 vlevo, vpravo začátek Bezděkova",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1665,
+   "year_to": 1674,
+   "page": "fol. 99v–100",
+   "note": "N oddíl vsi (Hurtova Lhota?) 1665–1674",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1653,
+   "year_to": 1655,
+   "note": "Vítonín (fol. 109)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1669,
+   "year_to": 1674,
+   "page": "fol. 129–130",
+   "note": "N Michalovice 1669–1674 (pokračování oddílu)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1669,
+   "year_to": 1675,
+   "page": "fol. 130v–131",
+   "note": "N Michalovice 1675; Leština od 1669",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1655,
+   "year_to": 1658,
+   "note": "oddaní VIII–IX 1655 (L, vložen II 1664), VII 1658 (P)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 119,
+   "type": "O",
+   "year": 1658,
+   "year_to": 1659,
+   "note": "oddaní VII–XI 1658 (L), II 1659 (P)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1659,
+   "year_to": 1661,
+   "note": "oddaní V 1659 (L), VII 1659 – II 1661 (P)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1660,
+   "year_to": 1662,
+   "note": "oddaní 1660–1661 (L), 1661–1662 (P)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1663,
+   "note": "oddaní I–IV 1663 (P. Bartoloměj Zelenka)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1663,
+   "year_to": 1664,
+   "note": "oddaní VIII 1663 (L), I 1664 (P)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1663,
+   "year_to": 1664,
+   "note": "oddaní 1663–1664",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1664,
+   "note": "oddaní I–II 1664",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 126,
+   "type": "O",
+   "year": 1664,
+   "year_to": 1665,
+   "note": "oddaní 1664 po vsích (L), II–V 1665 (P)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 127,
+   "type": "O",
+   "year": 1665,
+   "year_to": 1666,
+   "note": "oddaní 1665, Letha 1666 (P)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1666,
+   "year_to": 1667,
+   "note": "oddaní VI–XI 1666 (L), I–V 1667 (P)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1667,
+   "year_to": 1668,
+   "note": "oddaní VI–XI 1667 (L), XI 1667 – VII 1668 (P)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1669,
+   "year_to": 1670,
+   "note": "oddaní 1669–1670",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1671,
+   "year_to": 1672,
+   "note": "oddaní I–II 1671 (L), II–X 1672 (P)",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

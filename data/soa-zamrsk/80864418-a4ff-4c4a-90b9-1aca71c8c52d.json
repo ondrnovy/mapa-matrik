@@ -50,6 +50,13 @@
    "scan": 9,
    "type": "N",
    "year": 1793,
+   "months": "VII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1793,
    "year_to": 1795,
    "page": "pag. 12–13",
    "place": "Okrouhlička",
@@ -63,12 +70,31 @@
    "page": "pag. 14–15",
    "place": "Okrouhlička",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1817,
+   "months": "XI",
+   "by": "ondrnovy"
   }
  ],
  "sources": [
   {
    "by": "ondrnovy",
    "date": "2026-12-26"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
   }
- ]
+ ],
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Okrouhlička"
+ ],
+ "place_codes": {
+  "Okrouhlička": 109690
+ },
+ "scans": 26
 }

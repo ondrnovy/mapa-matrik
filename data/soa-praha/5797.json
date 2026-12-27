@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5797",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5797",
+ "signature": "Hudlice 11, oddaní 1833–1856",
+ "parish": "Hudlice",
+ "records": {
+  "O": "1833–1856"
+ },
+ "points": [
+  {
+   "scan": 103,
+   "type": "O",
+   "year": 1842,
+   "months": "VI",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

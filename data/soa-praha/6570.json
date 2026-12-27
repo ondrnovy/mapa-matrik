@@ -1,0 +1,207 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6570",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6570",
+ "signature": "Kněževes 05, narození 1784–1840",
+ "parish": "Kněževes",
+ "district": "Rakovník",
+ "places": [
+  "Chrášťany"
+ ],
+ "place_codes": {
+  "Chrášťany": 54020
+ },
+ "records": {
+  "N": "1784–1840"
+ },
+ "language": "latina, němčina",
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1786,
+   "months": "X",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1786,
+   "months": "XI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1789,
+   "months": "X",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1791,
+   "months": "I",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1791,
+   "months": "VII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1793,
+   "months": "XI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1795,
+   "months": "XII–I",
+   "year_to": 1797,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1797,
+   "months": "IV",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1797,
+   "months": "VII–I",
+   "year_to": 1798,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1799,
+   "months": "III",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1799,
+   "months": "IX",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1800,
+   "months": "X–IV",
+   "year_to": 1801,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1801,
+   "months": "XII–IX",
+   "year_to": 1802,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1802,
+   "months": "XI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1807,
+   "months": "II",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1808,
+   "months": "III",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1809,
+   "months": "II",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1810,
+   "months": "I",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1811,
+   "months": "VI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1827,
+   "months": "IV",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1827,
+   "months": "VI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1829,
+   "months": "III",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1831,
+   "months": "V",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1834,
+   "months": "I",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1838,
+   "months": "X",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

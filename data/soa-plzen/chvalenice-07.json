@@ -150,18 +150,18 @@
   {
    "scan": 13,
    "type": "Z",
+   "year": 1744,
+   "months": "I–V",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
    "year": 1743,
    "year_to": 1744,
    "place": "farnost",
    "page": "12",
    "by": "ondrnovy"
-  },
-  {
-   "scan": 13,
-   "type": "Z",
-   "year": 1744,
-   "months": "I–V",
-   "by": "ochaloup"
   },
   {
    "scan": 14,
@@ -467,15 +467,15 @@
    "scan": 42,
    "type": "Z",
    "year": 1752,
-   "place": "Nezvěstice",
-   "by": "ondrnovy"
+   "months": "IV",
+   "by": "pe-pan"
   },
   {
    "scan": 42,
    "type": "Z",
    "year": 1752,
-   "months": "IV",
-   "by": "pe-pan"
+   "place": "Nezvěstice",
+   "by": "ondrnovy"
   },
   {
    "scan": 43,
@@ -688,6 +688,34 @@
    "by": "ochaloup"
   },
   {
+   "scan": 63,
+   "type": "Z",
+   "year": 1760,
+   "months": "I–VI",
+   "page": "fol. 61v–62",
+   "note": "Chválenice",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1760,
+   "months": "VI–XI",
+   "page": "fol. 62v–63",
+   "note": "Chválenice",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1764,
+   "months": "III–XI 1764, I–VI 1765",
+   "page": "fol. 66v–67",
+   "note": "Chválenice",
+   "year_to": 1765,
+   "by": "ondrnovy"
+  },
+  {
    "scan": 69,
    "type": "Z",
    "year": 1766,
@@ -711,6 +739,10 @@
   {
    "by": "ondrnovy",
    "date": "2026-12-26"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
   }
  ],
  "notes": [

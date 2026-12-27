@@ -1,0 +1,176 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "04c51903-c1e3-491e-8a96-c5cd0d08de49",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/04c51903-c1e3-491e-8a96-c5cd0d08de49",
+ "signature": "2351",
+ "parish": "Krásná Hora",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Babice",
+  "Bezděkov",
+  "Boňkov",
+  "Bratroňov",
+  "Březinka",
+  "Chlístov",
+  "Hurtova Lhota",
+  "Jedouchov",
+  "Klanečná",
+  "Kojkovice",
+  "Kojkovičky",
+  "Krásná Hora",
+  "Kvasetice",
+  "Květinov",
+  "Leština",
+  "Michalovice",
+  "Mozolov",
+  "Okrouhlice",
+  "Pelestrov",
+  "Radňov",
+  "Skála",
+  "Vadín",
+  "Veselsko",
+  "Volichov",
+  "Vítonín",
+  "Věž",
+  "Zdislavice",
+  "Čekánov"
+ ],
+ "place_codes": {
+  "Babice": 109622,
+  "Bezděkov": 3557,
+  "Boňkov": 38288,
+  "Bratroňov": 73440,
+  "Březinka": 123412,
+  "Chlístov": 409561,
+  "Hurtova Lhota": 123447,
+  "Jedouchov": 58114,
+  "Klanečná": 123455,
+  "Kojkovičky": 73474,
+  "Krásná Hora": 73482,
+  "Kvasetice": 78255,
+  "Květinov": 78263,
+  "Leština": 80471,
+  "Michalovice": 93971,
+  "Okrouhlice": 109657,
+  "Radňov": 138169,
+  "Skála": 147851,
+  "Vadín": 109673,
+  "Volichov": 73504,
+  "Vítonín": 198064,
+  "Věž": 181323,
+  "Zdislavice": 192601,
+  "Čekánov": 73458
+ },
+ "records": {
+  "iN": "1725–1744"
+ },
+ "language": "latina",
+ "points": [
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1725,
+   "year_to": 1734,
+   "note": "rejstřík N – písmeno J/G 1725–34",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1734,
+   "year_to": 1744,
+   "note": "rejstřík N – písmeno J/G 1734–44",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 15,
+   "type": "iN",
+   "year": 1725,
+   "year_to": 1727,
+   "page": "K",
+   "note": "rejstřík K 1725–27",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 16,
+   "type": "iN",
+   "year": 1727,
+   "year_to": 1733,
+   "page": "K",
+   "note": "rejstřík K 1727–33",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 17,
+   "type": "iN",
+   "year": 1733,
+   "year_to": 1741,
+   "note": "rejstřík K",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 18,
+   "type": "iN",
+   "year": 1741,
+   "year_to": 1743,
+   "note": "rejstřík K",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1725,
+   "year_to": 1744,
+   "note": "rejstřík N – písmeno L",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1725,
+   "year_to": 1729,
+   "note": "rejstřík N – písmeno M 1725–29",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1729,
+   "year_to": 1744,
+   "note": "rejstřík N – písmeno M 1729–44",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 25,
+   "type": "iN",
+   "year": 1725,
+   "year_to": 1744,
+   "note": "O",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 26,
+   "type": "iN",
+   "year": 1725,
+   "year_to": 1731,
+   "note": "P",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 27,
+   "type": "iN",
+   "year": 1731,
+   "year_to": 1744,
+   "note": "P",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

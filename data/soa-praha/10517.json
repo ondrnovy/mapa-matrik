@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10517",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10517",
+ "signature": "Olešná 02, narození 1784–1830",
+ "parish": "Olešná",
+ "records": {
+  "N": "1784–1830"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1790,
+   "months": "II",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1808,
+   "months": "VIII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1813,
+   "months": "VIII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1818,
+   "months": "IV",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1819,
+   "months": "X",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1820,
+   "months": "II",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

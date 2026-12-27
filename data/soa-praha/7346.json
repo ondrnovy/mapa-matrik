@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7346",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7346",
+ "signature": "Křivoklát 02, narození 1784–1856",
+ "parish": "Křivoklát",
+ "records": {
+  "N": "1784–1856"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1792,
+   "months": "II",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1798,
+   "months": "IX",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1832,
+   "months": "XII",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

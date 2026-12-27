@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "horazdovice-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/horazdovice-12",
+ "signature": "Horažďovice 12, Matrika oddaných",
+ "parish": "Horažďovice",
+ "places": [
+  "Babín",
+  "Boubín",
+  "Horažďovice",
+  "Velké Hydčice",
+  "Veřechov",
+  "Zářečí"
+ ],
+ "place_codes": {
+  "Babín": 41874,
+  "Boubín": 180335,
+  "Horažďovice": 406066,
+  "Velké Hydčice": 178837,
+  "Veřechov": 180343
+ },
+ "records": {
+  "O": "1784–1794"
+ },
+ "scans": 36,
+ "points": [
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1788,
+   "year_to": 1791,
+   "note": "fol. 39 Velké Hydčice od 20. 1. 1788",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

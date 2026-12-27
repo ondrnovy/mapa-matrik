@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "d4c93b71-22f2-4982-930d-125f14198fae",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d4c93b71-22f2-4982-930d-125f14198fae",
+ "signature": "2867",
+ "parish": "Krásná Hora",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Hurtova Lhota"
+ ],
+ "place_codes": {
+  "Hurtova Lhota": 123447
+ },
+ "records": {
+  "N": "1835–1882"
+ },
+ "scans": 108,
+ "points": [
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1839,
+   "months": "VIII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1873,
+   "months": "VIII",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

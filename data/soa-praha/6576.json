@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6576",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6576",
+ "signature": "Kněževes 11, narození 1784–1840",
+ "parish": "Kněževes",
+ "records": {
+  "N": "1784–1840"
+ },
+ "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1794,
+   "months": "XI–I",
+   "year_to": 1796,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1797,
+   "months": "IV–V",
+   "year_to": 1798,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1799,
+   "months": "III–II",
+   "year_to": 1800,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1804,
+   "months": "VII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1821,
+   "months": "XII",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

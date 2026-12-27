@@ -26,6 +26,13 @@
   {
    "scan": 6,
    "type": "Z",
+   "year": 1837,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
    "year": 1835,
    "year_to": 1837,
    "months": "X–V",
@@ -35,10 +42,10 @@
    "by": "ondrnovy"
   },
   {
-   "scan": 6,
+   "scan": 9,
    "type": "Z",
-   "year": 1837,
-   "months": "III",
+   "year": 1843,
+   "year_to": 1844,
    "by": "matriky-index"
   },
   {
@@ -50,13 +57,6 @@
    "page": "6v–7",
    "place": "Příčina",
    "by": "ondrnovy"
-  },
-  {
-   "scan": 9,
-   "type": "Z",
-   "year": 1843,
-   "year_to": 1844,
-   "by": "matriky-index"
   },
   {
    "scan": 12,
@@ -86,11 +86,25 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 67,
+   "type": "Z",
+   "year": 1843,
+   "months": "XII",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 69,
    "type": "Z",
    "year": 1845,
    "page": "131",
    "place": "Šanov",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1848,
+   "months": "XI",
    "by": "ondrnovy"
   },
   {
@@ -169,6 +183,10 @@
   {
    "by": "ondrnovy",
    "date": "2026-11-26"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
   }
  ]
 }

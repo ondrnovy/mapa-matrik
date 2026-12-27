@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13439",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13439",
+ "signature": "Velíz 04, narození 1828–1845",
+ "parish": "Velíz",
+ "records": {
+  "N": "1828–1845"
+ },
+ "points": [
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1833,
+   "months": "XI",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10519",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10519",
+ "signature": "Olešná 04, narození 1831–1853",
+ "parish": "Olešná",
+ "records": {
+  "N": "1831–1853"
+ },
+ "points": [
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1846,
+   "months": "IX",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

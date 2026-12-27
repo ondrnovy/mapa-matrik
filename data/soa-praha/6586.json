@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6586",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6586",
+ "signature": "Kněževes 21, zemřelí 1784–1861",
+ "parish": "Kněževes",
+ "district": "Rakovník",
+ "places": [
+  "Přílepy"
+ ],
+ "place_codes": {
+  "Přílepy": 136042
+ },
+ "records": {
+  "Z": "1784–1861"
+ },
+ "language": "latina, němčina",
+ "points": [
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1803,
+   "months": "VIII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1814,
+   "months": "I",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1833,
+   "months": "XII",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

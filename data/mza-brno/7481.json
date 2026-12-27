@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal_id": "7481",
+ "portal": "actapublica",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7481",
+ "signature": "Žďár-zámek, kniha č. 16636",
+ "parish": "Žďár-zámek",
+ "places": [
+  "Žďár",
+  "Česká Mez",
+  "Cikháj",
+  "Polnička",
+  "Stržanov",
+  "Světnov"
+ ],
+ "place_codes": {
+  "Česká Mez": 146234,
+  "Cikháj": 160652,
+  "Polnička": 125504,
+  "Stržanov": 125521,
+  "Světnov": 160661
+ },
+ "records": {
+  "N": "1832–1853"
+ },
+ "points": [
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1845,
+   "months": "VIII",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

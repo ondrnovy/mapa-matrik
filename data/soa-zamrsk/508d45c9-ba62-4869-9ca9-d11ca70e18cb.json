@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "508d45c9-ba62-4869-9ca9-d11ca70e18cb",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/508d45c9-ba62-4869-9ca9-d11ca70e18cb",
+ "signature": "2345",
+ "parish": "Krásná Hora",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Babice",
+  "Bezděkov",
+  "Bratroňov",
+  "Březinka",
+  "Čekánov",
+  "Hlavňov",
+  "Chlístov",
+  "Klanečná",
+  "Krásná Hora",
+  "Květinov",
+  "Mozolov",
+  "Okrouhlice",
+  "Vadín"
+ ],
+ "place_codes": {
+  "Babice": 109622,
+  "Bezděkov": 3557,
+  "Bratroňov": 73440,
+  "Březinka": 123412,
+  "Čekánov": 73458,
+  "Hlavňov": 3565,
+  "Chlístov": 409561,
+  "Klanečná": 123455,
+  "Krásná Hora": 73482,
+  "Květinov": 78263,
+  "Okrouhlice": 109657,
+  "Vadín": 109673
+ },
+ "records": {
+  "N": "1808–1823"
+ },
+ "scans": 60,
+ "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1816,
+   "months": "XI",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "soal",
+ "portal_id": "138-1",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "138/1",
+ "parish": "Čeradice",
+ "places": [
+  "Čeradice",
+  "Milčeves",
+  "Milošice",
+  "Železná",
+  "Radíčeves",
+  "Velká Černoc"
+ ],
+ "place_codes": {
+  "Čeradice": 19623,
+  "Milčeves": 137693,
+  "Milošice": 92762,
+  "Železná": 83241,
+  "Radíčeves": 137707,
+  "Velká Černoc": 178292
+ },
+ "records": {
+  "N": "1677–1761",
+  "O": "1677–1761",
+  "Z": "1677–1761"
+ },
+ "scans": 339,
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1677,
+   "year_to": 1679,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1680,
+   "months": "III",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1681,
+   "year_to": 1682,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1684,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1700,
+   "year_to": 1701,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1703,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1705,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1710,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1715,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1729,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1758,
+   "year_to": 1759,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 175,
+   "type": "N",
+   "year": 1690,
+   "year_to": 1691,
+   "place": "Velká Černoc",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1698,
+   "place": "Velká Černoc",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1710,
+   "months": "IX",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 195,
+   "type": "N",
+   "year": 1719,
+   "year_to": 1721,
+   "place": "Velká Černoc",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 205,
+   "type": "O",
+   "year": 1695,
+   "year_to": 1698,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 206,
+   "type": "O",
+   "year": 1700,
+   "months": "XI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 210,
+   "type": "O",
+   "year": 1711,
+   "year_to": 1714,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 230,
+   "type": "O",
+   "year": 1757,
+   "year_to": 1758,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 240,
+   "type": "O",
+   "year": 1695,
+   "year_to": 1706,
+   "place": "Velká Černoc",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 242,
+   "type": "Z",
+   "year": 1679,
+   "year_to": 1681,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 250,
+   "type": "Z",
+   "year": 1692,
+   "year_to": 1703,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 260,
+   "type": "Z",
+   "year": 1704,
+   "year_to": 1705,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 270,
+   "type": "Z",
+   "year": 1720,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 280,
+   "type": "Z",
+   "year": 1731,
+   "year_to": 1732,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 290,
+   "type": "Z",
+   "year": 1741,
+   "year_to": 1742,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 300,
+   "type": "Z",
+   "year": 1757,
+   "year_to": 1761,
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "chvalenice-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/chvalenice-12",
+ "signature": "Chválenice 12, Matrika zemřelých",
+ "parish": "Chválenice",
+ "places": [
+  "Milínov",
+  "Starý Plzenec",
+  "Žákava"
+ ],
+ "place_codes": {
+  "Starý Plzenec": 155152
+ },
+ "records": {
+  "Z": "1755–1840"
+ },
+ "scans": 95,
+ "notes": [
+  "fol. 1–23 všechny obce 1755–1784, fol. 24–54 Milínov 1784–1840, fol. 68–102 Žákava 1784–1840 (popis archivu)"
+ ],
+ "points": [
+  {
+   "scan": 2,
+   "type": "Z",
+   "year": 1755,
+   "months": "8–11",
+   "page": "fol. 1",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1756,
+   "months": "3–8",
+   "page": "fol. 1v–2",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1758,
+   "months": "3–12",
+   "page": "fol. 3v–4",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1760,
+   "months": "1–12",
+   "page": "fol. 4v–5",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1761,
+   "months": "1–8",
+   "page": "fol. 5v–6",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1762,
+   "months": "1–4",
+   "page": "fol. 6v–7",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1763,
+   "months": "2–4",
+   "page": "fol. 7v–8",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1764,
+   "months": "1–10",
+   "page": "fol. 8v–9",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1765,
+   "months": "1–12",
+   "page": "fol. 9v–10",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1767,
+   "months": "6–10",
+   "page": "fol. 10v–11",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1768,
+   "months": "1–8",
+   "page": "fol. 11",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1769,
+   "months": "1–12",
+   "page": "fol. 11v–12",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1770,
+   "months": "1–4",
+   "page": "fol. 12",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1771,
+   "months": "1–12",
+   "page": "fol. 12v–13",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1772,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1772,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1773,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1775,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1776,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1777,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1778,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1780,
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

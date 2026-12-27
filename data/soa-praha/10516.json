@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10516",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10516",
+ "signature": "Olešná 01, narození 1768–1828, oddaní 1768–1828, zemřelí 1768–1828",
+ "parish": "Olešná",
+ "records": {
+  "N": "1768–1828",
+  "O": "1768–1828",
+  "Z": "1768–1828"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1770,
+   "months": "X",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1771,
+   "months": "VIII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1769,
+   "months": "XI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 142,
+   "type": "O",
+   "year": 1807,
+   "months": "II",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 143,
+   "type": "O",
+   "year": 1808,
+   "months": "V",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 159,
+   "type": "Z",
+   "year": 1769,
+   "months": "III",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 162,
+   "type": "Z",
+   "year": 1772,
+   "months": "I",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

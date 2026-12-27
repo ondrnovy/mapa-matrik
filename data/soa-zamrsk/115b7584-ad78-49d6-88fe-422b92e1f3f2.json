@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "115b7584-ad78-49d6-88fe-422b92e1f3f2",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/115b7584-ad78-49d6-88fe-422b92e1f3f2",
+ "signature": "5941",
+ "parish": "Úsobí",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Úsobí"
+ ],
+ "place_codes": {
+  "Úsobí": 174769
+ },
+ "records": {
+  "N": "1877–1909"
+ },
+ "scans": 319,
+ "points": [
+  {
+   "scan": 171,
+   "type": "N",
+   "year": 1897,
+   "months": "VI",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

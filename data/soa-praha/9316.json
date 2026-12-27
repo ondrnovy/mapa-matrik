@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9316",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9316",
+ "signature": "Mutějovice 32, oddaní 1847–1897",
+ "parish": "Mutějovice",
+ "records": {
+  "O": "1847–1897"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1852,
+   "months": "VI",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

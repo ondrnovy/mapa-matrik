@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7348",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7348",
+ "signature": "Křivoklát 04, oddaní 1785–1872",
+ "parish": "Křivoklát",
+ "records": {
+  "O": "1785–1872"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1787,
+   "months": "II",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1828,
+   "months": "V",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1842,
+   "months": "II",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1856,
+   "months": "VI",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5798",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5798",
+ "signature": "Hudlice 12, zemřelí 1785–1833",
+ "parish": "Hudlice",
+ "records": {
+  "Z": "1785–1833"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1791,
+   "months": "IX",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1798,
+   "months": "IX",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1814,
+   "months": "III",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1814,
+   "months": "VIII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1824,
+   "months": "I",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

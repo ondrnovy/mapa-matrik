@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "nezamyslice-22",
+ "url": "https://www.portafontium.eu/register/soap-pn/nezamyslice-22",
+ "signature": "Nezamyslice 22, Index zemřelých",
+ "parish": "Nezamyslice",
+ "places": [
+  "Nezamyslice"
+ ],
+ "records": {
+  "iZ": "1733–1784"
+ },
+ "scans": 63,
+ "points": [
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1733,
+   "year_to": 1784,
+   "place": "Nezamyslice",
+   "note": "rejstřík zemřelých fary, písmeno H",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1733,
+   "place": "Nezamyslice",
+   "note": "rejstřík Z: písmeno P, Nezamyslice 1733–1762",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1733,
+   "note": "Rejstřík zemřelých 1733–1782, písmeno Z",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

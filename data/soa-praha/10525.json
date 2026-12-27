@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10525",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10525",
+ "signature": "Olešná 10, zemřelí 1854–1909",
+ "parish": "Olešná",
+ "records": {
+  "Z": "1854–1909"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1854,
+   "months": "XII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1865,
+   "months": "XI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1866,
+   "months": "XI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1875,
+   "months": "I",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1875,
+   "months": "XII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1885,
+   "months": "I",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1886,
+   "months": "VII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 195,
+   "type": "Z",
+   "year": 1907,
+   "months": "IV",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9732",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9732",
+ "signature": "Žebrák 03, narození 1729–1760, oddaní 1729–1760, zemřelí 1729–1760",
+ "parish": "Žebrák",
+ "records": {
+  "N": "1729–1760",
+  "O": "1729–1760",
+  "Z": "1729–1760"
+ },
+ "points": [
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1731,
+   "months": "V",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 233,
+   "type": "N",
+   "year": 1748,
+   "months": "XI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 460,
+   "type": "O",
+   "year": 1754,
+   "months": "XI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 485,
+   "type": "N",
+   "year": 1758,
+   "months": "IV",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 599,
+   "type": "Z",
+   "year": 1758,
+   "months": "IV",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

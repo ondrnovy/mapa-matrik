@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "soal",
+ "portal_id": "L148-1",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L148/1",
+ "parish": "Soběchleby",
+ "places": [
+  "Malá Černoc",
+  "Soběchleby"
+ ],
+ "place_codes": {
+  "Malá Černoc": 90069,
+  "Soběchleby": 151564
+ },
+ "records": {
+  "N": "1702–1740",
+  "O": "1702–1740",
+  "Z": "1702–1740"
+ },
+ "scans": 133,
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1708,
+   "months": "X",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1727,
+   "months": "V",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1730,
+   "year_to": 1732,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1736,
+   "year_to": 1738,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1739,
+   "months": "XI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1709,
+   "months": "XII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1705,
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

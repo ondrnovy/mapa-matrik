@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal_id": "FC0DDDFDDEA34389811054373C2694CE",
+ "portal": "pragapublica",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=FC0DDDFDDEA34389811054373C2694CE",
+ "signature": "LBC N19",
+ "parish": "Liboc – kostel sv. Fabiána a Šebestiána",
+ "places": [
+  "Ruzyně"
+ ],
+ "place_codes": {
+  "Ruzyně": 400394
+ },
+ "records": {
+  "N": "1863–1872"
+ },
+ "district": "území Hlavního města Prahy",
+ "points": [
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1869,
+   "months": "XI–XII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1870,
+   "months": "IV–V",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1870,
+   "months": "V",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1871,
+   "months": "I",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1871,
+   "months": "VI",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

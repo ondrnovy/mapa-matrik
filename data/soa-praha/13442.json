@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13442",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13442",
+ "signature": "Velíz 01, narození 1760–1828, oddaní 1760–1818, zemřelí 1760–1818",
+ "parish": "Velíz",
+ "records": {
+  "N": "1760–1828",
+  "O": "1760–1818",
+  "Z": "1760–1818"
+ },
+ "points": [
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1778,
+   "months": "XI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1802,
+   "months": "IV",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1827,
+   "months": "XII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 179,
+   "type": "O",
+   "year": 1762,
+   "months": "V",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 191,
+   "type": "O",
+   "year": 1775,
+   "months": "X",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 200,
+   "type": "O",
+   "year": 1785,
+   "months": "I",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 209,
+   "type": "O",
+   "year": 1801,
+   "months": "V",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 242,
+   "type": "Z",
+   "year": 1770,
+   "months": "III",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 247,
+   "type": "Z",
+   "year": 1773,
+   "months": "V",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 270,
+   "type": "Z",
+   "year": 1792,
+   "months": "II",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 284,
+   "type": "Z",
+   "year": 1812,
+   "months": "II",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

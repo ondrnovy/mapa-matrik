@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "af5fc3f9-a0ec-4b35-b6d1-074d19831a18",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/af5fc3f9-a0ec-4b35-b6d1-074d19831a18",
+ "signature": "2459",
+ "parish": "Úsobí",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Branišov",
+  "Buková",
+  "Chválkov",
+  "Chyška",
+  "Dobrohostov",
+  "Dudín",
+  "Herálec",
+  "Kalhov",
+  "Koječín",
+  "Kosovy",
+  "Krasoňov",
+  "Pavlov",
+  "Skorkov",
+  "Slavníč",
+  "Velešov",
+  "Větrný Jeníkov",
+  "Zbilidy",
+  "Zbinohy",
+  "Úhořilka",
+  "Úsobí",
+  "Ústí",
+  "Šimanov"
+ ],
+ "place_codes": {
+  "Branišov": 409715,
+  "Chválkov": 27332,
+  "Chyška": 55620,
+  "Dobrohostov": 27324,
+  "Herálec": 38296,
+  "Koječín": 38318,
+  "Kosovy": 174751,
+  "Pavlov": 118371,
+  "Skorkov": 148393,
+  "Slavníč": 150321,
+  "Úhořilka": 67750,
+  "Úsobí": 174769
+ },
+ "records": {
+  "N": "1712–1761",
+  "O": "1712–1761",
+  "Z": "1712–1761"
+ },
+ "scans": 303,
+ "language": "latina",
+ "points": [
+  {
+   "scan": 220,
+   "type": "Z",
+   "year": 1747,
+   "year_to": 1749,
+   "page": "fol. 217",
+   "note": "zemřelí 1747–1748, začátek 1749",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 250,
+   "type": "O",
+   "year": 1727,
+   "page": "82–83",
+   "note": "oddaní 1727",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 259,
+   "type": "O",
+   "year": 1733,
+   "year_to": 1734,
+   "page": "80–81",
+   "note": "konec 1733, oddaní 1734",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 260,
+   "type": "O",
+   "year": 1734,
+   "year_to": 1735,
+   "page": "82–83",
+   "note": "oddaní 1735",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 261,
+   "type": "O",
+   "year": 1736,
+   "page": "84–85",
+   "note": "oddaní 1736",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 262,
+   "type": "O",
+   "year": 1737,
+   "year_to": 1738,
+   "page": "86–87",
+   "note": "oddaní 1737, začátek 1738",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 268,
+   "type": "O",
+   "year": 1743,
+   "year_to": 1744,
+   "page": "98–99",
+   "note": "oddaní 1743–1744",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

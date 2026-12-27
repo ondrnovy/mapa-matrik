@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "15506",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/15506",
+ "signature": "Kněževes 42, zemřelí 1871–1949",
+ "parish": "Kněževes",
+ "district": "Rakovník",
+ "places": [
+  "Kněževes"
+ ],
+ "place_codes": {
+  "Kněževes": 66869
+ },
+ "records": {
+  "Z": "1871–1949"
+ },
+ "language": "čeština",
+ "points": [
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1874,
+   "months": "II",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1878,
+   "months": "VI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1880,
+   "months": "VI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1894,
+   "months": "VII",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

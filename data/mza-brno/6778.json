@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal_id": "6778",
+ "portal": "actapublica",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6778",
+ "signature": "Nížkov, kniha č. 15904",
+ "parish": "Nížkov",
+ "places": [
+  "Rosička"
+ ],
+ "place_codes": {
+  "Rosička": 146251
+ },
+ "records": {
+  "Z": "1784–1900"
+ },
+ "points": [
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1882,
+   "months": "XI",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

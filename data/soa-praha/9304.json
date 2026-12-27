@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9304",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9304",
+ "signature": "Mutějovice 20, zemřelí 1784–1868",
+ "parish": "Mutějovice",
+ "records": {
+  "Z": "1784–1868"
+ },
+ "points": [
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1799,
+   "months": "XII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1815,
+   "months": "V",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1854,
+   "months": "IX",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

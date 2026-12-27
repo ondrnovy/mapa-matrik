@@ -1,0 +1,266 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6568",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6568",
+ "signature": "Kněževes 03, narození 1735–1810, oddaní 1735–1810",
+ "parish": "Kněževes",
+ "district": "Rakovník",
+ "places": [
+  "Chrášťany",
+  "Kněževes",
+  "Olešná",
+  "Přílepy"
+ ],
+ "place_codes": {
+  "Chrášťany": 54020,
+  "Kněževes": 66869,
+  "Olešná": 110205,
+  "Přílepy": 136042
+ },
+ "records": {
+  "N": "1735–1810",
+  "O": "1735–1810"
+ },
+ "language": "latina",
+ "points": [
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1735,
+   "months": "XI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1736,
+   "months": "XI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1737,
+   "months": "II",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1739,
+   "months": "II",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1739,
+   "months": "X",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1739,
+   "months": "XI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1742,
+   "months": "X",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1743,
+   "months": "X",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1744,
+   "months": "XI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1745,
+   "months": "XI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1746,
+   "months": "X",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1749,
+   "months": "V",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1749,
+   "months": "XI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1751,
+   "months": "II",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1753,
+   "months": "XII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1754,
+   "months": "XI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1755,
+   "months": "XI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1758,
+   "months": "X",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 79,
+   "type": "O",
+   "year": 1759,
+   "months": "X",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1759,
+   "months": "XI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1763,
+   "months": "XI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1764,
+   "months": "XI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 91,
+   "type": "O",
+   "year": 1765,
+   "months": "VIII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 93,
+   "type": "O",
+   "year": 1766,
+   "months": "X",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 95,
+   "type": "O",
+   "year": 1768,
+   "months": "XI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 98,
+   "type": "O",
+   "year": 1771,
+   "months": "IX",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 99,
+   "type": "O",
+   "year": 1772,
+   "months": "II",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1773,
+   "months": "X",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 102,
+   "type": "O",
+   "year": 1774,
+   "months": "X",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 103,
+   "type": "O",
+   "year": 1776,
+   "months": "V",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 105,
+   "type": "O",
+   "year": 1778,
+   "months": "X",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1780,
+   "months": "IV",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 107,
+   "type": "O",
+   "year": 1780,
+   "months": "XI",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

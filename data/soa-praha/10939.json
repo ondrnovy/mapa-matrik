@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10939",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10939",
+ "signature": "Panoší Újezd 16, oddaní 1784–1874",
+ "parish": "Panoší Újezd",
+ "records": {
+  "O": "1784–1874"
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1814,
+   "months": "XI–VIII",
+   "year_to": 1816,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1840,
+   "months": "VIII",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "15501",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/15501",
+ "signature": "Kněževes 37, oddaní 1891–1949",
+ "parish": "Kněževes",
+ "district": "Rakovník",
+ "places": [
+  "Chrášťany"
+ ],
+ "place_codes": {
+  "Chrášťany": 54020
+ },
+ "records": {
+  "O": "1891–1949"
+ },
+ "language": "čeština",
+ "points": [
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1900,
+   "months": "VII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1914,
+   "months": "II",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1919,
+   "months": "XII",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "9ad12584-981e-4f25-8372-93640bb9e372",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/9ad12584-981e-4f25-8372-93640bb9e372",
+ "signature": "2435",
+ "parish": "Štoky",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Kochánov",
+  "Okrouhlička",
+  "Petrovice",
+  "Skřivánek",
+  "Smrčná",
+  "Studénka",
+  "Vilémovské Chaloupky",
+  "Zvonějov",
+  "Štoky"
+ ],
+ "place_codes": {
+  "Okrouhlička": 109690,
+  "Petrovice": 120103,
+  "Skřivánek": 109703,
+  "Smrčná": 409618,
+  "Studénka": 164046,
+  "Štoky": 164054
+ },
+ "records": {
+  "N": "1777–1784",
+  "iN": "1777–1784"
+ },
+ "scans": 35,
+ "language": "latina",
+ "points": [
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1779,
+   "year_to": 1780,
+   "months": "IX 1779 – I 1780",
+   "page": "pag. 20–21",
+   "note": "narození IX 1779 – I 1780; Anno 1780 na pag. 21",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1781,
+   "year_to": 1782,
+   "months": "XII–IV",
+   "page": "pag. 34–35",
+   "note": "začátek roku 1782 (Anno 1782)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1782,
+   "months": "VIII–XII",
+   "page": "pag. 38–39",
+   "note": "narození VIII–XII 1782",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1784,
+   "months": "III–IV",
+   "page": "pag. 46",
+   "note": "poslední strana knihy, IV 1784",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1777,
+   "year_to": 1778,
+   "page": "rejstřík pag. 1",
+   "note": "rejstřík narozených 1777–1778",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1778,
+   "year_to": 1779,
+   "page": "rejstřík pag. 2–3",
+   "note": "rejstřík narozených 1778–1779",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1779,
+   "page": "rejstřík pag. 4",
+   "note": "rejstřík narozených 1779",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1779,
+   "year_to": 1780,
+   "page": "rejstřík pag. 5",
+   "note": "rejstřík narozených 1779–1780",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1780,
+   "year_to": 1781,
+   "page": "rejstřík pag. 6–7",
+   "note": "rejstřík narozených 1780–1781",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1781,
+   "year_to": 1783,
+   "page": "rejstřík",
+   "note": "chronologický rejstřík N 1781–1783",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1783,
+   "year_to": 1784,
+   "page": "rejstřík",
+   "note": "chronologický rejstřík N 1783 – IV 1784",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

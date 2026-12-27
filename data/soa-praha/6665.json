@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6665",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6665",
+ "signature": "Kolešovice 09, narození 1784–1826, oddaní 1784–1826, zemřelí 1784–1826",
+ "parish": "Kolešovice",
+ "records": {
+  "N": "1784–1826",
+  "O": "1784–1826",
+  "Z": "1784–1826"
+ },
+ "points": [
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1787,
+   "months": "II",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

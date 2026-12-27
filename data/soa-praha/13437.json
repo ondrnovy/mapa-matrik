@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13437",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13437",
+ "signature": "Velíz 06, oddaní 1819–1851, zemřelí 1819–1845",
+ "parish": "Velíz",
+ "records": {
+  "O": "1819–1851",
+  "Z": "1819–1845"
+ },
+ "points": [
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1826,
+   "months": "XI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 165,
+   "type": "Z",
+   "year": 1823,
+   "months": "VII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 166,
+   "type": "Z",
+   "year": 1824,
+   "months": "III",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 181,
+   "type": "Z",
+   "year": 1836,
+   "months": "VI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 191,
+   "type": "Z",
+   "year": 1842,
+   "months": "XII",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

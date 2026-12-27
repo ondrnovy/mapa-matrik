@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a8a1472e-1159-4428-94f7-3a7e65e07cd5",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a8a1472e-1159-4428-94f7-3a7e65e07cd5",
+ "signature": "5958",
+ "parish": "Štoky",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Okrouhlička"
+ ],
+ "place_codes": {
+  "Okrouhlička": 109690
+ },
+ "records": {
+  "O": "1855–1919"
+ },
+ "scans": 51,
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1864,
+   "months": "XI",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

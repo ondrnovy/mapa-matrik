@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11088",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11088",
+ "signature": "Rataje nad Sázavou 08, narození 1846–1864",
+ "parish": "Rataje nad Sázavou",
+ "records": {
+  "N": "1846–1864"
+ },
+ "points": [
+  {
+   "scan": 193,
+   "type": "N",
+   "year": 1854,
+   "months": "III",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "kralovice-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/kralovice-02",
+ "signature": "Kralovice 02",
+ "parish": "Kralovice",
+ "places": [
+  "Buček",
+  "Dolní Hradiště",
+  "Dřevec",
+  "Hodyně",
+  "Hradecko",
+  "Kočín",
+  "Kralovice",
+  "Lednice",
+  "Výrov"
+ ],
+ "place_codes": {
+  "Buček": 32964,
+  "Dolní Hradiště": 29149,
+  "Dřevec": 32981,
+  "Hodyně": 33006,
+  "Hradecko": 47244,
+  "Kočín": 67652,
+  "Kralovice": 406538,
+  "Lednice": 79812,
+  "Výrov": 187691
+ },
+ "records": {
+  "N": "1668–1711",
+  "O": "1668–1715",
+  "Z": "1668–1716"
+ },
+ "points": [
+  {
+   "scan": 179,
+   "type": "O",
+   "year": 1679,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 180,
+   "type": "O",
+   "year": 1680,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 181,
+   "type": "O",
+   "year": 1682,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 182,
+   "type": "O",
+   "year": 1683,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 184,
+   "type": "O",
+   "year": 1684,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 185,
+   "type": "O",
+   "year": 1685,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 190,
+   "type": "O",
+   "year": 1693,
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8511",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8511",
+ "signature": "Městečko 11, narození 1853–1902",
+ "parish": "Městečko",
+ "records": {
+  "N": "1853–1902"
+ },
+ "points": [
+  {
+   "scan": 288,
+   "type": "N",
+   "year": 1901,
+   "months": "IV",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

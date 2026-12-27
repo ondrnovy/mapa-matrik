@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10524",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10524",
+ "signature": "Olešná 09, narození 1854–1894",
+ "parish": "Olešná",
+ "records": {
+  "N": "1854–1894"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1854,
+   "months": "IX",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1865,
+   "months": "VII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1867,
+   "months": "IX",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1868,
+   "months": "V",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1876,
+   "months": "VIII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 285,
+   "type": "N",
+   "year": 1892,
+   "months": "V",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

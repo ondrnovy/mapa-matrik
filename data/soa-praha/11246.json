@@ -19,6 +19,13 @@
  "language": "česky, latinsky",
  "points": [
   {
+   "scan": 14,
+   "type": "N",
+   "year": 1750,
+   "months": "VIII",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 19,
    "type": "N",
    "year": 1751,
@@ -34,6 +41,13 @@
    "year_to": 1752,
    "page": "fol. 17v–18",
    "note": "po vsích za sebou, česky",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1752,
+   "months": "VIII",
    "by": "ondrnovy"
   },
   {
@@ -119,6 +133,20 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 113,
+   "type": "N",
+   "year": 1773,
+   "months": "XII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1775,
+   "months": "IV",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 120,
    "type": "N",
    "year": 1775,
@@ -132,6 +160,20 @@
    "year": 1775,
    "months": "VII–X",
    "page": "fol. 117v–118",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1776,
+   "months": "I",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1777,
+   "months": "I",
    "by": "ondrnovy"
   },
   {
@@ -260,6 +302,13 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 215,
+   "type": "Z",
+   "year": 1771,
+   "months": "XII",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 244,
    "type": "Z",
    "year": 1784,
@@ -293,6 +342,10 @@
   {
    "by": "ondrnovy",
    "date": "2026-12-16"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
   }
  ]
 }

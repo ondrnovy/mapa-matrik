@@ -21,6 +21,20 @@
  "district": "území Hlavního města Prahy",
  "points": [
   {
+   "scan": 32,
+   "type": "O",
+   "year": 1918,
+   "months": "VII–VIII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1918,
+   "months": "IX",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 135,
    "type": "O",
    "year": 1921,
@@ -36,6 +50,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-29"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
   }
  ]
 }

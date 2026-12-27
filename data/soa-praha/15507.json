@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "15507",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/15507",
+ "signature": "Kněževes 43, zemřelí 1784–1949",
+ "parish": "Kněževes",
+ "district": "Rakovník",
+ "places": [
+  "Povlčín",
+  "Svojetín"
+ ],
+ "place_codes": {
+  "Povlčín": 95133,
+  "Svojetín": 161187
+ },
+ "records": {
+  "Z": "1784–1949"
+ },
+ "language": "čeština",
+ "points": [
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1786,
+   "months": "VII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1796,
+   "months": "II",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1803,
+   "months": "II",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1814,
+   "months": "I",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1816,
+   "months": "IV",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1820,
+   "months": "VIII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1822,
+   "months": "XI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1825,
+   "months": "II",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1829,
+   "months": "III",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1847,
+   "months": "VII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1860,
+   "months": "VII",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

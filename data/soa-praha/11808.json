@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11808",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11808",
+ "signature": "Senomaty 15, oddaní 1857–1883",
+ "parish": "Senomaty",
+ "records": {
+  "O": "1857–1883"
+ },
+ "points": [
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1866,
+   "months": "I",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

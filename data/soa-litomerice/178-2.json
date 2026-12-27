@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "soal",
+ "portal_id": "178-2",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "178/2",
+ "parish": "Velká Černoc",
+ "places": [
+  "Velká Černoc"
+ ],
+ "place_codes": {
+  "Velká Černoc": 178292
+ },
+ "records": {
+  "N": "1784–1827",
+  "O": "1784–1827",
+  "Z": "1784–1827"
+ },
+ "scans": 81,
+ "points": [
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1793,
+   "year_to": 1796,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1799,
+   "months": "VI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1800,
+   "year_to": 1804,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1820,
+   "year_to": 1822,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1806,
+   "months": "III",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1811,
+   "months": "II",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

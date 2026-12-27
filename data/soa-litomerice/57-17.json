@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "soal",
+ "portal_id": "57-17",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "57/17",
+ "parish": "Hřivice",
+ "places": [
+  "Pnětluky"
+ ],
+ "place_codes": {
+  "Pnětluky": 122769
+ },
+ "records": {
+  "O": "1784–1897"
+ },
+ "points": [
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1805,
+   "months": "X",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11792",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11792",
+ "signature": "Senomaty 02, oddaní 1785–1853",
+ "parish": "Senomaty",
+ "records": {
+  "O": "1785–1853"
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1839,
+   "months": "II",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6579",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6579",
+ "signature": "Kněževes 14, oddaní 1784–1840",
+ "parish": "Kněževes",
+ "district": "Rakovník",
+ "places": [
+  "Kněževes"
+ ],
+ "place_codes": {
+  "Kněževes": 66869
+ },
+ "records": {
+  "O": "1784–1840"
+ },
+ "language": "latina, němčina",
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1784,
+   "months": "V–I",
+   "year_to": 1785,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1789,
+   "months": "I",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1789,
+   "months": "I–III",
+   "year_to": 1790,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1796,
+   "months": "II",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1799,
+   "months": "V–X",
+   "year_to": 1801,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1807,
+   "months": "XI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1820,
+   "months": "I",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1823,
+   "months": "I",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

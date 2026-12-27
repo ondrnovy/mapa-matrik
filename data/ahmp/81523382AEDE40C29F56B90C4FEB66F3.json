@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal_id": "81523382AEDE40C29F56B90C4FEB66F3",
+ "portal": "pragapublica",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=81523382AEDE40C29F56B90C4FEB66F3",
+ "signature": "ŠT O15",
+ "parish": "Praha – sv. Štěpán",
+ "records": {
+  "O": "1888–1892"
+ },
+ "district": "území Hlavního města Prahy",
+ "points": [
+  {
+   "scan": 200,
+   "type": "O",
+   "year": 1891,
+   "months": "V",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 214,
+   "type": "O",
+   "year": 1891,
+   "months": "VIII",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

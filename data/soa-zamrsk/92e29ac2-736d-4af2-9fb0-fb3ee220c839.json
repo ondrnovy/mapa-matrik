@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "92e29ac2-736d-4af2-9fb0-fb3ee220c839",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/92e29ac2-736d-4af2-9fb0-fb3ee220c839",
+ "signature": "2341",
+ "parish": "Krásná Hora",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Babice",
+  "Bezděkov",
+  "Boňkov",
+  "Bratroňov",
+  "Březinka",
+  "Chlístov",
+  "Hlavňov",
+  "Hurtova Lhota",
+  "Jedouchov",
+  "Klanečná",
+  "Kojkovice",
+  "Kojkovičky",
+  "Krásná Hora",
+  "Kvasetice",
+  "Květinov",
+  "Leština",
+  "Michalovice",
+  "Mozerov",
+  "Mozolov",
+  "Okrouhlice",
+  "Pelestrov",
+  "Radňov",
+  "Skála",
+  "Vadín",
+  "Veselsko",
+  "Volichov",
+  "Vítonín",
+  "Věž",
+  "Zdislavice",
+  "Čekánov"
+ ],
+ "place_codes": {
+  "Babice": 109622,
+  "Bezděkov": 3557,
+  "Boňkov": 38288,
+  "Bratroňov": 73440,
+  "Březinka": 123412,
+  "Chlístov": 409561,
+  "Hlavňov": 3565,
+  "Hurtova Lhota": 123447,
+  "Jedouchov": 58114,
+  "Klanečná": 123455,
+  "Kojkovičky": 73474,
+  "Krásná Hora": 73482,
+  "Kvasetice": 78255,
+  "Květinov": 78263,
+  "Leština": 80471,
+  "Michalovice": 93971,
+  "Mozerov": 409626,
+  "Okrouhlice": 109657,
+  "Radňov": 138169,
+  "Skála": 147851,
+  "Vadín": 109673,
+  "Volichov": 73504,
+  "Vítonín": 198064,
+  "Věž": 181323,
+  "Zdislavice": 192601,
+  "Čekánov": 73458
+ },
+ "records": {
+  "N": "1784–1792"
+ },
+ "scans": 94,
+ "language": "latina",
+ "points": [
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1789,
+   "year_to": 1790,
+   "note": "Okrouhlice – pokřtění III 1789 – VI 1790 (str. 80)",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

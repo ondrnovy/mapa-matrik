@@ -1,0 +1,112 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6578",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6578",
+ "signature": "Kněževes 13, oddaní 1785–1846",
+ "parish": "Kněževes",
+ "district": "Rakovník",
+ "places": [
+  "Chrášťany"
+ ],
+ "place_codes": {
+  "Chrášťany": 54020
+ },
+ "records": {
+  "O": "1785–1846"
+ },
+ "language": "latina, němčina",
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1789,
+   "months": "VIII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1793,
+   "months": "XI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1807,
+   "months": "VIII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1808,
+   "months": "II",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1819,
+   "months": "VI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1824,
+   "months": "II",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1824,
+   "months": "X",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1830,
+   "months": "II",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1831,
+   "months": "VII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1833,
+   "months": "II",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1836,
+   "months": "I",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1836,
+   "months": "II",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

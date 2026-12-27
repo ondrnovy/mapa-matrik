@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7306",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7306",
+ "signature": "Křivoklát 13",
+ "parish": "Křivoklát",
+ "kind": "register",
+ "records": {
+  "Z": "1784–1892"
+ },
+ "places": [
+  "Roztoky"
+ ],
+ "place_codes": {
+  "Roztoky": 142557
+ },
+ "points": [
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1842,
+   "page": "30v–31",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1890,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 146,
+   "type": "iZ",
+   "year": 1874,
+   "year_to": 1892,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 148,
+   "type": "iZ",
+   "year": 1784,
+   "year_to": 1874,
+   "letters": "B–Č",
+   "note": "rejstřík Roztoky",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 158,
+   "type": "iZ",
+   "year": 1784,
+   "year_to": 1874,
+   "letters": "Ž",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

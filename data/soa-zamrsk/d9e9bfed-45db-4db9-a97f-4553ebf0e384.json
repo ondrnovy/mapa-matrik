@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "d9e9bfed-45db-4db9-a97f-4553ebf0e384",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d9e9bfed-45db-4db9-a97f-4553ebf0e384",
+ "signature": "2898",
+ "parish": "Úsobí",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Úsobí",
+  "Kosovy",
+  "Chválkov",
+  "Dobrohostov",
+  "Úhořilka",
+  "Chyška"
+ ],
+ "place_codes": {
+  "Úsobí": 174769,
+  "Kosovy": 174751,
+  "Chválkov": 27332,
+  "Dobrohostov": 27324,
+  "Úhořilka": 67750,
+  "Chyška": 55620
+ },
+ "records": {
+  "O": "1785–1898"
+ },
+ "scans": 387,
+ "points": [
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1785,
+   "months": "IV",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 146,
+   "type": "O",
+   "year": 1820,
+   "months": "I",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 171,
+   "type": "O",
+   "year": 1870,
+   "months": "XI",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}

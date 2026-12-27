@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "15492",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/15492",
+ "signature": "Olešná 13, oddaní 1870–1949",
+ "parish": "Olešná",
+ "records": {
+  "O": "1870–1949"
+ },
+ "points": [
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1887,
+   "months": "XI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1919,
+   "months": "V",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 138,
+   "type": "O",
+   "year": 1921,
+   "months": "X",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 155,
+   "type": "O",
+   "year": 1945,
+   "months": "IV",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-27"
+  }
+ ]
+}
