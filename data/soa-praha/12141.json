@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12141",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12141",
+ "signature": "Poříčí nad Sázavou 09, římskokatolická fara Poříčí nad Sázavou, narození 1800–18",
+ "parish": "Poříčí nad Sázavou",
+ "records": {
+  "N": "1803"
+ },
+ "points": [
+  {
+   "scan": 257,
+   "type": "N",
+   "year": 1803,
+   "months": "XII",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-27"
+  }
+ ]
+}

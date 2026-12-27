@@ -7,7 +7,7 @@
  "signature": "Poříčí nad Sázavou 14 – O 1785–1803",
  "parish": "Poříčí nad Sázavou 14 – O 1785–1803",
  "records": {
-  "O": "1802"
+  "O": "1787–1802"
  },
  "points": [
   {
@@ -15,12 +15,23 @@
    "type": "O",
    "year": 1802,
    "by": "schranka"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1787,
+   "months": "VI",
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-21"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-27"
   }
  ]
 }
