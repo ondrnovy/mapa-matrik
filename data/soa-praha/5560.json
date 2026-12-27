@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "archive": "soa-praha",
+  "portal": "ebadatelna",
+  "portal_id": "5560",
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5560",
+  "scan_url": "https://ebadatelna.soapraha.cz/d/5560/{scan}",
+  "signature": "Hořovice 06",
+  "parish": "Hořovice",
+  "district": "Beroun",
+  "places": [
+    "Podluhy"
+  ],
+  "records": {
+    "N": "1814–1850"
+  },
+  "scans": 402,
+  "points": [
+    {
+      "scan": 290,
+      "type": "N",
+      "year": 1824,
+      "months": "VI–XII",
+      "page": "fol. 287 (vpravo)",
+      "place": "Podluhy",
+      "by": "vlastimildobecka"
+    }
+  ],
+  "sources": [
+    {
+      "by": "vlastimildobecka",
+      "date": "2026-12-27"
+    }
+  ]
+}

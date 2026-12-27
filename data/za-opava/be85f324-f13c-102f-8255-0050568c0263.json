@@ -1,26 +1,42 @@
 {
- "schema": 1,
- "archive": "za-opava",
- "portal": "digi-archives",
- "portal_id": "be85f324-f13c-102f-8255-0050568c0263",
- "url": "https://digi.archives.cz/da/permalink/be85f324-f13c-102f-8255-0050568c0263",
- "signature": "Trojanovice P IV",
- "parish": "Trojanovice P IV",
- "records": {
-  "N": "1828–1848"
- },
- "points": [
-  {
-   "scan": 38,
-   "type": "N",
-   "year": 1833,
-   "by": "schranka"
-  }
- ],
- "sources": [
-  {
-   "by": "schranka",
-   "date": "2026-12-20"
-  }
- ]
+  "schema": 1,
+  "archive": "za-opava",
+  "portal": "digi-archives",
+  "portal_id": "be85f324-f13c-102f-8255-0050568c0263",
+  "url": "https://digi.archives.cz/da/permalink/be85f324-f13c-102f-8255-0050568c0263",
+  "signature": "Trojanovice P IV",
+  "parish": "Trojanovice P IV",
+  "records": {
+    "N": "1828–1848"
+  },
+  "points": [
+    {
+      "scan": 38,
+      "type": "N",
+      "year": 1833,
+      "by": "schranka"
+    },
+    {
+      "scan": 37,
+      "type": "N",
+      "year": 1833,
+      "months": "VI–VIII",
+      "page": "72–73",
+      "place": "Trojanovice",
+      "by": "vlastimildobecka"
+    }
+  ],
+  "sources": [
+    {
+      "by": "schranka",
+      "date": "2026-12-20"
+    },
+    {
+      "by": "vlastimildobecka",
+      "date": "2026-12-27"
+    }
+  ],
+  "places": [
+    "Trojanovice"
+  ]
 }

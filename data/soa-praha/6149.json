@@ -1,26 +1,42 @@
 {
- "schema": 1,
- "archive": "soa-praha",
- "portal": "ebadatelna",
- "portal_id": "6149",
- "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6149",
- "signature": "Jince 07",
- "parish": "Jince",
- "records": {
-  "N": "1800–1826"
- },
- "points": [
-  {
-   "scan": 143,
-   "type": "N",
-   "year": 1821,
-   "by": "schranka"
-  }
- ],
- "sources": [
-  {
-   "by": "schranka",
-   "date": "2026-12-25"
-  }
- ]
+  "schema": 1,
+  "archive": "soa-praha",
+  "portal": "ebadatelna",
+  "portal_id": "6149",
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6149",
+  "signature": "Jince 07",
+  "parish": "Jince",
+  "records": {
+    "N": "1800–1826"
+  },
+  "points": [
+    {
+      "scan": 143,
+      "type": "N",
+      "year": 1821,
+      "by": "schranka"
+    },
+    {
+      "scan": 173,
+      "type": "N",
+      "year": 1823,
+      "year_to": 1824,
+      "page": "fol. 213 (vpravo)",
+      "place": "Křešín",
+      "by": "vlastimildobecka"
+    }
+  ],
+  "sources": [
+    {
+      "by": "schranka",
+      "date": "2026-12-25"
+    },
+    {
+      "by": "vlastimildobecka",
+      "date": "2026-12-27"
+    }
+  ],
+  "places": [
+    "Křešín"
+  ]
 }
