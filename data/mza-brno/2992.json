@@ -7,9 +7,23 @@
  "signature": "Cetkovice, kniha 210, římskokatolická fara Cetkovice, narození 1661–1784 (latins",
  "parish": "Cetkovice",
  "records": {
-  "N": "1677–1780"
+  "N": "1665–1780"
  },
  "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1665,
+   "months": "VI",
+   "by": "schranka"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1680,
+   "months": "II",
+   "by": "schranka"
+  },
   {
    "scan": 20,
    "type": "N",
@@ -22,6 +36,13 @@
    "type": "N",
    "year": 1692,
    "months": "VI",
+   "by": "schranka"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1713,
+   "months": "I",
    "by": "schranka"
   },
   {
@@ -43,6 +64,13 @@
    "type": "N",
    "year": 1747,
    "months": "III",
+   "by": "schranka"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1748,
+   "months": "V",
    "by": "schranka"
   },
   {
@@ -114,6 +142,13 @@
    "by": "schranka"
   },
   {
+   "scan": 129,
+   "type": "N",
+   "year": 1686,
+   "months": "IX",
+   "by": "schranka"
+  },
+  {
    "scan": 144,
    "type": "N",
    "year": 1716,
@@ -142,6 +177,13 @@
    "by": "schranka"
   },
   {
+   "scan": 175,
+   "type": "N",
+   "year": 1765,
+   "months": "III",
+   "by": "schranka"
+  },
+  {
    "scan": 187,
    "type": "N",
    "year": 1780,
@@ -163,6 +205,10 @@
   },
   {
    "by": "matriky-index",
+   "date": "2026-12-27"
+  },
+  {
+   "by": "schranka",
    "date": "2026-12-27"
   }
  ]
