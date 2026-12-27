@@ -7,9 +7,16 @@
  "signature": "Sbírka Východočeského",
  "parish": "Sbírka Východočeského",
  "records": {
-  "O": "1758–1761"
+  "O": "1758–1761",
+  "N": "1727"
  },
  "points": [
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1727,
+   "by": "schranka"
+  },
   {
    "scan": 292,
    "type": "O",
@@ -27,6 +34,10 @@
   {
    "by": "schranka",
    "date": "2026-12-24"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-27"
   }
  ],
  "scans": 405

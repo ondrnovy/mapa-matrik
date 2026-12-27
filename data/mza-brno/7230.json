@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7230",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7230",
+ "signature": "kniha 16420",
+ "parish": "kniha",
+ "records": {
+  "O": "1834–1867"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1835,
+   "by": "schranka"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1838,
+   "by": "schranka"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1834,
+   "year_to": 1838,
+   "place": "Pořežín",
+   "by": "schranka"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1859,
+   "place": "Pořežín",
+   "by": "schranka"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1861,
+   "place": "Pořežín",
+   "by": "schranka"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1864,
+   "by": "schranka"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1863,
+   "year_to": 1864,
+   "place": "Pořežín",
+   "by": "schranka"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1867,
+   "year_to": 1868,
+   "place": "Pořežín",
+   "by": "schranka"
+  },
+  {
+   "scan": 41,
+   "type": "iO",
+   "place": "Pořežín",
+   "letters": "D–I",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-27"
+  }
+ ],
+ "scans": 44
+}
