@@ -7,7 +7,7 @@
  "signature": "Smečno 08",
  "parish": "Smečno",
  "records": {
-  "N": "1773–1776"
+  "N": "1773–1783"
  },
  "points": [
   {
@@ -18,11 +18,25 @@
    "by": "pe-pan"
   },
   {
+   "scan": 37,
+   "type": "N",
+   "year": 1774,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
    "scan": 65,
    "type": "N",
    "year": 1776,
    "months": "IX",
    "by": "pe-pan"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1783,
+   "months": "III",
+   "by": "matriky-index"
   }
  ],
  "sources": [

@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13411",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13411",
+ "signature": "Velim 01, oddaní a zemřelí 1775",
+ "parish": "Velim",
+ "records": {
+  "O": "1775",
+  "Z": "1775"
+ },
+ "points": [
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1778,
+   "year_to": 1779,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1775,
+   "months": "II–V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-27"
+  }
+ ]
+}

@@ -7,7 +7,8 @@
  "signature": "Albrechtice 01",
  "parish": "Albrechtice",
  "records": {
-  "O": "1654–1699"
+  "O": "1654–1699",
+  "Z": "1662–1664"
  },
  "points": [
   {
@@ -142,6 +143,20 @@
    "year": 1698,
    "months": "XI",
    "by": "pe-pan"
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1662,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1664,
+   "months": "I",
+   "by": "matriky-index"
   }
  ],
  "sources": [

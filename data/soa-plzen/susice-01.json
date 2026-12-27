@@ -7,7 +7,7 @@
  "signature": "Sušice 01, Matrika narozených",
  "parish": "Sušice",
  "records": {
-  "N": "1702–1711"
+  "N": "1702–1726"
  },
  "points": [
   {
@@ -29,6 +29,20 @@
    "type": "N",
    "year": 1711,
    "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1721,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 169,
+   "type": "N",
+   "year": 1726,
+   "months": "IX",
    "by": "matriky-index"
   }
  ],

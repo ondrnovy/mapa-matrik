@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12555",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12555",
+ "signature": "Strenice 08 – N 1791–1800, O 1791–1801, Z",
+ "parish": "Strenice",
+ "records": {
+  "Z": "1791–1801"
+ },
+ "points": [
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1800,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-27"
+  }
+ ]
+}

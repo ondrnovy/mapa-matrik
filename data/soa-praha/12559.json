@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12559",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12559",
+ "signature": "Strenice 04 – N, O, Z 1715–1761",
+ "parish": "Strenice",
+ "records": {
+  "N": "1715–1761",
+  "O": "1715–1761"
+ },
+ "points": [
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1736,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 241,
+   "type": "O",
+   "year": 1729,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 282,
+   "type": "O",
+   "year": 1759,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-27"
+  }
+ ]
+}

@@ -7,15 +7,44 @@
  "signature": "Albrechtice 02, Matrika narozených Matrika oddaných Matrika zemřelých",
  "parish": "Albrechtice",
  "records": {
-  "N": "1706–1747",
-  "O": "1706–1747"
+  "N": "1705–1747",
+  "O": "1706–1747",
+  "Z": "1711–1742"
  },
  "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1705,
+   "months": "XII",
+   "by": "matriky-index"
+  },
   {
    "scan": 20,
    "type": "N",
    "year": 1706,
-   "months": "XII",
+   "months": "X–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1711,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1720,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1721,
+   "months": "XI",
    "by": "matriky-index"
   },
   {
@@ -42,6 +71,27 @@
    "months": "IV–IX",
    "page": "115–116",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1726,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1727,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1729,
+   "months": "XI",
+   "by": "matriky-index"
   },
   {
    "scan": 106,
@@ -291,6 +341,83 @@
    "year": 1747,
    "months": "XI",
    "by": "pe-pan"
+  },
+  {
+   "scan": 163,
+   "type": "Z",
+   "year": 1711,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 164,
+   "type": "Z",
+   "year": 1712,
+   "year_to": 1713,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 166,
+   "type": "Z",
+   "year": 1719,
+   "year_to": 1720,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 167,
+   "type": "Z",
+   "year": 1726,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 168,
+   "type": "Z",
+   "year": 1727,
+   "months": "I–IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1731,
+   "year_to": 1732,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 174,
+   "type": "Z",
+   "year": 1737,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 175,
+   "type": "Z",
+   "year": 1738,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 177,
+   "type": "Z",
+   "year": 1740,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1742,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 181,
+   "type": "Z",
+   "year": 1742,
+   "months": "IX",
+   "by": "matriky-index"
   }
  ],
  "sources": [

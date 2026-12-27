@@ -20,6 +20,13 @@
  "scan_url": "https://ebadatelna.soapraha.cz/d/10251/{scan}",
  "points": [
   {
+   "scan": 34,
+   "type": "N",
+   "year": 1737,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
    "scan": 234,
    "type": "iN",
    "letters": "A, B",
@@ -49,6 +56,10 @@
   {
    "by": "ondrnovy",
    "date": "2026-11-12"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-27"
   }
  ]
 }

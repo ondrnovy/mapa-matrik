@@ -1263,6 +1263,13 @@
   {
    "scan": 382,
    "type": "N",
+   "year": 1739,
+   "year_to": 1741,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 382,
+   "type": "N",
    "year": 1740,
    "months": "XII",
    "by": "ochaloup"
@@ -1686,6 +1693,10 @@
   {
    "by": "vmachek",
    "date": "2026-12-22"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-27"
   }
  ]
 }
