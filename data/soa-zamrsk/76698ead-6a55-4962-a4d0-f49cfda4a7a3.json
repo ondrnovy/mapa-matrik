@@ -32,6 +32,8 @@
   "Z": "1734–1771",
   "O": "1734–1771"
  },
+ "scans": 594,
+ "language": "latina",
  "points": [
   {
    "scan": 127,
@@ -83,6 +85,23 @@
    "by": "patekova"
   }
  ],
+ "sections": [
+  {
+   "scans": "338–390",
+   "type": "O",
+   "years": "1758–1771"
+  },
+  {
+   "scans": "391–461",
+   "type": "O",
+   "years": "1734–1757"
+  }
+ ],
+ "notes": [
+  "Oddaní jsou ve dvou oddílech, novější je v knize dřív: sn. 338 vpravo až 390 vpravo (1758 – 5. 2. 1771), sn. 391 vpravo až 461 vlevo (1734–1757); na sn. 461 a 338 je stejná odkazová značka, nic mezi nimi nechybí.",
+  "Oddaní 1751–1757: sňatky z filiálního kostela v Liberku jsou vepsané souhrnně za delší období, proto data přeskakují zpět.",
+  "Oddaní od roku 1768: zápisy z Liberka, Hlásky, Rampuše a Prorubek chybějí, i když strany na sebe navazují."
+ ],
  "sources": [
   {
    "by": "patekova",
@@ -91,6 +110,10 @@
   {
    "by": "RadekSourek",
    "date": "2026-12-26"
+  },
+  {
+   "by": "patekova",
+   "date": "2026-12-27"
   }
  ]
 }
