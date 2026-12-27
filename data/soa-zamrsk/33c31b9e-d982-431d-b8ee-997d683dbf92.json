@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "33c31b9e-d982-431d-b8ee-997d683dbf92",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/33c31b9e-d982-431d-b8ee-997d683dbf92",
+ "signature": "273 (poř.č. 9091)",
+ "parish": "Předhradí",
+ "district": "Chrudim",
+ "places": [
+  "Předhradí",
+  "Perálec",
+  "Kutřín",
+  "Hněvětice",
+  "Hluboká",
+  "Střítež",
+  "Dolany",
+  "Lešany",
+  "Chlum",
+  "Hlubočice",
+  "Rvasice",
+  "Přední Borek",
+  "Zhoř",
+  "Zadní Borek",
+  "Brdo",
+  "Rabouň",
+  "Miřetín"
+ ],
+ "place_codes": {
+  "Předhradí": 134244,
+  "Perálec": 119229,
+  "Kutřín": 119211,
+  "Hněvětice": 40037,
+  "Hluboká": 39551,
+  "Střítež": 39578,
+  "Dolany": 410187,
+  "Lešany": 80411,
+  "Chlum": 39560,
+  "Zhoř": 40045,
+  "Brdo": 30511,
+  "Rabouň": 30538,
+  "Miřetín": 95940
+ },
+ "records": {
+  "O": "1784–1796"
+ },
+ "scans": 35,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1784,
+   "year_to": 1787,
+   "page": "8",
+   "place": "Perálec",
+   "by": "VitZak"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1790,
+   "year_to": 1795,
+   "page": "9",
+   "place": "Perálec",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-27"
+  }
+ ]
+}

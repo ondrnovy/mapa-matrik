@@ -15,6 +15,21 @@
  "order": "chronological",
  "points": [
   {
+   "scan": 21,
+   "type": "N",
+   "year": 1733,
+   "page": "17",
+   "by": "VitZak"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1735,
+   "months": "X–XI",
+   "page": "43",
+   "by": "VitZak"
+  },
+  {
    "scan": 83,
    "type": "N",
    "year": 1740,
@@ -72,6 +87,17 @@
   {
    "by": "schranka",
    "date": "2026-12-26"
+  },
+  {
+   "by": "VitZak",
+   "date": "2026-12-27"
   }
- ]
+ ],
+ "district": "Chrudim",
+ "places": [
+  "Hlinsko"
+ ],
+ "place_codes": {
+  "Hlinsko": 409944
+ }
 }

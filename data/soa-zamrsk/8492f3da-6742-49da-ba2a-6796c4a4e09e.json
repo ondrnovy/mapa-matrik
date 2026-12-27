@@ -43,6 +43,15 @@
  "order": "by_village",
  "points": [
   {
+   "scan": 5,
+   "type": "O",
+   "year": 1815,
+   "year_to": 1816,
+   "page": "2",
+   "place": "Hlinsko",
+   "by": "VitZak"
+  },
+  {
    "scan": 146,
    "type": "O",
    "year": 1825,
@@ -68,6 +77,10 @@
   {
    "by": "VitZak",
    "date": "2026-12-23"
+  },
+  {
+   "by": "VitZak",
+   "date": "2026-12-26"
   }
  ]
 }

@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "bfe61cec-11f1-4e8e-87c1-85e53b2890ce",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/bfe61cec-11f1-4e8e-87c1-85e53b2890ce",
+ "signature": "274 (poř.č. 9092)",
+ "parish": "Předhradí",
+ "district": "Chrudim",
+ "places": [
+  "Předhradí",
+  "Přední Borek",
+  "Zadní Borek",
+  "Perálec"
+ ],
+ "place_codes": {
+  "Předhradí": 134244,
+  "Perálec": 119229
+ },
+ "records": {
+  "O": "1796–1825",
+  "iO": "1796–1825"
+ },
+ "scans": 110,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1818,
+   "year_to": 1820,
+   "page": "79",
+   "place": "Perálec",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-27"
+  }
+ ]
+}

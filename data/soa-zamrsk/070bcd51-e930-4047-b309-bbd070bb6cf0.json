@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "070bcd51-e930-4047-b309-bbd070bb6cf0",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/070bcd51-e930-4047-b309-bbd070bb6cf0",
+ "signature": "215 (poř.č. 2654)",
+ "parish": "Hlinsko",
+ "district": "Chrudim",
+ "places": [
+  "Hlinsko"
+ ],
+ "place_codes": {
+  "Hlinsko": 409944
+ },
+ "records": {
+  "N": "1692–1706",
+  "O": "1692–1706",
+  "iN": "1692–1706",
+  "iO": "1692–1706"
+ },
+ "scans": 198,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1705,
+   "months": "I",
+   "page": "116",
+   "note": "rok 1705 začíná na pravé straně",
+   "by": "VitZak"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1705,
+   "months": "V–VII",
+   "page": "121",
+   "by": "VitZak"
+  },
+  {
+   "scan": 192,
+   "type": "iN",
+   "letters": "T–W",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-27"
+  }
+ ]
+}
