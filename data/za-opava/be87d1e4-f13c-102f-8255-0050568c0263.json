@@ -39,11 +39,75 @@
    "by": "FiikCz"
   },
   {
+   "scan": 200,
+   "type": "N",
+   "year": 1749,
+   "year_to": 1750,
+   "months": "XII–I",
+   "page": "str. 289–290",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 206,
+   "type": "N",
+   "year": 1750,
+   "months": "VI–VII",
+   "page": "str. 205–206",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 207,
+   "type": "N",
+   "year": 1750,
+   "months": "VIII–IX",
+   "page": "str. 206v–207",
+   "by": "strbackatomas"
+  },
+  {
    "scan": 208,
    "type": "N",
    "year": 1750,
    "months": "X",
    "by": "matriky-index"
+  },
+  {
+   "scan": 209,
+   "type": "N",
+   "year": 1750,
+   "months": "X–XI",
+   "page": "str. 208v–209",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 211,
+   "type": "N",
+   "year": 1750,
+   "year_to": 1751,
+   "months": "XII–I",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 271,
+   "type": "N",
+   "year": 1751,
+   "months": "III–IV",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 272,
+   "type": "N",
+   "year": 1751,
+   "months": "IV–VI",
+   "page": "str. 276v–277",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 273,
+   "type": "N",
+   "year": 1751,
+   "months": "VI–VII",
+   "page": "str. 277v–278",
+   "by": "strbackatomas"
   },
   {
    "scan": 274,
@@ -53,11 +117,83 @@
    "by": "FiikCz"
   },
   {
+   "scan": 275,
+   "type": "N",
+   "year": 1751,
+   "months": "IX–X",
+   "page": "str. 279v–280",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 276,
+   "type": "N",
+   "year": 1751,
+   "months": "X–XI",
+   "page": "str. 280v–281",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 277,
+   "type": "N",
+   "year": 1751,
+   "months": "XI–XII",
+   "page": "str. 281v–282",
+   "by": "strbackatomas"
+  },
+  {
    "scan": 278,
    "type": "N",
    "year": 1752,
    "months": "I",
    "by": "FiikCz"
+  },
+  {
+   "scan": 279,
+   "type": "N",
+   "year": 1752,
+   "months": "I–II",
+   "page": "str. 283v–284",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 280,
+   "type": "N",
+   "year": 1752,
+   "months": "II–III",
+   "page": "str. 284v–285",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 281,
+   "type": "N",
+   "year": 1752,
+   "months": "III–IV",
+   "page": "str. 285v–286",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 282,
+   "type": "N",
+   "year": 1752,
+   "months": "IV–V",
+   "page": "str. 286v–287",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 283,
+   "type": "N",
+   "year": 1752,
+   "months": "V–VI",
+   "page": "str. 287v–288",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 214,
+   "type": "Z",
+   "year": 1732,
+   "months": "I–IV",
+   "page": "str. 214",
+   "by": "strbackatomas"
   }
  ],
  "sources": [
@@ -68,6 +204,10 @@
   {
    "by": "FiikCz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-27"
   }
  ]
 }

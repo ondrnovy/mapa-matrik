@@ -23,6 +23,45 @@
  },
  "points": [
   {
+   "scan": 2,
+   "type": "O",
+   "year": 1784,
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1784,
+   "months": "I–II",
+   "page": "1",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1784,
+   "months": "II–VIII",
+   "page": "1–2",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1784,
+   "months": "VIII–XI",
+   "page": "2–3",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1784,
+   "year_to": 1785,
+   "months": "XI–VII",
+   "page": "3–4",
+   "by": "strbackatomas"
+  },
+  {
    "scan": 8,
    "type": "O",
    "year": 1786,
@@ -347,6 +386,14 @@
    "by": "strbackatomas"
   },
   {
+   "scan": 59,
+   "type": "O",
+   "year": 1827,
+   "months": "II",
+   "page": "str. 102",
+   "by": "strbackatomas"
+  },
+  {
    "scan": 60,
    "type": "O",
    "year": 1828,
@@ -529,6 +576,14 @@
    "by": "strbackatomas"
   },
   {
+   "scan": 79,
+   "type": "iO",
+   "year": 1784,
+   "year_to": 1817,
+   "letters": "P",
+   "by": "strbackatomas"
+  },
+  {
    "scan": 80,
    "type": "iO",
    "letters": "O–Q",
@@ -634,6 +689,10 @@
   {
    "by": "strbackatomas",
    "date": "2026-12-20"
+  },
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-27"
   }
  ]
 }

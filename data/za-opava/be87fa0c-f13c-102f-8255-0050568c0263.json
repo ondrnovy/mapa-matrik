@@ -19,6 +19,22 @@
  "scans": 59,
  "points": [
   {
+   "scan": 10,
+   "type": "iN",
+   "year": 1791,
+   "year_to": 1811,
+   "page": "22 (?)",
+   "letters": "F",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 11,
+   "type": "iN",
+   "year": 1820,
+   "year_to": 1834,
+   "by": "strbackatomas"
+  },
+  {
    "scan": 12,
    "type": "iN",
    "letters": "H",
@@ -29,6 +45,14 @@
    "type": "iN",
    "letters": "H",
    "by": "FiikCz"
+  },
+  {
+   "scan": 15,
+   "type": "iN",
+   "year": 1795,
+   "year_to": 1797,
+   "page": "24",
+   "by": "strbackatomas"
   },
   {
    "scan": 18,
@@ -201,6 +225,15 @@
    "by": "FiikCz"
   },
   {
+   "scan": 47,
+   "type": "iN",
+   "year": 1802,
+   "year_to": 1809,
+   "page": "67",
+   "letters": "U",
+   "by": "strbackatomas"
+  },
+  {
    "scan": 49,
    "type": "iN",
    "letters": "W",
@@ -263,6 +296,10 @@
   {
    "by": "strbackatomas",
    "date": "2026-12-20"
+  },
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-27"
   }
  ]
 }
