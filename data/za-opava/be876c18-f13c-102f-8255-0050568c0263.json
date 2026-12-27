@@ -39,34 +39,6 @@
  ],
  "points": [
   {
-   "scan": 300,
-   "type": "N",
-   "year": 1765,
-   "months": "I",
-   "by": "O-Palda"
-  },
-  {
-   "scan": 308,
-   "type": "N",
-   "year": 1766,
-   "place": "Křivé",
-   "by": "O-Palda"
-  },
-  {
-   "scan": 445,
-   "type": "O",
-   "year": 1755,
-   "by": "O-Palda"
-  },
-  {
-   "scan": 462,
-   "type": "O",
-   "year": 1765,
-   "place": "Křivé",
-   "months": "II",
-   "by": "O-Palda"
-  },
-  {
    "scan": 7,
    "type": "N",
    "year": 1723,
@@ -300,6 +272,13 @@
    "type": "N",
    "year": 1765,
    "months": "I",
+   "by": "O-Palda"
+  },
+  {
+   "scan": 300,
+   "type": "N",
+   "year": 1765,
+   "months": "I",
    "by": "nvkyrk"
   },
   {
@@ -308,6 +287,13 @@
    "year": 1765,
    "months": "V",
    "by": "nvkyrk"
+  },
+  {
+   "scan": 308,
+   "type": "N",
+   "year": 1766,
+   "place": "Křivé",
+   "by": "O-Palda"
   },
   {
    "scan": 308,
@@ -401,6 +387,12 @@
    "by": "nvkyrk"
   },
   {
+   "scan": 445,
+   "type": "O",
+   "year": 1755,
+   "by": "O-Palda"
+  },
+  {
    "scan": 451,
    "type": "O",
    "year": 1759,
@@ -413,6 +405,14 @@
    "year": 1763,
    "months": "VI",
    "by": "nvkyrk"
+  },
+  {
+   "scan": 462,
+   "type": "O",
+   "year": 1765,
+   "place": "Křivé",
+   "months": "II",
+   "by": "O-Palda"
   }
  ],
  "sources": [

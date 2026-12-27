@@ -1,0 +1,141 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "bukovec-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/bukovec-02",
+ "signature": "Bukovec 02, N 1721–1771, O 1721–1770, Z 1721–1771",
+ "parish": "Bukovec",
+ "records": {
+  "N": "1721–1771",
+  "O": "1721–1771",
+  "Z": "1721–1771"
+ },
+ "points": [
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1744,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1747,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1749,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1752,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1755,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1756,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1759,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1762,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1764,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1766,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1767,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 141,
+   "type": "O",
+   "year": 1743,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 199,
+   "type": "Z",
+   "year": 1752,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 202,
+   "type": "Z",
+   "year": 1755,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 215,
+   "type": "Z",
+   "year": 1764,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 217,
+   "type": "Z",
+   "year": 1766,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 224,
+   "type": "Z",
+   "year": 1768,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-27"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "bukovec-05",
+ "url": "https://www.portafontium.eu/register/soap-pn/bukovec-05",
+ "signature": "Bukovec 05, Z 1771–1789",
+ "parish": "Bukovec",
+ "records": {
+  "Z": "1771–1789"
+ },
+ "points": [
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1786,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-27"
+  }
+ ]
+}

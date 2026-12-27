@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be915174-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be915174-f13c-102f-8255-0050568c0263",
+ "signature": "Vřesina",
+ "parish": "Vřesina",
+ "records": {
+  "O": "1890"
+ },
+ "points": [
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1890,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-27"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

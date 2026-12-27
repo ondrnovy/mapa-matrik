@@ -7,15 +7,143 @@
  "signature": "Strašín 03",
  "parish": "Strašín",
  "records": {
-  "N": "1759–1768"
+  "N": "1728–1774",
+  "O": "1726–1768",
+  "Z": "1727–1744"
  },
  "points": [
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1728,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1729,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1731,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1734,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1737,
+   "months": "IX",
+   "by": "matriky-index"
+  },
   {
    "scan": 37,
    "type": "N",
    "year": 1740,
    "months": "V",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1741,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1742,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1743,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1743,
+   "year_to": 1744,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1745,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1748,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1750,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1750,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1750,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1753,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1753,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1754,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1757,
+   "months": "I",
+   "by": "matriky-index"
   },
   {
    "scan": 85,
@@ -47,6 +175,13 @@
    "page": "223–224",
    "place": "Strašín",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1774,
+   "months": "II",
+   "by": "matriky-index"
   },
   {
    "scan": 118,
@@ -166,6 +301,202 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 144,
+   "type": "O",
+   "year": 1726,
+   "months": "II–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 145,
+   "type": "O",
+   "year": 1726,
+   "year_to": 1728,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 146,
+   "type": "O",
+   "year": 1728,
+   "year_to": 1730,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 147,
+   "type": "O",
+   "year": 1730,
+   "year_to": 1731,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 148,
+   "type": "O",
+   "year": 1731,
+   "year_to": 1733,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 149,
+   "type": "O",
+   "year": 1733,
+   "year_to": 1734,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1735,
+   "months": "II–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 151,
+   "type": "O",
+   "year": 1735,
+   "year_to": 1736,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 152,
+   "type": "O",
+   "year": 1737,
+   "year_to": 1738,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 153,
+   "type": "O",
+   "year": 1738,
+   "year_to": 1739,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 154,
+   "type": "O",
+   "year": 1739,
+   "year_to": 1740,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 155,
+   "type": "O",
+   "year": 1740,
+   "year_to": 1741,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 156,
+   "type": "O",
+   "year": 1741,
+   "year_to": 1742,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 157,
+   "type": "O",
+   "year": 1743,
+   "months": "II–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 158,
+   "type": "O",
+   "year": 1743,
+   "year_to": 1745,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 159,
+   "type": "O",
+   "year": 1745,
+   "year_to": 1746,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1746,
+   "year_to": 1747,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 161,
+   "type": "O",
+   "year": 1747,
+   "year_to": 1748,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 162,
+   "type": "O",
+   "year": 1748,
+   "year_to": 1750,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 163,
+   "type": "O",
+   "year": 1750,
+   "year_to": 1751,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 164,
+   "type": "O",
+   "year": 1751,
+   "year_to": 1752,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 165,
+   "type": "O",
+   "year": 1752,
+   "year_to": 1753,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 166,
+   "type": "O",
+   "year": 1753,
+   "year_to": 1754,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 167,
+   "type": "O",
+   "year": 1754,
+   "year_to": 1755,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 168,
+   "type": "O",
+   "year": 1756,
+   "months": "II–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 169,
+   "type": "O",
+   "year": 1756,
+   "year_to": 1757,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 170,
+   "type": "O",
+   "year": 1757,
+   "year_to": 1759,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 171,
+   "type": "O",
+   "year": 1759,
+   "year_to": 1760,
+   "by": "pe-pan"
+  },
+  {
    "scan": 175,
    "type": "O",
    "year": 1763,
@@ -188,6 +519,20 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 179,
+   "type": "O",
+   "year": 1768,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 187,
+   "type": "Z",
+   "year": 1727,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
    "scan": 188,
    "type": "Z",
    "year": 1729,
@@ -206,6 +551,13 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 189,
+   "type": "Z",
+   "year": 1732,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
    "scan": 190,
    "type": "Z",
    "year": 1732,
@@ -213,6 +565,27 @@
    "months": "XI–XI",
    "page": "475–476",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 191,
+   "type": "Z",
+   "year": 1734,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1742,
+   "year_to": 1743,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 197,
+   "type": "Z",
+   "year": 1744,
+   "months": "IV",
+   "by": "matriky-index"
   },
   {
    "scan": 214,

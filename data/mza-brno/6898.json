@@ -26,15 +26,21 @@
    "by": "xerus"
   },
   {
-   "scan": 249,
+   "scan": 244,
    "type": "Z",
-   "year": 1824
+   "year": 1804,
+   "by": "michal-source"
   },
   {
    "scan": 249,
    "type": "Z",
    "year": 1821,
    "by": "michal-source"
+  },
+  {
+   "scan": 249,
+   "type": "Z",
+   "year": 1824
   },
   {
    "scan": 256,
@@ -45,12 +51,6 @@
    "scan": 259,
    "type": "Z",
    "year": 1854
-  },
-  {
-   "scan": 244,
-   "type": "Z",
-   "year": 1804,
-   "by": "michal-source"
   }
  ],
  "sources": [
@@ -61,6 +61,10 @@
   {
    "by": "xerus",
    "date": "2026-12-25"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-27"
   }
  ]
 }

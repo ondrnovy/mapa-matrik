@@ -12,24 +12,6 @@
  "scans": 313,
  "points": [
   {
-   "scan": 236,
-   "type": "Z",
-   "year": 1850,
-   "year_to": 1851,
-   "months": "XII–IX",
-   "page": "fol. 90–91",
-   "by": "HonzinaThor"
-  },
-  {
-   "scan": 237,
-   "type": "Z",
-   "year": 1851,
-   "year_to": 1852,
-   "months": "IX–VI",
-   "page": "fol. 92–93",
-   "by": "HonzinaThor"
-  },
-  {
    "scan": 5,
    "type": "Z",
    "year": 1787,
@@ -48,6 +30,34 @@
    "by": "Jenik5"
   },
   {
+   "scan": 8,
+   "type": "Z",
+   "year": 1790,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1793,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1795,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1796,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 17,
    "type": "Z",
    "year": 1803,
@@ -55,6 +65,20 @@
    "page": "fol. 32",
    "place": "Troubsko",
    "by": "Jenik5"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1803,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1806,
+   "months": "II",
+   "by": "matriky-index"
   },
   {
    "scan": 23,
@@ -84,6 +108,20 @@
    "by": "Jenik5"
   },
   {
+   "scan": 33,
+   "type": "Z",
+   "year": 1827,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1832,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 56,
    "type": "Z",
    "year": 1842,
@@ -91,6 +129,13 @@
    "page": "fol. 109",
    "place": "Troubsko",
    "by": "Jenik5"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1845,
+   "months": "VIII",
+   "by": "matriky-index"
   },
   {
    "scan": 65,
@@ -485,6 +530,59 @@
    "page": "fol. 206",
    "place": "Bosonohy",
    "by": "Jenik5"
+  },
+  {
+   "scan": 204,
+   "type": "Z",
+   "year": 1820,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 235,
+   "type": "Z",
+   "year": 1850,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 236,
+   "type": "Z",
+   "year": 1850,
+   "year_to": 1851,
+   "months": "XII–IX",
+   "page": "fol. 90–91",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 236,
+   "type": "Z",
+   "year": 1851,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 237,
+   "type": "Z",
+   "year": 1851,
+   "year_to": 1852,
+   "months": "IX–VI",
+   "page": "fol. 92–93",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 237,
+   "type": "Z",
+   "year": 1852,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 262,
+   "type": "Z",
+   "year": 1864,
+   "months": "II",
+   "by": "matriky-index"
   }
  ],
  "sources": [
@@ -495,6 +593,10 @@
   {
    "by": "Jenik5",
    "date": "2026-12-26"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-27"
   }
  ],
  "order": "by_village",

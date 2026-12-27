@@ -8,7 +8,8 @@
  "parish": "Vlkoš u Kyjova",
  "records": {
   "N": "1759–1829",
-  "O": "1759–1829"
+  "O": "1759–1829",
+  "Z": "1786–1817"
  },
  "points": [
   {
@@ -17,6 +18,20 @@
    "year": 1774,
    "months": "IX",
    "by": "matriky-index"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1775,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1778,
+   "months": "VIII",
+   "by": "pe-pan"
   },
   {
    "scan": 23,
@@ -47,11 +62,81 @@
    "by": "matriky-index"
   },
   {
+   "scan": 91,
+   "type": "N",
+   "year": 1804,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1806,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1808,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 194,
+   "type": "O",
+   "year": 1803,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 196,
+   "type": "O",
+   "year": 1805,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
    "scan": 200,
    "type": "O",
    "year": 1811,
    "months": "I",
    "by": "matriky-index"
+  },
+  {
+   "scan": 202,
+   "type": "O",
+   "year": 1814,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 248,
+   "type": "Z",
+   "year": 1786,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 291,
+   "type": "Z",
+   "year": 1805,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 310,
+   "type": "Z",
+   "year": 1814,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 312,
+   "type": "Z",
+   "year": 1817,
+   "months": "I",
+   "by": "pe-pan"
   }
  ],
  "sources": [

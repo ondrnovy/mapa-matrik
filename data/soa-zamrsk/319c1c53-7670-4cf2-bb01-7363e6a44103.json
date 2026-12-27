@@ -23,17 +23,35 @@
  "scans": 81,
  "points": [
   {
+   "scan": 19,
+   "type": "N",
+   "year": 1777,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 53,
    "type": "N",
    "year": 1782,
    "months": "II",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1782,
+   "months": "IV",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "RadekSourek",
    "date": "2026-12-26"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-27"
   }
  ]
 }

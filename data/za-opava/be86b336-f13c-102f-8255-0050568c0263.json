@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be86b336-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be86b336-f13c-102f-8255-0050568c0263",
+ "signature": "N, I-N • inv. č. 1806 • sig. MO I 6 • 1844 - 1857 • Moravská Ostrava",
+ "parish": "N",
+ "records": {
+  "N": "1844–1857"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1844,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1847,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1851,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-27"
+  }
+ ]
+}

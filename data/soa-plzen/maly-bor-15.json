@@ -7,9 +7,44 @@
  "signature": "Malý Bor 15",
  "parish": "Malý Bor",
  "records": {
-  "N": "1834–1857"
+  "N": "1828–1857"
  },
  "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1828,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1829,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1829,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1831,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1832,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
   {
    "scan": 268,
    "type": "N",
@@ -36,6 +71,27 @@
    "type": "N",
    "year": 1856,
    "year_to": 1857,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 310,
+   "type": "N",
+   "year": 1835,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 316,
+   "type": "N",
+   "year": 1840,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 318,
+   "type": "N",
+   "year": 1842,
+   "months": "VI",
    "by": "pe-pan"
   }
  ],

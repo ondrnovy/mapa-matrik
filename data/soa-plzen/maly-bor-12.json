@@ -7,15 +7,43 @@
  "signature": "Malý Bor 12",
  "parish": "Malý Bor",
  "records": {
-  "Z": "1801"
+  "Z": "1800–1816"
  },
  "points": [
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1800,
+   "months": "VI",
+   "by": "matriky-index"
+  },
   {
    "scan": 12,
    "type": "Z",
    "year": 1801,
    "months": "III–VII",
    "by": "pe-pan"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1802,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1807,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1816,
+   "months": "I",
+   "by": "matriky-index"
   },
   {
    "scan": 80,

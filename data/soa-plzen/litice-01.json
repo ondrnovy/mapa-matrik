@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "litice-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/litice-01",
+ "signature": "Litice 01",
+ "parish": "Litice",
+ "records": {
+  "N": "1640–1699",
+  "O": "1640–1699",
+  "Z": "1640–1699"
+ },
+ "points": [
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1682,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1685,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1689,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1694,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 162,
+   "type": "Z",
+   "year": 1697,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 186,
+   "type": "O",
+   "year": 1682,
+   "months": "IV",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-27"
+  }
+ ]
+}

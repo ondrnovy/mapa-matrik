@@ -9,9 +9,16 @@
  "records": {
   "N": "1750–1784",
   "O": "1750–1784",
-  "Z": "1764–1774"
+  "Z": "1764–1775"
  },
  "points": [
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1758,
+   "months": "I",
+   "by": "matriky-index"
+  },
   {
    "scan": 54,
    "type": "N",
@@ -31,6 +38,20 @@
    "type": "N",
    "year": 1761,
    "by": "vmachek"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1769,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1774,
+   "months": "XI",
+   "by": "matriky-index"
   },
   {
    "scan": 216,
@@ -54,6 +75,13 @@
    "by": "vmachek"
   },
   {
+   "scan": 307,
+   "type": "Z",
+   "year": 1766,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 327,
    "type": "Z",
    "year": 1773,
@@ -66,6 +94,13 @@
    "year": 1774,
    "months": "XII",
    "by": "vmachek"
+  },
+  {
+   "scan": 331,
+   "type": "Z",
+   "year": 1775,
+   "months": "II",
+   "by": "matriky-index"
   }
  ],
  "sources": [

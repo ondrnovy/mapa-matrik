@@ -13,6 +13,13 @@
  },
  "points": [
   {
+   "scan": 22,
+   "type": "N",
+   "year": 1729,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
    "scan": 42,
    "type": "N",
    "year": 1732,
@@ -25,6 +32,13 @@
    "year": 1735,
    "months": "I–II",
    "by": "pavel-skopek"
+  },
+  {
+   "scan": 151,
+   "type": "N",
+   "year": 1745,
+   "months": "VIII",
+   "by": "pe-pan"
   },
   {
    "scan": 158,
@@ -82,6 +96,13 @@
    "year": 1747,
    "months": "VII–VIII",
    "by": "pavel-skopek"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1747,
+   "months": "X",
+   "by": "pe-pan"
   },
   {
    "scan": 167,
@@ -148,6 +169,55 @@
    "by": "jindraj"
   },
   {
+   "scan": 188,
+   "type": "N",
+   "year": 1750,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 196,
+   "type": "N",
+   "year": 1751,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 210,
+   "type": "N",
+   "year": 1752,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 211,
+   "type": "N",
+   "year": 1752,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 217,
+   "type": "N",
+   "year": 1753,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 236,
+   "type": "N",
+   "year": 1755,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 238,
+   "type": "N",
+   "year": 1755,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 274,
    "type": "O",
    "year": 1727,
@@ -198,11 +268,32 @@
    "by": "pavel-skopek"
   },
   {
+   "scan": 282,
+   "type": "O",
+   "year": 1731,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 285,
+   "type": "O",
+   "year": 1733,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
    "scan": 289,
    "type": "O",
    "year": 1734,
    "months": "II–IX",
    "by": "pavel-skopek"
+  },
+  {
+   "scan": 303,
+   "type": "O",
+   "year": 1737,
+   "months": "XI",
+   "by": "pe-pan"
   },
   {
    "scan": 306,
@@ -211,6 +302,34 @@
    "year_to": 1739,
    "months": "XI–II",
    "by": "pavel-skopek"
+  },
+  {
+   "scan": 310,
+   "type": "O",
+   "year": 1740,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 323,
+   "type": "O",
+   "year": 1744,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 334,
+   "type": "O",
+   "year": 1746,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 355,
+   "type": "O",
+   "year": 1753,
+   "months": "X",
+   "by": "matriky-index"
   },
   {
    "scan": 366,
@@ -705,6 +824,27 @@
    "year_to": 1751,
    "months": "XI–IV",
    "by": "pavel-skopek"
+  },
+  {
+   "scan": 445,
+   "type": "Z",
+   "year": 1754,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 448,
+   "type": "Z",
+   "year": 1754,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 451,
+   "type": "Z",
+   "year": 1755,
+   "months": "V",
+   "by": "pe-pan"
   }
  ],
  "sources": [

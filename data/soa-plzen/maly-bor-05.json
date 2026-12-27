@@ -244,6 +244,13 @@
    "by": "pe-pan"
   },
   {
+   "scan": 39,
+   "type": "N",
+   "year": 1752,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 40,
    "type": "N",
    "year": 1753,
@@ -258,11 +265,25 @@
    "by": "pe-pan"
   },
   {
+   "scan": 59,
+   "type": "N",
+   "year": 1757,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 61,
    "type": "N",
    "year": 1755,
    "months": "XII",
    "by": "pe-pan"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1760,
+   "months": "V",
+   "by": "matriky-index"
   },
   {
    "scan": 76,
@@ -426,10 +447,101 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 144,
+   "type": "Z",
+   "year": 1746,
+   "year_to": 1747,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 145,
+   "type": "Z",
+   "year": 1749,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 146,
+   "type": "Z",
+   "year": 1749,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1751,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1752,
+   "months": "II–IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 152,
+   "type": "Z",
+   "year": 1757,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
    "scan": 153,
    "type": "Z",
    "year": 1759,
    "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 154,
+   "type": "Z",
+   "year": 1760,
+   "months": "I–VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1760,
+   "year_to": 1761,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 156,
+   "type": "Z",
+   "year": 1761,
+   "months": "III–VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 159,
+   "type": "Z",
+   "year": 1762,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1763,
+   "months": "I–II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 162,
+   "type": "Z",
+   "year": 1763,
+   "months": "VI–VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 166,
+   "type": "Z",
+   "year": 1750,
+   "months": "XI",
    "by": "pe-pan"
   },
   {
@@ -456,6 +568,20 @@
    "year": 1762,
    "months": "VI",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 172,
+   "type": "Z",
+   "year": 1747,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 173,
+   "type": "Z",
+   "year": 1751,
+   "year_to": 1753,
+   "by": "pe-pan"
   }
  ],
  "sources": [

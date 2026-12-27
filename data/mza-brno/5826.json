@@ -17,6 +17,20 @@
  "parish": "Myslejovice",
  "points": [
   {
+   "scan": 52,
+   "type": "N",
+   "year": 1855,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 188,
+   "type": "N",
+   "year": 1848,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
    "scan": 218,
    "type": "N",
    "year": 1875,
@@ -27,6 +41,10 @@
   {
    "by": "atomioweb",
    "date": "2026-12-21"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-27"
   }
  ]
 }

@@ -7,8 +7,9 @@
  "signature": "Nezamyslice 01",
  "parish": "Nezamyslice",
  "records": {
-  "O": "1676–1686",
-  "N": "1681"
+  "O": "1672–1692",
+  "N": "1681–1689",
+  "Z": "1689"
  },
  "points": [
   {
@@ -213,14 +214,11 @@
    "by": "HonzinaThor"
   },
   {
-   "scan": 29,
+   "scan": 28,
    "type": "N",
-   "year": 1674,
-   "year_to": 1680,
-   "months": "IX–VI",
-   "page": "fol. 26v–27",
-   "place": "Čimice",
-   "by": "HonzinaThor"
+   "year": 1685,
+   "months": "VII",
+   "by": "matriky-index"
   },
   {
    "scan": 29,
@@ -232,10 +230,14 @@
    "by": "ondrnovy"
   },
   {
-   "scan": 30,
+   "scan": 29,
    "type": "N",
-   "year": 1681,
-   "by": "schranka"
+   "year": 1674,
+   "year_to": 1680,
+   "months": "IX–VI",
+   "page": "fol. 26v–27",
+   "place": "Čimice",
+   "by": "HonzinaThor"
   },
   {
    "scan": 30,
@@ -245,6 +247,12 @@
    "place": "Čimice",
    "note": "N Čimice 1680–1681",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1681,
+   "by": "schranka"
   },
   {
    "scan": 31,
@@ -317,6 +325,13 @@
    "page": "fol. 48v–49",
    "place": "Kejnice",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1689,
+   "months": "VI",
+   "by": "matriky-index"
   },
   {
    "scan": 52,
@@ -464,6 +479,69 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 86,
+   "type": "O",
+   "year": 1672,
+   "year_to": 1673,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 87,
+   "type": "O",
+   "year": 1674,
+   "year_to": 1679,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1679,
+   "year_to": 1683,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1684,
+   "year_to": 1685,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1686,
+   "months": "I–II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 91,
+   "type": "O",
+   "year": 1686,
+   "year_to": 1688,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 92,
+   "type": "O",
+   "year": 1688,
+   "year_to": 1690,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 93,
+   "type": "O",
+   "year": 1691,
+   "months": "I–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1691,
+   "year_to": 1692,
+   "by": "pe-pan"
+  },
+  {
    "scan": 95,
    "type": "O",
    "year": 1677,
@@ -471,6 +549,27 @@
    "place": "Kejnice",
    "note": "začátek oddaných Kejnic 1677– („Wes Kejnice“, fol. 104)",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 95,
+   "type": "O",
+   "year": 1681,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 96,
+   "type": "O",
+   "year": 1682,
+   "year_to": 1684,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 97,
+   "type": "O",
+   "year": 1685,
+   "months": "XI",
+   "by": "pe-pan"
   },
   {
    "scan": 98,
@@ -483,6 +582,13 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 98,
+   "type": "O",
+   "year": 1688,
+   "year_to": 1689,
+   "by": "pe-pan"
+  },
+  {
    "scan": 99,
    "type": "O",
    "year": 1690,
@@ -493,10 +599,31 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 99,
+   "type": "O",
+   "year": 1692,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 103,
+   "type": "O",
+   "year": 1682,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
    "scan": 104,
    "type": "O",
    "year": 1686,
    "by": "schranka"
+  },
+  {
+   "scan": 105,
+   "type": "O",
+   "year": 1685,
+   "months": "XI",
+   "by": "pe-pan"
   },
   {
    "scan": 106,
@@ -531,6 +658,13 @@
   {
    "scan": 109,
    "type": "O",
+   "year": 1673,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 109,
+   "type": "O",
    "year": 1677,
    "place": "Krejnice",
    "note": "„Wes Krejnice“ – oddíl oddaných",
@@ -551,6 +685,13 @@
    "year_to": 1687,
    "place": "Domoraz",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 114,
+   "type": "O",
+   "year": 1690,
+   "months": "IX",
+   "by": "pe-pan"
   },
   {
    "scan": 115,
@@ -576,6 +717,13 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 116,
+   "type": "O",
+   "year": 1686,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
    "scan": 117,
    "type": "O",
    "year": 1687,
@@ -592,6 +740,34 @@
    "place": "Čimice",
    "note": "oddaní Čimic 1688–1689",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1689,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1674,
+   "year_to": 1676,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1679,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1689,
+   "months": "I",
+   "by": "pe-pan"
   },
   {
    "scan": 134,
@@ -612,6 +788,13 @@
    "page": "fol. 144v–145",
    "place": "Kejnice",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1689,
+   "months": "VI",
+   "by": "matriky-index"
   },
   {
    "scan": 136,
@@ -645,6 +828,10 @@
   },
   {
    "by": "ondrnovy",
+   "date": "2026-12-27"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-27"
   }
  ],

@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8475",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8475",
+ "signature": "N Třešť 1796–1806",
+ "parish": "Třešť",
+ "records": {
+  "N": "1796–1806"
+ },
+ "points": [
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1797,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1801,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-27"
+  }
+ ]
+}

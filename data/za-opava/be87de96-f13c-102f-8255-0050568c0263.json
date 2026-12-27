@@ -24,18 +24,18 @@
  "points": [
   {
    "scan": 1,
-   "type": "title",
-   "year": 1789,
-   "place": "Halenkov",
-   "by": "FiikCz"
-  },
-  {
-   "scan": 1,
    "type": "N",
    "year": 1789,
    "months": "I–VI",
    "page": "str. 1",
    "by": "strbackatomas"
+  },
+  {
+   "scan": 1,
+   "type": "title",
+   "year": 1789,
+   "place": "Halenkov",
+   "by": "FiikCz"
   },
   {
    "scan": 2,
@@ -383,6 +383,13 @@
    "by": "strbackatomas"
   },
   {
+   "scan": 58,
+   "type": "N",
+   "year": 1809,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
    "scan": 59,
    "type": "N",
    "year": 1809,
@@ -607,6 +614,13 @@
    "type": "iN",
    "letters": "W, Z",
    "by": "strbackatomas"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1790,
+   "months": "III",
+   "by": "matriky-index"
   },
   {
    "scan": 130,
@@ -876,34 +890,6 @@
    "by": "strbackatomas"
   },
   {
-   "scan": 196,
-   "type": "N",
-   "year": 1789,
-   "page": "198",
-   "by": "strbackatomas"
-  },
-  {
-   "scan": 197,
-   "type": "N",
-   "year": 1790,
-   "page": "199",
-   "by": "strbackatomas"
-  },
-  {
-   "scan": 198,
-   "type": "N",
-   "year": 1796,
-   "page": "202",
-   "by": "strbackatomas"
-  },
-  {
-   "scan": 199,
-   "type": "N",
-   "year": 1799,
-   "page": "204",
-   "by": "strbackatomas"
-  },
-  {
    "scan": 192,
    "type": "iN",
    "place": "Hovězí",
@@ -928,6 +914,13 @@
   },
   {
    "scan": 196,
+   "type": "N",
+   "year": 1789,
+   "page": "198",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 196,
    "type": "iN",
    "place": "Hovězí",
    "letters": "T, W",
@@ -936,10 +929,31 @@
   },
   {
    "scan": 197,
+   "type": "N",
+   "year": 1790,
+   "page": "199",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 197,
    "type": "iN",
    "year": 1790,
    "year_to": 1803,
    "place": "Nový Hrozenkov",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 198,
+   "type": "N",
+   "year": 1796,
+   "page": "202",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 199,
+   "type": "N",
+   "year": 1799,
+   "page": "204",
    "by": "strbackatomas"
   },
   {
@@ -960,6 +974,14 @@
    "by": "strbackatomas"
   },
   {
+   "scan": 200,
+   "type": "iN",
+   "year": 1790,
+   "year_to": 1803,
+   "place": "Nový Hrozenkov",
+   "by": "strbackatomas"
+  },
+  {
    "scan": 204,
    "type": "N",
    "year": 1808,
@@ -967,12 +989,11 @@
    "by": "strbackatomas"
   },
   {
-   "scan": 200,
-   "type": "iN",
-   "year": 1790,
-   "year_to": 1803,
-   "place": "Nový Hrozenkov",
-   "by": "strbackatomas"
+   "scan": 204,
+   "type": "N",
+   "year": 1809,
+   "months": "VII",
+   "by": "matriky-index"
   },
   {
    "scan": 206,

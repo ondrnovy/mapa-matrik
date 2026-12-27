@@ -544,13 +544,6 @@
   {
    "scan": 221,
    "type": "O",
-   "year": 1756,
-   "months": "IX",
-   "by": "matriky-index"
-  },
-  {
-   "scan": 221,
-   "type": "O",
    "year": 1755,
    "year_to": 1756,
    "months": "XI 1755 – X 1756",
@@ -558,6 +551,13 @@
    "place": "Kožlany",
    "note": "souhrn 1755: 16 sňatků",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 221,
+   "type": "O",
+   "year": 1756,
+   "months": "IX",
+   "by": "matriky-index"
   },
   {
    "scan": 222,
@@ -825,17 +825,17 @@
   },
   {
    "scan": 342,
+   "type": "N",
+   "note": "rejstřík narozených 1723–62, písmena M (L), N (P)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 342,
    "type": "iN",
    "year": 1723,
    "year_to": 1762,
    "letters": "N",
    "note": "rejstřík s čísly stran; F = sn. 335",
-   "by": "ondrnovy"
-  },
-  {
-   "scan": 342,
-   "type": "N",
-   "note": "rejstřík narozených 1723–62, písmena M (L), N (P)",
    "by": "ondrnovy"
   },
   {

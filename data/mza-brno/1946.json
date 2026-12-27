@@ -30,10 +30,31 @@
  },
  "points": [
   {
+   "scan": 20,
+   "type": "N",
+   "year": 1710,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1716,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
    "scan": 53,
    "type": "N",
    "year": 1716,
    "by": "xerus"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1720,
+   "months": "VII",
+   "by": "matriky-index"
   },
   {
    "scan": 80,
@@ -101,6 +122,13 @@
    "year": 1723,
    "year_to": 1724,
    "by": "xerus"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1724,
+   "months": "I",
+   "by": "matriky-index"
   },
   {
    "scan": 91,
@@ -721,6 +749,13 @@
    "year": 1722,
    "year_to": 1723,
    "by": "xerus"
+  },
+  {
+   "scan": 203,
+   "type": "O",
+   "year": 1723,
+   "months": "I",
+   "by": "matriky-index"
   },
   {
    "scan": 204,

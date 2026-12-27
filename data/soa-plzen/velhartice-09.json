@@ -7,14 +7,36 @@
  "signature": "Velhartice 09",
  "parish": "Velhartice",
  "records": {
-  "O": "1765–1784"
+  "O": "1765–1784",
+  "N": "1774–1779"
  },
  "points": [
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1774,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1779,
+   "months": "I",
+   "by": "matriky-index"
+  },
   {
    "scan": 131,
    "type": "N",
    "year": 1781,
    "by": "proseo"
+  },
+  {
+   "scan": 178,
+   "type": "O",
+   "year": 1775,
+   "months": "XI",
+   "by": "matriky-index"
   },
   {
    "scan": 179,

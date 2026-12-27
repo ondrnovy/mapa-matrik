@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be83d418-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be83d418-f13c-102f-8255-0050568c0263",
+ "signature": "Vřesina",
+ "parish": "Vřesina",
+ "records": {
+  "Z": "1847–1861"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1847,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1849,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1859,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1861,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-27"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}
