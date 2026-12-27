@@ -7,9 +7,21 @@
  "signature": "Sbírka Východočeského",
  "parish": "Sbírka Východočeského",
  "records": {
-  "O": "1901"
+  "O": "1893–1901"
  },
  "points": [
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1893,
+   "by": "schranka"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1895,
+   "by": "schranka"
+  },
   {
    "scan": 47,
    "type": "O",
@@ -21,6 +33,10 @@
   {
    "by": "schranka",
    "date": "2026-12-24"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-27"
   }
  ],
  "scans": 100
