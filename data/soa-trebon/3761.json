@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3761",
+ "url": "https://digi.ceskearchivy.cz/3761",
+ "signature": "Horní Záhoří 1",
+ "parish": "Horní Záhoří",
+ "records": {
+  "Z": "1657–1678"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1657,
+   "year_to": 1658,
+   "by": "schranka"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1672,
+   "by": "schranka"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1673,
+   "by": "schranka"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1674,
+   "by": "schranka"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1675,
+   "by": "schranka"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1676,
+   "by": "schranka"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1677,
+   "by": "schranka"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1678,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-27"
+  }
+ ]
+}

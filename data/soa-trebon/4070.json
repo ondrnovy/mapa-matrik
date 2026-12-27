@@ -1,0 +1,105 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4070",
+ "url": "https://digi.ceskearchivy.cz/4070",
+ "signature": "Chotoviny 4",
+ "parish": "Chotoviny",
+ "records": {
+  "Z": "1736–1751"
+ },
+ "points": [
+  {
+   "scan": 281,
+   "type": "Z",
+   "year": 1736,
+   "by": "schranka"
+  },
+  {
+   "scan": 289,
+   "type": "Z",
+   "year": 1740,
+   "by": "schranka"
+  },
+  {
+   "scan": 292,
+   "type": "Z",
+   "year": 1741,
+   "by": "schranka"
+  },
+  {
+   "scan": 294,
+   "type": "Z",
+   "year": 1742,
+   "by": "schranka"
+  },
+  {
+   "scan": 295,
+   "type": "Z",
+   "year": 1742,
+   "months": "III",
+   "by": "schranka"
+  },
+  {
+   "scan": 298,
+   "type": "Z",
+   "year": 1743,
+   "by": "schranka"
+  },
+  {
+   "scan": 301,
+   "type": "Z",
+   "year": 1744,
+   "by": "schranka"
+  },
+  {
+   "scan": 304,
+   "type": "Z",
+   "year": 1745,
+   "by": "schranka"
+  },
+  {
+   "scan": 306,
+   "type": "Z",
+   "year": 1746,
+   "by": "schranka"
+  },
+  {
+   "scan": 310,
+   "type": "Z",
+   "year": 1747,
+   "by": "schranka"
+  },
+  {
+   "scan": 313,
+   "type": "Z",
+   "year": 1748,
+   "by": "schranka"
+  },
+  {
+   "scan": 314,
+   "type": "Z",
+   "year": 1749,
+   "by": "schranka"
+  },
+  {
+   "scan": 316,
+   "type": "Z",
+   "year": 1750,
+   "by": "schranka"
+  },
+  {
+   "scan": 318,
+   "type": "Z",
+   "year": 1751,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-27"
+  }
+ ]
+}

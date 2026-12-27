@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4068",
+ "url": "https://digi.ceskearchivy.cz/4068",
+ "signature": "Chotoviny 2",
+ "parish": "Chotoviny",
+ "records": {
+  "Z": "1678–1685",
+  "O": "1670–1684"
+ },
+ "points": [
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1678,
+   "year_to": 1680,
+   "by": "schranka"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1680,
+   "months": "VIII–XI",
+   "by": "schranka"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1681,
+   "year_to": 1684,
+   "by": "schranka"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1684,
+   "year_to": 1685,
+   "months": "IV–III",
+   "by": "schranka"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1685,
+   "year_to": 1686,
+   "months": "IV–IV",
+   "by": "schranka"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1670,
+   "year_to": 1672,
+   "by": "schranka"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1672,
+   "year_to": 1678,
+   "by": "schranka"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1678,
+   "year_to": 1680,
+   "by": "schranka"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1680,
+   "year_to": 1683,
+   "months": "II–X",
+   "by": "schranka"
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1684,
+   "year_to": 1685,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-27"
+  }
+ ]
+}

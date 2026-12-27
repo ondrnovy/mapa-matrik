@@ -1,0 +1,109 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3765",
+ "url": "https://digi.ceskearchivy.cz/3765",
+ "signature": "Horní Záhoří 5",
+ "parish": "Horní Záhoří",
+ "records": {
+  "Z": "1773–1784"
+ },
+ "points": [
+  {
+   "scan": 174,
+   "type": "Z",
+   "year": 1773,
+   "months": "I–III",
+   "by": "schranka"
+  },
+  {
+   "scan": 176,
+   "type": "Z",
+   "year": 1773,
+   "year_to": 1774,
+   "by": "schranka"
+  },
+  {
+   "scan": 178,
+   "type": "Z",
+   "year": 1775,
+   "by": "schranka"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1776,
+   "months": "I",
+   "by": "schranka"
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1776,
+   "year_to": 1777,
+   "months": "VIII–III",
+   "by": "schranka"
+  },
+  {
+   "scan": 183,
+   "type": "Z",
+   "year": 1778,
+   "by": "schranka"
+  },
+  {
+   "scan": 184,
+   "type": "Z",
+   "year": 1779,
+   "months": "I–VII",
+   "by": "schranka"
+  },
+  {
+   "scan": 186,
+   "type": "Z",
+   "year": 1780,
+   "by": "schranka"
+  },
+  {
+   "scan": 188,
+   "type": "Z",
+   "year": 1781,
+   "months": "I",
+   "by": "schranka"
+  },
+  {
+   "scan": 191,
+   "type": "Z",
+   "year": 1782,
+   "months": "I",
+   "by": "schranka"
+  },
+  {
+   "scan": 193,
+   "type": "Z",
+   "year": 1782,
+   "by": "schranka"
+  },
+  {
+   "scan": 195,
+   "type": "Z",
+   "year": 1783,
+   "year_to": 1784,
+   "months": "VII–I",
+   "by": "schranka"
+  },
+  {
+   "scan": 197,
+   "type": "Z",
+   "year": 1784,
+   "months": "IV",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-27"
+  }
+ ]
+}

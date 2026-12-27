@@ -1,0 +1,241 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3763",
+ "url": "https://digi.ceskearchivy.cz/3763",
+ "signature": "Horní Záhoří 3",
+ "parish": "Horní Záhoří",
+ "records": {
+  "N": "1735–1740",
+  "Z": "1733–1749",
+  "O": "1732–1742"
+ },
+ "points": [
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1735,
+   "by": "schranka"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1736,
+   "months": "I",
+   "by": "schranka"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1736,
+   "by": "schranka"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1739,
+   "by": "schranka"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1740,
+   "by": "schranka"
+  },
+  {
+   "scan": 145,
+   "type": "Z",
+   "year": 1733,
+   "by": "schranka"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1734,
+   "by": "schranka"
+  },
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1736,
+   "by": "schranka"
+  },
+  {
+   "scan": 154,
+   "type": "Z",
+   "year": 1737,
+   "by": "schranka"
+  },
+  {
+   "scan": 159,
+   "type": "Z",
+   "year": 1738,
+   "by": "schranka"
+  },
+  {
+   "scan": 163,
+   "type": "Z",
+   "year": 1739,
+   "by": "schranka"
+  },
+  {
+   "scan": 169,
+   "type": "Z",
+   "year": 1740,
+   "by": "schranka"
+  },
+  {
+   "scan": 173,
+   "type": "Z",
+   "year": 1741,
+   "by": "schranka"
+  },
+  {
+   "scan": 176,
+   "type": "Z",
+   "year": 1742,
+   "by": "schranka"
+  },
+  {
+   "scan": 181,
+   "type": "Z",
+   "year": 1743,
+   "by": "schranka"
+  },
+  {
+   "scan": 185,
+   "type": "Z",
+   "year": 1744,
+   "by": "schranka"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1745,
+   "months": "II–V",
+   "by": "schranka"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1746,
+   "by": "schranka"
+  },
+  {
+   "scan": 197,
+   "type": "Z",
+   "year": 1747,
+   "by": "schranka"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1748,
+   "by": "schranka"
+  },
+  {
+   "scan": 202,
+   "type": "Z",
+   "year": 1749,
+   "months": "I",
+   "by": "schranka"
+  },
+  {
+   "scan": 209,
+   "type": "O",
+   "year": 1732,
+   "by": "schranka"
+  },
+  {
+   "scan": 211,
+   "type": "O",
+   "year": 1733,
+   "year_to": 1734,
+   "by": "schranka"
+  },
+  {
+   "scan": 212,
+   "type": "O",
+   "year": 1734,
+   "months": "V–X",
+   "by": "schranka"
+  },
+  {
+   "scan": 213,
+   "type": "O",
+   "year": 1734,
+   "year_to": 1735,
+   "months": "X–II",
+   "by": "schranka"
+  },
+  {
+   "scan": 214,
+   "type": "O",
+   "year": 1735,
+   "months": "II–X",
+   "by": "schranka"
+  },
+  {
+   "scan": 215,
+   "type": "O",
+   "year": 1735,
+   "year_to": 1736,
+   "months": "X–I",
+   "by": "schranka"
+  },
+  {
+   "scan": 217,
+   "type": "O",
+   "year": 1736,
+   "by": "schranka"
+  },
+  {
+   "scan": 220,
+   "type": "O",
+   "year": 1737,
+   "by": "schranka"
+  },
+  {
+   "scan": 222,
+   "type": "O",
+   "year": 1738,
+   "months": "II",
+   "by": "schranka"
+  },
+  {
+   "scan": 227,
+   "type": "O",
+   "year": 1739,
+   "months": "IX",
+   "by": "schranka"
+  },
+  {
+   "scan": 229,
+   "type": "O",
+   "year": 1740,
+   "months": "I",
+   "by": "schranka"
+  },
+  {
+   "scan": 231,
+   "type": "O",
+   "year": 1741,
+   "months": "I",
+   "by": "schranka"
+  },
+  {
+   "scan": 233,
+   "type": "O",
+   "year": 1742,
+   "months": "I",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-27"
+  }
+ ]
+}
