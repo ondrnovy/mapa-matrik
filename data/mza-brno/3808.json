@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3808",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3808",
+ "signature": "N Brumov 1821–1851, ř.-kat. fara Brumov, kniha č. 4014",
+ "parish": "Brumov",
+ "district": "Zlín",
+ "places": [
+  "Brumov"
+ ],
+ "place_codes": {
+  "Brumov": 412147
+ },
+ "records": {
+  "N": "1821–1851",
+  "iN": "1821–1851"
+ },
+ "points": [
+  {
+   "scan": 210,
+   "type": "iN",
+   "year": 1821,
+   "year_to": 1851,
+   "letters": "K",
+   "by": "strbackatomas"
+  }
+ ],
+ "sources": [
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-27"
+  }
+ ]
+}

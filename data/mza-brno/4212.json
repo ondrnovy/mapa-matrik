@@ -1,0 +1,98 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4212",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4212",
+ "signature": "N, O, Z Lukov 1784–1829, ř.-kat. fara Lukov, kniha č. 4351",
+ "parish": "Lukov",
+ "district": "Zlín",
+ "places": [
+  "Lukov"
+ ],
+ "place_codes": {
+  "Lukov": 88978
+ },
+ "records": {
+  "N": "1784–1829",
+  "O": "1784–1829",
+  "Z": "1784–1829",
+  "iN": "1784–1829"
+ },
+ "points": [
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1810,
+   "year_to": 1812,
+   "page": "fol. 24–25",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1812,
+   "year_to": 1816,
+   "page": "fol. 26–27",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1817,
+   "year_to": 1819,
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1819,
+   "year_to": 1820,
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1821,
+   "year_to": 1822,
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1829,
+   "page": "fol. 74–75",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 144,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1829,
+   "letters": "F–H",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 145,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1829,
+   "letters": "J",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 148,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1829,
+   "letters": "P–S",
+   "by": "strbackatomas"
+  }
+ ],
+ "sources": [
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-27"
+  }
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be87da22-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be87da22-f13c-102f-8255-0050568c0263",
+ "signature": "Vs I 17",
+ "parish": "Vsetín",
+ "district": "Vsetín",
+ "places": [
+  "Vsetín",
+  "Horní Jasenka",
+  "Janová",
+  "Rokytnice",
+  "Ústí"
+ ],
+ "place_codes": {
+  "Vsetín": 414786,
+  "Horní Jasenka": 414778,
+  "Janová": 57029,
+  "Rokytnice": 186953,
+  "Ústí": 174840
+ },
+ "records": {
+  "O": "1792–1884",
+  "iO": "1792–1884"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1792,
+   "page": "str. 2",
+   "place": "Vsetín",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1793,
+   "year_to": 1794,
+   "page": "str. 8–9",
+   "place": "Vsetín",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1795,
+   "page": "str. 12–13",
+   "place": "Vsetín",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1798,
+   "year_to": 1800,
+   "months": "X–VI",
+   "page": "8–9",
+   "place": "Janová",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1805,
+   "year_to": 1806,
+   "months": "II–VIII",
+   "page": "14–15",
+   "place": "Janová",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 105,
+   "type": "O",
+   "year": 1796,
+   "year_to": 1800,
+   "page": "4–5",
+   "place": "Ústí",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1841,
+   "year_to": 1842,
+   "page": "37–38",
+   "place": "Horní Jasenka",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 167,
+   "type": "O",
+   "year": 1795,
+   "year_to": 1797,
+   "page": "4–5",
+   "place": "Rokytnice",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 200,
+   "type": "O",
+   "year": 1872,
+   "year_to": 1876,
+   "place": "Rokytnice",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 205,
+   "type": "O",
+   "year": 1882,
+   "year_to": 1884,
+   "page": "str. 237",
+   "place": "Rokytnice",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 60,
+   "type": "iO",
+   "year": 1792,
+   "year_to": 1829,
+   "letters": "A–C",
+   "place": "Vsetín",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 61,
+   "type": "iO",
+   "year": 1792,
+   "year_to": 1829,
+   "letters": "Č–F",
+   "place": "Vsetín",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 62,
+   "type": "iO",
+   "year": 1792,
+   "year_to": 1829,
+   "letters": "G–J",
+   "place": "Vsetín",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 63,
+   "type": "iO",
+   "year": 1792,
+   "year_to": 1829,
+   "letters": "J–N",
+   "place": "Vsetín",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 100,
+   "type": "iO",
+   "year": 1792,
+   "year_to": 1884,
+   "page": "112",
+   "letters": "A–J",
+   "place": "Janová",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 101,
+   "type": "iO",
+   "year": 1792,
+   "year_to": 1884,
+   "page": "113",
+   "letters": "J–Z",
+   "place": "Janová",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 127,
+   "type": "iO",
+   "year": 1792,
+   "year_to": 1884,
+   "page": "163",
+   "letters": "D–F",
+   "place": "Ústí",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 128,
+   "type": "iO",
+   "year": 1792,
+   "year_to": 1884,
+   "page": "164",
+   "letters": "G–Z",
+   "place": "Ústí",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 163,
+   "type": "iO",
+   "year": 1792,
+   "year_to": 1884,
+   "page": "214",
+   "letters": "J–Z",
+   "place": "Horní Jasenka",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 208,
+   "type": "iO",
+   "year": 1792,
+   "year_to": 1884,
+   "place": "Rokytnice",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 209,
+   "type": "iO",
+   "year": 1792,
+   "year_to": 1880,
+   "page": "263",
+   "letters": "M",
+   "place": "Rokytnice",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 210,
+   "type": "iO",
+   "year": 1792,
+   "year_to": 1884,
+   "place": "Rokytnice",
+   "by": "strbackatomas"
+  }
+ ],
+ "notes": [
+  "Oddíly po vsích, každý s vlastním rejstříkem."
+ ],
+ "sources": [
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-27"
+  }
+ ]
+}

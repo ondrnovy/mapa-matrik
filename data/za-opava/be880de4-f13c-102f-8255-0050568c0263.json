@@ -1,0 +1,78 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be880de4-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be880de4-f13c-102f-8255-0050568c0263",
+ "signature": "Vs X 1",
+ "parish": "Zděchov",
+ "district": "Vsetín",
+ "places": [
+  "Zděchov"
+ ],
+ "place_codes": {
+  "Zděchov": 192228
+ },
+ "records": {
+  "N": "1779–1839",
+  "iN": "1779–1839"
+ },
+ "points": [
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1803,
+   "page": "fol. 112–113",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1812,
+   "year_to": 1813,
+   "page": "fol. 150–151",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1813,
+   "page": "fol. 152–153",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1822,
+   "page": "fol. 186–187",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1779,
+   "year_to": 1839,
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1779,
+   "year_to": 1839,
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1779,
+   "year_to": 1839,
+   "by": "strbackatomas"
+  }
+ ],
+ "sources": [
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-27"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "14877",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/14877",
+ "signature": "I-O Čejkovice 1784–1949, ř.-kat. fara Čejkovice, kniha č. 5197",
+ "parish": "Čejkovice",
+ "district": "Hodonín",
+ "places": [
+  "Čejkovice"
+ ],
+ "place_codes": {
+  "Čejkovice": 19003
+ },
+ "records": {
+  "iO": "1784–1949"
+ },
+ "points": [
+  {
+   "scan": 24,
+   "type": "iO",
+   "year": 1784,
+   "year_to": 1816,
+   "letters": "K",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 25,
+   "type": "iO",
+   "year": 1817,
+   "year_to": 1862,
+   "letters": "K",
+   "by": "strbackatomas"
+  }
+ ],
+ "sources": [
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-27"
+  }
+ ]
+}

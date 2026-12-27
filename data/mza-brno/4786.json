@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4786",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4786",
+ "signature": "I-N, I-O, I-Z Velký Ořechov 1791–1845, ř.-kat. fara Velký Ořechov, kniha č. 4904",
+ "parish": "Velký Ořechov",
+ "district": "Zlín",
+ "places": [
+  "Velký Ořechov"
+ ],
+ "place_codes": {
+  "Velký Ořechov": 179671
+ },
+ "records": {
+  "iN": "1791–1845",
+  "iO": "1791–1845",
+  "iZ": "1791–1845"
+ },
+ "points": [
+  {
+   "scan": 41,
+   "type": "iN",
+   "year": 1812,
+   "year_to": 1818,
+   "letters": "K",
+   "by": "strbackatomas"
+  }
+ ],
+ "sources": [
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-27"
+  }
+ ]
+}

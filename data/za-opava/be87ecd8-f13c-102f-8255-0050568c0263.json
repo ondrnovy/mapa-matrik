@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be87ecd8-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be87ecd8-f13c-102f-8255-0050568c0263",
+ "signature": "Vs IV 11",
+ "parish": "Hovězí",
+ "district": "Vsetín",
+ "places": [
+  "Hovězí"
+ ],
+ "place_codes": {
+  "Hovězí": 46345
+ },
+ "records": {
+  "N": "1875–1897",
+  "iN": "1875–1897"
+ },
+ "points": [
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1887,
+   "months": "VI–VII",
+   "page": "Pag. 145",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1887,
+   "months": "VIII–IX",
+   "page": "Pag. 147",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1887,
+   "months": "IX–X",
+   "page": "Pag. 148",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 205,
+   "type": "N",
+   "year": 1892,
+   "months": "XII",
+   "page": "Pag. 205",
+   "by": "strbackatomas"
+  },
+  {
+   "scan": 206,
+   "type": "N",
+   "year": 1893,
+   "months": "I–II",
+   "page": "Pag. 206",
+   "by": "strbackatomas"
+  }
+ ],
+ "notes": [
+  "Latinský opis („pro usibus ecclesiasticis“)."
+ ],
+ "sources": [
+  {
+   "by": "strbackatomas",
+   "date": "2026-12-27"
+  }
+ ]
+}
