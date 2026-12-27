@@ -7,7 +7,8 @@
  "signature": "Sbírka Východočeského",
  "parish": "Sbírka Východočeského",
  "records": {
-  "N": "1700–1707"
+  "N": "1700–1707",
+  "Z": "1680–1709"
  },
  "points": [
   {
@@ -33,6 +34,90 @@
    "type": "N",
    "year": 1707,
    "by": "schranka"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1680,
+   "by": "schranka"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1683,
+   "by": "schranka"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1685,
+   "by": "schranka"
+  },
+  {
+   "scan": 142,
+   "type": "Z",
+   "year": 1686,
+   "by": "schranka"
+  },
+  {
+   "scan": 145,
+   "type": "Z",
+   "year": 1688,
+   "by": "schranka"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1690,
+   "by": "schranka"
+  },
+  {
+   "scan": 149,
+   "type": "Z",
+   "year": 1691,
+   "by": "schranka"
+  },
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1691,
+   "by": "schranka"
+  },
+  {
+   "scan": 153,
+   "type": "Z",
+   "year": 1693,
+   "by": "schranka"
+  },
+  {
+   "scan": 158,
+   "type": "Z",
+   "year": 1694,
+   "by": "schranka"
+  },
+  {
+   "scan": 159,
+   "type": "Z",
+   "year": 1695,
+   "by": "schranka"
+  },
+  {
+   "scan": 185,
+   "type": "Z",
+   "year": 1705,
+   "by": "schranka"
+  },
+  {
+   "scan": 187,
+   "type": "Z",
+   "year": 1706,
+   "by": "schranka"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1709,
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -43,6 +128,10 @@
   {
    "by": "schranka",
    "date": "2026-12-25"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-27"
   }
  ],
  "scans": 201

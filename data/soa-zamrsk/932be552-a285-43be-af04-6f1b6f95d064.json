@@ -7,7 +7,8 @@
  "signature": "Sbírka matrik Východočeského kraje",
  "parish": "Sbírka matrik Východočeského kraje",
  "records": {
-  "N": "1729–1731"
+  "N": "1729–1731",
+  "Z": "1712–1729"
  },
  "points": [
   {
@@ -283,6 +284,48 @@
    "year": 1732,
    "months": "XI–XII",
    "by": "gadamcz"
+  },
+  {
+   "scan": 316,
+   "type": "Z",
+   "year": 1712,
+   "by": "schranka"
+  },
+  {
+   "scan": 326,
+   "type": "Z",
+   "year": 1714,
+   "by": "schranka"
+  },
+  {
+   "scan": 331,
+   "type": "Z",
+   "year": 1715,
+   "by": "schranka"
+  },
+  {
+   "scan": 332,
+   "type": "Z",
+   "year": 1715,
+   "by": "schranka"
+  },
+  {
+   "scan": 336,
+   "type": "Z",
+   "year": 1716,
+   "by": "schranka"
+  },
+  {
+   "scan": 348,
+   "type": "Z",
+   "year": 1719,
+   "by": "schranka"
+  },
+  {
+   "scan": 392,
+   "type": "Z",
+   "year": 1729,
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -293,6 +336,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-26"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-27"
   }
  ],
  "scans": 405

@@ -12,6 +12,12 @@
  "scans": 150,
  "points": [
   {
+   "scan": 33,
+   "type": "Z",
+   "year": 1763,
+   "by": "schranka"
+  },
+  {
    "scan": 43,
    "type": "Z",
    "year": 1766,
@@ -20,11 +26,41 @@
    "by": "gadamcz"
   },
   {
+   "scan": 49,
+   "type": "Z",
+   "year": 1767,
+   "by": "schranka"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1768,
+   "by": "schranka"
+  },
+  {
    "scan": 84,
    "type": "Z",
    "year": 1772,
    "months": "V",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1776,
+   "by": "schranka"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1780,
+   "by": "schranka"
+  },
+  {
+   "scan": 139,
+   "type": "Z",
+   "year": 1782,
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -35,6 +71,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-27"
   }
  ]
 }

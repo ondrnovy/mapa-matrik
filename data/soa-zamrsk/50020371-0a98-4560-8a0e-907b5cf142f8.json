@@ -7,7 +7,8 @@
  "signature": "5224",
  "parish": "Sobotka",
  "records": {
-  "N": "1733–1757"
+  "N": "1733–1757",
+  "Z": "1746–1753"
  },
  "scans": 438,
  "points": [
@@ -2116,6 +2117,30 @@
    "year": 1757,
    "months": "I–II",
    "by": "gadamcz"
+  },
+  {
+   "scan": 381,
+   "type": "Z",
+   "year": 1746,
+   "by": "schranka"
+  },
+  {
+   "scan": 389,
+   "type": "Z",
+   "year": 1748,
+   "by": "schranka"
+  },
+  {
+   "scan": 393,
+   "type": "Z",
+   "year": 1749,
+   "by": "schranka"
+  },
+  {
+   "scan": 416,
+   "type": "Z",
+   "year": 1753,
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -2138,6 +2163,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-26"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-27"
   }
  ]
 }

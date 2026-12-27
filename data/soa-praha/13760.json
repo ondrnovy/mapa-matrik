@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13760",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13760",
+ "signature": "Vlašim 05 – N 1719–1748 (chronologicky celá fara; 10/1735 = sn. 100",
+ "parish": "Vlašim 05 – N 1719–1748 (chronologicky celá fara; 10/1735 = sn.",
+ "records": {
+  "N": "1744–1748"
+ },
+ "points": [
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1744,
+   "by": "schranka"
+  },
+  {
+   "scan": 175,
+   "type": "N",
+   "year": 1748,
+   "by": "schranka"
+  },
+  {
+   "scan": 177,
+   "type": "N",
+   "year": 1748,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-27"
+  }
+ ]
+}
