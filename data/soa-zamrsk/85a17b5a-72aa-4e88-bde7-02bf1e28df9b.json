@@ -8,7 +8,7 @@
  "parish": "Sbírka matrik Východočeského kraje",
  "records": {
   "N": "1752",
-  "Z": "1759"
+  "Z": "1751–1770"
  },
  "points": [
   {
@@ -18,9 +18,63 @@
    "by": "schranka"
   },
   {
+   "scan": 241,
+   "type": "Z",
+   "year": 1751,
+   "by": "schranka"
+  },
+  {
+   "scan": 243,
+   "type": "Z",
+   "year": 1752,
+   "by": "schranka"
+  },
+  {
+   "scan": 252,
+   "type": "Z",
+   "year": 1757,
+   "by": "schranka"
+  },
+  {
+   "scan": 252,
+   "type": "Z",
+   "year": 1758,
+   "by": "schranka"
+  },
+  {
    "scan": 256,
    "type": "Z",
    "year": 1759,
+   "by": "schranka"
+  },
+  {
+   "scan": 261,
+   "type": "Z",
+   "year": 1762,
+   "by": "schranka"
+  },
+  {
+   "scan": 276,
+   "type": "Z",
+   "year": 1769,
+   "by": "schranka"
+  },
+  {
+   "scan": 279,
+   "type": "Z",
+   "year": 1770,
+   "by": "schranka"
+  },
+  {
+   "scan": 290,
+   "type": "iZ",
+   "letters": "K",
+   "by": "schranka"
+  },
+  {
+   "scan": 295,
+   "type": "iZ",
+   "letters": "P",
    "by": "schranka"
   }
  ],
@@ -28,6 +82,10 @@
   {
    "by": "schranka",
    "date": "2026-12-24"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-28"
   }
  ],
  "scans": 303
