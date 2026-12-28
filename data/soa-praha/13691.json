@@ -7,7 +7,7 @@
  "signature": "Vlkaneč 03",
  "parish": "Vlkaneč",
  "records": {
-  "N": "1820–1832"
+  "N": "1819–1840"
  },
  "points": [
   {
@@ -15,6 +15,13 @@
    "type": "N",
    "year": 1820,
    "by": "bchts"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1819,
+   "months": "VIII",
+   "by": "matriky-index"
   },
   {
    "scan": 17,
@@ -27,6 +34,13 @@
    "type": "N",
    "year": 1831,
    "year_to": 1832,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1840,
+   "months": "IV",
    "by": "matriky-index"
   }
  ],

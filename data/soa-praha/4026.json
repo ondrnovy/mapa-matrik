@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4026",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4026",
+ "signature": "Bezno 03, N 1697–1733, O 1697–1733, Z 1697–1733",
+ "parish": "Bezno",
+ "records": {
+  "N": "1697–1733"
+ },
+ "points": [
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1733,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

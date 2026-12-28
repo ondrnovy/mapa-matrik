@@ -13,6 +13,13 @@
  },
  "points": [
   {
+   "scan": 44,
+   "type": "N",
+   "year": 1744,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
    "scan": 74,
    "type": "N",
    "year": 1750,
@@ -62,6 +69,13 @@
    "by": "gadamcz"
   },
   {
+   "scan": 106,
+   "type": "N",
+   "year": 1756,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
    "scan": 152,
    "type": "N",
    "year": 1765,
@@ -101,12 +115,23 @@
    "months": "XI–XII",
    "page": "470–471",
    "by": "gadamcz"
+  },
+  {
+   "scan": 242,
+   "type": "O",
+   "year": 1756,
+   "months": "I",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
   }
  ]
 }

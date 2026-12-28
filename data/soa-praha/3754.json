@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3754",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3754",
+ "signature": "Bakov nad Jizerou 10, N 1835–1869",
+ "parish": "Bakov nad Jizerou",
+ "records": {
+  "N": "1835–1869"
+ },
+ "points": [
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1859,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

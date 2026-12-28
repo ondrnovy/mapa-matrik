@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4033",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4033",
+ "signature": "Bezno 10, N 1801–1832, Ni 1801–1832, O 1801–1832, Oi 1801–1832, Z 1801–1832, Zi 1801–1832",
+ "parish": "Bezno",
+ "records": {
+  "N": "1801–1832",
+  "O": "1801–1832",
+  "Z": "1801–1832"
+ },
+ "points": [
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1829,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1807,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1829,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 211,
+   "type": "Z",
+   "year": 1802,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 230,
+   "type": "Z",
+   "year": 1810,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 273,
+   "type": "Z",
+   "year": 1826,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 281,
+   "type": "Z",
+   "year": 1829,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

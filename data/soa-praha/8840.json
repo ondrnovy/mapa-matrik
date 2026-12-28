@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8840",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8840",
+ "signature": "Mnichovo Hradiště 29, N 1804–1903, O 1804–1903, Z 1804–1903",
+ "parish": "Mnichovo Hradiště",
+ "records": {
+  "O": "1804–1903"
+ },
+ "points": [
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1824,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}
