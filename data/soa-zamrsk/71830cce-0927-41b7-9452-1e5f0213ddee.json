@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "71830cce-0927-41b7-9452-1e5f0213ddee",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/71830cce-0927-41b7-9452-1e5f0213ddee",
+ "signature": "295",
+ "parish": "Skuteč",
+ "records": {
+  "O": "1749–1781",
+  "Z": "1749–1781"
+ },
+ "points": [
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1759,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1749,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

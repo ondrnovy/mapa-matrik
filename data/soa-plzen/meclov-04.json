@@ -39,6 +39,13 @@
  },
  "points": [
   {
+   "scan": 3,
+   "type": "O",
+   "year": 1725,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 4,
    "type": "O",
    "year": 1725,
@@ -129,6 +136,13 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 16,
+   "type": "O",
+   "year": 1741,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 17,
    "type": "O",
    "year": 1742,
@@ -154,6 +168,13 @@
    "months": "XI–VI",
    "page": "fol. 30v–31",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1762,
+   "months": "II",
+   "by": "matriky-index"
   },
   {
    "scan": 33,
@@ -252,6 +273,13 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 45,
+   "type": "O",
+   "year": 1773,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
    "scan": 46,
    "type": "O",
    "year": 1773,
@@ -277,6 +305,13 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 48,
+   "type": "O",
+   "year": 1776,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
    "scan": 49,
    "type": "O",
    "year": 1776,
@@ -293,12 +328,30 @@
    "months": "IX–I",
    "page": "fol. 48v–49",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1779,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1789,
+   "months": "X",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
   }
  ]
 }

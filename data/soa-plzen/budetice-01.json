@@ -8,9 +8,16 @@
  "parish": "Budětice",
  "records": {
   "N": "1645–1674",
-  "Z": "1690"
+  "Z": "1690–1694"
  },
  "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1671,
+   "months": "II",
+   "by": "matriky-index"
+  },
   {
    "scan": 19,
    "type": "N",
@@ -29,6 +36,13 @@
    "page": "fol. 19v–20",
    "place": "Rabí",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1674,
+   "months": "II",
+   "by": "matriky-index"
   },
   {
    "scan": 28,
@@ -83,6 +97,12 @@
    "type": "Z",
    "year": 1690,
    "by": "schranka"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1694,
+   "by": "matriky-index"
   },
   {
    "scan": 73,

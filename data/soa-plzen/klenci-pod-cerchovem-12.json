@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klenci-pod-cerchovem-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/klenci-pod-cerchovem-12",
+ "signature": "Klenčí pod Čerchovem 12, Matrika oddaných",
+ "parish": "Klenčí pod Čerchovem",
+ "records": {
+  "O": "1799–1830"
+ },
+ "points": [
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1827,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

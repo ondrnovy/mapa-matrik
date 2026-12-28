@@ -16,6 +16,13 @@
  "scans": 284,
  "points": [
   {
+   "scan": 28,
+   "type": "O",
+   "year": 1711,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
    "scan": 40,
    "type": "O",
    "year": 1724,
@@ -81,6 +88,13 @@
    "months": "IV–V",
    "place": "Domažlice",
    "by": "gadamcz"
+  },
+  {
+   "scan": 209,
+   "type": "N",
+   "year": 1718,
+   "months": "XII",
+   "by": "matriky-index"
   },
   {
    "scan": 210,
@@ -279,6 +293,10 @@
   },
   {
    "by": "HonzinaThor",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-28"
   }
  ]

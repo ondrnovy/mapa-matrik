@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "domazlice-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/domazlice-02",
+ "signature": "Domažlice 02, Matrika narozených Matrika oddaných",
+ "parish": "Domažlice",
+ "records": {
+  "N": "1673–1693",
+  "O": "1673–1693"
+ },
+ "points": [
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1690,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1691,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

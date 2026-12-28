@@ -9,7 +9,7 @@
  "records": {
   "N": "1722–1756",
   "O": "1722–1756",
-  "Z": "1725–1749"
+  "Z": "1725–1753"
  },
  "points": [
   {
@@ -32,6 +32,13 @@
    "type": "N",
    "year": 1724,
    "by": "schranka"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1725,
+   "months": "IV",
+   "by": "matriky-index"
   },
   {
    "scan": 37,
@@ -124,6 +131,13 @@
    "months": "VI–IX",
    "page": "518–519",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 264,
+   "type": "Z",
+   "year": 1753,
+   "months": "II",
+   "by": "matriky-index"
   },
   {
    "scan": 320,
@@ -325,6 +339,13 @@
    "year": 1737,
    "months": "IX",
    "by": "BorgDogCZ"
+  },
+  {
+   "scan": 438,
+   "type": "Z",
+   "year": 1738,
+   "months": "V",
+   "by": "matriky-index"
   },
   {
    "scan": 443,

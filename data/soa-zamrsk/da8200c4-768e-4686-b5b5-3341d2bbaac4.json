@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "da8200c4-768e-4686-b5b5-3341d2bbaac4",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/da8200c4-768e-4686-b5b5-3341d2bbaac4",
+ "signature": "1522",
+ "parish": "Pardubice",
+ "records": {
+  "O": "1832–1862"
+ },
+ "points": [
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1847,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

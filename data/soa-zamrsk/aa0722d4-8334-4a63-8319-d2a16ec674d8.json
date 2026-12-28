@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "aa0722d4-8334-4a63-8319-d2a16ec674d8",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/aa0722d4-8334-4a63-8319-d2a16ec674d8",
+ "signature": "5020",
+ "parish": "Loukov",
+ "records": {
+  "N": "1830–1866"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1832,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1838,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1834,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1843,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

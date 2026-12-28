@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "c1865f42-17ee-4aad-8333-9632c14cdc79",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c1865f42-17ee-4aad-8333-9632c14cdc79",
+ "signature": "153A-3553",
+ "parish": "Starý Bydžov",
+ "records": {
+  "Z": "1788–1884"
+ },
+ "points": [
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1815,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

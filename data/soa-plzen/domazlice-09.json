@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "domazlice-09",
+ "url": "https://www.portafontium.eu/register/soap-pn/domazlice-09",
+ "signature": "Domažlice 09, Matrika oddaných",
+ "parish": "Domažlice",
+ "records": {
+  "O": "1784–1802"
+ },
+ "points": [
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1796,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

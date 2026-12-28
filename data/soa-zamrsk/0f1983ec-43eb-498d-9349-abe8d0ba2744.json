@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "0f1983ec-43eb-498d-9349-abe8d0ba2744",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0f1983ec-43eb-498d-9349-abe8d0ba2744",
+ "signature": "78-8075",
+ "parish": "Králíky",
+ "records": {
+  "N": "1800–1844"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1801,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1803,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1837,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1839,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

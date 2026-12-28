@@ -26,6 +26,13 @@
  },
  "points": [
   {
+   "scan": 48,
+   "type": "N",
+   "year": 1765,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 64,
    "type": "N",
    "year": 1768,
@@ -88,10 +95,17 @@
    "by": "RadekSourek"
   },
   {
+   "scan": 123,
+   "type": "O",
+   "year": 1759,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
    "scan": 134,
    "type": "O",
    "year": 1765,
-   "months": "V",
+   "months": "V–X",
    "by": "matriky-index"
   },
   {
@@ -105,6 +119,20 @@
    "scan": 145,
    "type": "O",
    "year": 1770,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 146,
+   "type": "O",
+   "year": 1772,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 148,
+   "type": "O",
+   "year": 1773,
    "months": "XI",
    "by": "matriky-index"
   },
@@ -144,6 +172,13 @@
    "type": "Z",
    "year": 1761,
    "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 182,
+   "type": "Z",
+   "year": 1762,
+   "months": "IX",
    "by": "matriky-index"
   },
   {
@@ -268,8 +303,8 @@
   {
    "scan": 234,
    "type": "Z",
-   "year": 1782,
-   "months": "XI",
+   "year": 1781,
+   "year_to": 1782,
    "by": "matriky-index"
   }
  ],

@@ -7,9 +7,23 @@
  "signature": "Žihobce 07",
  "parish": "Žihobce",
  "records": {
-  "N": "1870"
+  "N": "1854–1870"
  },
  "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1854,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1865,
+   "months": "IX",
+   "by": "matriky-index"
+  },
   {
    "scan": 160,
    "type": "N",
@@ -21,6 +35,10 @@
   {
    "by": "schranka",
    "date": "2026-12-18"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
   }
  ],
  "scans": 373

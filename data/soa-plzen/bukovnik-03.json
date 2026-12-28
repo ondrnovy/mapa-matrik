@@ -7,8 +7,8 @@
  "signature": "Bukovník 03",
  "parish": "Bukovník",
  "records": {
-  "N": "1691",
-  "Z": "1691–1713",
+  "N": "1691–1693",
+  "Z": "1691–1719",
   "O": "1693"
  },
  "points": [
@@ -17,6 +17,13 @@
    "type": "N",
    "year": 1691,
    "by": "schranka"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1693,
+   "months": "V",
+   "by": "matriky-index"
   },
   {
    "scan": 23,
@@ -35,12 +42,23 @@
    "type": "Z",
    "year": 1713,
    "by": "schranka"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1719,
+   "months": "XI",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-25"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
   }
  ]
 }

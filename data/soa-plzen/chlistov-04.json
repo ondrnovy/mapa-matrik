@@ -27,6 +27,20 @@
  },
  "points": [
   {
+   "scan": 5,
+   "type": "O",
+   "year": 1813,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1813,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 44,
    "type": "N",
    "year": 1816,
@@ -78,6 +92,27 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 79,
+   "type": "N",
+   "year": 1832,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1811,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1812,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
    "scan": 106,
    "type": "Z",
    "year": 1813,
@@ -104,6 +139,13 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 122,
+   "type": "Z",
+   "year": 1828,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
    "scan": 126,
    "type": "Z",
    "year": 1832,
@@ -115,6 +157,10 @@
  "sources": [
   {
    "by": "HonzinaThor",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-28"
   }
  ]

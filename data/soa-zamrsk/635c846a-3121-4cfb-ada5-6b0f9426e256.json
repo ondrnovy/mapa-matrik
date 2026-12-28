@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "635c846a-3121-4cfb-ada5-6b0f9426e256",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/635c846a-3121-4cfb-ada5-6b0f9426e256",
+ "signature": "2248",
+ "parish": "Újezd u Chocně",
+ "records": {
+  "Z": "1785–1831"
+ },
+ "points": [
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1793,
+   "year_to": 1794,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

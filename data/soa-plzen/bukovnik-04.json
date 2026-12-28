@@ -7,8 +7,8 @@
  "signature": "Bukovník 04",
  "parish": "Bukovník",
  "records": {
-  "N": "1694",
-  "O": "1706–1718"
+  "N": "1692–1717",
+  "O": "1692–1718"
  },
  "points": [
   {
@@ -70,6 +70,13 @@
    "page": "fol. 20v–21",
    "place": "Mačice",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1710,
+   "months": "VIII",
+   "by": "matriky-index"
   },
   {
    "scan": 25,
@@ -162,6 +169,13 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 44,
+   "type": "N",
+   "year": 1695,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 45,
    "type": "N",
    "year": 1696,
@@ -196,6 +210,13 @@
    "months": "I–III",
    "page": "fol. 44v–45",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1702,
+   "months": "I",
+   "by": "matriky-index"
   },
   {
    "scan": 49,
@@ -362,6 +383,13 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 73,
+   "type": "N",
+   "year": 1717,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
    "scan": 76,
    "type": "N",
    "year": 1700,
@@ -402,6 +430,13 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 79,
+   "type": "N",
+   "year": 1717,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
    "scan": 80,
    "type": "N",
    "year": 1719,
@@ -411,10 +446,24 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 130,
+   "type": "O",
+   "year": 1692,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 133,
    "type": "O",
    "year": 1706,
    "by": "schranka"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1707,
+   "months": "II",
+   "by": "matriky-index"
   },
   {
    "scan": 137,
@@ -434,6 +483,10 @@
   },
   {
    "by": "HonzinaThor",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-28"
   }
  ]

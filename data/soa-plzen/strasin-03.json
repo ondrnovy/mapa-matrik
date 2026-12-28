@@ -9,7 +9,7 @@
  "records": {
   "N": "1728–1774",
   "O": "1726–1768",
-  "Z": "1727–1744"
+  "Z": "1727–1777"
  },
  "points": [
   {
@@ -34,10 +34,24 @@
    "by": "matriky-index"
   },
   {
+   "scan": 21,
+   "type": "N",
+   "year": 1734,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
    "scan": 22,
    "type": "N",
    "year": 1734,
    "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1736,
+   "months": "I",
    "by": "matriky-index"
   },
   {
@@ -53,6 +67,13 @@
    "year": 1740,
    "months": "V",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1740,
+   "months": "VIII",
+   "by": "matriky-index"
   },
   {
    "scan": 41,
@@ -83,9 +104,23 @@
    "by": "matriky-index"
   },
   {
+   "scan": 50,
+   "type": "N",
+   "year": 1745,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 52,
    "type": "N",
    "year": 1745,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1747,
    "months": "XII",
    "by": "matriky-index"
   },
@@ -114,6 +149,13 @@
    "scan": 64,
    "type": "N",
    "year": 1750,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1752,
    "months": "XII",
    "by": "matriky-index"
   },
@@ -164,6 +206,13 @@
    "type": "N",
    "year": 1768,
    "months": "I–III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1769,
+   "months": "I",
    "by": "matriky-index"
   },
   {
@@ -299,6 +348,13 @@
    "page": "283–284",
    "place": "Pohorsko",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1770,
+   "months": "IV",
+   "by": "matriky-index"
   },
   {
    "scan": 144,
@@ -584,6 +640,20 @@
    "scan": 197,
    "type": "Z",
    "year": 1744,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 199,
+   "type": "Z",
+   "year": 1747,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 210,
+   "type": "Z",
+   "year": 1762,
    "months": "IV",
    "by": "matriky-index"
   },

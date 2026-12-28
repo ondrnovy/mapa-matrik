@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "hora-svateho-vaclava-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/hora-svateho-vaclava-01",
+ "signature": "Hora Svatého Václava 01, Matrika narozených Matrika oddaných",
+ "parish": "Hora Svatého Václava",
+ "records": {
+  "N": "1680–1718",
+  "O": "1680–1718"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1682,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1684,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1688,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1703,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1707,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1709,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1716,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1712,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1707,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

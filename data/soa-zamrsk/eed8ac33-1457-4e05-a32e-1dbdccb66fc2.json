@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "eed8ac33-1457-4e05-a32e-1dbdccb66fc2",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/eed8ac33-1457-4e05-a32e-1dbdccb66fc2",
+ "signature": "2300",
+ "parish": "Vysoké Mýto",
+ "records": {
+  "Z": "1827–1854"
+ },
+ "points": [
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1829,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1829,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1830,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 448,
+   "type": "Z",
+   "year": 1853,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

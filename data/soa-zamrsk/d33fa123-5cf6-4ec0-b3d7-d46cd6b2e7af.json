@@ -26,6 +26,20 @@
  "order": "by_village",
  "points": [
   {
+   "scan": 10,
+   "type": "O",
+   "year": 1811,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1822,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 87,
    "type": "O",
    "year": 1826,
@@ -184,6 +198,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
   }
  ]
 }

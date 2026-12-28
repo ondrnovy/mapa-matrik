@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "b77bf296-7431-4e8c-9ff9-045fe4ca837f",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/b77bf296-7431-4e8c-9ff9-045fe4ca837f",
+ "signature": "7496",
+ "parish": "Mendryka",
+ "records": {
+  "N": "1866–1901"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1867,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1873,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1882,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1884,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1887,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1889,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1893,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

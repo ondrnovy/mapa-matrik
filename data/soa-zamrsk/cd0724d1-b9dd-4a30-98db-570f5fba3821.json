@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "cd0724d1-b9dd-4a30-98db-570f5fba3821",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/cd0724d1-b9dd-4a30-98db-570f5fba3821",
+ "signature": "323",
+ "parish": "Skuteč",
+ "records": {
+  "Z": "1772–1787"
+ },
+ "points": [
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1779,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

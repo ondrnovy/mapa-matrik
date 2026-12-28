@@ -18,6 +18,20 @@
  },
  "points": [
   {
+   "scan": 8,
+   "type": "Z",
+   "year": 1828,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1831,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
    "scan": 34,
    "type": "Z",
    "year": 1843,
@@ -25,12 +39,30 @@
    "page": "54",
    "place": "Horní Orlice",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1844,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1855,
+   "months": "V",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
   }
  ]
 }

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "horsice-08",
+ "url": "https://www.portafontium.eu/register/soap-pn/horsice-08",
+ "signature": "Horšice 08, Matrika zemřelých",
+ "parish": "Horšice",
+ "records": {
+  "Z": "1807–1840"
+ },
+ "points": [
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1826,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

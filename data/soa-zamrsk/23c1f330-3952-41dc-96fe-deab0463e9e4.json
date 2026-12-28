@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "23c1f330-3952-41dc-96fe-deab0463e9e4",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/23c1f330-3952-41dc-96fe-deab0463e9e4",
+ "signature": "153A-16",
+ "parish": "Starý Bydžov",
+ "records": {
+  "N": "1788–1835"
+ },
+ "points": [
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1804,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1806,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1807,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1826,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1828,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1829,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1833,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

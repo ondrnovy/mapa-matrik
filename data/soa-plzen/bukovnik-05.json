@@ -9,7 +9,7 @@
  "records": {
   "N": "1721–1758",
   "O": "1728–1761",
-  "Z": "1728"
+  "Z": "1721–1728"
  },
  "scans": 349,
  "points": [
@@ -148,6 +148,13 @@
    "by": "schranka"
   },
   {
+   "scan": 244,
+   "type": "O",
+   "year": 1739,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 252,
    "type": "O",
    "year": 1755,
@@ -165,6 +172,27 @@
    "type": "O",
    "year": 1751,
    "by": "schranka"
+  },
+  {
+   "scan": 298,
+   "type": "Z",
+   "year": 1721,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 301,
+   "type": "Z",
+   "year": 1723,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 304,
+   "type": "Z",
+   "year": 1727,
+   "months": "I",
+   "by": "matriky-index"
   },
   {
    "scan": 305,
@@ -188,6 +216,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
   }
  ]
 }

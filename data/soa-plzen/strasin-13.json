@@ -11,6 +11,13 @@
  },
  "points": [
   {
+   "scan": 19,
+   "type": "N",
+   "year": 1830,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
    "scan": 22,
    "type": "N",
    "year": 1832,
@@ -79,6 +86,13 @@
    "type": "N",
    "year": 1845,
    "by": "schranka"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1849,
+   "months": "VI",
+   "by": "matriky-index"
   }
  ],
  "sources": [
@@ -88,6 +102,10 @@
   },
   {
    "by": "HonzinaThor",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-28"
   }
  ]

@@ -7,9 +7,9 @@
  "signature": "Chlístov 01, Matrika narozených Matrika oddaných Matrika zemřelých Index narozených Index oddaných Index zemřelých",
  "parish": "Chlístov",
  "records": {
-  "N": "1789–1799",
+  "N": "1784–1799",
   "O": "1789–1799",
-  "Z": "1789–1799"
+  "Z": "1786–1799"
  },
  "points": [
   {
@@ -38,6 +38,20 @@
    "type": "Z",
    "year": 1799,
    "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1784,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1786,
+   "months": "XI",
    "by": "matriky-index"
   }
  ],

@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "domazlice-11",
+ "url": "https://www.portafontium.eu/register/soap-pn/domazlice-11",
+ "signature": "Domažlice 11, Matrika zemřelých",
+ "parish": "Domažlice",
+ "records": {
+  "Z": "1784–1802"
+ },
+ "points": [
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1796,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1799,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

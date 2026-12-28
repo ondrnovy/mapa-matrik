@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "cd4df887-b61a-40b7-93e1-1756cc0dd725",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/cd4df887-b61a-40b7-93e1-1756cc0dd725",
+ "signature": "5048",
+ "parish": "Mříčná",
+ "records": {
+  "O": "1770–1788"
+ },
+ "points": [
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1777,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

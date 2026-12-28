@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "hora-svateho-vaclava-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/hora-svateho-vaclava-03",
+ "signature": "Hora Svatého Václava 03, Matrika narozených Index narozených",
+ "parish": "Hora Svatého Václava",
+ "records": {
+  "N": "1711–1761"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1712,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1714,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1716,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1717,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1718,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1721,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

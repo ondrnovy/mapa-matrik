@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "strasin-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/strasin-04",
+ "signature": "Strašín 04, Matrika narozených",
+ "parish": "Strašín",
+ "records": {
+  "N": "1777–1784"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1777,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1780,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

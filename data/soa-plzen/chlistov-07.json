@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "chlistov-07",
+ "url": "https://www.portafontium.eu/register/soap-pn/chlistov-07",
+ "signature": "Chlístov 07, IV Srbice, Chlístov 1856–1867",
+ "parish": "Chlístov",
+ "records": {
+  "O": "1856–1867",
+  "Z": "1856–1867"
+ },
+ "points": [
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1862,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 161,
+   "type": "Z",
+   "year": 1863,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

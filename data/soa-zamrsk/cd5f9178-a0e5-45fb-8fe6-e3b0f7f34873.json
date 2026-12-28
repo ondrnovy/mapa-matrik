@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "cd5f9178-a0e5-45fb-8fe6-e3b0f7f34873",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/cd5f9178-a0e5-45fb-8fe6-e3b0f7f34873",
+ "signature": "O2-2225",
+ "parish": "Červená Voda",
+ "records": {
+  "O": "1766–1839"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1768,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1772,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 147,
+   "type": "O",
+   "year": 1819,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 243,
+   "type": "O",
+   "year": 1791,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 246,
+   "type": "O",
+   "year": 1793,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

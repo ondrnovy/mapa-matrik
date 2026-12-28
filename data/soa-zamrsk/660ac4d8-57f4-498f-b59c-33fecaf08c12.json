@@ -26,12 +26,75 @@
  },
  "points": [
   {
+   "scan": 50,
+   "type": "Z",
+   "year": 1818,
+   "months": "VII–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1820,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1823,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1827,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1844,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 168,
+   "type": "Z",
+   "year": 1838,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 188,
+   "type": "Z",
+   "year": 1855,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 217,
+   "type": "Z",
+   "year": 1865,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
    "scan": 240,
    "type": "Z",
    "year": 1871,
    "months": "VI–XI",
    "page": "fol. 238",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 261,
+   "type": "Z",
+   "year": 1810,
+   "year_to": 1814,
+   "by": "matriky-index"
   },
   {
    "scan": 265,
@@ -42,6 +105,13 @@
    "page": "260–261",
    "place": "Háje nad Jizerou",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 265,
+   "type": "Z",
+   "year": 1831,
+   "months": "II",
+   "by": "matriky-index"
   }
  ],
  "sources": [
@@ -51,6 +121,10 @@
   },
   {
    "by": "HonzinaThor",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-28"
   }
  ]

@@ -21,16 +21,37 @@
  },
  "points": [
   {
+   "scan": 3,
+   "type": "Z",
+   "year": 1802,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
    "scan": 4,
    "type": "Z",
    "year": 1804,
    "by": "schranka"
   },
   {
+   "scan": 13,
+   "type": "Z",
+   "year": 1822,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
    "scan": 14,
    "type": "Z",
    "year": 1823,
    "by": "schranka"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1834,
+   "months": "XI",
+   "by": "matriky-index"
   },
   {
    "scan": 31,
@@ -49,6 +70,10 @@
   {
    "by": "schranka",
    "date": "2026-12-25"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
   }
  ]
 }

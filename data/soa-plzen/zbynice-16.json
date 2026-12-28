@@ -7,7 +7,8 @@
  "signature": "Zbynice 16",
  "parish": "Zbynice",
  "records": {
-  "O": "1803"
+  "O": "1803",
+  "Z": "1813"
  },
  "points": [
   {
@@ -27,6 +28,13 @@
    "type": "N",
    "year": 1806,
    "by": "proseo"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1813,
+   "months": "VII",
+   "by": "matriky-index"
   }
  ],
  "sources": [
@@ -37,6 +45,10 @@
   {
    "by": "proseo",
    "date": "2026-12-26"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
   }
  ],
  "scans": 83

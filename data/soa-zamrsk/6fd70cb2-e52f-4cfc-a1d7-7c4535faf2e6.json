@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "6fd70cb2-e52f-4cfc-a1d7-7c4535faf2e6",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/6fd70cb2-e52f-4cfc-a1d7-7c4535faf2e6",
+ "signature": "40-8582",
+ "parish": "Hlušice",
+ "records": {
+  "Z": "1852–1938"
+ },
+ "points": [
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1878,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1898,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1899,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1916,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1932,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

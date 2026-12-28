@@ -36,6 +36,13 @@
    "by": "Jenik5"
   },
   {
+   "scan": 7,
+   "type": "O",
+   "year": 1795,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
    "scan": 10,
    "type": "O",
    "year": 1802,
@@ -43,6 +50,20 @@
    "page": "fol. 16",
    "place": "Troubsko",
    "by": "Jenik5"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1808,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1827,
+   "months": "XI",
+   "by": "matriky-index"
   },
   {
    "scan": 30,
@@ -165,12 +186,23 @@
    "page": "fol. 13",
    "place": "Ostopovice",
    "by": "Jenik5"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1830,
+   "months": "VII",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "Jenik5",
    "date": "2026-12-26"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
   }
  ]
 }

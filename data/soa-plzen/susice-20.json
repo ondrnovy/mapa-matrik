@@ -22,6 +22,13 @@
  },
  "points": [
   {
+   "scan": 74,
+   "type": "N",
+   "year": 1813,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
    "scan": 106,
    "type": "N",
    "year": 1843,
@@ -30,12 +37,44 @@
    "page": "fol. 102",
    "place": "Volšovy",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1844,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1815,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 153,
+   "type": "Z",
+   "year": 1831,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 157,
+   "type": "Z",
+   "year": 1844,
+   "months": "VIII",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
   }
  ]
 }

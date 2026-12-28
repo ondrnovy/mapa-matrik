@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "2981be8e-a867-481d-ae44-b05573c2c71f",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/2981be8e-a867-481d-ae44-b05573c2c71f",
+ "signature": "7583",
+ "parish": "Lubná",
+ "records": {
+  "N": "1868–1903"
+ },
+ "points": [
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1869,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1872,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1875,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1877,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1878,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

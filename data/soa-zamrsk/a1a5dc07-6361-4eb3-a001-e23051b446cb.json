@@ -26,6 +26,27 @@
  "order": "by_village",
  "points": [
   {
+   "scan": 114,
+   "type": "Z",
+   "year": 1812,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1812,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 146,
+   "type": "Z",
+   "year": 1823,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 149,
    "type": "Z",
    "year": 1791,
@@ -136,6 +157,13 @@
    "months": "II–X",
    "place": "Svítkov",
    "by": "ochaloup"
+  },
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1806,
+   "months": "IX",
+   "by": "matriky-index"
   }
  ],
  "notes": [
@@ -146,6 +174,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
   }
  ]
 }

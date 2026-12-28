@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "b9007323-5e8e-480a-b81e-dd4fd4a60424",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/b9007323-5e8e-480a-b81e-dd4fd4a60424",
+ "signature": "7489",
+ "parish": "Litomyšl",
+ "records": {
+  "Z": "1882–1902"
+ },
+ "points": [
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1882,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1882,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1886,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1889,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 129,
+   "type": "Z",
+   "year": 1889,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 270,
+   "type": "Z",
+   "year": 1897,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

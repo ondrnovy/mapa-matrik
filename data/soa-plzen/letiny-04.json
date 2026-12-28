@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "letiny-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/letiny-04",
+ "signature": "Letiny 04",
+ "parish": "Letiny",
+ "records": {
+  "O": "1784–1883"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1784,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

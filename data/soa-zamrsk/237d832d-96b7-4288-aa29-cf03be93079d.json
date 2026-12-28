@@ -1,0 +1,97 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "237d832d-96b7-4288-aa29-cf03be93079d",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/237d832d-96b7-4288-aa29-cf03be93079d",
+ "signature": "7497",
+ "parish": "Mendryka",
+ "records": {
+  "O": "1840–1916"
+ },
+ "points": [
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1858,
+   "months": "VII–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1865,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1866,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1872,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1877,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1879,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1884,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1897,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 117,
+   "type": "O",
+   "year": 1905,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1908,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1913,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

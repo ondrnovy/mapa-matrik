@@ -33,18 +33,105 @@
  "order": "by_village",
  "points": [
   {
+   "scan": 5,
+   "type": "O",
+   "year": 1776,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1777,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1778,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1783,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1783,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1784,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1814,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1792,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1810,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1807,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 153,
    "type": "O",
    "year": 1823,
    "months": "X",
    "place": "Dolní Štěpanice",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 170,
+   "type": "O",
+   "year": 1795,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 171,
+   "type": "O",
+   "year": 1819,
+   "months": "II",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "RadekSourek",
    "date": "2026-12-26"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
   }
  ]
 }

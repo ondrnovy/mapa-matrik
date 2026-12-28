@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klenci-pod-cerchovem-16",
+ "url": "https://www.portafontium.eu/register/soap-pn/klenci-pod-cerchovem-16",
+ "signature": "Klenčí pod Čerchovem 16, Matrika zemřelých",
+ "parish": "Klenčí pod Čerchovem",
+ "records": {
+  "Z": "1812–1829"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "Z",
+   "year": 1828,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

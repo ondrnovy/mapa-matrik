@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "f846a697-0c02-4777-bb29-54fab66d1a5b",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/f846a697-0c02-4777-bb29-54fab66d1a5b",
+ "signature": "4899",
+ "parish": "Horní Štěpanice",
+ "records": {
+  "N": "1766–1831"
+ },
+ "points": [
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1775,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1779,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1782,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1782,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1783,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 205,
+   "type": "N",
+   "year": 1815,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 463,
+   "type": "N",
+   "year": 1804,
+   "year_to": 1808,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 470,
+   "type": "N",
+   "year": 1829,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

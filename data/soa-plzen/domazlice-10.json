@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "domazlice-10",
+ "url": "https://www.portafontium.eu/register/soap-pn/domazlice-10",
+ "signature": "Domažlice 10, Matrika narozených",
+ "parish": "Domažlice",
+ "records": {
+  "N": "1784–1802"
+ },
+ "points": [
+  {
+   "scan": 298,
+   "type": "N",
+   "year": 1797,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

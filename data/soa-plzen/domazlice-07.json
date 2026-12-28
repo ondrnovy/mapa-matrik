@@ -12,6 +12,13 @@
  "scans": 296,
  "points": [
   {
+   "scan": 112,
+   "type": "N",
+   "year": 1779,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 119,
    "type": "N",
    "year": 1771,
@@ -161,6 +168,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-26"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
   }
  ]
 }
