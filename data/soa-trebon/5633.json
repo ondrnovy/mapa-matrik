@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5633",
+ "url": "https://digi.ceskearchivy.cz/5633",
+ "signature": "Mladá Vožice 6 1763-1779",
+ "parish": "Mladá Vožice",
+ "records": {
+  "N": "1763–1779",
+  "O": "1763–1779",
+  "Z": "1763–1779"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1763,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1766,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1768,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1764,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 202,
+   "type": "Z",
+   "year": 1771,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 215,
+   "type": "Z",
+   "year": 1774,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 223,
+   "type": "Z",
+   "year": 1777,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -8,7 +8,7 @@
  "parish": "Bukovník",
  "records": {
   "N": "1765–1779",
-  "O": "1768",
+  "O": "1768–1772",
   "Z": "1761–1774"
  },
  "scans": 253,
@@ -58,6 +58,13 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 165,
+   "type": "O",
+   "year": 1772,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 179,
    "type": "Z",
    "year": 1761,
@@ -88,6 +95,10 @@
   {
    "by": "schranka",
    "date": "2026-12-25"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
   }
  ]
 }

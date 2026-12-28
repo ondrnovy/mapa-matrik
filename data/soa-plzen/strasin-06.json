@@ -7,7 +7,7 @@
  "signature": "Strašín 06",
  "parish": "Strašín",
  "records": {
-  "N": "1785"
+  "N": "1785–1793"
  },
  "scans": 80,
  "points": [
@@ -95,6 +95,27 @@
    "months": "III–XI",
    "page": "68",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1787,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1790,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1793,
+   "months": "VII",
+   "by": "matriky-index"
   }
  ],
  "notes": [
@@ -107,6 +128,10 @@
   },
   {
    "by": "HonzinaThor",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-28"
   }
  ]

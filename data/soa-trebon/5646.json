@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5646",
+ "url": "https://digi.ceskearchivy.cz/5646",
+ "signature": "Mladá Vožice 19 1780-1864",
+ "parish": "Mladá Vožice",
+ "records": {
+  "O": "1780–1864"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1784,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1788,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1789,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1811,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1814,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1819,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1843,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

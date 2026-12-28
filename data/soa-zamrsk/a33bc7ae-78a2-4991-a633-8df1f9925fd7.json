@@ -8,9 +8,23 @@
  "parish": "Sbírka matrik Východočeského kraje",
  "records": {
   "O": "1773–1783",
-  "N": "1765"
+  "N": "1762–1772"
  },
  "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1762,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1764,
+   "months": "II",
+   "by": "matriky-index"
+  },
   {
    "scan": 27,
    "type": "N",
@@ -32,6 +46,20 @@
    "months": "VII–IX",
    "page": "fol. 52v–53",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1770,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1772,
+   "months": "IX",
+   "by": "matriky-index"
   },
   {
    "scan": 83,
@@ -62,6 +90,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
   }
  ],
  "scans": 253

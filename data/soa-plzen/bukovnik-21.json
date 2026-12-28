@@ -7,10 +7,17 @@
  "signature": "Bukovník 21",
  "parish": "Bukovník",
  "records": {
-  "Z": "1780"
+  "Z": "1780–1781"
  },
  "scans": 28,
  "points": [
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1781,
+   "months": "V",
+   "by": "matriky-index"
+  },
   {
    "scan": 22,
    "type": "Z",
@@ -26,6 +33,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
   }
  ]
 }

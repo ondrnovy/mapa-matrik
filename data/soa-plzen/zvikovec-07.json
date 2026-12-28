@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "zvikovec-07",
+ "url": "https://www.portafontium.eu/register/soap-pn/zvikovec-07",
+ "signature": "Zvíkovec 07, Matrika oddaných Matrika zemřelých",
+ "parish": "Zvíkovec",
+ "records": {
+  "O": "1687–1765"
+ },
+ "points": [
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1758,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

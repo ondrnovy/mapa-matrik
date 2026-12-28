@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5630",
+ "url": "https://digi.ceskearchivy.cz/5630",
+ "signature": "Mladá Vožice 3 1685-1733",
+ "parish": "Mladá Vožice",
+ "records": {
+  "N": "1685–1733"
+ },
+ "points": [
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1717,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1719,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 151,
+   "type": "N",
+   "year": 1721,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1723,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1725,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 216,
+   "type": "N",
+   "year": 1727,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 277,
+   "type": "N",
+   "year": 1733,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3949",
+ "url": "https://digi.ceskearchivy.cz/3949",
+ "signature": "Humpolec 19 1895-1918",
+ "parish": "Humpolec",
+ "records": {
+  "Z": "1895–1918"
+ },
+ "points": [
+  {
+   "scan": 310,
+   "type": "Z",
+   "year": 1912,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

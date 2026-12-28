@@ -7,9 +7,30 @@
  "signature": "Strašín",
  "parish": "Strašín",
  "records": {
-  "N": "1820"
+  "N": "1795–1830"
  },
  "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1795,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1797,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1803,
+   "months": "III",
+   "by": "matriky-index"
+  },
   {
    "scan": 51,
    "type": "N",
@@ -25,6 +46,13 @@
    "months": "II",
    "page": "100",
    "by": "jindraj"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1830,
+   "months": "IX",
+   "by": "matriky-index"
   },
   {
    "scan": 149,
@@ -229,6 +257,34 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 235,
+   "type": "N",
+   "year": 1796,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 250,
+   "type": "N",
+   "year": 1801,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 252,
+   "type": "N",
+   "year": 1804,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 255,
+   "type": "N",
+   "year": 1806,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 263,
    "type": "N",
    "year": 1811,
@@ -243,6 +299,20 @@
    "months": "VIII–XII",
    "page": "550–551",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 271,
+   "type": "N",
+   "year": 1814,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 282,
+   "type": "N",
+   "year": 1816,
+   "months": "VII",
+   "by": "matriky-index"
   },
   {
    "scan": 284,
@@ -408,6 +478,10 @@
   },
   {
    "by": "HonzinaThor",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-28"
   }
  ]

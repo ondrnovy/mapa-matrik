@@ -7,7 +7,7 @@
  "signature": "Strašín 10",
  "parish": "Strašín",
  "records": {
-  "O": "1827–1827"
+  "O": "1793–1832"
  },
  "notes": [
   "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
@@ -22,11 +22,39 @@
    "by": "jindraj"
   },
   {
+   "scan": 30,
+   "type": "O",
+   "year": 1793,
+   "year_to": 1794,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1832,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1793,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 66,
    "type": "O",
    "year": 1836,
    "months": "II",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 114,
+   "type": "O",
+   "year": 1815,
+   "months": "I",
+   "by": "matriky-index"
   }
  ],
  "sources": [
@@ -37,6 +65,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
   }
  ]
 }

@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5632",
+ "url": "https://digi.ceskearchivy.cz/5632",
+ "signature": "Mladá Vožice 5 1734-1764",
+ "parish": "Mladá Vožice",
+ "records": {
+  "N": "1734–1764",
+  "O": "1734–1764",
+  "Z": "1734–1764"
+ },
+ "points": [
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1737,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1740,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1744,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1756,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1758,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 169,
+   "type": "N",
+   "year": 1761,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 205,
+   "type": "O",
+   "year": 1743,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 207,
+   "type": "O",
+   "year": 1744,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 241,
+   "type": "O",
+   "year": 1757,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 306,
+   "type": "Z",
+   "year": 1756,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

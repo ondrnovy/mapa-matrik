@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "6fb1350d-8418-4591-a9f4-27617af6256c",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/6fb1350d-8418-4591-a9f4-27617af6256c",
+ "signature": "4940",
+ "parish": "Křížlice",
+ "records": {
+  "O": "1785–1853"
+ },
+ "points": [
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1829,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "61eeb751-6245-4a38-a6f6-5ffe661e70cc",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/61eeb751-6245-4a38-a6f6-5ffe661e70cc",
+ "signature": "70-5",
+ "parish": "Jičín",
+ "records": {
+  "N": "1673–1688"
+ },
+ "points": [
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1688,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

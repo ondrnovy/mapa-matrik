@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "19e0eebe-fd0b-4b3c-b37c-d75a8415089a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/19e0eebe-fd0b-4b3c-b37c-d75a8415089a",
+ "signature": "187-1",
+ "parish": "Železnice",
+ "records": {
+  "N": "1751–1769",
+  "O": "1751–1769"
+ },
+ "points": [
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1758,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1758,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 113,
+   "type": "O",
+   "year": 1757,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

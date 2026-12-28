@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6414",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6414",
+ "signature": "10455, N Jinošov 1771–1787",
+ "parish": "Jinošov",
+ "records": {
+  "N": "1771–1787"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1773,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1776,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1777,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1780,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1782,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

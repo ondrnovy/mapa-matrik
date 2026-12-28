@@ -8,7 +8,8 @@
  "parish": "Libáň",
  "records": {
   "N": "1750–1779",
-  "O": "1757–1760"
+  "O": "1757–1790",
+  "Z": "1751–1763"
  },
  "scans": 410,
  "points": [
@@ -397,6 +398,13 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 242,
+   "type": "O",
+   "year": 1766,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
    "scan": 286,
    "type": "O",
    "year": 1787,
@@ -412,6 +420,13 @@
    "months": "XI–II",
    "page": "154–155",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 287,
+   "type": "O",
+   "year": 1788,
+   "months": "I",
+   "by": "matriky-index"
   },
   {
    "scan": 288,
@@ -462,6 +477,41 @@
    "months": "X–II",
    "page": "291",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 306,
+   "type": "Z",
+   "year": 1751,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 324,
+   "type": "Z",
+   "year": 1761,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 326,
+   "type": "Z",
+   "year": 1762,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 328,
+   "type": "Z",
+   "year": 1762,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 329,
+   "type": "Z",
+   "year": 1763,
+   "months": "III",
+   "by": "matriky-index"
   }
  ],
  "notes": [
@@ -478,6 +528,10 @@
   },
   {
    "by": "HonzinaThor",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-28"
   }
  ]

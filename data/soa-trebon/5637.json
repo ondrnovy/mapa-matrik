@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5637",
+ "url": "https://digi.ceskearchivy.cz/5637",
+ "signature": "Mladá Vožice 10 1780-1822",
+ "parish": "Mladá Vožice",
+ "records": {
+  "N": "1780–1822"
+ },
+ "points": [
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1790,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1790,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 178,
+   "type": "N",
+   "year": 1816,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

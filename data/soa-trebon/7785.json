@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7785",
+ "url": "https://digi.ceskearchivy.cz/7785",
+ "signature": "Ševětín 2",
+ "parish": "Ševětín",
+ "records": {
+  "N": "1739–1796"
+ },
+ "points": [
+  {
+   "scan": 177,
+   "type": "N",
+   "year": 1772,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}
