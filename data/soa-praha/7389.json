@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7389",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7389",
+ "signature": "Votice 02 – N/O 1711–1748 (chronologicky celá fara",
+ "parish": "Votice 02 – N/O 1711–1748 (chronologicky celá fara",
+ "records": {
+  "N": "1742–1744",
+  "O": "1711"
+ },
+ "points": [
+  {
+   "scan": 261,
+   "type": "N",
+   "year": 1742,
+   "by": "schranka"
+  },
+  {
+   "scan": 263,
+   "type": "N",
+   "year": 1743,
+   "by": "schranka"
+  },
+  {
+   "scan": 272,
+   "type": "N",
+   "year": 1744,
+   "by": "schranka"
+  },
+  {
+   "scan": 277,
+   "type": "N",
+   "year": 1744,
+   "by": "schranka"
+  },
+  {
+   "scan": 330,
+   "type": "O",
+   "year": 1711,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-28"
+  }
+ ]
+}
