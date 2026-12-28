@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "ef230b0d-aa19-490f-86b8-4ebd323ee726",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ef230b0d-aa19-490f-86b8-4ebd323ee726",
+ "signature": "25-7685",
+ "parish": "Dobré",
+ "records": {
+  "Z": "1839–1928"
+ },
+ "points": [
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1866,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}
