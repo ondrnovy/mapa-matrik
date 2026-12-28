@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1937",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1937",
+ "signature": "N Olbramkostel 1778–1822, O 1778–1788, Z 1778–1792, kniha č. 14315",
+ "parish": "Olbramkostel",
+ "records": {
+  "N": "1778–1822"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1779
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1781
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1784
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-28"
+  }
+ ]
+}
