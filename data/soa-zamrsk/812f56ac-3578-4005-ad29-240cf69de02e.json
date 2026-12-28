@@ -65,6 +65,7 @@
   "Spáleniště": 30783
  },
  "district": "Rychnov nad Kněžnou",
+ "language": "latina, čeština",
  "points": [
   {
    "scan": 6,
@@ -824,6 +825,18 @@
    "by": "kosarlukascz"
   }
  ],
+ "sections": [
+  {
+   "scans": "181–258",
+   "type": "O",
+   "years": "1746–1768"
+  }
+ ],
+ "notes": [
+  "Oddaní: sn. 181 vpravo až 258 vlevo, 23. 10. 1746 – 14. 2. 1768, vlastní stránkování 1–154; na sn. 181 vlevo končí narození (VI/1768), na sn. 258 vpravo začínají zemřelí.",
+  "Oddaní z let 1768–1770 v tomto oddílu nejsou.",
+  "Oddaní jsou do začátku roku 1756 latinsky, od února 1756 česky."
+ ],
  "sources": [
   {
    "by": "kosarlukascz",
@@ -840,6 +853,10 @@
   {
    "by": "RadekSourek",
    "date": "2026-12-26"
+  },
+  {
+   "by": "patekova",
+   "date": "2026-12-28"
   }
  ]
 }
