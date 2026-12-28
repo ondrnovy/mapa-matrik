@@ -7,9 +7,9 @@
  "signature": "Sušice 05, Matrika narozených Matrika oddaných Matrika zemřelých",
  "parish": "Sušice",
  "records": {
-  "N": "1758–1783",
+  "N": "1758–1785",
   "O": "1758–1783",
-  "Z": "1758–1783"
+  "Z": "1758–1784"
  },
  "points": [
   {
@@ -181,6 +181,13 @@
    "year_to": 1784,
    "months": "VIII–VIII",
    "by": "BorgDogCZ"
+  },
+  {
+   "scan": 249,
+   "type": "Z",
+   "year": 1784,
+   "months": "IV",
+   "by": "matriky-index"
   },
   {
    "scan": 250,
