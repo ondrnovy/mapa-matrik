@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8973",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8973",
+ "signature": "Kvasice, kniha č. 8052: N 1695–1728, O 1695–1728, Z 1695–1728",
+ "parish": "Kvasice",
+ "records": {
+  "N": "1695–1728",
+  "O": "1695–1728"
+ },
+ "points": [
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1710,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1722,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 159,
+   "type": "O",
+   "year": 1712,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

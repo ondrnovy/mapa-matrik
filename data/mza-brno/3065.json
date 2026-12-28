@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3065",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3065",
+ "signature": "Podivín, kniha č. 3174: N 1777–1784, O 1777–1784, Z 1777–1784",
+ "parish": "Podivín",
+ "records": {
+  "N": "1777–1784",
+  "O": "1777–1784",
+  "Z": "1777–1784"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1779,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1780,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1781,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1781,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1777,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1783,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1782,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

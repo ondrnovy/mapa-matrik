@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9222",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9222",
+ "signature": "Zdounky, kniha č. 8523: N 1726–1784",
+ "parish": "Zdounky",
+ "records": {
+  "N": "1726–1784"
+ },
+ "points": [
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1735,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1738,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1744,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1761,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 191,
+   "type": "N",
+   "year": 1767,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 265,
+   "type": "N",
+   "year": 1778,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

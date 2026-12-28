@@ -1,0 +1,78 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8974",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8974",
+ "signature": "Kvasice, kniha č. 8053: N 1729–1768, O 1729–1768, Z 1729–1768",
+ "parish": "Kvasice",
+ "records": {
+  "N": "1729–1768",
+  "O": "1729–1768",
+  "Z": "1729–1768"
+ },
+ "points": [
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1737,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1748,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1748,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1759,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 200,
+   "type": "O",
+   "year": 1736,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 213,
+   "type": "O",
+   "year": 1743,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 215,
+   "type": "O",
+   "year": 1744,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 302,
+   "type": "Z",
+   "year": 1741,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

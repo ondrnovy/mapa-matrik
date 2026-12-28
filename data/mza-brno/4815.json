@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4815",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4815",
+ "signature": "Bystřice nad Pernštejnem, kniha č. 15414: N 1725–1754, O 1725–1768",
+ "parish": "Bystřice nad Pernštejnem",
+ "records": {
+  "N": "1725–1768",
+  "O": "1725–1768"
+ },
+ "points": [
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1728,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1734,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 384,
+   "type": "O",
+   "year": 1730,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 483,
+   "type": "O",
+   "year": 1753,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "14147",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/14147",
+ "signature": "Podivín, kniha č. 3200: Z 1886–1949",
+ "parish": "Podivín",
+ "records": {
+  "Z": "1886–1949"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1888,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1894,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1924,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1943,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

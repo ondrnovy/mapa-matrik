@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3075",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3075",
+ "signature": "Podivín, kniha č. 3191: O 1789–1839",
+ "parish": "Podivín",
+ "records": {
+  "O": "1789–1839"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1792,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1818,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1820,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1823,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1824,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1834,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1837,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

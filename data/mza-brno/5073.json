@@ -7,14 +7,57 @@
  "signature": "N fara Kyjov 1742–1764",
  "parish": "Kyjov",
  "records": {
-  "N": "1742–1764"
+  "N": "1729–1764",
+  "O": "1728–1754"
  },
  "points": [
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1729,
+   "months": "IV",
+   "by": "matriky-index"
+  },
   {
    "scan": 205,
    "type": "N",
    "year": 1754,
    "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 271,
+   "type": "O",
+   "year": 1728,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 281,
+   "type": "O",
+   "year": 1734,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 282,
+   "type": "O",
+   "year": 1735,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 307,
+   "type": "O",
+   "year": 1745,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 338,
+   "type": "O",
+   "year": 1754,
+   "months": "II",
    "by": "matriky-index"
   }
  ],

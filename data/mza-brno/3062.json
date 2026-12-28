@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3062",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3062",
+ "signature": "Podivín, kniha č. 3171: N 1706–1733, O 1706–1734, Z 1706–1734",
+ "parish": "Podivín",
+ "records": {
+  "N": "1706–1734",
+  "O": "1706–1734"
+ },
+ "points": [
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1716,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1722,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 222,
+   "type": "N",
+   "year": 1733,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 291,
+   "type": "O",
+   "year": 1730,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 301,
+   "type": "O",
+   "year": 1733,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

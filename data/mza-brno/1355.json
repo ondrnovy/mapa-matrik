@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1355",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1355",
+ "signature": "Ivanovice na Hané, kniha č. 12614: N 1710–1755, O 1709–1755, Z 1709–1755",
+ "parish": "Ivanovice na Hané",
+ "records": {
+  "N": "1709–1755",
+  "O": "1709–1755"
+ },
+ "points": [
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1729,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1742,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 192,
+   "type": "O",
+   "year": 1740,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

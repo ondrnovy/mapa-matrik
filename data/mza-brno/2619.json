@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2619",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2619",
+ "signature": "Topolany, kniha č. 13239: N 1784–1842, O 1784–1842, Z 1784–1844",
+ "parish": "Topolany",
+ "records": {
+  "N": "1784–1844",
+  "O": "1784–1844",
+  "Z": "1784–1844"
+ },
+ "points": [
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1836,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1802,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1816,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 143,
+   "type": "Z",
+   "year": 1808,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 169,
+   "type": "Z",
+   "year": 1836,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

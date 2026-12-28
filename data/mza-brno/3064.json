@@ -7,7 +7,8 @@
  "signature": "Podivín, kniha č. 3173: O 1734–1776, Z 1734–1776",
  "parish": "Podivín",
  "records": {
-  "O": "1734–1776"
+  "O": "1734–1776",
+  "Z": "1772"
  },
  "points": [
   {
@@ -46,10 +47,24 @@
    "by": "matriky-index"
   },
   {
+   "scan": 96,
+   "type": "O",
+   "year": 1772,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
    "scan": 109,
    "type": "O",
    "year": 1774,
    "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 316,
+   "type": "Z",
+   "year": 1772,
+   "months": "IX",
    "by": "matriky-index"
   }
  ],

@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9180",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9180",
+ "signature": "Těšnovice, kniha č. 8446: Z 1784–1871",
+ "parish": "Těšnovice",
+ "records": {
+  "Z": "1784–1871"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1797,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1820,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1826,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1840,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1866,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

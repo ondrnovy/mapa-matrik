@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4705",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4705",
+ "signature": "Bystřice nad Pernštejnem, kniha č. 15413: N 1700–1724, O 1700–1724",
+ "parish": "Bystřice nad Pernštejnem",
+ "records": {
+  "N": "1700–1724",
+  "O": "1700–1724"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1700,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1707,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 288,
+   "type": "O",
+   "year": 1706,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

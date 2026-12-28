@@ -7,7 +7,8 @@
  "signature": "N/O/Z fara Dědice 1671–1718",
  "parish": "Dědice",
  "records": {
-  "N": "1671–1718"
+  "N": "1671–1718",
+  "O": "1716"
  },
  "points": [
   {
@@ -22,6 +23,13 @@
    "type": "N",
    "year": 1718,
    "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 174,
+   "type": "O",
+   "year": 1716,
+   "months": "XI",
    "by": "matriky-index"
   }
  ],

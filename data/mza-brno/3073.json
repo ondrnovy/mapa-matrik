@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3073",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3073",
+ "signature": "Podivín, kniha č. 3187: O 1784–1862",
+ "parish": "Podivín",
+ "records": {
+  "O": "1784–1862"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1785,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1788,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1808,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3076",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3076",
+ "signature": "Podivín, kniha č. 3192: O 1840–1904",
+ "parish": "Podivín",
+ "records": {
+  "O": "1840–1904"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1840,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1843,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1844,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1853,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1855,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1856,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4733",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4733",
+ "signature": "Tlumačov, kniha č. 4765: O 1755–1785",
+ "parish": "Tlumačov",
+ "records": {
+  "O": "1755–1785"
+ },
+ "points": [
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1759,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1760,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1764,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1767,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1768,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1769,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

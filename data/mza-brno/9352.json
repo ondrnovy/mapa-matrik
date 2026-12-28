@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9352",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9352",
+ "signature": "N 1790–1860, O 1790–1855, Z 1790–1881, kniha č. 11215, původce Babice",
+ "parish": "Babice",
+ "records": {
+  "N": "1790–1881",
+  "O": "1790–1881"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1811,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1834,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1793,
+   "year_to": 1794,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1815,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}
