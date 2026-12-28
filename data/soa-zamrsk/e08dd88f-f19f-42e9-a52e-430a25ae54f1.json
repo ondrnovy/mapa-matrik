@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e08dd88f-f19f-42e9-a52e-430a25ae54f1",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e08dd88f-f19f-42e9-a52e-430a25ae54f1",
+ "signature": "49A-3591",
+ "parish": "Sendražice",
+ "records": {
+  "Z": "1787–1872"
+ },
+ "points": [
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1809,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

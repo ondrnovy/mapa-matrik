@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "23baf08c-5869-42ce-a2c6-b30eb2ab7a14",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/23baf08c-5869-42ce-a2c6-b30eb2ab7a14",
+ "signature": "2282",
+ "parish": "Vysoké Mýto",
+ "records": {
+  "N": "1792–1798"
+ },
+ "points": [
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1795,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

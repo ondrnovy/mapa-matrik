@@ -7,9 +7,16 @@
  "signature": "Sbírka matrik Východočeského kraje",
  "parish": "Sbírka matrik Východočeského kraje",
  "records": {
-  "O": "1814"
+  "O": "1803–1814"
  },
  "points": [
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1803,
+   "months": "XI",
+   "by": "matriky-index"
+  },
   {
    "scan": 13,
    "type": "O",
@@ -21,6 +28,10 @@
   {
    "by": "schranka",
    "date": "2026-12-26"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
   }
  ],
  "scans": 269

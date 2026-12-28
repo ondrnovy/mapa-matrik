@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "cb201272-f1ab-4355-b9b2-e7bc3e33fd09",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/cb201272-f1ab-4355-b9b2-e7bc3e33fd09",
+ "signature": "O2-2364",
+ "parish": "Moravský Karlov",
+ "records": {
+  "Z": "1806–1833"
+ },
+ "points": [
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1812,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

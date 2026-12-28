@@ -12,6 +12,13 @@
  "scans": 105,
  "points": [
   {
+   "scan": 38,
+   "type": "O",
+   "year": 1776,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
    "scan": 59,
    "type": "O",
    "year": 1779,
@@ -39,6 +46,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-26"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
   }
  ]
 }

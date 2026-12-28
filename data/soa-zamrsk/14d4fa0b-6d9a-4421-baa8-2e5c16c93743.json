@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "14d4fa0b-6d9a-4421-baa8-2e5c16c93743",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/14d4fa0b-6d9a-4421-baa8-2e5c16c93743",
+ "signature": "2315",
+ "parish": "Zámrsk",
+ "records": {
+  "Z": "1784–1810"
+ },
+ "points": [
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1793,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

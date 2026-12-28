@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "f6257136-c296-4301-bcc7-da060dec32d0",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/f6257136-c296-4301-bcc7-da060dec32d0",
+ "signature": "5206",
+ "parish": "Semily",
+ "records": {
+  "Z": "1819–1836"
+ },
+ "points": [
+  {
+   "scan": 163,
+   "type": "Z",
+   "year": 1826,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

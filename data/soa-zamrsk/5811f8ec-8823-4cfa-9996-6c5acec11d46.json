@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "5811f8ec-8823-4cfa-9996-6c5acec11d46",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5811f8ec-8823-4cfa-9996-6c5acec11d46",
+ "signature": "412",
+ "parish": "Býšť",
+ "records": {
+  "Z": "1839–1869"
+ },
+ "points": [
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1868,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

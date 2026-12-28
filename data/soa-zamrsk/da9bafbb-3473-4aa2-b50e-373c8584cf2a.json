@@ -7,7 +7,7 @@
  "signature": "Sbírka matrik Východočeského kraje",
  "parish": "Sbírka matrik Východočeského kraje",
  "records": {
-  "N": "1737–1759",
+  "N": "1737–1760",
   "O": "1740–1759"
  },
  "points": [
@@ -42,6 +42,13 @@
    "by": "schranka"
   },
   {
+   "scan": 144,
+   "type": "N",
+   "year": 1760,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
    "scan": 168,
    "type": "O",
    "year": 1740,
@@ -64,6 +71,10 @@
   {
    "by": "schranka",
    "date": "2026-12-23"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
   }
  ],
  "scans": 318

@@ -260,16 +260,16 @@
   {
    "scan": 65,
    "type": "N",
-   "year": 1696,
-   "page": "129",
-   "note": "začátek roku",
+   "year": 1695,
+   "page": "126–127",
    "by": "ondrnovy"
   },
   {
    "scan": 65,
    "type": "N",
-   "year": 1695,
-   "page": "126–127",
+   "year": 1696,
+   "page": "129",
+   "note": "začátek roku",
    "by": "ondrnovy"
   },
   {
@@ -409,20 +409,20 @@
   {
    "scan": 93,
    "type": "N",
-   "year": 1701,
-   "months": "I",
-   "page": "182–183",
-   "note": "začátek roku",
-   "by": "ondrnovy"
-  },
-  {
-   "scan": 93,
-   "type": "N",
    "year": 1700,
    "year_to": 1701,
    "months": "XII-III",
    "page": "182–183",
    "note": "„Anno 1701“ vlevo uprostřed",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1701,
+   "months": "I",
+   "page": "182–183",
+   "note": "začátek roku",
    "by": "ondrnovy"
   },
   {
@@ -480,17 +480,17 @@
   {
    "scan": 112,
    "type": "Z",
-   "year": 1686,
-   "note": "Z 1686–87, str. 220–223",
+   "year": 1685,
+   "year_to": 1686,
+   "page": "220–221",
+   "note": "Z XII 1685 – VI 1686; str. 220 nadpis Anno 1686",
    "by": "ondrnovy"
   },
   {
    "scan": 112,
    "type": "Z",
-   "year": 1685,
-   "year_to": 1686,
-   "page": "220–221",
-   "note": "Z XII 1685 – VI 1686; str. 220 nadpis Anno 1686",
+   "year": 1686,
+   "note": "Z 1686–87, str. 220–223",
    "by": "ondrnovy"
   },
   {
@@ -585,15 +585,15 @@
   {
    "scan": 127,
    "type": "O",
-   "year": 1689,
-   "note": "Anno 1689 – sňatky 1689 (vpravo)",
+   "year": 1688,
+   "page": "260–261",
    "by": "ondrnovy"
   },
   {
    "scan": 127,
    "type": "O",
-   "year": 1688,
-   "page": "260–261",
+   "year": 1689,
+   "note": "Anno 1689 – sňatky 1689 (vpravo)",
    "by": "ondrnovy"
   },
   {
@@ -606,17 +606,17 @@
   {
    "scan": 129,
    "type": "O",
-   "year": 1691,
-   "note": "str. 265, začátek sňatků 1691",
+   "year": 1690,
+   "year_to": 1691,
+   "page": "264–265",
+   "note": "O I 1690 – I 1691, čistý opis; str. 265 nadpis Letha 1691",
    "by": "ondrnovy"
   },
   {
    "scan": 129,
    "type": "O",
-   "year": 1690,
-   "year_to": 1691,
-   "page": "264–265",
-   "note": "O I 1690 – I 1691, čistý opis; str. 265 nadpis Letha 1691",
+   "year": 1691,
+   "note": "str. 265, začátek sňatků 1691",
    "by": "ondrnovy"
   },
   {
@@ -692,6 +692,10 @@
   {
    "by": "ondrnovy",
    "date": "2026-12-27"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
   }
  ]
 }

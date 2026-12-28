@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "8e25d3ae-5b36-4ae9-9c9c-af551ac7a04f",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/8e25d3ae-5b36-4ae9-9c9c-af551ac7a04f",
+ "signature": "4903",
+ "parish": "Horní Štěpanice",
+ "records": {
+  "N": "1818–1859"
+ },
+ "points": [
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1842,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

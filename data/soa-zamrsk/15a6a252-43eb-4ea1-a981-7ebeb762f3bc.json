@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "15a6a252-43eb-4ea1-a981-7ebeb762f3bc",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/15a6a252-43eb-4ea1-a981-7ebeb762f3bc",
+ "signature": "4939",
+ "parish": "Křížlice",
+ "records": {
+  "N": "1826–1853"
+ },
+ "points": [
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1838,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

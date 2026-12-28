@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "2a5c01a4-8722-4a54-89bf-5275b784f925",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/2a5c01a4-8722-4a54-89bf-5275b784f925",
+ "signature": "5205",
+ "parish": "Semily",
+ "records": {
+  "Z": "1794–1818"
+ },
+ "points": [
+  {
+   "scan": 158,
+   "type": "Z",
+   "year": 1795,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

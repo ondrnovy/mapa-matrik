@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "71b9738c-ed13-4746-972b-32b736a6f5f7",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/71b9738c-ed13-4746-972b-32b736a6f5f7",
+ "signature": "2266",
+ "parish": "Vraclav",
+ "records": {
+  "N": "1768–1784"
+ },
+ "points": [
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1780,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

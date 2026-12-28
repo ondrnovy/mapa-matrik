@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "6519a802-9400-4ace-a450-43b18a42f57a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/6519a802-9400-4ace-a450-43b18a42f57a",
+ "signature": "2738",
+ "parish": "Vysoké Mýto",
+ "records": {
+  "O": "1892–1911"
+ },
+ "points": [
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1898,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

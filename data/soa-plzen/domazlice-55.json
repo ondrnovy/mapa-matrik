@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "domazlice-55",
+ "url": "https://www.portafontium.eu/register/soap-pn/domazlice-55",
+ "signature": "Domažlice 55, Matrika zemřelých",
+ "parish": "Domažlice",
+ "records": {
+  "Z": "1864–1874"
+ },
+ "points": [
+  {
+   "scan": 202,
+   "type": "Z",
+   "year": 1870,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

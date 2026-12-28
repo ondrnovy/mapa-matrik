@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "8894c4da-30f5-4cbf-bde0-f16353b8eec0",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/8894c4da-30f5-4cbf-bde0-f16353b8eec0",
+ "signature": "327",
+ "parish": "Skuteč",
+ "records": {
+  "Z": "1830–1844"
+ },
+ "points": [
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1835,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

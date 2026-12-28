@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "d2a1552f-87c9-4e71-8251-0ee58c2c67e8",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d2a1552f-87c9-4e71-8251-0ee58c2c67e8",
+ "signature": "111-2",
+ "parish": "Rybná nad",
+ "records": {
+  "N": "1811–1840"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1821,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}
