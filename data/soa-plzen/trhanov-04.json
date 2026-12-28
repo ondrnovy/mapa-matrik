@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "trhanov-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/trhanov-04",
+ "signature": "Trhanov 04",
+ "parish": "Trhanov",
+ "records": {
+  "N": "1809–1854"
+ },
+ "places": [
+  "Újezd"
+ ],
+ "place_codes": {
+  "Újezd": 173622
+ },
+ "points": [
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1815,
+   "months": "II–V",
+   "page": "10",
+   "place": "Újezd",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1816,
+   "months": "V–XII",
+   "page": "13",
+   "place": "Újezd",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1817,
+   "months": "VI–VIII",
+   "page": "16",
+   "place": "Újezd",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-28"
+  }
+ ]
+}

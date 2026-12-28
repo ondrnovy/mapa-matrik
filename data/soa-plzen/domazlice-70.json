@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "domazlice-70",
+ "url": "https://www.portafontium.eu/register/soap-pn/domazlice-70",
+ "signature": "Domažlice 70",
+ "parish": "Domažlice",
+ "records": {
+  "iN": "1828–1869"
+ },
+ "places": [
+  "Domažlice"
+ ],
+ "points": [
+  {
+   "scan": 10,
+   "type": "iN",
+   "letters": "N–O",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 11,
+   "type": "iN",
+   "letters": "O–P",
+   "year": 1828,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 12,
+   "type": "iN",
+   "letters": "P",
+   "year": 1828,
+   "year_to": 1834,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 14,
+   "type": "iN",
+   "letters": "P",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 16,
+   "type": "iN",
+   "letters": "P",
+   "year": 1847,
+   "year_to": 1865,
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-28"
+  }
+ ]
+}

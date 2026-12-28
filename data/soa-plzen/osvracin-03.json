@@ -1,0 +1,89 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "osvracin-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/osvracin-03",
+ "signature": "Osvračín 03",
+ "parish": "Osvračín",
+ "records": {
+  "Z": "1784–1853",
+  "iZ": "1784–1853"
+ },
+ "places": [
+  "Osvračín",
+  "Mimov",
+  "Močerady"
+ ],
+ "place_codes": {
+  "Osvračín": 116394,
+  "Mimov": 116386,
+  "Močerady": 97675
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1785,
+   "page": "3",
+   "place": "Osvračín",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1795,
+   "year_to": 1796,
+   "page": "19",
+   "place": "Osvračín",
+   "note": "snímek = strana + 1",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1799,
+   "months": "XI–XII",
+   "page": "24",
+   "place": "Osvračín",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1801,
+   "year_to": 1802,
+   "page": "28",
+   "place": "Osvračín",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 100,
+   "type": "iZ",
+   "note": "Sectio I (Mimov?) 1784–1785, od dolní části vpravo Sectio II Pagus Wostratschin 1785–1806",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 102,
+   "type": "iZ",
+   "letters": "K L M",
+   "place": "Osvračín",
+   "year": 1785,
+   "year_to": 1806,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 107,
+   "type": "iZ",
+   "note": "Sectio IV Pagus Mimov 1785–1828 od dolní části",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-28"
+  }
+ ]
+}

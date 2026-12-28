@@ -1,0 +1,512 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "trhanov-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/trhanov-06",
+ "signature": "Trhanov 06",
+ "parish": "Trhanov",
+ "records": {
+  "O": "1821–1871",
+  "Z": "1821–1887"
+ },
+ "places": [
+  "Újezd"
+ ],
+ "place_codes": {
+  "Újezd": 173622
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1833,
+   "year_to": 1834,
+   "page": "14",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1834,
+   "year_to": 1835,
+   "page": "15",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1835,
+   "months": "II–VII",
+   "page": "16",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1835,
+   "year_to": 1837,
+   "page": "17",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1837,
+   "year_to": 1838,
+   "page": "18",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1838,
+   "year_to": 1839,
+   "page": "19",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1839,
+   "year_to": 1840,
+   "page": "20",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1840,
+   "year_to": 1841,
+   "page": "21",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1841,
+   "year_to": 1842,
+   "page": "22",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "place": "Újezd",
+   "note": "konec oddílu O (1869–70)",
+   "year": 1870,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "place": "Újezd",
+   "note": "I 1821 – V 1822",
+   "year": 1821,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "place": "Újezd",
+   "note": "V 1822 – III 1823",
+   "year": 1822,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "place": "Újezd",
+   "note": "III–XII 1823",
+   "year": 1823,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "place": "Újezd",
+   "note": "I 1824 – II 1825",
+   "year": 1824,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "place": "Újezd",
+   "note": "III–X 1825",
+   "year": 1825,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "place": "Újezd",
+   "note": "XI 1825 – X 1826",
+   "year": 1825,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "place": "Újezd",
+   "note": "XII 1826 – V 1827",
+   "year": 1826,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "place": "Újezd",
+   "note": "I 1827 – III 1828",
+   "year": 1827,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "place": "Újezd",
+   "note": "IV–XI 1828",
+   "year": 1828,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "place": "Újezd",
+   "note": "XI–XII 1828, fol. 55",
+   "year": 1828,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "place": "Újezd",
+   "note": "I–V 1829",
+   "year": 1829,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "place": "Újezd",
+   "note": "III–X 1831, fol. 60",
+   "year": 1831,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "place": "Újezd",
+   "page": "fol. 70",
+   "year": 1835,
+   "note": "1835–IV 1836",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "place": "Újezd",
+   "page": "fol. 71",
+   "year": 1836,
+   "note": "IV 1836 – II 1837",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "place": "Újezd",
+   "page": "fol. 72",
+   "year": 1837,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "place": "Újezd",
+   "page": "fol. 73",
+   "year": 1838,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "place": "Újezd",
+   "page": "fol. 74",
+   "year": 1838,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "place": "Újezd",
+   "page": "fol. 78",
+   "year": 1840,
+   "note": "1840–1841",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "place": "Újezd",
+   "page": "fol. 79",
+   "year": 1840,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "place": "Újezd",
+   "page": "fol. 83",
+   "year": 1842,
+   "note": "1842–1843",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "place": "Újezd",
+   "page": "fol. 85",
+   "year": 1843,
+   "note": "1843–1845",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "place": "Újezd",
+   "page": "fol. 86",
+   "note": "prázdná strana",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "place": "Újezd",
+   "page": "fol. 89",
+   "year": 1845,
+   "note": "1845–1846",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "place": "Újezd",
+   "page": "fol. 91",
+   "year": 1847,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "place": "Újezd",
+   "page": "fol. 94",
+   "year": 1849,
+   "note": "1849–1850",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "place": "Újezd",
+   "page": "fol. 97",
+   "year": 1851,
+   "note": "XII 1851 – IV 1852",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "place": "Újezd",
+   "page": "fol. 98",
+   "year": 1852,
+   "note": "IV 1852 – VI 1853",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "place": "Újezd",
+   "page": "fol. 109",
+   "year": 1862,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "place": "Újezd",
+   "note": "II–VII 1867",
+   "year": 1867,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "place": "Újezd",
+   "page": "fol. 120",
+   "year": 1873,
+   "note": "1873–1874",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "place": "Újezd",
+   "note": "XI 1874 – X 1875",
+   "year": 1874,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 123,
+   "type": "Z",
+   "place": "Újezd",
+   "note": "XII 1875 – X 1876",
+   "year": 1876,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 124,
+   "type": "Z",
+   "place": "Újezd",
+   "page": "fol. 124",
+   "year": 1877,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "place": "Újezd",
+   "note": "X 1877 – V 1878",
+   "year": 1878,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "place": "Újezd",
+   "note": "V 1878 – I 1879",
+   "year": 1878,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "place": "Újezd",
+   "page": "fol. 127",
+   "year": 1879,
+   "note": "1879–I 1880",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 128,
+   "type": "Z",
+   "place": "Újezd",
+   "note": "V 1880 – II 1881",
+   "year": 1880,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 129,
+   "type": "Z",
+   "place": "Újezd",
+   "note": "II–XI 1881",
+   "year": 1881,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "place": "Újezd",
+   "note": "XI 1881 – III 1882",
+   "year": 1882,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 131,
+   "type": "Z",
+   "place": "Újezd",
+   "note": "III–IX 1882",
+   "year": 1882,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "place": "Újezd",
+   "page": "fol. 132",
+   "year": 1883,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 133,
+   "type": "Z",
+   "place": "Újezd",
+   "note": "VI 1883 – III 1884",
+   "year": 1884,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "place": "Újezd",
+   "note": "III–V 1884",
+   "year": 1884,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "place": "Újezd",
+   "note": "V–X 1884",
+   "year": 1884,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "place": "Újezd",
+   "page": "fol. 136",
+   "year": 1884,
+   "note": "1884–1886",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "place": "Újezd",
+   "note": "X 1884 – II 1885",
+   "year": 1885,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "place": "Újezd",
+   "note": "I–X 1886",
+   "year": 1886,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "place": "Újezd",
+   "page": "fol. 138",
+   "year": 1886,
+   "note": "1886–III 1887, konec Z",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "place": "Újezd",
+   "note": "X 1886 – IV 1887, konec svazku",
+   "year": 1887,
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-28"
+  }
+ ]
+}

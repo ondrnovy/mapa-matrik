@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "kolovec-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/kolovec-02",
+ "signature": "Koloveč 02",
+ "parish": "Koloveč",
+ "records": {
+  "N": "1701–1771"
+ },
+ "points": [
+  {
+   "scan": 209,
+   "type": "N",
+   "year": 1741,
+   "months": "VI–VIII",
+   "page": "fol. 205v–206",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 210,
+   "type": "N",
+   "year": 1741,
+   "months": "VIII",
+   "page": "fol. 206v",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 225,
+   "type": "N",
+   "year": 1743,
+   "months": "VIII–X",
+   "page": "fol. 221v–222r",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 226,
+   "type": "N",
+   "year": 1743,
+   "months": "X–XI",
+   "page": "fol. 222v",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 231,
+   "type": "N",
+   "year": 1744,
+   "months": "VII–VIII",
+   "page": "fol. 227v–228r",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 400,
+   "type": "N",
+   "year": 1767,
+   "months": "VII–VIII",
+   "page": "fol. 396v–397",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 401,
+   "type": "N",
+   "year": 1767,
+   "months": "VIII–XI",
+   "page": "fol. 397v–398",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 402,
+   "type": "N",
+   "year": 1767,
+   "months": "XI–XII",
+   "page": "fol. 398v–399",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "trhanov-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/trhanov-02",
+ "signature": "Trhanov 02",
+ "parish": "Trhanov",
+ "records": {
+  "O": "1787–1820",
+  "Z": "1787–1820"
+ },
+ "places": [
+  "Chodov",
+  "Pec",
+  "Trhanov",
+  "Újezd"
+ ],
+ "place_codes": {
+  "Chodov": 52132,
+  "Pec": 118621,
+  "Trhanov": 168068,
+  "Újezd": 173622
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1806,
+   "year_to": 1809,
+   "page": "24–25",
+   "place": "Újezd",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1810,
+   "year_to": 1813,
+   "page": "26",
+   "place": "Újezd",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1814,
+   "page": "27",
+   "place": "Újezd",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "place": "Újezd",
+   "year": 1800,
+   "note": "I–III 1800",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "place": "Újezd",
+   "year": 1800,
+   "note": "III 1800 – III 1801",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "place": "Újezd",
+   "year": 1803,
+   "note": "I 1803 – IV 1804",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "place": "Újezd",
+   "year": 1806,
+   "note": "II 1806 – V 1807",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "place": "Újezd",
+   "year": 1811,
+   "note": "VIII 1811 – XII 1813, pag. 276–277",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "place": "Újezd",
+   "year": 1814,
+   "note": "II 1814 – I 1815, pag. 278–279",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "place": "Újezd",
+   "year": 1816,
+   "note": "III–X 1816, konec oddílu",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "place": "Chodov",
+   "note": "VIII 1804 – IV 1805",
+   "year": 1804,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 144,
+   "type": "Z",
+   "place": "Chodov",
+   "note": "VIII 1812 – V 1814",
+   "year": 1813,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 146,
+   "type": "Z",
+   "place": "Chodov",
+   "note": "XII 1816 – V 1817",
+   "year": 1817,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "place": "Chodov",
+   "note": "IV–V 1818, pag. 436–437",
+   "year": 1818,
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -242,6 +242,14 @@
    "by": "ochaloup"
   },
   {
+   "scan": 29,
+   "type": "iZ",
+   "year": 1719,
+   "year_to": 1742,
+   "letters": "C",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 40,
    "type": "iZ",
    "year": 1865,
@@ -292,6 +300,31 @@
    "letters": "K",
    "note": "vlevo",
    "by": "ochaloup"
+  },
+  {
+   "scan": 66,
+   "type": "iZ",
+   "letters": "F",
+   "year": 1708,
+   "year_to": 1724,
+   "note": "vpravo, začátek písmene",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 67,
+   "type": "iZ",
+   "letters": "F",
+   "year": 1725,
+   "year_to": 1759,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 68,
+   "type": "iZ",
+   "letters": "F",
+   "year": 1758,
+   "year_to": 1787,
+   "by": "ondrnovy"
   },
   {
    "scan": 70,
@@ -803,6 +836,14 @@
    "by": "ochaloup"
   },
   {
+   "scan": 158,
+   "type": "iZ",
+   "letters": "N",
+   "year": 1742,
+   "year_to": 1773,
+   "by": "ondrnovy"
+  },
+  {
    "scan": 159,
    "type": "iZ",
    "year": 1775,
@@ -1306,6 +1347,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-28"
   }
  ]
 }

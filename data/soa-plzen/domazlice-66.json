@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "domazlice-66",
+ "url": "https://www.portafontium.eu/register/soap-pn/domazlice-66",
+ "signature": "Domažlice 66",
+ "parish": "Domažlice",
+ "records": {
+  "iZ": "1771–1827"
+ },
+ "places": [
+  "Domažlice"
+ ],
+ "points": [
+  {
+   "scan": 50,
+   "type": "iZ",
+   "letters": "E",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 65,
+   "type": "iZ",
+   "letters": "F",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 150,
+   "type": "iZ",
+   "letters": "M",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 162,
+   "type": "iZ",
+   "letters": "O",
+   "note": "O začíná sn. 162 vpravo",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 164,
+   "type": "iZ",
+   "letters": "P",
+   "note": "P od sn. 164 vpravo",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 220,
+   "type": "iZ",
+   "letters": "S",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-28"
+  }
+ ]
+}

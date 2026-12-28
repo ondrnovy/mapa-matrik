@@ -11,18 +11,40 @@
  },
  "points": [
   {
+   "scan": 70,
+   "type": "O",
+   "year": 1707,
+   "year_to": 1784,
+   "letters": "L–P",
+   "note": "rejstřík",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 98,
    "type": "Z",
    "year": 1774,
    "months": "XII",
    "page": "fol. 178",
    "by": "jindraj"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1707,
+   "year_to": 1784,
+   "letters": "L–O",
+   "note": "rejstřík",
+   "by": "ondrnovy"
   }
  ],
  "sources": [
   {
    "by": "jindraj",
    "date": "2026-12-14"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-28"
   }
  ]
 }

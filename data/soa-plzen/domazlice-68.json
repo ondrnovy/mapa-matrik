@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "domazlice-68",
+ "url": "https://www.portafontium.eu/register/soap-pn/domazlice-68",
+ "signature": "Domažlice 68",
+ "parish": "Domažlice",
+ "records": {
+  "iZ": "1828–1890"
+ },
+ "places": [
+  "Domažlice"
+ ],
+ "points": [
+  {
+   "scan": 70,
+   "type": "iZ",
+   "place": "Domažlice",
+   "note": "rejstřík Z 1828–1890, K 1877–1880",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 89,
+   "type": "iZ",
+   "place": "Domažlice",
+   "note": "rejstřík Z 1828–1890, konec N",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 90,
+   "type": "iZ",
+   "letters": "O",
+   "year": 1828,
+   "year_to": 1867,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 90,
+   "type": "iZ",
+   "place": "Domažlice",
+   "note": "rejstřík Z 1828–1890, písmeno O",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 92,
+   "type": "iZ",
+   "place": "Domažlice",
+   "note": "rejstřík Z 1828–1890, písmeno P (1828–)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 100,
+   "type": "iZ",
+   "letters": "P",
+   "year": 1863,
+   "year_to": 1868,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 150,
+   "type": "iZ",
+   "letters": "V W",
+   "year": 1874,
+   "year_to": 1878,
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-28"
+  }
+ ]
+}

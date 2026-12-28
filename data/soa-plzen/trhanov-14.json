@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "trhanov-14",
+ "url": "https://www.portafontium.eu/register/soap-pn/trhanov-14",
+ "signature": "Trhanov 14",
+ "parish": "Trhanov",
+ "records": {
+  "N": "1808–1873"
+ },
+ "places": [
+  "Chodov"
+ ],
+ "place_codes": {
+  "Chodov": 52132
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1810,
+   "months": "V–IX",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1811,
+   "page": "6",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-28"
+  }
+ ]
+}

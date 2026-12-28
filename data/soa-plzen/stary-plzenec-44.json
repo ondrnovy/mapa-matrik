@@ -176,6 +176,14 @@
    "by": "ochaloup"
   },
   {
+   "scan": 30,
+   "type": "iN",
+   "year": 1715,
+   "year_to": 1738,
+   "letters": "C",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 31,
    "type": "iN",
    "letters": "C–Ch",
@@ -189,6 +197,14 @@
    "year_to": 1759,
    "letters": "C–Ch",
    "by": "ochaloup"
+  },
+  {
+   "scan": 31,
+   "type": "iN",
+   "year": 1738,
+   "year_to": 1759,
+   "letters": "C",
+   "by": "ondrnovy"
   },
   {
    "scan": 32,
@@ -359,6 +375,14 @@
    "year_to": 1780,
    "letters": "H",
    "by": "ochaloup"
+  },
+  {
+   "scan": 74,
+   "type": "iN",
+   "year": 1770,
+   "year_to": 1780,
+   "letters": "H",
+   "by": "ondrnovy"
   },
   {
    "scan": 75,
@@ -649,12 +673,28 @@
    "by": "ochaloup"
   },
   {
+   "scan": 137,
+   "type": "iN",
+   "year": 1708,
+   "year_to": 1719,
+   "letters": "M",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 138,
    "type": "iN",
    "year": 1719,
    "year_to": 1746,
    "letters": "M",
    "by": "ochaloup"
+  },
+  {
+   "scan": 138,
+   "type": "iN",
+   "year": 1719,
+   "year_to": 1731,
+   "letters": "M",
+   "by": "ondrnovy"
   },
   {
    "scan": 139,
@@ -1045,6 +1085,14 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 253,
+   "type": "iN",
+   "year": 1708,
+   "year_to": 1716,
+   "letters": "W",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 254,
    "type": "iN",
    "year": 1718,
@@ -1060,6 +1108,12 @@
    "year_to": 1754,
    "page": "238–239",
    "note": "rejstřík N, písmeno V/W",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 256,
+   "type": "iN",
+   "letters": "W",
    "by": "ondrnovy"
   },
   {
@@ -1140,6 +1194,10 @@
   {
    "by": "ondrnovy",
    "date": "2026-12-27"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-28"
   }
  ],
  "language": "čeština",

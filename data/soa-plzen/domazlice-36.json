@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "domazlice-36",
+ "url": "https://www.portafontium.eu/register/soap-pn/domazlice-36",
+ "signature": "Domažlice 36",
+ "parish": "Domažlice",
+ "records": {
+  "N": "1828–1837"
+ },
+ "places": [
+  "Domažlice"
+ ],
+ "points": [
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1836,
+   "months": "II–V",
+   "page": "43",
+   "place": "Domažlice – hořejší předměstí",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1836,
+   "months": "V–VIII",
+   "page": "44",
+   "place": "Domažlice – hořejší předměstí",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1837,
+   "months": "VIII–X",
+   "page": "52",
+   "place": "Domažlice – hořejší předměstí",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1837,
+   "months": "X–XI",
+   "page": "53",
+   "place": "Domažlice – hořejší předměstí",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-28"
+  }
+ ]
+}

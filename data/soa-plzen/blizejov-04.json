@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "blizejov-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/blizejov-04",
+ "signature": "Blížejov 04",
+ "parish": "Blížejov",
+ "records": {
+  "N": "1770–1781"
+ },
+ "places": [
+  "Blížejov",
+  "Osvračín",
+  "Mimov",
+  "Močerady",
+  "Nahošice",
+  "Malonice",
+  "Přívozec",
+  "Výrov",
+  "Chotiměř",
+  "Mrchojedy"
+ ],
+ "place_codes": {
+  "Blížejov": 5622,
+  "Osvračín": 116394,
+  "Mimov": 116386,
+  "Močerady": 97675,
+  "Nahošice": 94510,
+  "Malonice": 87866,
+  "Přívozec": 5657,
+  "Výrov": 94528,
+  "Chotiměř": 5649,
+  "Mrchojedy": 170089
+ },
+ "points": [
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1777,
+   "months": "VIII–XI",
+   "page": "31–32",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1778,
+   "months": "IV–VI",
+   "page": "35",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1778,
+   "months": "VII–X",
+   "page": "36",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1778,
+   "year_to": 1779,
+   "months": "X–I",
+   "page": "37",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1779,
+   "months": "I–VIII",
+   "page": "38",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1779,
+   "year_to": 1780,
+   "months": "VIII–I",
+   "page": "39",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1780,
+   "months": "II–IV",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1780,
+   "months": "IV–VII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1780,
+   "months": "VII–XI",
+   "page": "42",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-28"
+  }
+ ]
+}

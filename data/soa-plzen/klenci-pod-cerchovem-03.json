@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klenci-pod-cerchovem-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/klenci-pod-cerchovem-03",
+ "signature": "Klenčí pod Čerchovem 03",
+ "parish": "Klenčí pod Čerchovem",
+ "records": {
+  "N": "1773–1789"
+ },
+ "places": [
+  "Klenčí pod Čerchovem",
+  "Chodov",
+  "Újezd",
+  "Trhanov",
+  "Pec",
+  "Draženov",
+  "Postřekov"
+ ],
+ "place_codes": {
+  "Klenčí pod Čerchovem": 66061,
+  "Chodov": 52132,
+  "Újezd": 173622,
+  "Trhanov": 168068,
+  "Pec": 118621,
+  "Draženov": 32115,
+  "Postřekov": 126161
+ },
+ "points": [
+  {
+   "scan": 50,
+   "type": "N",
+   "note": "ohořelé, jen zbytky stran",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-28"
+  }
+ ]
+}

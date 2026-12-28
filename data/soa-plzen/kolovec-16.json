@@ -40,6 +40,110 @@
  ],
  "points": [
   {
+   "scan": 15,
+   "type": "iN",
+   "letters": "C",
+   "year": 1701,
+   "year_to": 1714,
+   "note": "začátek písmene C/Č; sloupce oddaní/pokřtění/zemřelí",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 16,
+   "type": "iN",
+   "letters": "C",
+   "year": 1714,
+   "year_to": 1727,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 34,
+   "type": "iN",
+   "letters": "H",
+   "year": 1701,
+   "year_to": 1713,
+   "note": "začátek písmene H; sloupce oddaní/pokřtění/zemřelí",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 35,
+   "type": "iN",
+   "letters": "H",
+   "year": 1712,
+   "year_to": 1726,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 36,
+   "type": "iN",
+   "letters": "H",
+   "year": 1733,
+   "year_to": 1736,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 37,
+   "type": "iN",
+   "letters": "H",
+   "year": 1737,
+   "year_to": 1743,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 38,
+   "type": "iN",
+   "letters": "H",
+   "year": 1743,
+   "year_to": 1746,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 39,
+   "type": "iN",
+   "letters": "H",
+   "year": 1749,
+   "year_to": 1756,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 40,
+   "type": "iN",
+   "letters": "H",
+   "year": 1756,
+   "year_to": 1764,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 41,
+   "type": "iN",
+   "letters": "H",
+   "year": 1764,
+   "year_to": 1772,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 46,
+   "type": "iN",
+   "letters": "K",
+   "year": 1701,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 60,
+   "type": "iN",
+   "letters": "L",
+   "year": 1701,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 72,
+   "type": "iN",
+   "letters": "O",
+   "year": 1730,
+   "year_to": 1782,
+   "by": "ondrnovy"
+  },
+  {
    "scan": 110,
    "letters": "W",
    "year": 1770,
@@ -66,6 +170,10 @@
   {
    "by": "BorgDogCZ",
    "date": "2026-12-24"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-28"
   }
  ]
 }

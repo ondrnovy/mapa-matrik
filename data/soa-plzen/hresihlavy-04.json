@@ -27,6 +27,24 @@
  "district": "Rokycany",
  "points": [
   {
+   "scan": 3,
+   "type": "O",
+   "year": 1788,
+   "year_to": 1792,
+   "page": "2",
+   "place": "Hřešihlavy",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1793,
+   "year_to": 1798,
+   "page": "3",
+   "place": "Hřešihlavy",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 5,
    "type": "O",
    "year": 1798,
@@ -88,6 +106,24 @@
    "year": 1807,
    "page": "22",
    "note": "ves podle pořadí v knize",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1825,
+   "year_to": 1827,
+   "page": "28",
+   "place": "Třímany",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1830,
+   "year_to": 1833,
+   "page": "30",
+   "place": "Třímany",
    "by": "ondrnovy"
   },
   {
@@ -237,6 +273,10 @@
   {
    "by": "ondrnovy",
    "date": "2026-12-27"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-28"
   }
  ],
  "notes": [

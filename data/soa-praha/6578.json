@@ -19,6 +19,14 @@
  "language": "latina, němčina",
  "points": [
   {
+   "scan": 4,
+   "type": "O",
+   "place": "Chrášťany",
+   "note": "1785–1787",
+   "year": 1785,
+   "by": "ondrnovy"
+  },
+  {
    "scan": 5,
    "type": "O",
    "year": 1789,
@@ -30,6 +38,14 @@
    "type": "O",
    "year": 1793,
    "months": "XI",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "place": "Chrášťany",
+   "note": "X 1792 – VI 1794",
+   "year": 1793,
    "by": "ondrnovy"
   },
   {
@@ -107,6 +123,10 @@
   {
    "by": "ondrnovy",
    "date": "2026-12-27"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-28"
   }
  ]
 }

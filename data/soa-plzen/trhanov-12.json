@@ -1,0 +1,78 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "trhanov-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/trhanov-12",
+ "signature": "Trhanov 12",
+ "parish": "Trhanov",
+ "records": {
+  "iN": "1790–1816"
+ },
+ "places": [
+  "Chodov",
+  "Pec",
+  "Trhanov",
+  "Újezd"
+ ],
+ "place_codes": {
+  "Chodov": 52132,
+  "Pec": 118621,
+  "Trhanov": 168068,
+  "Újezd": 173622
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "iN",
+   "letters": "O",
+   "page": "26–27",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 16,
+   "type": "iN",
+   "letters": "P",
+   "page": "28–29",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 17,
+   "type": "iN",
+   "letters": "S",
+   "year": 1801,
+   "year_to": 1816,
+   "page": "30",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 19,
+   "type": "iN",
+   "letters": "T",
+   "page": "34–35",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 22,
+   "type": "iN",
+   "letters": "W",
+   "year": 1790,
+   "year_to": 1801,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 23,
+   "type": "iN",
+   "letters": "W",
+   "year": 1803,
+   "year_to": 1816,
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -91,6 +91,12 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 20,
+   "type": "N",
+   "year": 1725,
+   "by": "ondrnovy"
+  },
+  {
    "scan": 25,
    "type": "N",
    "year": 1725,
@@ -99,10 +105,22 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 30,
+   "type": "N",
+   "year": 1726,
+   "by": "ondrnovy"
+  },
+  {
    "scan": 39,
    "type": "N",
    "page": "72–73",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1727,
+   "by": "ondrnovy"
   },
   {
    "scan": 41,
@@ -152,6 +170,12 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 60,
+   "type": "N",
+   "year": 1730,
+   "by": "ondrnovy"
+  },
+  {
    "scan": 65,
    "type": "N",
    "year": 1731,
@@ -163,6 +187,12 @@
    "type": "N",
    "page": "132–133",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1731,
+   "by": "ondrnovy"
   },
   {
    "scan": 71,
@@ -192,6 +222,12 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 80,
+   "type": "N",
+   "year": 1733,
+   "by": "ondrnovy"
+  },
+  {
    "scan": 84,
    "type": "N",
    "year": 1733,
@@ -207,6 +243,12 @@
    "year": 1734,
    "months": "II–V",
    "page": "166–167",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1735,
    "by": "ondrnovy"
   },
   {
@@ -471,6 +513,12 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 185,
+   "type": "O",
+   "year": 1725,
+   "by": "ondrnovy"
+  },
+  {
    "scan": 189,
    "type": "O",
    "year": 1728,
@@ -503,6 +551,24 @@
    "year": 1731,
    "months": "VII–X",
    "page": "28–29",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 195,
+   "type": "O",
+   "year": 1731,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 200,
+   "type": "O",
+   "year": 1735,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 205,
+   "type": "O",
+   "year": 1740,
    "by": "ondrnovy"
   },
   {
@@ -558,6 +624,22 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 216,
+   "type": "O",
+   "year": 1751,
+   "months": "11–11",
+   "page": "73",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 219,
+   "type": "O",
+   "year": 1753,
+   "year_to": 1754,
+   "months": "11–11",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 220,
    "type": "O",
    "year": 1755,
@@ -577,6 +659,13 @@
   {
    "scan": 221,
    "type": "O",
+   "year": 1756,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 221,
+   "type": "O",
    "year": 1755,
    "year_to": 1756,
    "months": "XI 1755 – X 1756",
@@ -584,13 +673,6 @@
    "place": "Kožlany",
    "note": "souhrn 1755: 16 sňatků",
    "by": "ondrnovy"
-  },
-  {
-   "scan": 221,
-   "type": "O",
-   "year": 1756,
-   "months": "IX",
-   "by": "matriky-index"
   },
   {
    "scan": 222,
@@ -1034,6 +1116,10 @@
   {
    "by": "ondrnovy",
    "date": "2026-12-27"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-28"
   }
  ]
 }

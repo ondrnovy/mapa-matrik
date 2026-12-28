@@ -42,6 +42,110 @@
  },
  "points": [
   {
+   "scan": 12,
+   "type": "N",
+   "year": 1736,
+   "months": "I–III",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1736,
+   "months": "III–V",
+   "page": "10",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1736,
+   "months": "VI–X",
+   "page": "11",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1736,
+   "year_to": 1737,
+   "page": "12",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1737,
+   "months": "III–IX",
+   "page": "13",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1737,
+   "months": "IX–XII",
+   "page": "14",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1737,
+   "year_to": 1738,
+   "months": "XII–IV",
+   "page": "15",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1738,
+   "months": "IV–VI",
+   "page": "16",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1738,
+   "months": "VI–X",
+   "page": "17",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1738,
+   "year_to": 1739,
+   "months": "X–II",
+   "page": "18",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1739,
+   "months": "II–V",
+   "page": "19",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1739,
+   "months": "V–IX",
+   "page": "20",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1739,
+   "months": "IX–XII",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 41,
    "type": "N",
    "year": 1744,
@@ -114,12 +218,49 @@
    "months": "XII–III",
    "page": "fol. 46",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 188,
+   "type": "O",
+   "year": 1767,
+   "year_to": 1768,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 189,
+   "type": "O",
+   "year": 1768,
+   "year_to": 1769,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 190,
+   "type": "O",
+   "year": 1769,
+   "year_to": 1770,
+   "note": "konec oddaných (Finis)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 193,
+   "type": "Z",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 205,
+   "type": "Z",
+   "year": 1740,
+   "by": "ondrnovy"
   }
  ],
  "sources": [
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-28"
   }
  ]
 }
