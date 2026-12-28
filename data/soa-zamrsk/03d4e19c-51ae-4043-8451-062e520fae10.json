@@ -7,7 +7,8 @@
  "signature": "1261",
  "parish": "Dolní Újezd",
  "records": {
-  "iN": "1653–1806"
+  "iN": "1653–1806",
+  "N": "1696–1718"
  },
  "points": [
   {
@@ -25,12 +26,30 @@
    "year_to": 1769,
    "letters": "H J",
    "by": "vmachek"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1696,
+   "year_to": 1705,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 151,
+   "type": "N",
+   "year": 1711,
+   "year_to": 1718,
+   "by": "pe-pan"
   }
  ],
  "sources": [
   {
    "by": "vmachek",
    "date": "2026-12-23"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
   }
  ]
 }

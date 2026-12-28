@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "kolinec-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/kolinec-02",
+ "signature": "Kolinec 02",
+ "parish": "Kolinec",
+ "records": {
+  "N": "1702–1732",
+  "O": "1702–1732"
+ },
+ "points": [
+  {
+   "scan": 81,
+   "type": "O",
+   "year": 1703,
+   "months": "VIII–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1704,
+   "year_to": 1705,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1705,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1705,
+   "year_to": 1707,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1708,
+   "months": "I–VII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}
