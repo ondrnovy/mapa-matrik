@@ -14,7 +14,8 @@
   "Vysoké Mýto-Město": 411493
  },
  "records": {
-  "iN": "1700–1832"
+  "iN": "1700–1832",
+  "N": "1723–1740"
  },
  "scans": 345,
  "language": "čeština",
@@ -25,6 +26,20 @@
    "year": 1753,
    "letters": "H",
    "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 238,
+   "type": "N",
+   "year": 1723,
+   "year_to": 1731,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 239,
+   "type": "N",
+   "year": 1731,
+   "year_to": 1740,
+   "by": "pe-pan"
   },
   {
    "scan": 240,
@@ -55,6 +70,10 @@
   {
    "by": "agentperi1492-cell",
    "date": "2026-12-13"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
   }
  ]
 }
