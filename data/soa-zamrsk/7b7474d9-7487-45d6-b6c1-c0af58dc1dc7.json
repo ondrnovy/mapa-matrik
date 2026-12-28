@@ -7,7 +7,8 @@
  "signature": "Sbírka matrik Východočeského kraje",
  "parish": "Sbírka matrik Východočeského kraje",
  "records": {
-  "O": "1789–1810"
+  "O": "1789–1810",
+  "N": "1785–1795"
  },
  "points": [
   {
@@ -17,9 +18,45 @@
    "by": "schranka"
   },
   {
+   "scan": 9,
+   "type": "O",
+   "year": 1797,
+   "by": "schranka"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1798,
+   "by": "schranka"
+  },
+  {
    "scan": 13,
    "type": "O",
    "year": 1810,
+   "by": "schranka"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1785,
+   "by": "schranka"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1787,
+   "by": "schranka"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1792,
+   "by": "schranka"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1795,
    "by": "schranka"
   }
  ],
@@ -31,6 +68,10 @@
   {
    "by": "schranka",
    "date": "2026-12-26"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-28"
   }
  ],
  "scans": 76

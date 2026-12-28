@@ -7,7 +7,9 @@
  "signature": "53-6",
  "parish": "Hronov",
  "records": {
-  "N": "1742–1780"
+  "N": "1742–1780",
+  "O": "1752–1754",
+  "Z": "1756–1758"
  },
  "scans": 60,
  "points": [
@@ -17,12 +19,52 @@
    "year": 1755,
    "months": "III",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1757,
+   "by": "schranka"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1759,
+   "by": "schranka"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1752,
+   "by": "schranka"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1754,
+   "by": "schranka"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1756,
+   "by": "schranka"
+  },
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1758,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-28"
   }
  ]
 }
