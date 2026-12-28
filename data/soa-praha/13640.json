@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13640",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13640",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/13640/{scan}",
+ "signature": "Višňová 08",
+ "parish": "Višňová",
+ "district": "Příbram",
+ "records": {
+  "N": "1788–1799",
+  "O": "1785–1821"
+ },
+ "places": [
+  "Drásov",
+  "Rybníky"
+ ],
+ "place_codes": {
+  "Drásov": 32077,
+  "Rybníky": 144011
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1812,
+   "months": "V",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1816,
+   "months": "XI",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1821,
+   "months": "II",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-28"
+  }
+ ]
+}

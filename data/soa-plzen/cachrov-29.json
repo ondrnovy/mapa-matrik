@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "cachrov-29",
+ "url": "https://www.portafontium.eu/register/soap-pn/cachrov-29",
+ "signature": "Čachrov 29",
+ "parish": "Čachrov",
+ "district": "Klatovy",
+ "records": {
+  "N": "1702–1770"
+ },
+ "places": [
+  "Jesení",
+  "Němčice"
+ ],
+ "place_codes": {
+  "Jesení": 18244,
+  "Němčice": 102989
+ },
+ "points": [
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1715,
+   "months": "VIII",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1716,
+   "months": "IX",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1718,
+   "months": "I",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1719,
+   "months": "III",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1722,
+   "months": "III",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1729,
+   "months": "XI",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-28"
+  }
+ ]
+}

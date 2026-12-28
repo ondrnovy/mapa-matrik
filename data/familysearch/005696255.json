@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005696255",
+ "url": "https://www.familysearch.org/search/film/005696255",
+ "signature": "FamilySearch DGS 005696255 (Stachy 10)",
+ "parish": "Stachy",
+ "district": "Prachatice",
+ "records": {
+  "O": "1814–1865"
+ },
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (originál SOA Třeboň)."
+ ],
+ "places": [
+  "Stachy"
+ ],
+ "place_codes": {
+  "Stachy": 153389
+ },
+ "points": [
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1830,
+   "months": "V",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-28"
+  }
+ ]
+}

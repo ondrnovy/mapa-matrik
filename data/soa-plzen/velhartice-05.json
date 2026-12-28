@@ -15,6 +15,13 @@
  "order": "chronological",
  "points": [
   {
+   "scan": 16,
+   "type": "N",
+   "year": 1693,
+   "months": "XII",
+   "by": "xrojar-byte"
+  },
+  {
    "scan": 27,
    "type": "N",
    "year": 1695,
@@ -687,6 +694,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-28"
   }
  ]
 }

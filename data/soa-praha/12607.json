@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12607",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12607",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/12607/{scan}",
+ "signature": "Stříbrná Skalice 03",
+ "parish": "Stříbrná Skalice",
+ "district": "Praha-východ",
+ "records": {
+  "N": "1778–1785",
+  "O": "1778–1785",
+  "Z": "1778–1785"
+ },
+ "places": [
+  "Stříbrná Skalice"
+ ],
+ "place_codes": {
+  "Stříbrná Skalice": 157694
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1779,
+   "months": "XI",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "strazov-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/strazov-02",
+ "signature": "Strážov 02",
+ "parish": "Strážov",
+ "district": "Klatovy",
+ "records": {
+  "N": "1671–1706",
+  "O": "1671–1706",
+  "Z": "1671–1706"
+ },
+ "points": [
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1681,
+   "months": "III",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1685,
+   "months": "VIII",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1690,
+   "months": "IX",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1697,
+   "months": "IX",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1699,
+   "months": "VI",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1701,
+   "months": "I",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1702,
+   "months": "III",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1703,
+   "months": "XII",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1705,
+   "months": "V",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 159,
+   "type": "O",
+   "year": 1691,
+   "months": "I",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 175,
+   "type": "O",
+   "year": 1704,
+   "months": "II",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 176,
+   "type": "O",
+   "year": 1704,
+   "months": "X",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-28"
+  }
+ ]
+}

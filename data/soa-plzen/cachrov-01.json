@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "cachrov-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/cachrov-01",
+ "signature": "Čachrov 01",
+ "parish": "Čachrov",
+ "district": "Klatovy",
+ "records": {
+  "O": "1720–1784",
+  "Z": "1720–1784"
+ },
+ "places": [
+  "Mladotice",
+  "Němčice",
+  "Čachrov"
+ ],
+ "place_codes": {
+  "Mladotice": 182711,
+  "Němčice": 102989,
+  "Čachrov": 18228
+ },
+ "points": [
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1751,
+   "months": "II",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1765,
+   "months": "IV",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1765,
+   "months": "I",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1765,
+   "months": "IV",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1765,
+   "months": "VI",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-28"
+  }
+ ]
+}

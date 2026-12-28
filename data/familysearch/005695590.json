@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005695590",
+ "url": "https://www.familysearch.org/search/film/005695590",
+ "signature": "FamilySearch DGS 005695590 (Milevsko 32)",
+ "parish": "Milevsko",
+ "district": "Písek",
+ "records": {
+  "Z": "1814–1832"
+ },
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (originál SOA Třeboň)."
+ ],
+ "places": [
+  "Zbelítov"
+ ],
+ "place_codes": {
+  "Zbelítov": 191388
+ },
+ "points": [
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1830,
+   "months": "V",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-28"
+  }
+ ]
+}

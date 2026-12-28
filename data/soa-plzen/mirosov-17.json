@@ -11,11 +11,32 @@
  },
  "points": [
   {
+   "scan": 9,
+   "type": "Z",
+   "year": 1814,
+   "months": "XI",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1815,
+   "months": "V",
+   "by": "xrojar-byte"
+  },
+  {
    "scan": 17,
    "type": "Z",
    "year": 1821,
    "months": "XI",
    "by": "pe-pan"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1822,
+   "months": "X",
+   "by": "xrojar-byte"
   },
   {
    "scan": 85,
@@ -170,6 +191,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-28"
   }
  ],
  "notes": [
@@ -185,5 +210,10 @@
   "Myť",
   "Veselá"
  ],
+ "place_codes": {
+  "Nová Huť": 47317,
+  "Myť": 95435,
+  "Veselá": 180521
+ },
  "scans": 131
 }

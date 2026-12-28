@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "petrovice-08",
+ "url": "https://www.portafontium.eu/register/soap-pn/petrovice-08",
+ "signature": "Petrovice 08",
+ "parish": "Petrovice u Sušice",
+ "district": "Klatovy",
+ "records": {
+  "Z": "1853–1880"
+ },
+ "places": [
+  "Vojtice"
+ ],
+ "points": [
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1879,
+   "months": "IX",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-28"
+  }
+ ]
+}

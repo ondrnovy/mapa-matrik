@@ -1,0 +1,87 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "desenice-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/desenice-01",
+ "signature": "Dešenice 01",
+ "parish": "Dešenice",
+ "district": "Klatovy",
+ "records": {
+  "N": "1681–1714",
+  "O": "1681–1714",
+  "Z": "1681–1714"
+ },
+ "places": [
+  "Hamry",
+  "Hojsova Stráž"
+ ],
+ "place_codes": {
+  "Hamry": 192732,
+  "Hojsova Stráž": 40720
+ },
+ "points": [
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1703,
+   "months": "VIII",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1705,
+   "months": "X",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 187,
+   "type": "N",
+   "year": 1708,
+   "months": "II",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 199,
+   "type": "N",
+   "year": 1710,
+   "months": "III",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 214,
+   "type": "N",
+   "year": 1712,
+   "months": "X",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 237,
+   "type": "O",
+   "year": 1700,
+   "months": "VI",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 240,
+   "type": "O",
+   "year": 1702,
+   "months": "VI",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 250,
+   "type": "O",
+   "year": 1710,
+   "months": "VI",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-28"
+  }
+ ]
+}

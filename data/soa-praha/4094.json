@@ -37,6 +37,22 @@
    "year": 1816,
    "months": "XI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 323,
+   "type": "O",
+   "year": 1787,
+   "months": "X",
+   "place": "Vaječník",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 323,
+   "type": "O",
+   "year": 1816,
+   "months": "XI",
+   "place": "Vaječník",
+   "by": "xrojar-byte"
   }
  ],
  "sources": [
@@ -47,6 +63,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-28"
   }
  ]
 }

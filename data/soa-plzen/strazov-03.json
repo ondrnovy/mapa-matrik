@@ -11,17 +11,63 @@
  },
  "points": [
   {
+   "scan": 26,
+   "type": "N",
+   "year": 1710,
+   "months": "X",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1715,
+   "months": "XII",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 188,
+   "type": "N",
+   "year": 1734,
+   "months": "V",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 196,
+   "type": "N",
+   "year": 1735,
+   "months": "V",
+   "by": "xrojar-byte"
+  },
+  {
    "scan": 257,
    "type": "N",
    "year": 1744,
    "months": "VII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 295,
+   "type": "O",
+   "year": 1714,
+   "months": "XI",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 328,
+   "type": "O",
+   "year": 1729,
+   "months": "IX",
+   "by": "xrojar-byte"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-28"
   }
  ],
  "notes": [

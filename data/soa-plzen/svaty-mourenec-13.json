@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "svaty-mourenec-13",
+ "url": "https://www.portafontium.eu/register/soap-pn/svaty-mourenec-13",
+ "signature": "Svatý Mouřenec 13",
+ "parish": "Svatý Mouřenec",
+ "district": "Klatovy",
+ "records": {
+  "N": "1687–1725",
+  "O": "1687–1725",
+  "Z": "1687–1725"
+ },
+ "places": [
+  "Zhůří"
+ ],
+ "place_codes": {
+  "Zhůří": 140121
+ },
+ "points": [
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1692,
+   "months": "VI",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1708,
+   "months": "IV",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1708,
+   "months": "VII",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1709,
+   "months": "X",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1710,
+   "months": "XI",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 202,
+   "type": "O",
+   "year": 1699,
+   "months": "III",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-28"
+  }
+ ]
+}

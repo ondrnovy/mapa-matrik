@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "cachrov-28",
+ "url": "https://www.portafontium.eu/register/soap-pn/cachrov-28",
+ "signature": "Čachrov 28",
+ "parish": "Čachrov",
+ "district": "Klatovy",
+ "records": {
+  "N": "1677–1729",
+  "O": "1677–1729"
+ },
+ "points": [
+  {
+   "scan": 159,
+   "type": "O",
+   "year": 1708,
+   "months": "VI",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-28"
+  }
+ ]
+}

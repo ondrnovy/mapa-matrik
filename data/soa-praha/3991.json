@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3991",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3991",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/3991/{scan}",
+ "signature": "Bohutín 01",
+ "parish": "Bohutín",
+ "district": "Příbram",
+ "records": {
+  "N": "1784–1831"
+ },
+ "places": [
+  "Vysoká Pec"
+ ],
+ "place_codes": {
+  "Vysoká Pec": 6700
+ },
+ "points": [
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1815,
+   "months": "XII",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1818,
+   "months": "VIII",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1821,
+   "months": "IV",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-28"
+  }
+ ]
+}

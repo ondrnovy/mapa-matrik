@@ -21,10 +21,24 @@
  ],
  "points": [
   {
+   "scan": 10,
+   "type": "N",
+   "year": 1831,
+   "months": "IX",
+   "by": "xrojar-byte"
+  },
+  {
    "scan": 12,
    "type": "N",
    "year": 1831,
    "months": "X",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1833,
+   "months": "XII",
    "by": "xrojar-byte"
   }
  ],
@@ -32,6 +46,10 @@
   {
    "by": "xrojar-byte",
    "date": "2026-12-25"
+  },
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-28"
   }
  ]
 }

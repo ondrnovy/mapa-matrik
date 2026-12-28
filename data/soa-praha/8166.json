@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8166",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8166",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/8166/{scan}",
+ "signature": "Louňovice pod Blaníkem 02",
+ "parish": "Louňovice pod Blaníkem",
+ "district": "Benešov",
+ "records": {
+  "N": "1685–1719",
+  "O": "1685–1719",
+  "Z": "1685–1719"
+ },
+ "order": "by_village",
+ "places": [
+  "Křížov"
+ ],
+ "place_codes": {
+  "Křížov": 76597
+ },
+ "points": [
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1709,
+   "months": "III",
+   "place": "Křížov",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 107,
+   "type": "O",
+   "year": 1707,
+   "months": "XI",
+   "place": "Křížov",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-28"
+  }
+ ]
+}
