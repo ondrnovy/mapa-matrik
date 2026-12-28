@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6021",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6021",
+ "signature": "Chraštice 02 – N, O 1734–1784, Z 1734–1772",
+ "parish": "Chraštice",
+ "records": {
+  "N": "1734–1784",
+  "Z": "1734–1784"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1736,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 397,
+   "type": "Z",
+   "year": 1742,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 425,
+   "type": "Z",
+   "year": 1758,
+   "months": "IV–V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

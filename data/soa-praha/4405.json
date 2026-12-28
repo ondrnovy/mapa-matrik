@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4405",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4405",
+ "signature": "Bubovice 13 – Z 1788–1857",
+ "parish": "Bubovice",
+ "records": {
+  "Z": "1788–1857"
+ },
+ "points": [
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1812,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1809,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1840,
+   "months": "VI–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1843,
+   "year_to": 1844,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

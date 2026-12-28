@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6020",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6020",
+ "signature": "Chraštice 01 – N 1655–1733, O 1662–1733, Z 1671–1733",
+ "parish": "Chraštice",
+ "records": {
+  "O": "1655–1733"
+ },
+ "points": [
+  {
+   "scan": 449,
+   "type": "O",
+   "year": 1728,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 456,
+   "type": "O",
+   "year": 1732,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}
