@@ -1,0 +1,125 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e0fc7d9c-b137-4b2a-aac4-6f28dae02920",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e0fc7d9c-b137-4b2a-aac4-6f28dae02920",
+ "signature": "7500",
+ "parish": "Janov",
+ "records": {
+  "Z": "1840–1911"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1840,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1852,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1856,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1866,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1867,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1869,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1871,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1872,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1877,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 159,
+   "type": "Z",
+   "year": 1880,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 172,
+   "type": "Z",
+   "year": 1884,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 173,
+   "type": "Z",
+   "year": 1884,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 177,
+   "type": "Z",
+   "year": 1885,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 257,
+   "type": "Z",
+   "year": 1905,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 280,
+   "type": "Z",
+   "year": 1909,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  }
+ ]
+}

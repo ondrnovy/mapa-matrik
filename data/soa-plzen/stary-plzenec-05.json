@@ -216,17 +216,17 @@
   {
    "scan": 61,
    "type": "N",
-   "year": 1735,
-   "note": "začátek roku 1735",
+   "year": 1734,
+   "year_to": 1735,
+   "months": "XII–I",
+   "page": "118",
    "by": "ondrnovy"
   },
   {
    "scan": 61,
    "type": "N",
-   "year": 1734,
-   "year_to": 1735,
-   "months": "XII–I",
-   "page": "118",
+   "year": 1735,
+   "note": "začátek roku 1735",
    "by": "ondrnovy"
   },
   {
@@ -246,13 +246,6 @@
   {
    "scan": 68,
    "type": "N",
-   "year": 1736,
-   "note": "začátek roku 1736",
-   "by": "ondrnovy"
-  },
-  {
-   "scan": 68,
-   "type": "N",
    "year": 1735,
    "year_to": 1736,
    "months": "XII–I",
@@ -260,10 +253,10 @@
    "by": "ondrnovy"
   },
   {
-   "scan": 75,
+   "scan": 68,
    "type": "N",
-   "year": 1737,
-   "note": "začátek roku 1737",
+   "year": 1736,
+   "note": "začátek roku 1736",
    "by": "ondrnovy"
   },
   {
@@ -273,6 +266,13 @@
    "year_to": 1737,
    "months": "XII–I",
    "page": "146–147",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1737,
+   "note": "začátek roku 1737",
    "by": "ondrnovy"
   },
   {
@@ -758,16 +758,16 @@
   {
    "scan": 256,
    "type": "O",
-   "year": 1737,
-   "months": "II–XI",
-   "by": "ochaloup"
+   "year": 1736,
+   "year_to": 1737,
+   "by": "ondrnovy"
   },
   {
    "scan": 256,
    "type": "O",
-   "year": 1736,
-   "year_to": 1737,
-   "by": "ondrnovy"
+   "year": 1737,
+   "months": "II–XI",
+   "by": "ochaloup"
   },
   {
    "scan": 257,
@@ -775,6 +775,13 @@
    "year": 1737,
    "months": "XI",
    "by": "ochaloup"
+  },
+  {
+   "scan": 257,
+   "type": "O",
+   "year": 1737,
+   "months": "XI",
+   "by": "ondrnovy"
   },
   {
    "scan": 257,
@@ -782,13 +789,6 @@
    "year": 1738,
    "months": "I–IX",
    "by": "ochaloup"
-  },
-  {
-   "scan": 257,
-   "type": "O",
-   "year": 1737,
-   "months": "XI",
-   "by": "ondrnovy"
   },
   {
    "scan": 258,
@@ -917,16 +917,16 @@
   {
    "scan": 274,
    "type": "O",
-   "year": 1747,
-   "months": "I–VI",
-   "by": "ochaloup"
+   "year": 1746,
+   "year_to": 1747,
+   "by": "ondrnovy"
   },
   {
    "scan": 274,
    "type": "O",
-   "year": 1746,
-   "year_to": 1747,
-   "by": "ondrnovy"
+   "year": 1747,
+   "months": "I–VI",
+   "by": "ochaloup"
   },
   {
    "scan": 277,
@@ -966,18 +966,18 @@
   {
    "scan": 282,
    "type": "O",
-   "year": 1751,
-   "months": "I",
-   "by": "ochaloup"
-  },
-  {
-   "scan": 282,
-   "type": "O",
    "year": 1750,
    "year_to": 1751,
    "months": "X–I",
    "page": "101–102",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 282,
+   "type": "O",
+   "year": 1751,
+   "months": "I",
+   "by": "ochaloup"
   },
   {
    "scan": 283,
@@ -1348,18 +1348,18 @@
   {
    "scan": 400,
    "type": "Z",
-   "year": 1746,
-   "months": "I",
-   "by": "ochaloup"
-  },
-  {
-   "scan": 400,
-   "type": "Z",
    "year": 1745,
    "year_to": 1746,
    "months": "XII–I",
    "page": "197–198",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 400,
+   "type": "Z",
+   "year": 1746,
+   "months": "I",
+   "by": "ochaloup"
   },
   {
    "scan": 400,
