@@ -95,6 +95,12 @@
    "by": "vmachek"
   },
   {
+   "scan": 185,
+   "type": "N",
+   "year": 1689,
+   "by": "schranka"
+  },
+  {
    "scan": 189,
    "type": "N",
    "page": "367",
@@ -118,6 +124,12 @@
    "type": "N",
    "page": "588",
    "by": "vmachek"
+  },
+  {
+   "scan": 300,
+   "type": "N",
+   "year": 1697,
+   "by": "schranka"
   },
   {
    "scan": 307,
@@ -155,6 +167,12 @@
    "year": 1704,
    "months": "III",
    "by": "matriky-index"
+  },
+  {
+   "scan": 500,
+   "type": "N",
+   "year": 1713,
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -169,6 +187,10 @@
   {
    "by": "vmachek",
    "date": "2026-12-16"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-28"
   }
  ]
 }

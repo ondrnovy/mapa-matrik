@@ -7,7 +7,7 @@
  "signature": "167-32",
  "parish": "Úpice",
  "records": {
-  "Z": "1768–1772"
+  "Z": "1768–1776"
  },
  "points": [
   {
@@ -51,6 +51,12 @@
    "by": "RadekSourek"
   },
   {
+   "scan": 63,
+   "type": "Z",
+   "year": 1776,
+   "by": "schranka"
+  },
+  {
    "scan": 71,
    "type": "Z",
    "year": 1778,
@@ -77,6 +83,10 @@
   {
    "by": "RadekSourek",
    "date": "2026-12-26"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-28"
   }
  ]
 }

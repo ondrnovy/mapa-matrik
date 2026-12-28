@@ -65,6 +65,12 @@
    "by": "vmachek"
   },
   {
+   "scan": 25,
+   "type": "N",
+   "year": 1695,
+   "by": "schranka"
+  },
+  {
    "scan": 41,
    "type": "O",
    "year": 1656,
@@ -77,6 +83,12 @@
    "year": 1661,
    "year_to": 1662,
    "by": "vmachek"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1662,
+   "by": "schranka"
   },
   {
    "scan": 44,
@@ -295,6 +307,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-28"
   }
  ]
 }
