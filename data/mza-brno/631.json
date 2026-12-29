@@ -11,31 +11,6 @@
  },
  "points": [
   {
-   "scan": 120,
-   "type": "Z",
-   "year": 1884
-  },
-  {
-   "scan": 121,
-   "type": "Z",
-   "year": 1887
-  },
-  {
-   "scan": 122,
-   "type": "Z",
-   "year": 1898
-  },
-  {
-   "scan": 125,
-   "type": "Z",
-   "year": 1910
-  },
-  {
-   "scan": 125,
-   "type": "Z",
-   "year": 1911
-  },
-  {
    "scan": 18,
    "type": "Z",
    "year": 1872,
@@ -67,6 +42,31 @@
    "year_to": 1917,
    "place": "Mohelno",
    "by": "nvkyrk"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1884
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1887
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1898
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1910
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1911
   }
  ],
  "sources": [
@@ -76,6 +76,10 @@
   },
   {
    "by": "nvkyrk",
+   "date": "2026-12-29"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-29"
   }
  ]

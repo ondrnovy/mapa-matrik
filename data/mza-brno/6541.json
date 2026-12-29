@@ -11,11 +11,6 @@
  },
  "points": [
   {
-   "scan": 194,
-   "type": "N",
-   "year": 1733
-  },
-  {
    "scan": 6,
    "type": "N",
    "year": 1693,
@@ -35,6 +30,11 @@
    "year": 1721,
    "months": "IV",
    "by": "nvkyrk"
+  },
+  {
+   "scan": 194,
+   "type": "N",
+   "year": 1733
   }
  ],
  "sources": [
@@ -44,6 +44,10 @@
   },
   {
    "by": "nvkyrk",
+   "date": "2026-12-29"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-29"
   }
  ]

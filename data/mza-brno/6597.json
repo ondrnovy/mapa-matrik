@@ -11,16 +11,6 @@
  },
  "points": [
   {
-   "scan": 140,
-   "type": "O",
-   "year": 1775
-  },
-  {
-   "scan": 149,
-   "type": "O",
-   "year": 1780
-  },
-  {
    "scan": 40,
    "type": "O",
    "year": 1712,
@@ -47,6 +37,16 @@
    "year": 1766,
    "months": "VI",
    "by": "nvkyrk"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1775
+  },
+  {
+   "scan": 149,
+   "type": "O",
+   "year": 1780
   }
  ],
  "sources": [
@@ -56,6 +56,10 @@
   },
   {
    "by": "nvkyrk",
+   "date": "2026-12-29"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-29"
   }
  ]
