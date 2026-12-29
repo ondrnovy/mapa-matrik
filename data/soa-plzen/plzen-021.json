@@ -7,7 +7,7 @@
  "signature": "Plzeň 021",
  "parish": "Plzeň – sv. Bartoloměj",
  "records": {
-  "O": "1665–1678"
+  "O": "1665–1684"
  },
  "scans": 105,
  "points": [
@@ -227,12 +227,44 @@
    "months": "XI–II",
    "page": "126–127",
    "by": "gadamcz"
+  },
+  {
+   "scan": 76,
+   "type": "O",
+   "year": 1682,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1682,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1683,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1684,
+   "months": "XI",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "gadamcz",
    "date": "2026-12-26"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-29"
   }
  ]
 }
