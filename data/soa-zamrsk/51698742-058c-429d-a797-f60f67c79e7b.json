@@ -37,12 +37,27 @@
   "Škrovád": 149802
  },
  "records": {
-  "iO": "1647–1784"
+  "iO": "1647–1784",
+  "O": "1647–1784"
  },
  "scans": 82,
  "language": "čeština, latina",
  "order": "mixed",
  "points": [
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1773,
+   "year_to": 1784,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1647,
+   "year_to": 1670,
+   "by": "pe-pan"
+  },
   {
    "scan": 14,
    "type": "iO",
@@ -144,6 +159,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-29"
   }
  ]
 }

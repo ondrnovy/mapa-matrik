@@ -37,12 +37,41 @@
   "Škrovád": 149802
  },
  "records": {
-  "iZ": "1659–1784"
+  "iZ": "1659–1784",
+  "Z": "1758–1784"
  },
  "scans": 158,
  "language": "latina",
  "order": "mixed",
  "points": [
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1758,
+   "year_to": 1765,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1765,
+   "year_to": 1771,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1772,
+   "year_to": 1778,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1778,
+   "year_to": 1784,
+   "by": "pe-pan"
+  },
   {
    "scan": 57,
    "type": "iZ",
@@ -158,17 +187,17 @@
   {
    "scan": 71,
    "type": "iZ",
-   "year": 1783,
-   "year_to": 1784,
-   "letters": "K",
+   "year": 1662,
+   "year_to": 1684,
+   "letters": "L",
    "by": "ochaloup"
   },
   {
    "scan": 71,
    "type": "iZ",
-   "year": 1662,
-   "year_to": 1684,
-   "letters": "L",
+   "year": 1783,
+   "year_to": 1784,
+   "letters": "K",
    "by": "ochaloup"
   }
  ],
@@ -181,6 +210,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-29"
   }
  ]
 }

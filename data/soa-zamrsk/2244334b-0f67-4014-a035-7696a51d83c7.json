@@ -37,12 +37,34 @@
   "Škrovád": 149802
  },
  "records": {
-  "iN": "1757–1783"
+  "iN": "1757–1783",
+  "N": "1757–1783"
  },
  "scans": 88,
  "language": "latina",
  "order": "mixed",
  "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1757,
+   "year_to": 1783,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1758,
+   "year_to": 1762,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1762,
+   "year_to": 1767,
+   "by": "pe-pan"
+  },
   {
    "scan": 30,
    "type": "iN",
@@ -83,6 +105,20 @@
    "year_to": 1780,
    "letters": "K",
    "by": "ochaloup"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1757,
+   "year_to": 1783,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1758,
+   "year_to": 1762,
+   "by": "pe-pan"
   }
  ],
  "notes": [
@@ -94,6 +130,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-29"
   }
  ]
 }
