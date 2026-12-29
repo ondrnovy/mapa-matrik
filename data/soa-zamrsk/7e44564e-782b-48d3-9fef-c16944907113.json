@@ -60,6 +60,15 @@
    "by": "RadekSourek"
   },
   {
+   "scan": 37,
+   "type": "N",
+   "year": 1745,
+   "months": "X–XI",
+   "page": "67",
+   "note": "pravá strana",
+   "by": "romanschulz"
+  },
+  {
    "scan": 62,
    "type": "N",
    "year": 1748,
@@ -135,6 +144,23 @@
    "year": 1761,
    "months": "III",
    "by": "matriky-index"
+  },
+  {
+   "scan": 233,
+   "type": "N",
+   "year": 1763,
+   "months": "IX–XI",
+   "page": "450–451",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 257,
+   "type": "N",
+   "year": 1765,
+   "months": "X",
+   "page": "499",
+   "note": "pravá strana",
+   "by": "romanschulz"
   }
  ],
  "sources": [
@@ -145,6 +171,10 @@
   {
    "by": "RadekSourek",
    "date": "2026-12-26"
+  },
+  {
+   "by": "romanschulz",
+   "date": "2026-12-28"
   }
  ]
 }

@@ -123,6 +123,47 @@
    "by": "mikerCZ"
   },
   {
+   "scan": 57,
+   "type": "iN",
+   "year": 1705,
+   "year_to": 1717,
+   "letters": "H",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 58,
+   "type": "iN",
+   "year": 1717,
+   "year_to": 1725,
+   "letters": "H",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 59,
+   "type": "iN",
+   "year": 1727,
+   "year_to": 1735,
+   "letters": "H",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 61,
+   "type": "iN",
+   "year": 1750,
+   "year_to": 1759,
+   "letters": "H",
+   "note": "od 1743 většinou bez rodičů a obce",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 62,
+   "type": "iN",
+   "year": 1759,
+   "year_to": 1767,
+   "letters": "H",
+   "by": "romanschulz"
+  },
+  {
    "scan": 65,
    "type": "iN",
    "year": 1788,
@@ -169,12 +210,107 @@
    "year_to": 1784,
    "letters": "M",
    "by": "mikerCZ"
+  },
+  {
+   "scan": 110,
+   "type": "iN",
+   "year": 1683,
+   "year_to": 1704,
+   "letters": "N",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 111,
+   "type": "iN",
+   "year": 1705,
+   "year_to": 1720,
+   "letters": "N",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 112,
+   "type": "iN",
+   "year": 1720,
+   "year_to": 1731,
+   "letters": "N",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 113,
+   "type": "iN",
+   "year": 1731,
+   "year_to": 1739,
+   "letters": "N",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 114,
+   "type": "iN",
+   "year": 1739,
+   "year_to": 1747,
+   "letters": "N",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 115,
+   "type": "iN",
+   "year": 1747,
+   "year_to": 1757,
+   "letters": "N",
+   "note": "chronologicky za celou farnost, od 1743 většinou bez rodičů a obce",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 190,
+   "type": "iN",
+   "year": 1686,
+   "year_to": 1692,
+   "letters": "V/W",
+   "note": "pravá strana",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 191,
+   "type": "iN",
+   "year": 1693,
+   "year_to": 1705,
+   "letters": "V/W",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 192,
+   "type": "iN",
+   "year": 1706,
+   "year_to": 1716,
+   "letters": "V/W",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 193,
+   "type": "iN",
+   "year": 1717,
+   "year_to": 1720,
+   "letters": "V/W",
+   "note": "levá strana",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 211,
+   "type": "iN",
+   "year": 1707,
+   "letters": "Z",
+   "note": "začátek písmene Z",
+   "by": "romanschulz"
   }
  ],
  "sources": [
   {
    "by": "mikerCZ",
    "date": "2026-12-24"
+  },
+  {
+   "by": "romanschulz",
+   "date": "2026-12-28"
   }
  ]
 }

@@ -59,6 +59,38 @@
  "scans": 405,
  "points": [
   {
+   "scan": 129,
+   "type": "O",
+   "year": 1766,
+   "months": "I",
+   "note": "levá strana",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1767,
+   "months": "VII",
+   "note": "pravá strana dole",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1768,
+   "months": "I–II",
+   "page": "fol. 136",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 162,
+   "type": "O",
+   "year": 1772,
+   "months": "I–II",
+   "note": "tabulka (Dies, Copulans, Sponsi, Testes, Religio, Locus, Num. Domus)",
+   "by": "romanschulz"
+  },
+  {
    "scan": 193,
    "type": "O",
    "year": 1776,
@@ -98,6 +130,10 @@
   {
    "by": "RadekSourek",
    "date": "2026-12-26"
+  },
+  {
+   "by": "romanschulz",
+   "date": "2026-12-28"
   }
  ]
 }

@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "3518ce6e-8d4c-4591-8dd9-180baa81edbf",
+ "signature": "2571",
+ "parish": "Světlá nad Sázavou",
+ "records": {
+  "O": "1784–1836"
+ },
+ "places": [
+  "Opatovice",
+  "Lány",
+  "Žebrákov",
+  "Benetice",
+  "Mezilesí",
+  "Svatojánské Hutě",
+  "Leštinka",
+  "Pavlíkov",
+  "Horní Březinka",
+  "Dolní Březinka",
+  "Mrzkovice"
+ ],
+ "place_codes": {
+  "Opatovice": 183989,
+  "Lány": 82724,
+  "Žebrákov": 160547,
+  "Benetice": 100170,
+  "Leštinka": 100188,
+  "Horní Březinka": 28789,
+  "Dolní Březinka": 28771,
+  "Mrzkovice": 100196
+ },
+ "scans": 63,
+ "order": "by_village",
+ "district": "Havlíčkův Brod",
+ "language": "čeština",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/3518ce6e-8d4c-4591-8dd9-180baa81edbf",
+ "points": [
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1793,
+   "year_to": 1795,
+   "page": "71",
+   "place": "Mrzkovice",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1797,
+   "year_to": 1801,
+   "page": "72",
+   "place": "Mrzkovice",
+   "by": "romanschulz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "romanschulz",
+   "date": "2026-12-28"
+  }
+ ]
+}

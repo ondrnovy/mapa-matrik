@@ -59,11 +59,37 @@
    "by": "bchts"
   },
   {
+   "scan": 30,
+   "type": "N",
+   "year": 1768,
+   "months": "III",
+   "page": "54",
+   "note": "levá strana",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1770,
+   "months": "IV",
+   "page": "111",
+   "note": "pravá strana",
+   "by": "romanschulz"
+  },
+  {
    "scan": 79,
    "type": "N",
    "year": 1773,
    "months": "V",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1773,
+   "months": "VIII–IX",
+   "page": "154–155",
+   "by": "romanschulz"
   },
   {
    "scan": 166,
@@ -90,6 +116,10 @@
   {
    "by": "RadekSourek",
    "date": "2026-12-26"
+  },
+  {
+   "by": "romanschulz",
+   "date": "2026-12-28"
   }
  ]
 }

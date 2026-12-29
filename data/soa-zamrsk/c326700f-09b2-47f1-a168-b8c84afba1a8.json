@@ -67,6 +67,14 @@
    "by": "mikerCZ"
   },
   {
+   "scan": 10,
+   "type": "iO",
+   "year": 1729,
+   "year_to": 1797,
+   "letters": "C–Ch",
+   "by": "romanschulz"
+  },
+  {
    "scan": 12,
    "type": "iO",
    "letters": "D",
@@ -79,6 +87,14 @@
    "year_to": 1836,
    "letters": "F",
    "by": "mikerCZ"
+  },
+  {
+   "scan": 17,
+   "type": "iO",
+   "year": 1788,
+   "letters": "F",
+   "note": "od 1784 rodiče snoubenců i rodné jméno matky",
+   "by": "romanschulz"
   },
   {
    "scan": 21,
@@ -110,12 +126,24 @@
    "year_to": 1781,
    "letters": "M",
    "by": "mikerCZ"
+  },
+  {
+   "scan": 33,
+   "type": "iO",
+   "year": 1712,
+   "year_to": 1772,
+   "letters": "N",
+   "by": "romanschulz"
   }
  ],
  "sources": [
   {
    "by": "mikerCZ",
    "date": "2026-12-24"
+  },
+  {
+   "by": "romanschulz",
+   "date": "2026-12-28"
   }
  ]
 }
