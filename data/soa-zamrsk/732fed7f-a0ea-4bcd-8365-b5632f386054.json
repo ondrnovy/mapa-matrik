@@ -7,9 +7,17 @@
  "signature": "51-5",
  "parish": "Hradec Králové",
  "records": {
-  "Z": "1715–1733"
+  "Z": "1715–1733",
+  "O": "1728"
  },
  "points": [
+  {
+   "scan": 317,
+   "type": "O",
+   "year": 1728,
+   "months": "X",
+   "by": "pe-pan"
+  },
   {
    "scan": 378,
    "type": "Z",

@@ -7,14 +7,15 @@
  "signature": "Sbírka matrik Východočeského kraje",
  "parish": "Sbírka matrik Východočeského kraje",
  "records": {
-  "N": "1756"
+  "N": "1756–1766"
  },
  "points": [
   {
-   "scan": 74,
+   "scan": 3,
    "type": "N",
    "year": 1756,
-   "by": "schranka"
+   "months": "III–IX",
+   "by": "pe-pan"
   },
   {
    "scan": 24,
@@ -22,6 +23,103 @@
    "year": 1775,
    "months": "VIII",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1756,
+   "by": "schranka"
+  },
+  {
+   "scan": 188,
+   "type": "N",
+   "year": 1756,
+   "months": "II–VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 189,
+   "type": "N",
+   "year": 1756,
+   "year_to": 1757,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1757,
+   "year_to": 1758,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 191,
+   "type": "N",
+   "year": 1758,
+   "year_to": 1759,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 192,
+   "type": "N",
+   "year": 1759,
+   "year_to": 1760,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 193,
+   "type": "N",
+   "year": 1760,
+   "year_to": 1761,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 194,
+   "type": "N",
+   "year": 1761,
+   "year_to": 1762,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 195,
+   "type": "N",
+   "year": 1762,
+   "year_to": 1763,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 196,
+   "type": "N",
+   "year": 1763,
+   "year_to": 1764,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 197,
+   "type": "N",
+   "year": 1764,
+   "months": "I–VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 198,
+   "type": "N",
+   "year": 1764,
+   "year_to": 1765,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 199,
+   "type": "N",
+   "year": 1765,
+   "year_to": 1766,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1766,
+   "months": "III–XII",
+   "by": "pe-pan"
   }
  ],
  "sources": [
@@ -32,6 +130,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-29"
   }
  ],
  "scans": 454

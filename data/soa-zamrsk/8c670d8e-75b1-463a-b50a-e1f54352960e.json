@@ -15,7 +15,8 @@
   "Borová": 7722
  },
  "records": {
-  "iN": "1771–1787"
+  "iN": "1771–1787",
+  "N": "1774–1786"
  },
  "scans": 90,
  "language": "latina",
@@ -38,6 +39,13 @@
    "by": "ochaloup"
   },
   {
+   "scan": 6,
+   "type": "N",
+   "year": 1774,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
    "scan": 7,
    "type": "iN",
    "year": 1776,
@@ -52,6 +60,13 @@
    "year_to": 1782,
    "letters": "B",
    "by": "ochaloup"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1786,
+   "months": "VIII",
+   "by": "pe-pan"
   },
   {
    "scan": 10,
@@ -301,6 +316,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-29"
   }
  ]
 }

@@ -16,7 +16,8 @@
   "Svařeň": 159956
  },
  "records": {
-  "iZ": "1737–1831"
+  "iZ": "1737–1831",
+  "Z": "1737–1764"
  },
  "scans": 175,
  "language": "čeština",
@@ -56,12 +57,30 @@
    "page": "65",
    "letters": "R",
    "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1737,
+   "year_to": 1746,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1746,
+   "year_to": 1764,
+   "by": "pe-pan"
   }
  ],
  "sources": [
   {
    "by": "agentperi1492-cell",
    "date": "2026-12-13"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-29"
   }
  ]
 }

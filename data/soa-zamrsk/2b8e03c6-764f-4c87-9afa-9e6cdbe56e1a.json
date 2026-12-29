@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "2b8e03c6-764f-4c87-9afa-9e6cdbe56e1a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/2b8e03c6-764f-4c87-9afa-9e6cdbe56e1a",
+ "signature": "112A-3378",
+ "parish": "Slatiny",
+ "records": {
+  "N": "1769–1879"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1770,
+   "year_to": 1796,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-29"
+  }
+ ]
+}

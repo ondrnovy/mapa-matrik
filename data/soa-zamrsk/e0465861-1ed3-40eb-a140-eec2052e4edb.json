@@ -24,6 +24,13 @@
  "order": "by_village",
  "points": [
   {
+   "scan": 20,
+   "type": "N",
+   "year": 1786,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
    "scan": 148,
    "type": "N",
    "year": 1786,
@@ -41,6 +48,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-29"
   }
  ]
 }

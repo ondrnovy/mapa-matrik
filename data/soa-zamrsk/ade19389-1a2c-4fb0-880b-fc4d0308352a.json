@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "ade19389-1a2c-4fb0-880b-fc4d0308352a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ade19389-1a2c-4fb0-880b-fc4d0308352a",
+ "signature": "169-17",
+ "parish": "Veliš",
+ "records": {
+  "N": "1685–1842"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1724,
+   "year_to": 1732,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1753,
+   "year_to": 1765,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1765,
+   "year_to": 1775,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-29"
+  }
+ ]
+}

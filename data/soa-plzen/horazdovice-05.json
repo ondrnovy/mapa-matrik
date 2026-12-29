@@ -8,15 +8,78 @@
  "parish": "Horažďovice",
  "records": {
   "O": "1699–1747",
-  "N": "1700–1747",
+  "N": "1699–1747",
   "Z": "1699"
  },
  "points": [
   {
+   "scan": 5,
+   "type": "N",
+   "year": 1699,
+   "months": "VIII–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1699,
+   "year_to": 1700,
+   "by": "pe-pan"
+  },
+  {
    "scan": 7,
    "type": "N",
    "year": 1700,
-   "months": "V",
+   "months": "II–VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1700,
+   "months": "VI–XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1701,
+   "months": "I–V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1701,
+   "months": "VI–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1701,
+   "year_to": 1702,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1702,
+   "months": "VI–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1702,
+   "year_to": 1703,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1703,
+   "months": "II–VII",
    "by": "pe-pan"
   },
   {
@@ -35,6 +98,27 @@
    "months": "III–VI",
    "page": "fol. 14",
    "by": "BorgDogCZ"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1704,
+   "months": "VII–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1704,
+   "year_to": 1705,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1705,
+   "months": "I–III",
+   "by": "pe-pan"
   },
   {
    "scan": 35,

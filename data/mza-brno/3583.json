@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3583",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3583",
+ "signature": "NOZ Roubanina 1755–1788, kniha č. 747",
+ "parish": "Roubanina",
+ "records": {
+  "N": "1755–1788"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1756,
+   "months": "II–VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1756,
+   "year_to": 1759,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1759,
+   "year_to": 1762,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1762,
+   "year_to": 1765,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-29"
+  }
+ ]
+}
