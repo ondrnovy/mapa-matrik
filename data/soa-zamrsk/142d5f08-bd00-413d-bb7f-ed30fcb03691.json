@@ -1,0 +1,135 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "142d5f08-bd00-413d-bb7f-ed30fcb03691",
+ "signature": "2575",
+ "parish": "Světlá nad Sázavou",
+ "records": {
+  "Z": "1806–1857"
+ },
+ "places": [
+  "Světlá nad Sázavou"
+ ],
+ "place_codes": {
+  "Světlá nad Sázavou": 160512
+ },
+ "scans": 131,
+ "order": "chronological",
+ "district": "Havlíčkův Brod",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/142d5f08-bd00-413d-bb7f-ed30fcb03691",
+ "points": [
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1806,
+   "months": "III–VIII",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1809,
+   "note": "levá strana začíná rokem 1809",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1810,
+   "note": "levá strana začíná rokem 1810",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1810,
+   "year_to": 1811,
+   "note": "1811 od pravé strany",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1813,
+   "note": "pravá strana začíná rokem 1813",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1815,
+   "note": "pravá strana začíná rokem 1815",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1816,
+   "note": "rok 1816 od pravé strany",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1818,
+   "note": "pravá strana začíná rokem 1818",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1819,
+   "note": "pravá strana začíná rokem 1819",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1820,
+   "note": "pravá strana začíná rokem 1820",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1824,
+   "note": "rok 1824 od pravé strany",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1826,
+   "note": "rok 1826 od pravé strany",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1827,
+   "note": "rok 1827 od pravé strany",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1828,
+   "note": "pravá strana začíná rokem 1828",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1829,
+   "note": "levá strana začíná rokem 1829",
+   "by": "romanschulz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "romanschulz",
+   "date": "2026-12-29"
+  }
+ ]
+}

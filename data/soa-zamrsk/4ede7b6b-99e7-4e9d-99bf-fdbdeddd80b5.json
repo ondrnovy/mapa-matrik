@@ -31,12 +31,50 @@
    "months": "III",
    "place": "Opatovice",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1805,
+   "place": "Mrzkovice",
+   "page": "fol. 1",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1807,
+   "months": "II",
+   "place": "Mrzkovice",
+   "page": "fol. 2",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1811,
+   "year_to": 1812,
+   "place": "Mrzkovice",
+   "page": "fol. 4",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1812,
+   "place": "Mrzkovice",
+   "page": "fol. 5",
+   "by": "romanschulz"
   }
  ],
  "sources": [
   {
    "by": "RadekSourek",
    "date": "2026-12-26"
+  },
+  {
+   "by": "romanschulz",
+   "date": "2026-12-29"
   }
  ]
 }

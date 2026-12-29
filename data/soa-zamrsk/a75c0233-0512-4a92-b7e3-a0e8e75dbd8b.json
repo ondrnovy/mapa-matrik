@@ -1,0 +1,101 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "a75c0233-0512-4a92-b7e3-a0e8e75dbd8b",
+ "signature": "8303",
+ "parish": "Světlá nad Sázavou",
+ "records": {
+  "iO": "1837–1913"
+ },
+ "scans": 54,
+ "district": "Havlíčkův Brod",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a75c0233-0512-4a92-b7e3-a0e8e75dbd8b",
+ "points": [
+  {
+   "scan": 4,
+   "type": "iO",
+   "year": 1837,
+   "letters": "B",
+   "note": "pravá strana, začátek písmene; německá část: ženich, den, rok, matrika, strana",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 5,
+   "type": "iO",
+   "year": 1860,
+   "year_to": 1870,
+   "letters": "B",
+   "note": "česká část; první řádky stran",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 6,
+   "type": "iO",
+   "year": 1886,
+   "year_to": 1908,
+   "letters": "B",
+   "note": "první řádky stran",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 7,
+   "type": "iO",
+   "year": 1838,
+   "year_to": 1865,
+   "letters": "C",
+   "note": "pravá strana, C/Č/Ch dohromady; do 1850 bez obce",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 8,
+   "type": "iO",
+   "year": 1865,
+   "year_to": 1884,
+   "letters": "Ch",
+   "note": "C/Č/Ch; první řádky stran",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 9,
+   "type": "iO",
+   "year": 1904,
+   "year_to": 1907,
+   "letters": "Ch",
+   "note": "C/Č/Ch, levá strana; první řádky",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 10,
+   "type": "iO",
+   "year": 1837,
+   "letters": "D",
+   "note": "pravá strana, začátek písmene",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 11,
+   "type": "iO",
+   "year": 1870,
+   "year_to": 1902,
+   "letters": "D",
+   "note": "první řádky stran",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 12,
+   "type": "iO",
+   "year": 1838,
+   "year_to": 1846,
+   "letters": "E",
+   "note": "pravá strana, začátek písmene",
+   "by": "romanschulz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "romanschulz",
+   "date": "2026-12-29"
+  }
+ ]
+}
