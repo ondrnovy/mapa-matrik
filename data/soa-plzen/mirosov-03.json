@@ -99,7 +99,7 @@
    "scan": 14,
    "type": "Z",
    "year": 1738,
-   "months": "V",
+   "months": "III–V",
    "by": "pe-pan"
   },
   {
@@ -182,8 +182,8 @@
   {
    "scan": 23,
    "type": "Z",
-   "year": 1741,
-   "months": "III",
+   "year": 1740,
+   "year_to": 1741,
    "by": "pe-pan"
   },
   {
@@ -316,7 +316,7 @@
    "scan": 40,
    "type": "Z",
    "year": 1743,
-   "months": "V",
+   "months": "IV–V",
    "by": "pe-pan"
   },
   {
@@ -617,7 +617,7 @@
    "scan": 75,
    "type": "Z",
    "year": 1750,
-   "months": "X",
+   "months": "X–XII",
    "by": "pe-pan"
   },
   {
@@ -792,7 +792,7 @@
    "scan": 96,
    "type": "N",
    "year": 1749,
-   "months": "VI",
+   "months": "V–VII",
    "by": "pe-pan"
   },
   {
@@ -855,7 +855,7 @@
    "scan": 105,
    "type": "N",
    "year": 1750,
-   "months": "IX",
+   "months": "VIII–X",
    "by": "pe-pan"
   },
   {
@@ -1044,14 +1044,14 @@
    "scan": 127,
    "type": "N",
    "year": 1739,
-   "months": "VII",
+   "months": "V–VII",
    "by": "pe-pan"
   },
   {
    "scan": 128,
    "type": "N",
    "year": 1739,
-   "months": "VII",
+   "months": "VII–VIII",
    "by": "pe-pan"
   },
   {
@@ -1065,7 +1065,7 @@
    "scan": 130,
    "type": "N",
    "year": 1739,
-   "months": "X",
+   "months": "VII–X",
    "by": "pe-pan"
   },
   {
@@ -1097,6 +1097,12 @@
    "by": "ochaloup"
   },
   {
+   "scan": 134,
+   "type": "N",
+   "year": 1740,
+   "by": "matriky-index"
+  },
+  {
    "scan": 135,
    "type": "N",
    "year": 1740,
@@ -1114,7 +1120,7 @@
    "scan": 137,
    "type": "N",
    "year": 1740,
-   "months": "VIII",
+   "months": "VII–IX",
    "by": "pe-pan"
   },
   {
@@ -1205,7 +1211,7 @@
    "scan": 148,
    "type": "N",
    "year": 1742,
-   "months": "III",
+   "months": "II–III",
    "by": "pe-pan"
   },
   {
@@ -1219,7 +1225,7 @@
    "scan": 150,
    "type": "N",
    "year": 1742,
-   "months": "V",
+   "months": "IV–V",
    "by": "pe-pan"
   },
   {
@@ -1254,14 +1260,14 @@
    "scan": 155,
    "type": "N",
    "year": 1742,
-   "months": "IX",
+   "months": "VIII–IX",
    "by": "pe-pan"
   },
   {
    "scan": 156,
    "type": "N",
    "year": 1742,
-   "months": "IX",
+   "months": "IX–X",
    "by": "pe-pan"
   },
   {
@@ -1275,7 +1281,7 @@
    "scan": 158,
    "type": "N",
    "year": 1742,
-   "months": "XI",
+   "months": "XI–XII",
    "by": "pe-pan"
   },
   {
@@ -1296,7 +1302,7 @@
    "scan": 160,
    "type": "N",
    "year": 1743,
-   "months": "II",
+   "months": "II–III",
    "by": "pe-pan"
   },
   {
@@ -1310,7 +1316,7 @@
    "scan": 162,
    "type": "N",
    "year": 1743,
-   "months": "V",
+   "months": "IV–V",
    "by": "pe-pan"
   },
   {
@@ -1358,8 +1364,8 @@
   {
    "scan": 168,
    "type": "N",
-   "year": 1744,
-   "months": "I",
+   "year": 1743,
+   "year_to": 1744,
    "by": "pe-pan"
   },
   {
@@ -1387,7 +1393,7 @@
    "scan": 172,
    "type": "N",
    "year": 1744,
-   "months": "IV",
+   "months": "IV–V",
    "by": "pe-pan"
   },
   {
@@ -1422,7 +1428,7 @@
    "scan": 177,
    "type": "N",
    "year": 1744,
-   "months": "X",
+   "months": "IX–X",
    "by": "pe-pan"
   },
   {
@@ -1436,7 +1442,7 @@
    "scan": 179,
    "type": "N",
    "year": 1744,
-   "months": "XI",
+   "months": "XI–XII",
    "by": "pe-pan"
   },
   {
@@ -1450,7 +1456,7 @@
    "scan": 181,
    "type": "N",
    "year": 1745,
-   "months": "I",
+   "months": "I–II",
    "by": "pe-pan"
   },
   {
@@ -1464,7 +1470,7 @@
    "scan": 183,
    "type": "N",
    "year": 1745,
-   "months": "III",
+   "months": "III–IV",
    "by": "pe-pan"
   },
   {
@@ -1478,21 +1484,21 @@
    "scan": 185,
    "type": "N",
    "year": 1745,
-   "months": "VI",
+   "months": "V–VII",
    "by": "pe-pan"
   },
   {
    "scan": 186,
    "type": "N",
    "year": 1745,
-   "months": "VIII",
+   "months": "VII–VIII",
    "by": "pe-pan"
   },
   {
    "scan": 187,
    "type": "N",
    "year": 1745,
-   "months": "IX",
+   "months": "VIII–X",
    "by": "pe-pan"
   },
   {
@@ -1506,7 +1512,7 @@
    "scan": 189,
    "type": "N",
    "year": 1745,
-   "months": "XII",
+   "year_to": 1746,
    "by": "pe-pan"
   },
   {
@@ -1541,7 +1547,7 @@
    "scan": 193,
    "type": "N",
    "year": 1746,
-   "months": "VI",
+   "months": "V–VII",
    "by": "pe-pan"
   },
   {
@@ -1583,7 +1589,7 @@
    "scan": 198,
    "type": "N",
    "year": 1747,
-   "months": "V",
+   "months": "III–V",
    "by": "pe-pan"
   },
   {
@@ -1632,7 +1638,7 @@
    "scan": 204,
    "type": "N",
    "year": 1748,
-   "months": "III",
+   "months": "II–III",
    "by": "pe-pan"
   },
   {
