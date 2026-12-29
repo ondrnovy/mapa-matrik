@@ -14,24 +14,6 @@
  "parish": "Bohuslavice u Konice",
  "points": [
   {
-   "scan": 53,
-   "type": "Z",
-   "year": 1795,
-   "by": "atomioweb"
-  },
-  {
-   "scan": 57,
-   "type": "Z",
-   "year": 1808,
-   "by": "atomioweb"
-  },
-  {
-   "scan": 58,
-   "type": "Z",
-   "year": 1811,
-   "by": "atomioweb"
-  },
-  {
    "scan": 5,
    "type": "Z",
    "year": 1803,
@@ -60,10 +42,28 @@
    "by": "nvkyrk"
   },
   {
+   "scan": 53,
+   "type": "Z",
+   "year": 1795,
+   "by": "atomioweb"
+  },
+  {
    "scan": 56,
    "type": "Z",
    "year": 1806,
    "by": "nvkyrk"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1808,
+   "by": "atomioweb"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1811,
+   "by": "atomioweb"
   }
  ],
  "sources": [
