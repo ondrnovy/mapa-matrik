@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "0156ce2a-8af8-4c01-a239-0e5222e18ff4",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0156ce2a-8af8-4c01-a239-0e5222e18ff4",
+ "signature": "5881",
+ "parish": "Mikuleč",
+ "records": {
+  "Z": "1821–1902"
+ },
+ "points": [
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1846,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1852,
+   "months": "III–VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1865,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 171,
+   "type": "Z",
+   "year": 1890,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-29"
+  }
+ ]
+}
