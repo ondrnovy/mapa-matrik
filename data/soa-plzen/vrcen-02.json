@@ -7,9 +7,24 @@
  "signature": "Vrcen 02",
  "parish": "Vrčeň",
  "records": {
-  "O": "1660–1697"
+  "O": "1660–1697",
+  "N": "1676–1679"
  },
  "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1676,
+   "year_to": 1677,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1679,
+   "months": "II",
+   "by": "pe-pan"
+  },
   {
    "scan": 35,
    "type": "O",
@@ -22,6 +37,13 @@
    "type": "O",
    "year": 1666,
    "year_to": 1667,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1688,
+   "months": "VI",
    "by": "pe-pan"
   }
  ],
