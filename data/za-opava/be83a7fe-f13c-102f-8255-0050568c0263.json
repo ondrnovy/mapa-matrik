@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be83a7fe-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be83a7fe-f13c-102f-8255-0050568c0263",
+ "signature": "Z, I-Z • inv. č. 275 • sig. Bi V 5 • 1784 - 1884 • Jistebník",
+ "parish": "Z",
+ "records": {
+  "Z": "1784–1884"
+ },
+ "points": [
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1805,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1806,
+   "months": "IV–V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1818,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1824,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-29"
+  }
+ ]
+}

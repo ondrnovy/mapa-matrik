@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be83a682-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be83a682-f13c-102f-8255-0050568c0263",
+ "signature": "N, I-N • inv. č. 272 • sig. Bi V 2 • 1784 - 1850 • Jistebník",
+ "parish": "N",
+ "records": {
+  "N": "1784–1850"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1785,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1788,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1791,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1813,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1814,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-29"
+  }
+ ]
+}
