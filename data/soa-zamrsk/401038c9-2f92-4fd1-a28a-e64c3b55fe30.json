@@ -33,12 +33,43 @@
    "months": "VII",
    "place": "Žebrákov",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1835,
+   "year_to": 1836,
+   "place": "Mrzkovice",
+   "page": "187",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 191,
+   "type": "N",
+   "year": 1836,
+   "year_to": 1837,
+   "place": "Mrzkovice",
+   "page": "188",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 192,
+   "type": "N",
+   "year": 1837,
+   "year_to": 1838,
+   "place": "Mrzkovice",
+   "page": "189",
+   "by": "romanschulz"
   }
  ],
  "sources": [
   {
    "by": "RadekSourek",
    "date": "2026-12-26"
+  },
+  {
+   "by": "romanschulz",
+   "date": "2026-12-29"
   }
  ]
 }
