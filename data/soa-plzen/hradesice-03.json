@@ -8,7 +8,8 @@
  "parish": "Hradešice",
  "records": {
   "O": "1710–1740",
-  "N": "1713–1740"
+  "N": "1713–1740",
+  "Z": "1710–1712"
  },
  "points": [
   {
@@ -373,6 +374,34 @@
    "type": "O",
    "year": 1740,
    "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 161,
+   "type": "Z",
+   "year": 1710,
+   "months": "I–V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 162,
+   "type": "Z",
+   "year": 1710,
+   "year_to": 1711,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 163,
+   "type": "Z",
+   "year": 1711,
+   "year_to": 1712,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 164,
+   "type": "Z",
+   "year": 1712,
+   "months": "V–XII",
    "by": "pe-pan"
   }
  ],

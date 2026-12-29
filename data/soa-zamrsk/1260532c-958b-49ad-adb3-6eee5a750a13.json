@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "1260532c-958b-49ad-adb3-6eee5a750a13",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/1260532c-958b-49ad-adb3-6eee5a750a13",
+ "signature": "186-17",
+ "parish": "Žamberk",
+ "records": {
+  "N": "1688–1770",
+  "O": "1688–1770"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1700,
+   "year_to": 1730,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1730,
+   "year_to": 1757,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1688,
+   "year_to": 1770,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1725,
+   "year_to": 1770,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1688,
+   "year_to": 1715,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1739,
+   "year_to": 1744,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1744,
+   "year_to": 1749,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1689,
+   "year_to": 1704,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1692,
+   "year_to": 1700,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-29"
+  }
+ ]
+}

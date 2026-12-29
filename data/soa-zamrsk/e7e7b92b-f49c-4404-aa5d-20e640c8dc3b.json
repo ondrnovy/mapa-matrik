@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e7e7b92b-f49c-4404-aa5d-20e640c8dc3b",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e7e7b92b-f49c-4404-aa5d-20e640c8dc3b",
+ "signature": "186-6370",
+ "parish": "Žamberk",
+ "records": {
+  "O": "1771–1937"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1779,
+   "year_to": 1888,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1888,
+   "year_to": 1933,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1771,
+   "year_to": 1802,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-29"
+  }
+ ]
+}

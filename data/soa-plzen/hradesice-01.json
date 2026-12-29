@@ -51,7 +51,7 @@
    "scan": 10,
    "type": "N",
    "year": 1666,
-   "months": "III",
+   "months": "III–IV",
    "by": "pe-pan"
   },
   {
@@ -377,6 +377,20 @@
    "by": "pe-pan"
   },
   {
+   "scan": 87,
+   "type": "O",
+   "year": 1668,
+   "months": "II–VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1669,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
    "scan": 90,
    "type": "O",
    "year": 1671,
@@ -388,6 +402,13 @@
    "type": "O",
    "year": 1676,
    "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1678,
+   "months": "V",
    "by": "pe-pan"
   },
   {
@@ -415,7 +436,7 @@
    "scan": 106,
    "type": "O",
    "year": 1686,
-   "months": "VI",
+   "months": "II–VI",
    "by": "pe-pan"
   },
   {
@@ -447,17 +468,38 @@
    "by": "pe-pan"
   },
   {
+   "scan": 129,
+   "type": "Z",
+   "year": 1667,
+   "year_to": 1670,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1671,
+   "year_to": 1672,
+   "by": "pe-pan"
+  },
+  {
    "scan": 131,
    "type": "Z",
    "year": 1672,
-   "months": "X",
+   "year_to": 1675,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1675,
+   "year_to": 1677,
    "by": "pe-pan"
   },
   {
    "scan": 133,
    "type": "Z",
    "year": 1679,
-   "year_to": 1681,
+   "year_to": 1684,
    "by": "pe-pan"
   },
   {
