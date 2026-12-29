@@ -71,22 +71,15 @@
    "scan": 26,
    "type": "Z",
    "year": 1806,
-   "months": "V",
-   "by": "matriky-index"
-  },
-  {
-   "scan": 26,
-   "type": "Z",
-   "year": 1806,
    "page": "str. 28",
    "place": "Nová Ves u Leštiny",
    "by": "bchts"
   },
   {
-   "scan": 28,
+   "scan": 26,
    "type": "Z",
-   "year": 1809,
-   "months": "XI–XII",
+   "year": 1806,
+   "months": "V",
    "by": "matriky-index"
   },
   {
@@ -99,10 +92,10 @@
    "by": "bchts"
   },
   {
-   "scan": 30,
+   "scan": 28,
    "type": "Z",
-   "year": 1814,
-   "months": "XI",
+   "year": 1809,
+   "months": "XI–XII",
    "by": "matriky-index"
   },
   {
@@ -113,6 +106,13 @@
    "page": "str. 32",
    "place": "Nová Ves u Leštiny",
    "by": "bchts"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1814,
+   "months": "XI",
+   "by": "matriky-index"
   },
   {
    "scan": 31,
@@ -152,17 +152,17 @@
    "scan": 40,
    "type": "Z",
    "year": 1839,
-   "months": "XII",
-   "by": "matriky-index"
+   "year_to": 1840,
+   "page": "str. 42",
+   "place": "Nová Ves u Leštiny",
+   "by": "bchts"
   },
   {
    "scan": 40,
    "type": "Z",
    "year": 1839,
-   "year_to": 1840,
-   "page": "str. 42",
-   "place": "Nová Ves u Leštiny",
-   "by": "bchts"
+   "months": "XII",
+   "by": "matriky-index"
   },
   {
    "scan": 41,
@@ -176,13 +176,6 @@
   {
    "scan": 61,
    "type": "Z",
-   "year": 1808,
-   "months": "III",
-   "by": "matriky-index"
-  },
-  {
-   "scan": 61,
-   "type": "Z",
    "year": 1807,
    "year_to": 1808,
    "page": "str. 67",
@@ -190,9 +183,9 @@
    "by": "bchts"
   },
   {
-   "scan": 63,
+   "scan": 61,
    "type": "Z",
-   "year": 1809,
+   "year": 1808,
    "months": "III",
    "by": "matriky-index"
   },
@@ -206,10 +199,10 @@
    "by": "bchts"
   },
   {
-   "scan": 64,
+   "scan": 63,
    "type": "Z",
-   "year": 1811,
-   "months": "XII",
+   "year": 1809,
+   "months": "III",
    "by": "matriky-index"
   },
   {
@@ -222,10 +215,10 @@
    "by": "bchts"
   },
   {
-   "scan": 66,
+   "scan": 64,
    "type": "Z",
-   "year": 1815,
-   "year_to": 1816,
+   "year": 1811,
+   "months": "XII",
    "by": "matriky-index"
   },
   {
@@ -236,6 +229,13 @@
    "page": "str. 72",
    "place": "Vlkaneč",
    "by": "bchts"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1815,
+   "year_to": 1816,
+   "by": "matriky-index"
   },
   {
    "scan": 70,
