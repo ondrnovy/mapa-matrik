@@ -1,0 +1,125 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "73665f5a-24b1-4050-be30-43f5e1caea64",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/73665f5a-24b1-4050-be30-43f5e1caea64",
+ "signature": "5049",
+ "parish": "Mříčná",
+ "records": {
+  "N": "1787–1828"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1789,
+   "months": "V–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1792,
+   "months": "VII–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1798,
+   "months": "VIII–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1798,
+   "year_to": 1799,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1799,
+   "months": "I–IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1807,
+   "months": "IX–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1809,
+   "months": "I–VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1810,
+   "months": "VII–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1810,
+   "year_to": 1811,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1812,
+   "months": "V–VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1812,
+   "months": "VII–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1814,
+   "months": "VII–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1815,
+   "months": "I–III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1816,
+   "months": "VI–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1817,
+   "months": "X–XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-29"
+  }
+ ]
+}

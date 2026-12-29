@@ -7,7 +7,7 @@
  "signature": "Velim 07, zemřelí 1799–1800",
  "parish": "Velim",
  "records": {
-  "Z": "1788–1800"
+  "Z": "1788–1803"
  },
  "points": [
   {
@@ -22,6 +22,13 @@
    "type": "Z",
    "year": 1799,
    "year_to": 1800,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1802,
+   "year_to": 1803,
    "by": "matriky-index"
   }
  ],

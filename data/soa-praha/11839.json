@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11839",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11839",
+ "signature": "Poděbrady 09, křty od roku 1756",
+ "parish": "Poděbrady",
+ "records": {
+  "N": "1756"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1758,
+   "year_to": 1759,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-29"
+  }
+ ]
+}

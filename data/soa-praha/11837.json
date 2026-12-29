@@ -7,14 +7,113 @@
  "signature": "Poděbrady 07",
  "parish": "Poděbrady",
  "records": {
-  "O": "1752"
+  "O": "1740–1752",
+  "N": "1738–1753"
  },
  "points": [
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1738,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1746,
+   "months": "I–II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1748,
+   "months": "III–IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1748,
+   "months": "IV–V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 185,
+   "type": "N",
+   "year": 1750,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 227,
+   "type": "N",
+   "year": 1753,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 228,
+   "type": "N",
+   "year": 1753,
+   "months": "II–III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 229,
+   "type": "N",
+   "year": 1753,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 232,
+   "type": "N",
+   "year": 1753,
+   "months": "V–VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 268,
+   "type": "O",
+   "year": 1740,
+   "months": "I–II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 300,
+   "type": "O",
+   "year": 1745,
+   "months": "II–VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 316,
+   "type": "O",
+   "year": 1748,
+   "months": "IX–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 324,
+   "type": "O",
+   "year": 1750,
+   "months": "I–II",
+   "by": "matriky-index"
+  },
   {
    "scan": 338,
    "type": "O",
    "year": 1752,
    "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 341,
+   "type": "O",
+   "year": 1752,
+   "months": "VI–IX",
    "by": "matriky-index"
   }
  ],
