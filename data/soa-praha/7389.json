@@ -7,10 +7,22 @@
  "signature": "Votice 02 – N/O 1711–1748 (chronologicky celá fara",
  "parish": "Votice 02 – N/O 1711–1748 (chronologicky celá fara",
  "records": {
-  "N": "1742–1744",
-  "O": "1711"
+  "N": "1740–1748",
+  "O": "1711–1742"
  },
  "points": [
+  {
+   "scan": 235,
+   "type": "N",
+   "year": 1740,
+   "by": "schranka"
+  },
+  {
+   "scan": 248,
+   "type": "N",
+   "year": 1741,
+   "by": "schranka"
+  },
   {
    "scan": 261,
    "type": "N",
@@ -36,9 +48,45 @@
    "by": "schranka"
   },
   {
+   "scan": 297,
+   "type": "N",
+   "year": 1746,
+   "by": "schranka"
+  },
+  {
+   "scan": 307,
+   "type": "N",
+   "year": 1747,
+   "by": "schranka"
+  },
+  {
+   "scan": 308,
+   "type": "N",
+   "year": 1747,
+   "by": "schranka"
+  },
+  {
+   "scan": 318,
+   "type": "N",
+   "year": 1748,
+   "by": "schranka"
+  },
+  {
    "scan": 330,
    "type": "O",
    "year": 1711,
+   "by": "schranka"
+  },
+  {
+   "scan": 373,
+   "type": "O",
+   "year": 1738,
+   "by": "schranka"
+  },
+  {
+   "scan": 384,
+   "type": "O",
+   "year": 1742,
    "by": "schranka"
   }
  ],
@@ -46,6 +94,10 @@
   {
    "by": "schranka",
    "date": "2026-12-28"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-29"
   }
  ]
 }
