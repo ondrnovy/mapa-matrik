@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3417",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3417",
+ "signature": "Valtice a Hlohovec, kniha 3516, oddaní 1784–1822",
+ "parish": "Valtice a Hlohovec",
+ "records": {
+  "O": "1784–1822"
+ },
+ "points": [
+  {
+   "scan": 107,
+   "type": "O",
+   "year": 1799,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-29"
+  }
+ ]
+}

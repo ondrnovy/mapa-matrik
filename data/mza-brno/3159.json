@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3159",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3159",
+ "signature": "Poštorná, Charvátská Nová Ves a Hlohovec, kniha 3257, oddaní 1739–1784",
+ "parish": "Poštorná",
+ "records": {
+  "O": "1739–1784"
+ },
+ "points": [
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1753,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1758,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1766,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1773,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1776,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1776,
+   "year_to": 1777,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-29"
+  }
+ ]
+}

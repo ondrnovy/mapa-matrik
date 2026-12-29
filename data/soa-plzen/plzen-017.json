@@ -7,7 +7,7 @@
  "signature": "Plzeň 017, Matrika narozených",
  "parish": "Plzeň",
  "records": {
-  "N": "1732"
+  "N": "1729–1733"
  },
  "points": [
   {
@@ -294,11 +294,32 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 88,
+   "type": "N",
+   "year": 1729,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1729,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 92,
    "type": "N",
    "year": 1730,
    "page": "738",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1730,
+   "months": "VI",
+   "by": "matriky-index"
   },
   {
    "scan": 96,
@@ -310,9 +331,23 @@
   {
    "scan": 99,
    "type": "N",
+   "year": 1731,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 99,
+   "type": "N",
    "year": 1732,
    "page": "753",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1732,
+   "months": "IV",
+   "by": "matriky-index"
   },
   {
    "scan": 102,
@@ -327,6 +362,20 @@
    "year": 1733,
    "page": "762",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1733,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1733,
+   "months": "IX",
+   "by": "matriky-index"
   },
   {
    "scan": 108,

@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3161",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3161",
+ "signature": "Poštorná a Charvátská Nová Ves, kniha 3258, oddaní 1784–1840",
+ "parish": "Poštorná a Charvátská Nová Ves",
+ "records": {
+  "O": "1784–1840"
+ },
+ "points": [
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1790,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1799,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-29"
+  }
+ ]
+}

@@ -8,7 +8,7 @@
  "parish": "Letiny",
  "records": {
   "N": "1690–1766",
-  "O": "1759–1765",
+  "O": "1735–1765",
   "Z": "1731–1760"
  },
  "points": [
@@ -34,6 +34,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 34,
+   "type": "N",
+   "year": 1724,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
    "scan": 41,
    "type": "N",
    "year": 1726,
@@ -41,10 +48,24 @@
    "by": "pe-pan"
   },
   {
+   "scan": 68,
+   "type": "N",
+   "year": 1736,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1743,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 95,
    "type": "N",
    "year": 1748,
-   "months": "V",
+   "months": "V–VII",
    "by": "pe-pan"
   },
   {
@@ -342,6 +363,20 @@
    "type": "N",
    "year": 1749,
    "year_to": 1753,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 176,
+   "type": "O",
+   "year": 1735,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 183,
+   "type": "O",
+   "year": 1743,
+   "months": "IX",
    "by": "matriky-index"
   },
   {
