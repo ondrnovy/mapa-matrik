@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal_id": "16144",
+ "signature": "Opatovice-ev 16, iO 1784–1945",
+ "parish": "Opatovice-ev",
+ "records": {
+  "iO": "1784–1945"
+ },
+ "scans": 50,
+ "district": "Kutná Hora",
+ "portal": "ebadatelna",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/16144",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/16144/{scan}",
+ "points": [
+  {
+   "scan": 20,
+   "type": "iO",
+   "year": 1910,
+   "year_to": 1921,
+   "letters": "J",
+   "note": "levá strana, konec písmene (Tom. IV); řazeno podle ženicha",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 23,
+   "type": "iO",
+   "year": 1944,
+   "year_to": 1945,
+   "letters": "K",
+   "note": "levá strana, konec písmene",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 40,
+   "type": "iO",
+   "year": 1894,
+   "letters": "Š",
+   "note": "levá strana, konec písmene (Tom. IV)",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 46,
+   "type": "iO",
+   "year": 1890,
+   "year_to": 1944,
+   "letters": "V",
+   "note": "konec písmene",
+   "by": "romanschulz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "romanschulz",
+   "date": "2026-12-29"
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "1c380041-bfc8-4e7b-b50e-e654a2250e89",
+ "signature": "2580",
+ "parish": "Světlá nad Sázavou",
+ "records": {
+  "Z": "1784–1805"
+ },
+ "places": [
+  "Opatovice",
+  "Lány",
+  "Žebrákov",
+  "Benetice",
+  "Mezilesí",
+  "Svatojánské Hutě",
+  "Leštinka",
+  "Pavlíkov",
+  "Mrzkovice",
+  "Horní Březinka",
+  "Dolní Březinka"
+ ],
+ "place_codes": {
+  "Opatovice": 183989,
+  "Lány": 82724,
+  "Žebrákov": 160547,
+  "Benetice": 100170,
+  "Leštinka": 100188,
+  "Mrzkovice": 100196,
+  "Horní Březinka": 28789,
+  "Dolní Březinka": 28771
+ },
+ "scans": 75,
+ "order": "by_village",
+ "district": "Havlíčkův Brod",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/1c380041-bfc8-4e7b-b50e-e654a2250e89",
+ "points": [
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1793,
+   "place": "Benetice",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1797,
+   "place": "Benetice",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1799,
+   "place": "Benetice",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1801,
+   "place": "Benetice",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1805,
+   "place": "Benetice",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1787,
+   "place": "Leštinka",
+   "months": "VI",
+   "note": "začátek oddílu (s dvorem Pavlíkovem)",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1789,
+   "year_to": 1791,
+   "place": "Leštinka",
+   "page": "pag. 48",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1792,
+   "place": "Leštinka",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1795,
+   "place": "Leštinka",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1797,
+   "place": "Leštinka",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1798,
+   "place": "Leštinka",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1799,
+   "place": "Leštinka",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1801,
+   "place": "Leštinka",
+   "note": "nový tiskopis",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1786,
+   "place": "Mrzkovice",
+   "page": "pag. 57",
+   "note": "začátek oddílu (2. 11. 1784); pag. = sním. + 9",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1787,
+   "year_to": 1789,
+   "place": "Mrzkovice",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1789,
+   "year_to": 1791,
+   "place": "Mrzkovice",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1791,
+   "year_to": 1793,
+   "place": "Mrzkovice",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1794,
+   "year_to": 1795,
+   "place": "Mrzkovice",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1795,
+   "year_to": 1797,
+   "place": "Mrzkovice",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1798,
+   "year_to": 1799,
+   "place": "Mrzkovice",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1799,
+   "place": "Mrzkovice",
+   "months": "XI–XII",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1801,
+   "year_to": 1803,
+   "place": "Mrzkovice",
+   "page": "pag. 65",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1805,
+   "place": "Mrzkovice",
+   "note": "konec oddílu 4. 8. 1805",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1785,
+   "place": "Horní Březinka",
+   "note": "začátek oddílu",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1788,
+   "place": "Horní Březinka",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1793,
+   "place": "Horní Březinka",
+   "by": "romanschulz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "romanschulz",
+   "date": "2026-12-29"
+  }
+ ]
+}

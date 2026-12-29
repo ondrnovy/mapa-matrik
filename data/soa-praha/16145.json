@@ -1,0 +1,153 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal_id": "16145",
+ "signature": "Opatovice-ev 17, iZ 1783–1945",
+ "parish": "Opatovice-ev",
+ "records": {
+  "iZ": "1783–1945"
+ },
+ "scans": 95,
+ "district": "Kutná Hora",
+ "portal": "ebadatelna",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/16145",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/16145/{scan}",
+ "points": [
+  {
+   "scan": 10,
+   "type": "iZ",
+   "year": 1918,
+   "year_to": 1934,
+   "letters": "B",
+   "note": "Tom. IV",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 20,
+   "type": "iZ",
+   "year": 1873,
+   "year_to": 1883,
+   "letters": "D",
+   "note": "Tom. III",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 30,
+   "type": "iZ",
+   "year": 1887,
+   "year_to": 1905,
+   "letters": "H",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 40,
+   "type": "iZ",
+   "year": 1870,
+   "year_to": 1888,
+   "letters": "K",
+   "note": "Tom. III",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 50,
+   "type": "iZ",
+   "year": 1788,
+   "letters": "N",
+   "note": "pravá strana, začátek písmene (Tom. I); levá prázdná",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 60,
+   "type": "iZ",
+   "year": 1887,
+   "year_to": 1900,
+   "letters": "P",
+   "note": "Tom. III",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 70,
+   "type": "iZ",
+   "year": 1881,
+   "year_to": 1888,
+   "letters": "S",
+   "note": "levá strana; pravá prázdná",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 80,
+   "type": "iZ",
+   "year": 1784,
+   "year_to": 1801,
+   "letters": "V",
+   "note": "pravá strana, začátek písmene (Tom. I); levá prázdná",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 81,
+   "type": "iZ",
+   "year": 1802,
+   "year_to": 1827,
+   "letters": "V",
+   "note": "Tom. I a II",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 82,
+   "type": "iZ",
+   "year": 1827,
+   "year_to": 1848,
+   "letters": "V",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 83,
+   "type": "iZ",
+   "year": 1848,
+   "year_to": 1864,
+   "letters": "V",
+   "note": "Tom. II a III",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 84,
+   "type": "iZ",
+   "year": 1864,
+   "year_to": 1876,
+   "letters": "V",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 85,
+   "type": "iZ",
+   "year": 1876,
+   "year_to": 1890,
+   "letters": "V",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 86,
+   "type": "iZ",
+   "year": 1890,
+   "year_to": 1928,
+   "letters": "V",
+   "note": "Tom. III a IV",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 87,
+   "type": "iZ",
+   "year": 1928,
+   "year_to": 1945,
+   "letters": "V",
+   "note": "levá strana, konec písmene",
+   "by": "romanschulz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "romanschulz",
+   "date": "2026-12-29"
+  }
+ ]
+}

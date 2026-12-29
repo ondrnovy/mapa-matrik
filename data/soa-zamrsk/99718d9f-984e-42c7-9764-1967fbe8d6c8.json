@@ -1,0 +1,173 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "99718d9f-984e-42c7-9764-1967fbe8d6c8",
+ "signature": "7725",
+ "parish": "Číhošť",
+ "records": {
+  "iZ": "1836–1921"
+ },
+ "places": [
+  "Číhošť",
+  "Dolní Prosíčka",
+  "Horní Prosíčka",
+  "Hroznětín",
+  "Kynice",
+  "Nezdín",
+  "Tunochody",
+  "Vlkanov",
+  "Zdeslavice"
+ ],
+ "place_codes": {
+  "Číhošť": 23663,
+  "Dolní Prosíčka": 133434,
+  "Horní Prosíčka": 133442,
+  "Hroznětín": 23680,
+  "Kynice": 78573,
+  "Nezdín": 133451,
+  "Tunochody": 23698,
+  "Vlkanov": 183997,
+  "Zdeslavice": 23701
+ },
+ "scans": 40,
+ "district": "Havlíčkův Brod",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/99718d9f-984e-42c7-9764-1967fbe8d6c8",
+ "points": [
+  {
+   "scan": 24,
+   "type": "iZ",
+   "year": 1836,
+   "year_to": 1844,
+   "letters": "P",
+   "note": "pravá strana",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 24,
+   "type": "iZ",
+   "year": 1894,
+   "year_to": 1895,
+   "letters": "M",
+   "note": "levá strana, pokračování; další sloupec 1917–1921",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 25,
+   "type": "iZ",
+   "year": 1845,
+   "year_to": 1867,
+   "letters": "P",
+   "note": "levá 1845–1859, pravá 1859–1867",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 26,
+   "type": "iZ",
+   "year": 1870,
+   "letters": "P",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 29,
+   "type": "iZ",
+   "year": 1836,
+   "letters": "S",
+   "note": "pravá strana, začátek písmene",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 30,
+   "type": "iZ",
+   "year": 1870,
+   "letters": "S",
+   "note": "levá strana, pokračování",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 32,
+   "type": "iZ",
+   "year": 1886,
+   "year_to": 1896,
+   "letters": "T",
+   "note": "levá strana, pokračování",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 33,
+   "type": "iZ",
+   "year": 1836,
+   "year_to": 1848,
+   "letters": "W",
+   "note": "pravá strana, začátek písmene",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 34,
+   "type": "iZ",
+   "year": 1849,
+   "year_to": 1887,
+   "letters": "W",
+   "note": "levá 1849–1871, pravá 1871–1887",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 35,
+   "type": "iZ",
+   "year": 1887,
+   "year_to": 1923,
+   "letters": "V",
+   "note": "levá strana; pravá prázdná",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 37,
+   "type": "iZ",
+   "year": 1916,
+   "letters": "Z",
+   "note": "levá strana",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 38,
+   "type": "iZ",
+   "year": 1870,
+   "year_to": 1884,
+   "letters": "K",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 39,
+   "type": "iZ",
+   "year": 1894,
+   "year_to": 1921,
+   "letters": "K",
+   "note": "levá strana",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 39,
+   "type": "iZ",
+   "year": 1896,
+   "year_to": 1911,
+   "letters": "P",
+   "note": "pravá strana",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 40,
+   "type": "iZ",
+   "year": 1912,
+   "year_to": 1931,
+   "letters": "P",
+   "note": "levá strana",
+   "by": "romanschulz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "romanschulz",
+   "date": "2026-12-29"
+  }
+ ]
+}
