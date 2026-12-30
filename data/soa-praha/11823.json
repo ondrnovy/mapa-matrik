@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11823",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11823",
+ "signature": "Skalsko 10",
+ "parish": "Skalsko",
+ "places": [
+  "Skalsko"
+ ],
+ "records": {
+  "O": "1850–1868"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1851,
+   "months": "XI",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

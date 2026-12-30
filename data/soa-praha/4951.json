@@ -32,6 +32,12 @@
  "order": "by_village",
  "points": [
   {
+   "scan": 60,
+   "type": "N",
+   "year": 1801,
+   "by": "divisvac"
+  },
+  {
    "scan": 113,
    "type": "N",
    "place": "Libichov",
@@ -53,6 +59,10 @@
   {
    "by": "kosarlukascz",
    "date": "2026-11-28"
+  },
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
   }
  ]
 }

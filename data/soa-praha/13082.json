@@ -1,0 +1,77 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13082",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13082",
+ "signature": "Předměřice nad Jizerou 11",
+ "parish": "Předměřice nad Jizerou",
+ "places": [
+  "Předměřice nad Jizerou",
+  "Mečeříž"
+ ],
+ "place_codes": {
+  "Předměřice nad Jizerou": 134287,
+  "Mečeříž": 92398
+ },
+ "records": {
+  "N": "1756–1784",
+  "O": "1756–1784",
+  "Z": "1756–1784"
+ },
+ "points": [
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1775,
+   "months": "VIII",
+   "by": "divisvac"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1777,
+   "months": "VIII",
+   "by": "divisvac"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1779,
+   "months": "XI",
+   "by": "divisvac"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1782,
+   "by": "divisvac"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1784,
+   "by": "divisvac"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1772,
+   "months": "IV",
+   "by": "divisvac"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1772,
+   "months": "VIII",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

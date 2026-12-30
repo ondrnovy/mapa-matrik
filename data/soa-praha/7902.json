@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7902",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7902",
+ "signature": "Všejany 22",
+ "parish": "Všejany",
+ "places": [
+  "Všejany",
+  "Straky"
+ ],
+ "place_codes": {
+  "Všejany": 187101
+ },
+ "records": {
+  "N": "1859–1886",
+  "O": "1859–1886",
+  "Z": "1859–1886"
+ },
+ "points": [
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1871,
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

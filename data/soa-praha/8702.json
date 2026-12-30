@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8702",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8702",
+ "signature": "Mladá Boleslav 29",
+ "parish": "Mladá Boleslav",
+ "places": [
+  "Mladá Boleslav"
+ ],
+ "records": {
+  "O": "1846–1865"
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1848,
+   "months": "II",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

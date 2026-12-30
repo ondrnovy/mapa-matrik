@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13095",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13095",
+ "signature": "Předměřice nad Jizerou 24",
+ "parish": "Předměřice nad Jizerou",
+ "places": [
+  "Předměřice nad Jizerou"
+ ],
+ "place_codes": {
+  "Předměřice nad Jizerou": 134287
+ },
+ "records": {
+  "O": "1839–1863"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1849,
+   "months": "II",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

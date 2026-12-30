@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6827",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6827",
+ "signature": "Kosmonosy 15",
+ "parish": "Kosmonosy",
+ "places": [
+  "Kosmonosy",
+  "Horní Stakory"
+ ],
+ "place_codes": {
+  "Kosmonosy": 402885,
+  "Horní Stakory": 44130
+ },
+ "records": {
+  "N": "1801–1845",
+  "O": "1801–1845",
+  "Z": "1801–1845"
+ },
+ "points": [
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1837,
+   "months": "VI",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14864",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14864",
+ "signature": "Bezdědice-MB 10",
+ "parish": "Bezdědice",
+ "places": [
+  "Bezdědice"
+ ],
+ "records": {
+  "O": "1875–1949"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1882,
+   "months": "II",
+   "by": "divisvac"
+  },
+  {
+   "scan": 112,
+   "type": "O",
+   "year": 1911,
+   "months": "II",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

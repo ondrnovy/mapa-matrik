@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14063",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14063",
+ "signature": "Mladá Boleslav 87",
+ "parish": "Mladá Boleslav",
+ "places": [
+  "Mladá Boleslav"
+ ],
+ "records": {
+  "Z": "1924–1931"
+ },
+ "points": [
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1926,
+   "months": "X",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

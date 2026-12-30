@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "18c1a784-3ae3-4722-b775-316636b64386",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/18c1a784-3ae3-4722-b775-316636b64386",
+ "signature": "87-15",
+ "parish": "Libáň",
+ "places": [
+  "Libáň"
+ ],
+ "records": {
+  "O": "1793–1851"
+ },
+ "scans": 73,
+ "points": [
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1793,
+   "months": "VII",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

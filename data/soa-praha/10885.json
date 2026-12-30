@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10885",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10885",
+ "signature": "Třebsko 09",
+ "parish": "Třebsko",
+ "places": [
+  "Třebsko",
+  "Kamenná",
+  "Modřovice",
+  "Namnice",
+  "Narysov",
+  "Nesvačily",
+  "Oslí",
+  "Strýčkovice"
+ ],
+ "place_codes": {
+  "Třebsko": 170526,
+  "Modřovice": 97969,
+  "Namnice": 53767,
+  "Narysov": 101621,
+  "Nesvačily": 103853,
+  "Oslí": 53775
+ },
+ "records": {
+  "O": "1816–1853"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1847,
+   "months": "II",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

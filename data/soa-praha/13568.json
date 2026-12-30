@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13568",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13568",
+ "signature": "Velvary 24",
+ "parish": "Velvary",
+ "places": [
+  "Velvary"
+ ],
+ "place_codes": {
+  "Velvary": 179965
+ },
+ "records": {
+  "O": "1833–1851"
+ },
+ "points": [
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1838,
+   "months": "II",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

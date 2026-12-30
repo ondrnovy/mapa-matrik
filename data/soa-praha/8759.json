@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8759",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8759",
+ "signature": "Mladá Boleslav 68",
+ "parish": "Mladá Boleslav",
+ "places": [
+  "Mladá Boleslav"
+ ],
+ "records": {
+  "Z": "1892–1900"
+ },
+ "points": [
+  {
+   "scan": 227,
+   "type": "Z",
+   "year": 1899,
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

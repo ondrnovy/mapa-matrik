@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5240",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5240",
+ "signature": "Dolní Slivno 16",
+ "parish": "Dolní Slivno",
+ "places": [
+  "Dolní Slivno",
+  "Mečeříž"
+ ],
+ "place_codes": {
+  "Dolní Slivno": 30155,
+  "Mečeříž": 92398
+ },
+ "records": {
+  "N": "1881–1896"
+ },
+ "points": [
+  {
+   "scan": 426,
+   "type": "N",
+   "year": 1892,
+   "months": "VI",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

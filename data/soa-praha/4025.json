@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4025",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4025",
+ "signature": "Bezno 02",
+ "parish": "Bezno",
+ "places": [
+  "Bezno"
+ ],
+ "place_codes": {
+  "Bezno": 3824
+ },
+ "records": {
+  "N": "1663–1696",
+  "O": "1663–1696",
+  "Z": "1663–1696"
+ },
+ "points": [
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1674,
+   "months": "XII",
+   "by": "divisvac"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1688,
+   "months": "VI",
+   "by": "divisvac"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1690,
+   "months": "IV",
+   "by": "divisvac"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1684,
+   "months": "XI",
+   "by": "divisvac"
+  },
+  {
+   "scan": 112,
+   "type": "O",
+   "year": 1687,
+   "months": "II",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

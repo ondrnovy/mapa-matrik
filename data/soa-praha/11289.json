@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11289",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11289",
+ "signature": "Řepín 15",
+ "parish": "Řepín",
+ "places": [
+  "Řepín"
+ ],
+ "place_codes": {
+  "Řepín": 145173
+ },
+ "records": {
+  "O": "1803–1845"
+ },
+ "points": [
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1820,
+   "months": "VI",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

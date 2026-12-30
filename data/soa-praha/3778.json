@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3778",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3778",
+ "signature": "Bělá pod Bezdězem 14",
+ "parish": "Bělá pod Bezdězem",
+ "places": [
+  "Bělá pod Bezdězem",
+  "Plužná"
+ ],
+ "place_codes": {
+  "Bělá pod Bezdězem": 402672,
+  "Plužná": 121975
+ },
+ "records": {
+  "N": "1784–1908"
+ },
+ "points": [
+  {
+   "scan": 336,
+   "type": "N",
+   "year": 1834,
+   "months": "III",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

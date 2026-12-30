@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3203",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3203",
+ "signature": "384",
+ "parish": "Knínice u Boskovic",
+ "places": [
+  "Knínice u Boskovic",
+  "Kořenec",
+  "Benešov"
+ ],
+ "place_codes": {
+  "Kořenec": 69701,
+  "Benešov": 2364
+ },
+ "records": {
+  "Z": "1771–1794"
+ },
+ "scans": 123,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1772,
+   "place": "Kořenec",
+   "by": "divisvac"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1771,
+   "months": "XI",
+   "place": "Benešov",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

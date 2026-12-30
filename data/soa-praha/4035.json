@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4035",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4035",
+ "signature": "Bezno 12",
+ "parish": "Bezno",
+ "places": [
+  "Bezno"
+ ],
+ "place_codes": {
+  "Bezno": 3824
+ },
+ "records": {
+  "N": "1801–1861",
+  "O": "1801–1861",
+  "Z": "1801–1861"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1803,
+   "months": "XI",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4152",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4152",
+ "signature": "Brandýs nad Labem 01",
+ "parish": "Brandýs nad Labem",
+ "places": [
+  "Brandýs nad Labem",
+  "Toušeň"
+ ],
+ "place_codes": {
+  "Brandýs nad Labem": 403008
+ },
+ "records": {
+  "N": "1654–1715",
+  "O": "1654–1715",
+  "Z": "1654–1715"
+ },
+ "points": [
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1677,
+   "months": "XI",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

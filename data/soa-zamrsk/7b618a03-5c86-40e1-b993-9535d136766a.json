@@ -125,11 +125,25 @@
    "by": "matriky-index"
   },
   {
+   "scan": 125,
+   "type": "O",
+   "year": 1771,
+   "months": "VII",
+   "by": "divisvac"
+  },
+  {
    "scan": 126,
    "type": "O",
    "year": 1772,
    "months": "VIII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 134,
+   "type": "O",
+   "year": 1780,
+   "months": "I",
+   "by": "divisvac"
   },
   {
    "scan": 136,
@@ -158,6 +172,12 @@
    "year": 1772,
    "months": "II",
    "by": "matriky-index"
+  },
+  {
+   "scan": 182,
+   "type": "Z",
+   "year": 1774,
+   "by": "divisvac"
   },
   {
    "scan": 188,
@@ -199,6 +219,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
   }
  ]
 }

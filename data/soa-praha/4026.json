@@ -11,17 +11,47 @@
  },
  "points": [
   {
+   "scan": 62,
+   "type": "N",
+   "year": 1717,
+   "months": "II",
+   "by": "divisvac"
+  },
+  {
    "scan": 102,
    "type": "N",
    "year": 1733,
    "months": "XI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1699,
+   "months": "XI",
+   "by": "divisvac"
+  },
+  {
+   "scan": 139,
+   "type": "Z",
+   "year": 1708,
+   "by": "divisvac"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-28"
+  },
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
   }
- ]
+ ],
+ "places": [
+  "Bezno"
+ ],
+ "place_codes": {
+  "Bezno": 3824
+ }
 }

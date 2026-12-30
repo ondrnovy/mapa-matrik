@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11601",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11601",
+ "signature": "Sedlčany 09",
+ "parish": "Sedlčany",
+ "places": [
+  "Sedlčany",
+  "Rudolec"
+ ],
+ "place_codes": {
+  "Sedlčany": 403580,
+  "Rudolec": 102288
+ },
+ "records": {
+  "N": "1760–1777",
+  "O": "1760–1777",
+  "Z": "1760–1777"
+ },
+ "scans": 189,
+ "points": [
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1772,
+   "months": "VI",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

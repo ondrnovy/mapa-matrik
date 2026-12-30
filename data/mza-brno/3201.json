@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3201",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3201",
+ "signature": "382",
+ "parish": "Knínice u Boskovic",
+ "places": [
+  "Knínice u Boskovic",
+  "Okrouhlá"
+ ],
+ "records": {
+  "Z": "1662–1751"
+ },
+ "scans": 135,
+ "points": [
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1678,
+   "months": "VII",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

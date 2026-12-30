@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9544",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9544",
+ "signature": "Mělnické Vtelno-ev 05",
+ "parish": "Mělnické Vtelno",
+ "places": [
+  "Mělnické Vtelno",
+  "Mečeříž"
+ ],
+ "place_codes": {
+  "Mělnické Vtelno": 92801
+ },
+ "records": {
+  "N": "1857–1867",
+  "Z": "1857–1867"
+ },
+ "points": [
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1861,
+   "months": "XI",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

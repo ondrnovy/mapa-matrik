@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4034",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4034",
+ "signature": "Bezno 11",
+ "parish": "Bezno",
+ "places": [
+  "Bezno",
+  "Doubravice"
+ ],
+ "place_codes": {
+  "Bezno": 3824,
+  "Doubravice": 31232
+ },
+ "records": {
+  "N": "1801–1832",
+  "O": "1801–1832",
+  "Z": "1801–1832"
+ },
+ "points": [
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1804,
+   "months": "V",
+   "by": "divisvac"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1826,
+   "months": "I",
+   "by": "divisvac"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1806,
+   "months": "V",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

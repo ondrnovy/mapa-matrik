@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11596",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11596",
+ "signature": "Sedlčany 14",
+ "parish": "Sedlčany",
+ "places": [
+  "Sedlčany"
+ ],
+ "place_codes": {
+  "Sedlčany": 403580
+ },
+ "records": {
+  "N": "1802–1842"
+ },
+ "scans": 286,
+ "points": [
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1806,
+   "months": "XI",
+   "by": "divisvac"
+  },
+  {
+   "scan": 255,
+   "type": "N",
+   "year": 1839,
+   "months": "VI",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

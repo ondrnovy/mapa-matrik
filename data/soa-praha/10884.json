@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10884",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10884",
+ "signature": "Třebsko 08",
+ "parish": "Třebsko",
+ "places": [
+  "Třebsko"
+ ],
+ "place_codes": {
+  "Třebsko": 170526
+ },
+ "records": {
+  "O": "1785–1815"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1809,
+   "months": "VIII",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

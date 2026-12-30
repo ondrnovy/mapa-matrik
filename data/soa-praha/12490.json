@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12490",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12490",
+ "signature": "Starý Rožmitál 20",
+ "parish": "Starý Rožmitál",
+ "places": [
+  "Starý Rožmitál",
+  "Voltuš"
+ ],
+ "place_codes": {
+  "Starý Rožmitál": 142859,
+  "Voltuš": 184934
+ },
+ "records": {
+  "Z": "1795–1817"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1812,
+   "months": "IV",
+   "place": "Voltuš",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

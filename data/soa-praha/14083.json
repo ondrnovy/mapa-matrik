@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14083",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14083",
+ "signature": "Mladá Boleslav-oú 06",
+ "parish": "Mladá Boleslav",
+ "places": [
+  "Mladá Boleslav"
+ ],
+ "records": {
+  "O": "1924–1931"
+ },
+ "points": [
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1924,
+   "months": "VIII",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

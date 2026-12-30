@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "nepomuk-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/nepomuk-03",
+ "signature": "Nepomuk 03",
+ "parish": "Nepomuk",
+ "places": [
+  "Bezděkovec",
+  "Dvorec",
+  "Klášter",
+  "Kozlovice",
+  "Kramolín",
+  "Maňovice",
+  "Mileč",
+  "Mohelnice",
+  "Nepomuk",
+  "Nová Ves",
+  "Soběsuky",
+  "Srby",
+  "Třebčice",
+  "Záhoří"
+ ],
+ "place_codes": {
+  "Bezděkovec": 94544,
+  "Dvorec": 103462,
+  "Klášter": 65498,
+  "Kozlovice": 71749,
+  "Kramolín": 73091,
+  "Maňovice": 94552,
+  "Mileč": 94561,
+  "Mohelnice": 97985,
+  "Nepomuk": 103471,
+  "Soběsuky": 151858,
+  "Srby": 186180,
+  "Třebčice": 97993,
+  "Záhoří": 94579
+ },
+ "records": {
+  "N": "1772–1783"
+ },
+ "scans": 127,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1774,
+   "months": "V",
+   "place": "Soběsuky",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

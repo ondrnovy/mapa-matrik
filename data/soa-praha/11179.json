@@ -1,0 +1,77 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11179",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11179",
+ "signature": "Rožďalovice 01",
+ "parish": "Rožďalovice",
+ "places": [
+  "Rožďalovice"
+ ],
+ "place_codes": {
+  "Rožďalovice": 142689
+ },
+ "records": {
+  "N": "1662–1718",
+  "O": "1662–1733",
+  "Z": "1662–1731"
+ },
+ "points": [
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1673,
+   "months": "VII",
+   "by": "divisvac"
+  },
+  {
+   "scan": 204,
+   "type": "N",
+   "year": 1711,
+   "months": "II",
+   "by": "divisvac"
+  },
+  {
+   "scan": 271,
+   "type": "O",
+   "year": 1695,
+   "months": "V",
+   "by": "divisvac"
+  },
+  {
+   "scan": 277,
+   "type": "O",
+   "year": 1701,
+   "months": "V",
+   "by": "divisvac"
+  },
+  {
+   "scan": 325,
+   "type": "O",
+   "year": 1731,
+   "months": "VIII",
+   "by": "divisvac"
+  },
+  {
+   "scan": 365,
+   "type": "Z",
+   "year": 1694,
+   "months": "X",
+   "by": "divisvac"
+  },
+  {
+   "scan": 471,
+   "type": "Z",
+   "year": 1730,
+   "months": "II",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

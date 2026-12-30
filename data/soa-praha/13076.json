@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13076",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13076",
+ "signature": "Předměřice nad Jizerou 05",
+ "parish": "Předměřice nad Jizerou",
+ "places": [
+  "Předměřice nad Jizerou",
+  "Kochánky"
+ ],
+ "place_codes": {
+  "Předměřice nad Jizerou": 134287,
+  "Kochánky": 67733
+ },
+ "records": {
+  "N": "1784–1816"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1795,
+   "months": "II",
+   "place": "Kochánky",
+   "by": "divisvac"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1797,
+   "months": "I",
+   "place": "Kochánky",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

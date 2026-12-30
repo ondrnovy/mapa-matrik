@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7896",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7896",
+ "signature": "Všejany 16",
+ "parish": "Všejany",
+ "places": [
+  "Všejany"
+ ],
+ "place_codes": {
+  "Všejany": 187101
+ },
+ "records": {
+  "N": "1831–1859",
+  "O": "1831–1859",
+  "Z": "1831–1859"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1832,
+   "months": "XI",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10002",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10002",
+ "signature": "Předměřice nad Jizerou 35",
+ "parish": "Předměřice nad Jizerou",
+ "places": [
+  "Předměřice nad Jizerou"
+ ],
+ "place_codes": {
+  "Předměřice nad Jizerou": 134287
+ },
+ "records": {
+  "O": "1863–1889"
+ },
+ "points": [
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1873,
+   "months": "VII",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

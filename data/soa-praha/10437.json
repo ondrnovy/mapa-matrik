@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10437",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10437",
+ "signature": "Nymburk 38",
+ "parish": "Nymburk",
+ "places": [
+  "Nymburk",
+  "Drahelice"
+ ],
+ "place_codes": {
+  "Nymburk": 402907,
+  "Drahelice": 108383
+ },
+ "records": {
+  "N": "1863–1915"
+ },
+ "points": [
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1877,
+   "months": "IX",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

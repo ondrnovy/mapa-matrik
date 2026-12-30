@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4960",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4960",
+ "signature": "Dobrovice 14",
+ "parish": "Dobrovice",
+ "places": [
+  "Dobrovice"
+ ],
+ "place_codes": {
+  "Dobrovice": 27472
+ },
+ "records": {
+  "N": "1799–1842",
+  "O": "1801–1842",
+  "Z": "1797–1842"
+ },
+ "points": [
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1842,
+   "months": "VII",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

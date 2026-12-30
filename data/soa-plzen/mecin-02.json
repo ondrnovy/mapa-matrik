@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "mecin-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/mecin-02",
+ "signature": "Měčín 02",
+ "parish": "Měčín",
+ "places": [
+  "Bíluky",
+  "Černovec",
+  "Měčín",
+  "Nedanice",
+  "Radkovice",
+  "Skašov"
+ ],
+ "place_codes": {
+  "Bíluky": 92410,
+  "Měčín": 92444,
+  "Nedanice": 92452,
+  "Radkovice": 92495
+ },
+ "records": {
+  "N": "1806–1832"
+ },
+ "scans": 379,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1809,
+   "months": "VII",
+   "place": "Měčín",
+   "by": "divisvac"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1823,
+   "months": "IX",
+   "place": "Měčín",
+   "by": "divisvac"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1828,
+   "months": "II",
+   "place": "Měčín",
+   "by": "divisvac"
+  },
+  {
+   "scan": 251,
+   "type": "N",
+   "year": 1829,
+   "months": "III",
+   "place": "Radkovice",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

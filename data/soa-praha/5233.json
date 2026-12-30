@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5233",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5233",
+ "signature": "Dolní Slivno 09",
+ "parish": "Dolní Slivno",
+ "places": [
+  "Dolní Slivno"
+ ],
+ "place_codes": {
+  "Dolní Slivno": 30155
+ },
+ "records": {
+  "O": "1791–1850"
+ },
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1842,
+   "months": "IX",
+   "by": "divisvac"
+  },
+  {
+   "scan": 179,
+   "type": "O",
+   "year": 1795,
+   "months": "I",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

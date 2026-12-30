@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12075",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12075",
+ "signature": "Slivice 30",
+ "parish": "Slivice",
+ "places": [
+  "Milín",
+  "Buk",
+  "Slivice",
+  "Rtišovice",
+  "Lazsko"
+ ],
+ "place_codes": {
+  "Milín": 94978,
+  "Buk": 94960,
+  "Rtišovice": 143073,
+  "Lazsko": 79421
+ },
+ "records": {
+  "N": "1879–1905"
+ },
+ "scans": 285,
+ "points": [
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1888,
+   "months": "III",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

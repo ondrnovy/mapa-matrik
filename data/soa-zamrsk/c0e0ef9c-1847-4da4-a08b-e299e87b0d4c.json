@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "c0e0ef9c-1847-4da4-a08b-e299e87b0d4c",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c0e0ef9c-1847-4da4-a08b-e299e87b0d4c",
+ "signature": "542",
+ "parish": "Vysoké Chvojno",
+ "places": [
+  "Vysoké Chvojno"
+ ],
+ "place_codes": {
+  "Vysoké Chvojno": 188212
+ },
+ "records": {
+  "N": "1837–1854"
+ },
+ "scans": 207,
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1838,
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

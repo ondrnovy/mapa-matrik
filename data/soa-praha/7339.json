@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7339",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7339",
+ "signature": "Křinec 16",
+ "parish": "Křinec",
+ "places": [
+  "Křinec"
+ ],
+ "place_codes": {
+  "Křinec": 76295
+ },
+ "records": {
+  "N": "1862–1874"
+ },
+ "points": [
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1868,
+   "months": "VIII",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

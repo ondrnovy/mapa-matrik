@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3196",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3196",
+ "signature": "375",
+ "parish": "Knínice u Boskovic",
+ "places": [
+  "Knínice u Boskovic"
+ ],
+ "records": {
+  "O": "1662–1751"
+ },
+ "scans": 106,
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 97,
+   "type": "O",
+   "year": 1750,
+   "months": "X",
+   "by": "divisvac"
+  },
+  {
+   "scan": 99,
+   "type": "O",
+   "year": 1673,
+   "months": "VI",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

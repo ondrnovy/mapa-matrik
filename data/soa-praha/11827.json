@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11827",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11827",
+ "signature": "Skalsko 06",
+ "parish": "Skalsko",
+ "places": [
+  "Skalsko",
+  "Sudoměř"
+ ],
+ "records": {
+  "N": "1822–1845"
+ },
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1833,
+   "months": "IV",
+   "by": "divisvac"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1826,
+   "months": "III",
+   "place": "Sudoměř",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

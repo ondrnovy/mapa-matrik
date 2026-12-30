@@ -27,12 +27,36 @@
    "type": "N",
    "year": 1808,
    "by": "schranka"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1816,
+   "months": "VI",
+   "by": "divisvac"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1822,
+   "by": "divisvac"
+  },
+  {
+   "scan": 172,
+   "type": "N",
+   "year": 1827,
+   "months": "XII",
+   "by": "divisvac"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-11-16"
+  },
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
   }
  ]
 }

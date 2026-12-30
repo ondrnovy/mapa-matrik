@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12375",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12375",
+ "signature": "Stará Boleslav 03",
+ "parish": "Stará Boleslav",
+ "places": [
+  "Stará Boleslav",
+  "Borek",
+  "Dřísy",
+  "Křenek",
+  "Lhota",
+  "Nový Vestec",
+  "Písek"
+ ],
+ "place_codes": {
+  "Stará Boleslav": 403016,
+  "Borek": 7510,
+  "Dřísy": 33111,
+  "Křenek": 75809,
+  "Lhota": 80934,
+  "Nový Vestec": 108031
+ },
+ "records": {
+  "N": "1770–1784",
+  "O": "1770–1784",
+  "Z": "1770–1785"
+ },
+ "points": [
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1773,
+   "months": "XI",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

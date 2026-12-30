@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10881",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10881",
+ "signature": "Třebsko 05",
+ "parish": "Třebsko",
+ "places": [
+  "Třebsko",
+  "Namnice"
+ ],
+ "place_codes": {
+  "Třebsko": 170526,
+  "Namnice": 53767
+ },
+ "records": {
+  "N": "1816–1836"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1824,
+   "months": "III",
+   "place": "Namnice",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

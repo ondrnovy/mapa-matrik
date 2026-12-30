@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3978",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3978",
+ "signature": "Bezdědice-MB 07",
+ "parish": "Bezdědice",
+ "places": [
+  "Bezdědice",
+  "Březovice"
+ ],
+ "records": {
+  "N": "1846–1913"
+ },
+ "points": [
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1853,
+   "months": "V",
+   "by": "divisvac"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1861,
+   "months": "IX",
+   "by": "divisvac"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1887,
+   "months": "IV",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

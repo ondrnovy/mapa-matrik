@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7025",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7025",
+ "signature": "Kostomlaty nad Labem 04",
+ "parish": "Kostomlaty nad Labem",
+ "places": [
+  "Kostomlaty nad Labem",
+  "Drahelice"
+ ],
+ "place_codes": {
+  "Kostomlaty nad Labem": 70629,
+  "Drahelice": 108383
+ },
+ "records": {
+  "N": "1831–1843"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 248,
+   "type": "N",
+   "year": 1843,
+   "months": "X",
+   "place": "Drahelice",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

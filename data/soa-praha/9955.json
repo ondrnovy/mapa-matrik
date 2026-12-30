@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9955",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9955",
+ "signature": "Příbram 084",
+ "parish": "Příbram",
+ "places": [
+  "Příbram"
+ ],
+ "place_codes": {
+  "Příbram": 180114
+ },
+ "records": {
+  "Z": "1888–1894"
+ },
+ "points": [
+  {
+   "scan": 187,
+   "type": "Z",
+   "year": 1892,
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

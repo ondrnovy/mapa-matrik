@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14222",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14222",
+ "signature": "Příbram 108",
+ "parish": "Příbram",
+ "places": [
+  "Příbram"
+ ],
+ "place_codes": {
+  "Příbram": 180114
+ },
+ "records": {
+  "Z": "1923–1930"
+ },
+ "points": [
+  {
+   "scan": 152,
+   "type": "Z",
+   "year": 1926,
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

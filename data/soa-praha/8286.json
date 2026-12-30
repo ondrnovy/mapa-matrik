@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8286",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8286",
+ "signature": "Luštěnice 06",
+ "parish": "Luštěnice",
+ "places": [
+  "Luštěnice"
+ ],
+ "place_codes": {
+  "Luštěnice": 89109
+ },
+ "records": {
+  "N": "1826–1857"
+ },
+ "points": [
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1826,
+   "months": "VIII",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

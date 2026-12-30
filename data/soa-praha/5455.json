@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5455",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5455",
+ "signature": "Horky nad Jizerou 19",
+ "parish": "Horky nad Jizerou",
+ "places": [
+  "Brodce",
+  "Horky nad Jizerou",
+  "Hrušov"
+ ],
+ "place_codes": {
+  "Brodce": 12688,
+  "Horky nad Jizerou": 42129,
+  "Hrušov": 48739
+ },
+ "records": {
+  "Z": "1785–1817"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1802,
+   "months": "XI",
+   "place": "Horky nad Jizerou",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

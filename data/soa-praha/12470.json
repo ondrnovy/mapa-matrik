@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12470",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12470",
+ "signature": "Starý Rožmitál 37",
+ "parish": "Starý Rožmitál",
+ "places": [
+  "Starý Rožmitál",
+  "Bezděkov"
+ ],
+ "place_codes": {
+  "Starý Rožmitál": 142859
+ },
+ "records": {
+  "Z": "1888–1907"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1890,
+   "place": "Bezděkov",
+   "by": "divisvac"
+  },
+  {
+   "scan": 154,
+   "type": "Z",
+   "year": 1896,
+   "months": "VII",
+   "place": "Bezděkov",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8755",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8755",
+ "signature": "Mladá Boleslav 64",
+ "parish": "Mladá Boleslav",
+ "places": [
+  "Mladá Boleslav"
+ ],
+ "records": {
+  "O": "1865–1885"
+ },
+ "points": [
+  {
+   "scan": 148,
+   "type": "O",
+   "year": 1874,
+   "months": "IX",
+   "by": "divisvac"
+  },
+  {
+   "scan": 250,
+   "type": "O",
+   "year": 1881,
+   "months": "XI",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

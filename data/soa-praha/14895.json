@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14895",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14895",
+ "signature": "Kováň 15",
+ "parish": "Kováň",
+ "places": [
+  "Kováň"
+ ],
+ "place_codes": {
+  "Kováň": 73661
+ },
+ "records": {
+  "Z": "1877–1949"
+ },
+ "points": [
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1935,
+   "months": "V",
+   "by": "divisvac"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1941,
+   "months": "IV",
+   "by": "divisvac"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1941,
+   "months": "VIII",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "16035",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/16035",
+ "signature": "Mladá Boleslav 97",
+ "parish": "Mladá Boleslav",
+ "places": [
+  "Mladá Boleslav",
+  "Nové Město",
+  "Podolec",
+  "Pták",
+  "Staré Město",
+  "Dalovice"
+ ],
+ "records": {
+  "N": "1919–1925"
+ },
+ "points": [
+  {
+   "scan": 258,
+   "type": "N",
+   "year": 1923,
+   "months": "II",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2816",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2816",
+ "signature": "78",
+ "parish": "Blansko",
+ "places": [
+  "Blansko"
+ ],
+ "records": {
+  "O": "1835–1852"
+ },
+ "scans": 205,
+ "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1835,
+   "months": "VI",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

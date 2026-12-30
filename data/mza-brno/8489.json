@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8489",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8489",
+ "signature": "7040",
+ "parish": "Třešť",
+ "places": [
+  "Třešť"
+ ],
+ "place_codes": {
+  "Třešť": 412414
+ },
+ "records": {
+  "Z": "1846–1895"
+ },
+ "scans": 294,
+ "points": [
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1848,
+   "months": "III",
+   "by": "divisvac"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1848,
+   "months": "IV",
+   "by": "divisvac"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1867,
+   "by": "divisvac"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1867,
+   "months": "XII",
+   "by": "divisvac"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1869,
+   "months": "IV",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

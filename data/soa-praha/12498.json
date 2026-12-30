@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12498",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12498",
+ "signature": "Starý Rožmitál 12",
+ "parish": "Starý Rožmitál",
+ "places": [
+  "Starý Rožmitál",
+  "Bezděkov"
+ ],
+ "place_codes": {
+  "Starý Rožmitál": 142859
+ },
+ "records": {
+  "N": "1795–1811"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1811,
+   "months": "VI",
+   "place": "Bezděkov",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

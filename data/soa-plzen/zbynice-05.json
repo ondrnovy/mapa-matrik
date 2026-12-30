@@ -32,6 +32,12 @@
    "by": "proseo"
   },
   {
+   "scan": 113,
+   "type": "N",
+   "year": 1783,
+   "by": "divisvac"
+  },
+  {
    "scan": 138,
    "type": "O",
    "year": 1770,
@@ -55,6 +61,20 @@
    "type": "O",
    "year": 1779,
    "by": "schranka"
+  },
+  {
+   "scan": 156,
+   "type": "O",
+   "year": 1782,
+   "months": "I",
+   "by": "divisvac"
+  },
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1781,
+   "months": "XII",
+   "by": "divisvac"
   }
  ],
  "sources": [
@@ -69,6 +89,10 @@
   {
    "by": "proseo",
    "date": "2026-12-26"
+  },
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
   }
  ],
  "notes": [

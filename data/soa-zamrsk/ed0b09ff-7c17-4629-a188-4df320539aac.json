@@ -55,6 +55,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 48,
+   "type": "N",
+   "year": 1741,
+   "months": "III",
+   "by": "divisvac"
+  },
+  {
    "scan": 54,
    "type": "N",
    "year": 1742,
@@ -214,11 +221,31 @@
    "by": "matriky-index"
   },
   {
+   "scan": 220,
+   "type": "Z",
+   "year": 1734,
+   "months": "VI",
+   "by": "divisvac"
+  },
+  {
    "scan": 227,
    "type": "Z",
    "year": 1736,
    "months": "XII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 244,
+   "type": "Z",
+   "year": 1744,
+   "months": "III",
+   "by": "divisvac"
+  },
+  {
+   "scan": 270,
+   "type": "Z",
+   "year": 1752,
+   "by": "divisvac"
   }
  ],
  "sources": [
@@ -229,6 +256,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
   }
  ]
 }

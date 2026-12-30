@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "susice-14",
+ "url": "https://www.portafontium.eu/register/soap-pn/susice-14",
+ "signature": "Sušice 14",
+ "parish": "Sušice",
+ "places": [
+  "Divišov",
+  "Rok",
+  "Sušice",
+  "Vrabcov"
+ ],
+ "place_codes": {
+  "Divišov": 159727,
+  "Rok": 159671,
+  "Vrabcov": 159689
+ },
+ "records": {
+  "N": "1888–1897"
+ },
+ "scans": 442,
+ "points": [
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1891,
+   "months": "III",
+   "by": "divisvac"
+  },
+  {
+   "scan": 188,
+   "type": "N",
+   "year": 1892,
+   "months": "XII",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

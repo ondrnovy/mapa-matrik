@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12492",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12492",
+ "signature": "Starý Rožmitál 18",
+ "parish": "Starý Rožmitál",
+ "places": [
+  "Starý Rožmitál"
+ ],
+ "place_codes": {
+  "Starý Rožmitál": 142859
+ },
+ "records": {
+  "O": "1818–1843"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 127,
+   "type": "O",
+   "year": 1837,
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

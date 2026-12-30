@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8777",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8777",
+ "signature": "Mladá Boleslav 80",
+ "parish": "Mladá Boleslav",
+ "places": [
+  "Mladá Boleslav"
+ ],
+ "records": {
+  "Z": "1906–1912"
+ },
+ "points": [
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1910,
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

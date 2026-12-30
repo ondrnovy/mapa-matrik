@@ -12,6 +12,13 @@
  "scans": 266,
  "points": [
   {
+   "scan": 64,
+   "type": "N",
+   "year": 1770,
+   "months": "II",
+   "by": "divisvac"
+  },
+  {
    "scan": 133,
    "type": "N",
    "year": 1789,
@@ -23,6 +30,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
   }
  ]
 }

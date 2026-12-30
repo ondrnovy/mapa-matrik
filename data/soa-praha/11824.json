@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11824",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11824",
+ "signature": "Skalsko 09",
+ "parish": "Skalsko",
+ "places": [
+  "Skalsko"
+ ],
+ "records": {
+  "O": "1810–1849"
+ },
+ "points": [
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1824,
+   "months": "VIII",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

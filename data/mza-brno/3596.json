@@ -11,6 +11,14 @@
  },
  "points": [
   {
+   "scan": 44,
+   "type": "N",
+   "year": 1807,
+   "months": "IX",
+   "place": "Sebranice",
+   "by": "divisvac"
+  },
+  {
    "scan": 110,
    "type": "N",
    "year": 1785,
@@ -32,19 +40,19 @@
   {
    "scan": 120,
    "type": "N",
+   "year": 1794,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 120,
+   "type": "N",
    "year": 1793,
    "year_to": 1794,
    "months": "XII–V",
    "page": "24–25",
    "place": "Voděrady",
    "by": "zajdliklukas"
-  },
-  {
-   "scan": 120,
-   "type": "N",
-   "year": 1794,
-   "months": "III",
-   "by": "matriky-index"
   },
   {
    "scan": 122,
@@ -59,6 +67,13 @@
   {
    "scan": 124,
    "type": "N",
+   "year": 1798,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 124,
+   "type": "N",
    "year": 1797,
    "year_to": 1798,
    "months": "II–XII",
@@ -66,13 +81,6 @@
    "place": "Voděrady",
    "note": "1797 (II-XII), 1798 (I-II)",
    "by": "zajdliklukas"
-  },
-  {
-   "scan": 124,
-   "type": "N",
-   "year": 1798,
-   "months": "II",
-   "by": "matriky-index"
   },
   {
    "scan": 125,
@@ -98,6 +106,13 @@
   {
    "scan": 127,
    "type": "N",
+   "year": 1800,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 127,
+   "type": "N",
    "year": 1799,
    "year_to": 1800,
    "months": "XI–XII",
@@ -107,10 +122,10 @@
    "by": "zajdliklukas"
   },
   {
-   "scan": 127,
+   "scan": 131,
    "type": "N",
-   "year": 1800,
-   "months": "IX",
+   "year": 1804,
+   "months": "I",
    "by": "matriky-index"
   },
   {
@@ -122,13 +137,6 @@
    "page": "46–47",
    "place": "Voděrady",
    "by": "zajdliklukas"
-  },
-  {
-   "scan": 131,
-   "type": "N",
-   "year": 1804,
-   "months": "I",
-   "by": "matriky-index"
   },
   {
    "scan": 171,
@@ -179,6 +187,10 @@
   {
    "by": "zajdliklukas",
    "date": "2026-12-21"
+  },
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
   }
  ],
  "district": "Blansko",

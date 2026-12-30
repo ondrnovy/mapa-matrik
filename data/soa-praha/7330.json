@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7330",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7330",
+ "signature": "Křinec 07",
+ "parish": "Křinec",
+ "places": [
+  "Křinec"
+ ],
+ "place_codes": {
+  "Křinec": 76295
+ },
+ "records": {
+  "N": "1803–1841"
+ },
+ "points": [
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1831,
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

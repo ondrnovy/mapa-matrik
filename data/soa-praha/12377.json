@@ -1,0 +1,88 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12377",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12377",
+ "signature": "Stará Boleslav 01",
+ "parish": "Stará Boleslav",
+ "places": [
+  "Stará Boleslav",
+  "Křenek",
+  "Lhota",
+  "Dřísy"
+ ],
+ "place_codes": {
+  "Stará Boleslav": 403016,
+  "Křenek": 75809,
+  "Lhota": 80934,
+  "Dřísy": 33111
+ },
+ "records": {
+  "N": "1682–1730",
+  "O": "1682–1730",
+  "Z": "1682–1730"
+ },
+ "points": [
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1707,
+   "by": "divisvac"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1708,
+   "months": "IX",
+   "by": "divisvac"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1713,
+   "months": "IV",
+   "by": "divisvac"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1715,
+   "months": "III",
+   "by": "divisvac"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1716,
+   "months": "IX",
+   "by": "divisvac"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1726,
+   "by": "divisvac"
+  },
+  {
+   "scan": 164,
+   "type": "O",
+   "year": 1706,
+   "months": "X",
+   "by": "divisvac"
+  },
+  {
+   "scan": 189,
+   "type": "O",
+   "year": 1727,
+   "months": "X",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

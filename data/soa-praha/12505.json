@@ -11,6 +11,19 @@
  },
  "points": [
   {
+   "scan": 27,
+   "type": "N",
+   "year": 1774,
+   "by": "divisvac"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1776,
+   "months": "XII",
+   "by": "divisvac"
+  },
+  {
    "scan": 105,
    "type": "N",
    "year": 1782,
@@ -44,12 +57,23 @@
    "page": "272–273",
    "place": "Rožmitál pod Třemšínem",
    "by": "gadamcz"
+  },
+  {
+   "scan": 201,
+   "type": "N",
+   "year": 1785,
+   "months": "V",
+   "by": "divisvac"
   }
  ],
  "sources": [
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
   }
  ]
 }

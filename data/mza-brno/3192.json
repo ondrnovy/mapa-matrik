@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3192",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3192",
+ "signature": "369",
+ "parish": "Knínice u Boskovic",
+ "places": [
+  "Knínice u Boskovic",
+  "Kořenec"
+ ],
+ "place_codes": {
+  "Kořenec": 69701
+ },
+ "records": {
+  "N": "1771–1794"
+ },
+ "scans": 197,
+ "points": [
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1784,
+   "months": "XI",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4337",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4337",
+ "signature": "Bukovno 02",
+ "parish": "Bukovno",
+ "places": [
+  "Bukovno"
+ ],
+ "place_codes": {
+  "Bukovno": 16152
+ },
+ "records": {
+  "N": "1801–1833",
+  "O": "1801–1833",
+  "Z": "1801–1833"
+ },
+ "points": [
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1819,
+   "months": "VI",
+   "by": "divisvac"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1821,
+   "months": "III",
+   "by": "divisvac"
+  },
+  {
+   "scan": 126,
+   "type": "O",
+   "year": 1818,
+   "months": "VIII",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

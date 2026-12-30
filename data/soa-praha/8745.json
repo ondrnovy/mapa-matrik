@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8745",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8745",
+ "signature": "Mladá Boleslav 55",
+ "parish": "Mladá Boleslav",
+ "places": [
+  "Mladá Boleslav"
+ ],
+ "records": {
+  "N": "1832–1844",
+  "O": "1832–1844",
+  "Z": "1832–1844"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1833,
+   "months": "I",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

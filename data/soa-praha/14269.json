@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14269",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14269",
+ "signature": "Veltrusy 20",
+ "parish": "Veltrusy",
+ "places": [
+  "Veltrusy",
+  "Lobeček"
+ ],
+ "place_codes": {
+  "Veltrusy": 179876,
+  "Lobeček": 402427
+ },
+ "records": {
+  "N": "1893–1912"
+ },
+ "points": [
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1907,
+   "months": "X",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

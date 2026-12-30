@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "mecin-05",
+ "url": "https://www.portafontium.eu/register/soap-pn/mecin-05",
+ "signature": "Měčín 05",
+ "parish": "Měčín",
+ "places": [
+  "Bíluky",
+  "Černovec",
+  "Měčín",
+  "Nedanice",
+  "Radkovice",
+  "Skašov"
+ ],
+ "place_codes": {
+  "Bíluky": 92410,
+  "Měčín": 92444,
+  "Nedanice": 92452,
+  "Radkovice": 92495
+ },
+ "records": {
+  "O": "1839–1886"
+ },
+ "scans": 124,
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1843,
+   "months": "II",
+   "by": "divisvac"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1871,
+   "months": "XI",
+   "by": "divisvac"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1846,
+   "months": "II",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

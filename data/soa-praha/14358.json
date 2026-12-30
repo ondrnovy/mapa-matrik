@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14358",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14358",
+ "signature": "Mladá Boleslav 90",
+ "parish": "Mladá Boleslav",
+ "places": [
+  "Mladá Boleslav"
+ ],
+ "records": {
+  "Z": "1940–1944"
+ },
+ "points": [
+  {
+   "scan": 181,
+   "type": "Z",
+   "year": 1943,
+   "months": "I",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

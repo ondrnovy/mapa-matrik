@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4962",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4962",
+ "signature": "Dobrovice 16",
+ "parish": "Dobrovice",
+ "places": [
+  "Dobrovice"
+ ],
+ "place_codes": {
+  "Dobrovice": 27472
+ },
+ "records": {
+  "N": "1852–1860",
+  "O": "1852–1860",
+  "Z": "1852–1860"
+ },
+ "points": [
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1860,
+   "months": "XI",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3785",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3785",
+ "signature": "Bělá pod Bezdězem 21",
+ "parish": "Bělá pod Bezdězem",
+ "places": [
+  "Bělá pod Bezdězem"
+ ],
+ "place_codes": {
+  "Bělá pod Bezdězem": 402672
+ },
+ "records": {
+  "O": "1784–1912"
+ },
+ "points": [
+  {
+   "scan": 149,
+   "type": "O",
+   "year": 1850,
+   "months": "IV",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

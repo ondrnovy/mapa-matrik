@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4955",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4955",
+ "signature": "Dobrovice 09",
+ "parish": "Dobrovice",
+ "places": [
+  "Dobrovice",
+  "Pěčice",
+  "Semčice",
+  "Dolánky",
+  "Němčice",
+  "Libichov",
+  "Chloumek",
+  "Bojetice"
+ ],
+ "place_codes": {
+  "Dobrovice": 27472,
+  "Pěčice": 118745,
+  "Semčice": 147168,
+  "Němčice": 102946,
+  "Libichov": 82791,
+  "Chloumek": 51373,
+  "Bojetice": 6921
+ },
+ "records": {
+  "O": "1789–1817"
+ },
+ "points": [
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1806,
+   "months": "IV",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

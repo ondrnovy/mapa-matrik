@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3976",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3976",
+ "signature": "Bezdědice-MB 05",
+ "parish": "Bezdědice",
+ "places": [
+  "Bezdědice",
+  "Zolldorf"
+ ],
+ "records": {
+  "O": "1784–1875"
+ },
+ "points": [
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1812,
+   "months": "IV",
+   "by": "divisvac"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1815,
+   "months": "VII",
+   "by": "divisvac"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1843,
+   "months": "IX",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9971",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9971",
+ "signature": "Příbram 068",
+ "parish": "Příbram",
+ "places": [
+  "Příbram",
+  "Hatě",
+  "Podlesí",
+  "Zdaboř"
+ ],
+ "place_codes": {
+  "Příbram": 180114
+ },
+ "records": {
+  "N": "1885–1888"
+ },
+ "scans": 303,
+ "points": [
+  {
+   "scan": 267,
+   "type": "N",
+   "year": 1888,
+   "months": "IV",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

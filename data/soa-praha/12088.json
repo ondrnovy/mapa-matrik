@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12088",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12088",
+ "signature": "Slivice 16",
+ "parish": "Slivice",
+ "places": [
+  "Slivice"
+ ],
+ "records": {
+  "O": "1787–1801"
+ },
+ "scans": 74,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1790,
+   "months": "I",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

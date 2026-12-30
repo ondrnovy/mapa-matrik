@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11181",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11181",
+ "signature": "Rožďalovice 03",
+ "parish": "Rožďalovice",
+ "places": [
+  "Rožďalovice"
+ ],
+ "place_codes": {
+  "Rožďalovice": 142689
+ },
+ "records": {
+  "N": "1749–1788"
+ },
+ "points": [
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1758,
+   "months": "IX",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

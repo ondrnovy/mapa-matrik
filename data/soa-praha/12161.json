@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12161",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12161",
+ "signature": "Slivice 02",
+ "parish": "Slivice",
+ "places": [
+  "Slivice",
+  "Stěžov",
+  "Konětopy"
+ ],
+ "place_codes": {
+  "Stěžov": 155489,
+  "Konětopy": 69086
+ },
+ "records": {
+  "N": "1673–1736",
+  "O": "1673–1736",
+  "Z": "1673–1736"
+ },
+ "scans": 341,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1719,
+   "by": "divisvac"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1736,
+   "months": "VII",
+   "by": "divisvac"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1687,
+   "months": "IV",
+   "place": "Konětopy",
+   "by": "divisvac"
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1709,
+   "months": "IX",
+   "place": "Stěžov",
+   "by": "divisvac"
+  },
+  {
+   "scan": 269,
+   "type": "O",
+   "year": 1708,
+   "months": "XI",
+   "by": "divisvac"
+  },
+  {
+   "scan": 281,
+   "type": "O",
+   "year": 1718,
+   "months": "II",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

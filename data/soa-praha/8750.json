@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8750",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8750",
+ "signature": "Mladá Boleslav 59",
+ "parish": "Mladá Boleslav",
+ "places": [
+  "Mladá Boleslav"
+ ],
+ "records": {
+  "N": "1880–1887"
+ },
+ "points": [
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1881,
+   "months": "II",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

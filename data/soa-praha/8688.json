@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8688",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8688",
+ "signature": "Mladá Boleslav 15",
+ "parish": "Mladá Boleslav",
+ "places": [
+  "Mladá Boleslav"
+ ],
+ "records": {
+  "N": "1820–1826"
+ },
+ "points": [
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1824,
+   "months": "XI",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

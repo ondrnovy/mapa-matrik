@@ -1,0 +1,74 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "nepomuk-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/nepomuk-12",
+ "signature": "Nepomuk 12",
+ "parish": "Nepomuk",
+ "places": [
+  "Nepomuk",
+  "Soběsuky"
+ ],
+ "records": {
+  "N": "1785–1855",
+  "O": "1785–1855",
+  "Z": "1785–1855"
+ },
+ "scans": 88,
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1793,
+   "months": "IV",
+   "by": "divisvac"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1795,
+   "by": "divisvac"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1809,
+   "months": "X",
+   "by": "divisvac"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1800,
+   "months": "IV",
+   "by": "divisvac"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1840,
+   "months": "III",
+   "by": "divisvac"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1844,
+   "by": "divisvac"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1842,
+   "months": "XI",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

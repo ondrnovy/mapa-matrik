@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "maly-bor-10",
+ "url": "https://www.portafontium.eu/register/soap-pn/maly-bor-10",
+ "signature": "Malý Bor 10",
+ "parish": "Malý Bor",
+ "places": [
+  "Břežany",
+  "Hliněný Újezd",
+  "Malý Bor",
+  "Třebomyslice",
+  "Týnec"
+ ],
+ "place_codes": {
+  "Břežany": 14893,
+  "Hliněný Újezd": 39209,
+  "Malý Bor": 91391,
+  "Třebomyslice": 170224,
+  "Týnec": 39225
+ },
+ "records": {
+  "N": "1791–1812"
+ },
+ "scans": 205,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1794,
+   "months": "I",
+   "place": "Malý Bor",
+   "by": "divisvac"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1802,
+   "place": "Malý Bor",
+   "by": "divisvac"
+  },
+  {
+   "scan": 195,
+   "type": "N",
+   "year": 1809,
+   "months": "VIII",
+   "place": "Malý Bor",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

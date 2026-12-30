@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13120",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13120",
+ "signature": "Příbram 018",
+ "parish": "Příbram",
+ "places": [
+  "Příbram"
+ ],
+ "place_codes": {
+  "Příbram": 180114
+ },
+ "records": {
+  "N": "1859–1863"
+ },
+ "scans": 289,
+ "points": [
+  {
+   "scan": 241,
+   "type": "N",
+   "year": 1862,
+   "months": "XI",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

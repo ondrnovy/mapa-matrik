@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9537",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9537",
+ "signature": "Mělnické Vtelno-ev 09",
+ "parish": "Mělnické Vtelno",
+ "places": [
+  "Mělnické Vtelno"
+ ],
+ "place_codes": {
+  "Mělnické Vtelno": 92801
+ },
+ "records": {
+  "O": "1867–1912"
+ },
+ "points": [
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1885,
+   "months": "II",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

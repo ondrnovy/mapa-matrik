@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "bbfcb97c-12e1-4daf-97ac-111add4ab2d7",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/bbfcb97c-12e1-4daf-97ac-111add4ab2d7",
+ "signature": "87-8",
+ "parish": "Libáň",
+ "places": [
+  "Libáň",
+  "Únětice"
+ ],
+ "records": {
+  "N": "1790–1832"
+ },
+ "scans": 120,
+ "points": [
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1799,
+   "months": "X",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

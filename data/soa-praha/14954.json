@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14954",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14954",
+ "signature": "Dolní Slivno 22",
+ "parish": "Dolní Slivno",
+ "places": [
+  "Dolní Slivno"
+ ],
+ "place_codes": {
+  "Dolní Slivno": 30155
+ },
+ "records": {
+  "O": "1928–1949"
+ },
+ "points": [
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1938,
+   "months": "VII",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

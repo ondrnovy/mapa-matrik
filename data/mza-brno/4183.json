@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4183",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4183",
+ "signature": "1531",
+ "parish": "Ostrovačice",
+ "places": [
+  "Ostrovačice"
+ ],
+ "place_codes": {
+  "Ostrovačice": 116106
+ },
+ "records": {
+  "N": "1725–1754",
+  "O": "1725–1754",
+  "Z": "1725–1754"
+ },
+ "scans": 136,
+ "points": [
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1741,
+   "months": "III",
+   "by": "divisvac"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1743,
+   "by": "divisvac"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1746,
+   "months": "VIII",
+   "by": "divisvac"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1749,
+   "months": "IX",
+   "by": "divisvac"
+  },
+  {
+   "scan": 92,
+   "type": "O",
+   "year": 1739,
+   "months": "X",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

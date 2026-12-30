@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4032",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4032",
+ "signature": "Bezno 09",
+ "parish": "Bezno",
+ "places": [
+  "Bezno",
+  "Doubravice"
+ ],
+ "place_codes": {
+  "Bezno": 3824,
+  "Doubravice": 31232
+ },
+ "records": {
+  "Z": "1784–1801"
+ },
+ "points": [
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1784,
+   "months": "II",
+   "by": "divisvac"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1798,
+   "months": "XI",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

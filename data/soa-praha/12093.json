@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12093",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12093",
+ "signature": "Slivice 10",
+ "parish": "Slivice",
+ "places": [
+  "Slivice",
+  "Milín"
+ ],
+ "place_codes": {
+  "Milín": 94978
+ },
+ "records": {
+  "N": "1824–1836"
+ },
+ "points": [
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1836,
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

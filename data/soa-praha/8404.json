@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8404",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8404",
+ "signature": "Mcely 03",
+ "parish": "Mcely",
+ "places": [
+  "Mcely",
+  "Seletice"
+ ],
+ "place_codes": {
+  "Mcely": 92347,
+  "Seletice": 70858
+ },
+ "records": {
+  "N": "1784–1844"
+ },
+ "points": [
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1839,
+   "months": "XI",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

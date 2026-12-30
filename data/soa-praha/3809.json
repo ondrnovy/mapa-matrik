@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3809",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3809",
+ "signature": "Benátky nad Jizerou 08",
+ "parish": "Benátky nad Jizerou",
+ "places": [
+  "Benátky nad Jizerou",
+  "Benátky"
+ ],
+ "records": {
+  "N": "1817–1830"
+ },
+ "points": [
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1818,
+   "months": "VII",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

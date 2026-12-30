@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "susice-37",
+ "url": "https://www.portafontium.eu/register/soap-pn/susice-37",
+ "signature": "Sušice 37",
+ "parish": "Sušice",
+ "places": [
+  "Sušice"
+ ],
+ "records": {
+  "Z": "1946–1949"
+ },
+ "scans": 123,
+ "points": [
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1948,
+   "months": "II",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

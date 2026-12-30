@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "nepomuk-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/nepomuk-06",
+ "signature": "Nepomuk 06",
+ "parish": "Nepomuk",
+ "places": [
+  "Nepomuk",
+  "Klášter"
+ ],
+ "records": {
+  "N": "1784–1834",
+  "O": "1784–1834",
+  "Z": "1784–1834"
+ },
+ "scans": 89,
+ "points": [
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1805,
+   "months": "XI",
+   "by": "divisvac"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1787,
+   "months": "IX",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

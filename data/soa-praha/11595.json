@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11595",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11595",
+ "signature": "Sedlčany 15",
+ "parish": "Sedlčany",
+ "places": [
+  "Sedlčany"
+ ],
+ "place_codes": {
+  "Sedlčany": 403580
+ },
+ "records": {
+  "N": "1842–1855"
+ },
+ "scans": 214,
+ "points": [
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1842,
+   "months": "V",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

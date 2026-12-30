@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3205",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3205",
+ "signature": "386",
+ "parish": "Knínice u Boskovic",
+ "places": [
+  "Knínice u Boskovic",
+  "Knínice"
+ ],
+ "records": {
+  "Z": "1834–1878"
+ },
+ "scans": 154,
+ "points": [
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1863,
+   "months": "VII",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -20,6 +20,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 59,
+   "type": "N",
+   "year": 1747,
+   "months": "III",
+   "by": "divisvac"
+  },
+  {
    "scan": 74,
    "type": "N",
    "year": 1750,
@@ -109,6 +116,13 @@
    "by": "gadamcz"
   },
   {
+   "scan": 225,
+   "type": "O",
+   "year": 1744,
+   "months": "XI",
+   "by": "divisvac"
+  },
+  {
    "scan": 237,
    "type": "O",
    "year": 1752,
@@ -122,6 +136,41 @@
    "year": 1756,
    "months": "I",
    "by": "matriky-index"
+  },
+  {
+   "scan": 280,
+   "type": "O",
+   "year": 1773,
+   "months": "X",
+   "by": "divisvac"
+  },
+  {
+   "scan": 294,
+   "type": "Z",
+   "year": 1772,
+   "months": "VIII",
+   "by": "divisvac"
+  },
+  {
+   "scan": 308,
+   "type": "Z",
+   "year": 1740,
+   "months": "II",
+   "by": "divisvac"
+  },
+  {
+   "scan": 312,
+   "type": "Z",
+   "year": 1742,
+   "months": "IV",
+   "by": "divisvac"
+  },
+  {
+   "scan": 320,
+   "type": "Z",
+   "year": 1746,
+   "months": "VIII",
+   "by": "divisvac"
   }
  ],
  "sources": [
@@ -131,6 +180,10 @@
   },
   {
    "by": "matriky-index",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "divisvac",
    "date": "2026-12-28"
   }
  ]

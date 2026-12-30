@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5443",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5443",
+ "signature": "Horky nad Jizerou 07",
+ "parish": "Horky nad Jizerou",
+ "places": [
+  "Brodce",
+  "Dražický mlýn",
+  "Horky nad Jizerou",
+  "Hrušov"
+ ],
+ "place_codes": {
+  "Brodce": 12688,
+  "Horky nad Jizerou": 42129,
+  "Hrušov": 48739
+ },
+ "records": {
+  "N": "1770–1789",
+  "Z": "1770–1807"
+ },
+ "points": [
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1787,
+   "by": "divisvac"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1789,
+   "months": "III",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

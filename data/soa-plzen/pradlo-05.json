@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "pradlo-05",
+ "url": "https://www.portafontium.eu/register/soap-pn/pradlo-05",
+ "signature": "Prádlo 05",
+ "parish": "Prádlo",
+ "places": [
+  "Jarov",
+  "Měcholupy",
+  "Novotníky",
+  "Prádlo",
+  "Zhůř"
+ ],
+ "place_codes": {
+  "Jarov": 57606,
+  "Měcholupy": 92746,
+  "Novotníky": 126977,
+  "Prádlo": 126985,
+  "Zhůř": 57614
+ },
+ "records": {
+  "Z": "1786–1821"
+ },
+ "scans": 83,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1809,
+   "months": "X",
+   "place": "Novotníky",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

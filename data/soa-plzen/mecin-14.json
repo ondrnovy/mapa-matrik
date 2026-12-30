@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "mecin-14",
+ "url": "https://www.portafontium.eu/register/soap-pn/mecin-14",
+ "signature": "Měčín 14",
+ "parish": "Měčín",
+ "places": [
+  "Bíluky",
+  "Černovec",
+  "Měčín",
+  "Nedanice",
+  "Radkovice",
+  "Skašov"
+ ],
+ "place_codes": {
+  "Bíluky": 92410,
+  "Měčín": 92444,
+  "Nedanice": 92452,
+  "Radkovice": 92495
+ },
+ "records": {
+  "N": "1862–1877"
+ },
+ "scans": 239,
+ "points": [
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1872,
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

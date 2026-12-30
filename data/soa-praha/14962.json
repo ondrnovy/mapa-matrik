@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14962",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14962",
+ "signature": "Dolní Slivno 23",
+ "parish": "Dolní Slivno",
+ "places": [
+  "Dolní Slivno",
+  "Mečeříž"
+ ],
+ "place_codes": {
+  "Dolní Slivno": 30155,
+  "Mečeříž": 92398
+ },
+ "records": {
+  "Z": "1891–1949"
+ },
+ "points": [
+  {
+   "scan": 319,
+   "type": "Z",
+   "year": 1921,
+   "months": "IX",
+   "by": "divisvac"
+  },
+  {
+   "scan": 320,
+   "type": "Z",
+   "year": 1922,
+   "months": "VIII",
+   "by": "divisvac"
+  },
+  {
+   "scan": 344,
+   "type": "Z",
+   "year": 1949,
+   "months": "VIII",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

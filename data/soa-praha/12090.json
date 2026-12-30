@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12090",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12090",
+ "signature": "Slivice 13",
+ "parish": "Slivice",
+ "places": [
+  "Slivice",
+  "Milín",
+  "Buk",
+  "Lazsko",
+  "Žežice"
+ ],
+ "place_codes": {
+  "Milín": 94978,
+  "Buk": 94960,
+  "Lazsko": 79421,
+  "Žežice": 196681
+ },
+ "records": {
+  "N": "1857–1863"
+ },
+ "scans": 240,
+ "points": [
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1861,
+   "months": "V",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

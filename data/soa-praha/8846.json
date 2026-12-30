@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8846",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8846",
+ "signature": "Mníšek pod Brdy 01",
+ "parish": "Mníšek pod Brdy",
+ "places": [
+  "Mníšek pod Brdy",
+  "Mníšek"
+ ],
+ "place_codes": {
+  "Mníšek pod Brdy": 97624
+ },
+ "records": {
+  "O": "1653–1756",
+  "N": "1653–1756",
+  "Z": "1696–1756"
+ },
+ "scans": 552,
+ "points": [
+  {
+   "scan": 546,
+   "type": "N",
+   "year": 1745,
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

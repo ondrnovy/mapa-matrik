@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11593",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11593",
+ "signature": "Sedlčany 17",
+ "parish": "Sedlčany",
+ "places": [
+  "Sedlčany"
+ ],
+ "place_codes": {
+  "Sedlčany": 403580
+ },
+ "records": {
+  "O": "1778–1836"
+ },
+ "scans": 97,
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1780,
+   "months": "IV",
+   "by": "divisvac"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1805,
+   "months": "X",
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}

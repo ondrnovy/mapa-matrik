@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8749",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8749",
+ "signature": "Mladá Boleslav 58",
+ "parish": "Mladá Boleslav",
+ "places": [
+  "Mladá Boleslav",
+  "Nové Město",
+  "Podolec",
+  "Pták",
+  "Staré Město"
+ ],
+ "records": {
+  "N": "1875–1880"
+ },
+ "points": [
+  {
+   "scan": 214,
+   "type": "N",
+   "year": 1878,
+   "by": "divisvac"
+  }
+ ],
+ "sources": [
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  }
+ ]
+}
