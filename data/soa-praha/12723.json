@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12723",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12723",
+ "signature": "Svatý Jan pod Skalou 20",
+ "parish": "Svatý Jan pod Skalou",
+ "records": {
+  "Z": "1822–1848"
+ },
+ "points": [
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1822,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1835,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 178,
+   "type": "Z",
+   "year": 1848,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9009",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9009",
+ "signature": "Mšeno 13",
+ "parish": "Mšeno",
+ "records": {
+  "O": "1797"
+ },
+ "points": [
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1797,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

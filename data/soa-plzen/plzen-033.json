@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "plzen-033",
+ "url": "https://www.portafontium.eu/register/soap-pn/plzen-033",
+ "signature": "Plzeň 033",
+ "parish": "Plzeň",
+ "records": {
+  "Z": "1757"
+ },
+ "points": [
+  {
+   "scan": 274,
+   "type": "Z",
+   "year": 1757,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

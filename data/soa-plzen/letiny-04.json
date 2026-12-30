@@ -7,7 +7,8 @@
  "signature": "Letiny 04",
  "parish": "Letiny",
  "records": {
-  "O": "1784–1883"
+  "O": "1784–1883",
+  "N": "1801"
  },
  "points": [
   {
@@ -15,6 +16,20 @@
    "type": "O",
    "year": 1784,
    "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1828,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1801,
+   "months": "VII",
    "by": "matriky-index"
   }
  ],

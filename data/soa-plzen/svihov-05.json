@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "svihov-05",
+ "url": "https://www.portafontium.eu/register/soap-pn/svihov-05",
+ "signature": "Švihov 05, Matrika zemřelých",
+ "parish": "Švihov",
+ "records": {
+  "Z": "1752"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1752,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

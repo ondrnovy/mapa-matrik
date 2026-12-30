@@ -7,15 +7,31 @@
  "signature": "Druztová 01, Matrika narozených Matrika oddaných Matrika zemřelých",
  "parish": "Druztová",
  "records": {
-  "O": "1722"
+  "O": "1722",
+  "N": "1703–1709",
+  "Z": "1719–1730"
  },
  "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1703,
+   "months": "X",
+   "by": "matriky-index"
+  },
   {
    "scan": 11,
    "type": "N",
    "year": 1706,
    "months": "II–X",
    "by": "gadamcz"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1709,
+   "months": "IV",
+   "by": "matriky-index"
   },
   {
    "scan": 15,
@@ -131,6 +147,13 @@
    "by": "gadamcz"
   },
   {
+   "scan": 88,
+   "type": "Z",
+   "year": 1727,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
    "scan": 89,
    "type": "Z",
    "year": 1727,
@@ -206,6 +229,20 @@
    "year_to": 1736,
    "months": "III–XII",
    "by": "gadamcz"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1719,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1719,
+   "months": "X",
+   "by": "matriky-index"
   }
  ],
  "sources": [
