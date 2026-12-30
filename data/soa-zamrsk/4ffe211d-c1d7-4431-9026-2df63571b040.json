@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "4ffe211d-c1d7-4431-9026-2df63571b040",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/4ffe211d-c1d7-4431-9026-2df63571b040",
+ "signature": "2277",
+ "parish": "Vysoké Mýto",
+ "records": {
+  "O": "1687–1717"
+ },
+ "points": [
+  {
+   "scan": 298,
+   "type": "O",
+   "year": 1716,
+   "months": "VII–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 299,
+   "type": "O",
+   "year": 1716,
+   "year_to": 1717,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 300,
+   "type": "O",
+   "year": 1717,
+   "months": "I–X",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

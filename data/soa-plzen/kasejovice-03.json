@@ -8,7 +8,8 @@
  "parish": "Kasejovice",
  "records": {
   "N": "1667–1689",
-  "O": "1667–1689"
+  "O": "1667–1689",
+  "Z": "1677–1689"
  },
  "points": [
   {
@@ -131,6 +132,13 @@
    "by": "pe-pan"
   },
   {
+   "scan": 19,
+   "type": "O",
+   "year": 1670,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
    "scan": 20,
    "type": "N",
    "year": 1670,
@@ -184,6 +192,13 @@
    "type": "N",
    "year": 1671,
    "months": "IX–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1671,
+   "months": "IX",
    "by": "pe-pan"
   },
   {
@@ -260,7 +275,7 @@
    "scan": 38,
    "type": "N",
    "year": 1674,
-   "months": "VI–X",
+   "months": "V–X",
    "by": "pe-pan"
   },
   {
@@ -365,7 +380,7 @@
    "scan": 53,
    "type": "O",
    "year": 1672,
-   "months": "IV–XI",
+   "months": "II–XI",
    "by": "pe-pan"
   },
   {
@@ -393,7 +408,7 @@
    "scan": 57,
    "type": "O",
    "year": 1676,
-   "months": "XII",
+   "months": "XI–XII",
    "by": "pe-pan"
   },
   {
@@ -831,6 +846,13 @@
    "by": "pe-pan"
   },
   {
+   "scan": 120,
+   "type": "Z",
+   "year": 1685,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
    "scan": 121,
    "type": "O",
    "year": 1685,
@@ -870,6 +892,108 @@
    "type": "O",
    "year": 1689,
    "months": "VII–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 128,
+   "type": "Z",
+   "year": 1677,
+   "year_to": 1679,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 129,
+   "type": "Z",
+   "year": 1679,
+   "year_to": 1680,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1680,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 131,
+   "type": "Z",
+   "year": 1680,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1680,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 133,
+   "type": "Z",
+   "year": 1680,
+   "year_to": 1683,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1683,
+   "year_to": 1684,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1684,
+   "year_to": 1686,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1686,
+   "year_to": 1688,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1688,
+   "year_to": 1689,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1682,
+   "year_to": 1684,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 139,
+   "type": "Z",
+   "year": 1684,
+   "year_to": 1688,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1689,
+   "months": "II–XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 141,
+   "type": "Z",
+   "year": 1682,
+   "year_to": 1684,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 142,
+   "type": "Z",
+   "year": 1684,
+   "year_to": 1689,
    "by": "pe-pan"
   }
  ],

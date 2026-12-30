@@ -7,9 +7,67 @@
  "signature": "Vrčeň 03",
  "parish": "Vrčeň",
  "records": {
-  "N": "1683–1697"
+  "N": "1683–1697",
+  "O": "1683–1689",
+  "Z": "1684–1695"
  },
  "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1683,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1683,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1686,
+   "months": "V–VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1687,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1687,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1688,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1688,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1689,
+   "months": "VII–XII",
+   "by": "pe-pan"
+  },
   {
    "scan": 21,
    "type": "N",
@@ -99,6 +157,76 @@
    "type": "N",
    "year": 1697,
    "months": "II–VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1683,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1686,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1688,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1689,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1684,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1685,
+   "year_to": 1686,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1689,
+   "year_to": 1690,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1691,
+   "months": "I–IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1691,
+   "year_to": 1693,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1694,
+   "year_to": 1695,
    "by": "pe-pan"
   }
  ],
