@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "7d8ff219-08d0-42d3-8acb-df41f60bc4a5",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7d8ff219-08d0-42d3-8acb-df41f60bc4a5",
+ "signature": "1367",
+ "parish": "Sebranice",
+ "records": {
+  "O": "1846–1866"
+ },
+ "points": [
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1852,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1849,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1849,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 105,
+   "type": "O",
+   "year": 1857,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 108,
+   "type": "O",
+   "year": 1857,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1858,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1862,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 141,
+   "type": "O",
+   "year": 1863,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 142,
+   "type": "O",
+   "year": 1863,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}
