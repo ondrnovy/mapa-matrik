@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11081",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11081",
+ "signature": "Rataje nad Sázavou 01",
+ "parish": "Rataje nad Sázavou",
+ "records": {
+  "N": "1669"
+ },
+ "points": [
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1669,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
+  }
+ ]
+}

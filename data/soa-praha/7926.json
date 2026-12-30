@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7926",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7926",
+ "signature": "Liteň 14",
+ "parish": "Liteň",
+ "records": {
+  "O": "1798–1820"
+ },
+ "points": [
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1816,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
+  }
+ ]
+}

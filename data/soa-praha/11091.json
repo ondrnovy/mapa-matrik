@@ -7,9 +7,15 @@
  "signature": "Rataje nad Sázavou 11",
  "parish": "Rataje nad Sázavou",
  "records": {
-  "Z": "1743–1800"
+  "Z": "1721–1809"
  },
  "points": [
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1729,
+   "by": "schranka"
+  },
   {
    "scan": 32,
    "type": "Z",
@@ -23,9 +29,51 @@
    "by": "schranka"
   },
   {
+   "scan": 48,
+   "type": "Z",
+   "year": 1750,
+   "by": "schranka"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1763,
+   "by": "schranka"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1763,
+   "by": "schranka"
+  },
+  {
    "scan": 102,
    "type": "Z",
    "year": 1768,
+   "by": "schranka"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1770,
+   "by": "schranka"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1771,
+   "by": "schranka"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1782,
+   "by": "schranka"
+  },
+  {
+   "scan": 145,
+   "type": "Z",
+   "year": 1785,
    "by": "schranka"
   },
   {
@@ -45,6 +93,10 @@
   {
    "by": "schranka",
    "date": "2026-12-24"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
   }
  ],
  "scans": 200

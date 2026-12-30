@@ -7,9 +7,27 @@
  "signature": "Rataje nad Sázavou 04",
  "parish": "Rataje nad Sázavou",
  "records": {
-  "N": "1770"
+  "N": "1744–1780"
  },
  "points": [
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1747,
+   "by": "schranka"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1758,
+   "by": "schranka"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1760,
+   "by": "schranka"
+  },
   {
    "scan": 149,
    "type": "N",
@@ -21,6 +39,10 @@
   {
    "by": "schranka",
    "date": "2026-12-24"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
   }
  ]
 }

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7920",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7920",
+ "signature": "Liteň 08",
+ "parish": "Liteň",
+ "records": {
+  "N": "1808–1820"
+ },
+ "points": [
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1817,
+   "by": "schranka"
+  },
+  {
+   "scan": 174,
+   "type": "N",
+   "year": 1819,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
+  }
+ ]
+}
