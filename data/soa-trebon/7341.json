@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7341",
+ "url": "https://digi.ceskearchivy.cz/7341",
+ "signature": "Stachy 4 1838-1864",
+ "parish": "Stachy",
+ "records": {
+  "N": "1838–1864"
+ },
+ "points": [
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1850,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

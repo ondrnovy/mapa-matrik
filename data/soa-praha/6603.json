@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6603",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6603",
+ "signature": "Kněžice 03, N 1784–1819",
+ "parish": "Kněžice",
+ "records": {
+  "N": "1784–1819"
+ },
+ "points": [
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1798,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1808,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1815,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

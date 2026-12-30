@@ -7,7 +7,7 @@
  "signature": "Řitonice 09 – Z 1839–1910 (242 snímků; po obcích",
  "parish": "Řitonice 09 – Z 1839–1910 (242 snímků; po obcích",
  "records": {
-  "Z": "1841"
+  "Z": "1841–1905"
  },
  "points": [
   {
@@ -19,6 +19,13 @@
    "page": "fol. 6",
    "place": "Řitonice",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1859,
+   "months": "II",
+   "by": "matriky-index"
   },
   {
    "scan": 15,
@@ -41,6 +48,13 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 21,
+   "type": "Z",
+   "year": 1890,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 22,
    "type": "Z",
    "year": 1892,
@@ -51,6 +65,13 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 22,
+   "type": "Z",
+   "year": 1893,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 31,
    "type": "Z",
    "year": 1904,
@@ -59,6 +80,13 @@
    "page": "fol. 28",
    "place": "Petkovy",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1905,
+   "months": "IV",
+   "by": "matriky-index"
   },
   {
    "scan": 75,
@@ -75,6 +103,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
   }
  ]
 }

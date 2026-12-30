@@ -7,7 +7,8 @@
  "signature": "Zbynice 03, Matrika narozených Matrika oddaných Matrika zemřelých",
  "parish": "Zbynice",
  "records": {
-  "O": "1726–1760"
+  "O": "1726–1760",
+  "N": "1759"
  },
  "points": [
   {
@@ -213,6 +214,13 @@
    "year_to": 1756,
    "page": "fol. 418–419",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 236,
+   "type": "N",
+   "year": 1759,
+   "months": "III",
+   "by": "matriky-index"
   },
   {
    "scan": 271,

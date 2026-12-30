@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6558",
+ "url": "https://digi.ceskearchivy.cz/6558",
+ "signature": "Pohoří 13, Z 1808–1859",
+ "parish": "Pohoří",
+ "records": {
+  "Z": "1808–1859"
+ },
+ "points": [
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1826,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

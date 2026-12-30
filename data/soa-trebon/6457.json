@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6457",
+ "url": "https://digi.ceskearchivy.cz/6457",
+ "signature": "Pištín 22, matrika Z 1867–1904",
+ "parish": "Pištín",
+ "records": {
+  "Z": "1867–1904"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1870,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

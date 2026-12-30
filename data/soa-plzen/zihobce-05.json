@@ -7,9 +7,16 @@
  "signature": "Žihobce 05",
  "parish": "Žihobce",
  "records": {
-  "O": "1865"
+  "O": "1864–1865"
  },
  "points": [
+  {
+   "scan": 93,
+   "type": "O",
+   "year": 1864,
+   "months": "II",
+   "by": "matriky-index"
+  },
   {
    "scan": 96,
    "type": "O",
@@ -21,6 +28,10 @@
   {
    "by": "schranka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
   }
  ],
  "scans": 144

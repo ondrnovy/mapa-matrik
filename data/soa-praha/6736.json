@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6736",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6736",
+ "signature": "Kolín 65, N 1881–1886",
+ "parish": "Kolín",
+ "records": {
+  "N": "1881–1886"
+ },
+ "points": [
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1883,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 236,
+   "type": "N",
+   "year": 1884,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 356,
+   "type": "N",
+   "year": 1886,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

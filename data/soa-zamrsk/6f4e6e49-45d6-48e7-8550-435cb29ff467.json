@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "6f4e6e49-45d6-48e7-8550-435cb29ff467",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/6f4e6e49-45d6-48e7-8550-435cb29ff467",
+ "signature": "78-11",
+ "parish": "Králíky",
+ "records": {
+  "O": "1758–1784"
+ },
+ "points": [
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1776,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

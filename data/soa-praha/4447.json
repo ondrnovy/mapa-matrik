@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4447",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4447",
+ "signature": "Bykáň 04, N/O/Z 1719–1761",
+ "parish": "Bykáň",
+ "records": {
+  "N": "1719–1761",
+  "O": "1719–1761"
+ },
+ "points": [
+  {
+   "scan": 175,
+   "type": "N",
+   "year": 1738,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 411,
+   "type": "O",
+   "year": 1733,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 480,
+   "type": "O",
+   "year": 1759,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

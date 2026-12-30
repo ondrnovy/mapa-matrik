@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8084",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8084",
+ "signature": "Loučeň 05, N 1817–1850, O 1830–1850, Z 1830–1850",
+ "parish": "Loučeň",
+ "records": {
+  "N": "1817–1850",
+  "O": "1817–1850",
+  "Z": "1817–1850"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1820,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1842,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1841,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1842,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

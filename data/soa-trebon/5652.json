@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5652",
+ "url": "https://digi.ceskearchivy.cz/5652",
+ "signature": "Mladá Vožice 25 1887-1928",
+ "parish": "Mladá Vožice",
+ "records": {
+  "Z": "1887–1928"
+ },
+ "points": [
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1893,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

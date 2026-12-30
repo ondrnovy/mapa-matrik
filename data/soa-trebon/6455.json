@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6455",
+ "url": "https://digi.ceskearchivy.cz/6455",
+ "signature": "Pištín 20, matrika Z 1784–1861",
+ "parish": "Pištín",
+ "records": {
+  "Z": "1784–1861"
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1798,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1801,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1801,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1808,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1843,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

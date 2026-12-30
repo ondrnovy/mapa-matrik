@@ -18,6 +18,13 @@
  },
  "points": [
   {
+   "scan": 28,
+   "type": "N",
+   "year": 1813,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 46,
    "type": "N",
    "year": 1831,
@@ -26,11 +33,29 @@
    "page": "86–87",
    "place": "Bahno",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1838,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1840,
+   "months": "III",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "HonzinaThor",
+   "date": "2026-12-30"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-30"
   }
  ]

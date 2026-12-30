@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a0b35ba7-a178-4d63-97b6-a4220dc93b51",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a0b35ba7-a178-4d63-97b6-a4220dc93b51",
+ "signature": "40-4849",
+ "parish": "Hlušice",
+ "records": {
+  "N": "1842–1882"
+ },
+ "points": [
+  {
+   "scan": 181,
+   "type": "N",
+   "year": 1844,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

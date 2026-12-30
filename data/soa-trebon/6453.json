@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6453",
+ "url": "https://digi.ceskearchivy.cz/6453",
+ "signature": "Pištín 18, matrika Z 1723–1770",
+ "parish": "Pištín",
+ "records": {
+  "Z": "1723–1770"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1729,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1733,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1748,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1748,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1749,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1750,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

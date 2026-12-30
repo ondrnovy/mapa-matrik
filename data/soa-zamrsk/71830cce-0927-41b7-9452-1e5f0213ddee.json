@@ -8,14 +8,29 @@
  "parish": "Skuteč",
  "records": {
   "O": "1749–1781",
-  "Z": "1749–1781"
+  "Z": "1749–1781",
+  "N": "1765"
  },
  "points": [
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1765,
+   "months": "VII",
+   "by": "matriky-index"
+  },
   {
    "scan": 130,
    "type": "O",
    "year": 1759,
    "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 142,
+   "type": "O",
+   "year": 1765,
+   "months": "XI",
    "by": "matriky-index"
   },
   {

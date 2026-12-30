@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8881",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8881",
+ "signature": "Zbraslavice 05, N 1806–1833",
+ "parish": "Zbraslavice",
+ "records": {
+  "N": "1806–1833"
+ },
+ "points": [
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1821,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 213,
+   "type": "N",
+   "year": 1808,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 231,
+   "type": "N",
+   "year": 1833,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 232,
+   "type": "N",
+   "year": 1833,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

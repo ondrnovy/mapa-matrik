@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e81f3985-fdfe-4fc1-9556-3b86f09e3563",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e81f3985-fdfe-4fc1-9556-3b86f09e3563",
+ "signature": "4928A",
+ "parish": "Horní Branná",
+ "records": {
+  "N": "1700–1722"
+ },
+ "points": [
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1711,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

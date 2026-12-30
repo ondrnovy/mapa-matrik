@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11284",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11284",
+ "signature": "Řepín 20, O 1837–1881",
+ "parish": "Řepín",
+ "records": {
+  "O": "1837–1881"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1848,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1849,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

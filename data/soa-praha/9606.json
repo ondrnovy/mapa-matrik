@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9606",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9606",
+ "signature": "Zvoleněves 09, N 1800–1838, Ni 1800–1838, O 1800–1835, Oi 1800–1835, Z 1800–1843, Zi 1800–1843",
+ "parish": "Zvoleněves",
+ "records": {
+  "N": "1800–1843"
+ },
+ "points": [
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1822,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1825,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

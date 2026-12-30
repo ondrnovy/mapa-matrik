@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13973",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13973",
+ "signature": "Zlonice 45, Z 1890–1934",
+ "parish": "Zlonice",
+ "records": {
+  "Z": "1890–1934"
+ },
+ "points": [
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1905,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1906,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 133,
+   "type": "Z",
+   "year": 1916,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 184,
+   "type": "Z",
+   "year": 1928,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

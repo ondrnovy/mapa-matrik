@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6443",
+ "url": "https://digi.ceskearchivy.cz/6443",
+ "signature": "Pištín 8, matrika N 1825–1850",
+ "parish": "Pištín",
+ "records": {
+  "N": "1825–1850"
+ },
+ "points": [
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1849,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

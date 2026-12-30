@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6456",
+ "url": "https://digi.ceskearchivy.cz/6456",
+ "signature": "Pištín 21, matrika Z 1845–1867",
+ "parish": "Pištín",
+ "records": {
+  "Z": "1845–1867"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1847,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1853,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

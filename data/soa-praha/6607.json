@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6607",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6607",
+ "signature": "Kněžice 07, Z 1784–1843",
+ "parish": "Kněžice",
+ "records": {
+  "Z": "1784–1843"
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1802,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1807,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1819,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

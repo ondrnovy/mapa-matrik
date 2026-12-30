@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9600",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9600",
+ "signature": "Zvoleněves 03, N 1718–1743, O 1719–1743, Z 1719–1743",
+ "parish": "Zvoleněves",
+ "records": {
+  "O": "1718–1743",
+  "Z": "1718–1743"
+ },
+ "points": [
+  {
+   "scan": 159,
+   "type": "O",
+   "year": 1742,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 195,
+   "type": "O",
+   "year": 1737,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 260,
+   "type": "Z",
+   "year": 1742,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

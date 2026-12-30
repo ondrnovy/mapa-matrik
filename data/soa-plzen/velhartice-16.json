@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "velhartice-16",
+ "url": "https://www.portafontium.eu/register/soap-pn/velhartice-16",
+ "signature": "Velhartice 16, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Velhartice",
+ "records": {
+  "N": "1808–1822"
+ },
+ "points": [
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1810,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

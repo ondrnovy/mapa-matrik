@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9542",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9542",
+ "signature": "Vtelno ev 03, Z 1789–1856",
+ "parish": "Vtelno ev",
+ "records": {
+  "Z": "1789–1856"
+ },
+ "points": [
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1828,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1836,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1854,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

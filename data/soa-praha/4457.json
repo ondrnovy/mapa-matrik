@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4457",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4457",
+ "signature": "Bykáň 14 , N Malešov 1784–1841",
+ "parish": "Bykáň",
+ "records": {
+  "N": "1784–1841"
+ },
+ "points": [
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1795,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1798,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1802,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1819,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

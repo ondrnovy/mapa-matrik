@@ -1,0 +1,97 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6439",
+ "url": "https://digi.ceskearchivy.cz/6439",
+ "signature": "Pištín 4, N 1723–1784",
+ "parish": "Pištín",
+ "records": {
+  "N": "1723–1784"
+ },
+ "points": [
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1728,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1728,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1728,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1731,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1734,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1741,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1741,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1742,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1744,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 169,
+   "type": "N",
+   "year": 1745,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 176,
+   "type": "N",
+   "year": 1746,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

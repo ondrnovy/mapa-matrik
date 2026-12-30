@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12081",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12081",
+ "signature": "Slivice 22, Z 1822–1840",
+ "parish": "Slivice",
+ "records": {
+  "Z": "1822–1840"
+ },
+ "points": [
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1828,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 178,
+   "type": "Z",
+   "year": 1828,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1835,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

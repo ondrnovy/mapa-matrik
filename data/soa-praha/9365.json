@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9365",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9365",
+ "signature": "Zlonice 28, Z 1864–1890",
+ "parish": "Zlonice",
+ "records": {
+  "Z": "1864–1890"
+ },
+ "points": [
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1877,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1888,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1889,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

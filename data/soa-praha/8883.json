@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8883",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8883",
+ "signature": "Zbraslavice 07, N 1847–1864",
+ "parish": "Zbraslavice",
+ "records": {
+  "N": "1847–1864"
+ },
+ "points": [
+  {
+   "scan": 284,
+   "type": "N",
+   "year": 1860,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 362,
+   "type": "N",
+   "year": 1859,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 368,
+   "type": "N",
+   "year": 1862,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

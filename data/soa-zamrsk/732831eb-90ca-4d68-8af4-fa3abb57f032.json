@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "732831eb-90ca-4d68-8af4-fa3abb57f032",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/732831eb-90ca-4d68-8af4-fa3abb57f032",
+ "signature": "41-3333",
+ "parish": "Hněvčeves",
+ "records": {
+  "N": "1839–1873"
+ },
+ "points": [
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1849,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

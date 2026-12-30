@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9361",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9361",
+ "signature": "Zlonice 24, N 1864–1881",
+ "parish": "Zlonice",
+ "records": {
+  "N": "1864–1881"
+ },
+ "points": [
+  {
+   "scan": 191,
+   "type": "N",
+   "year": 1878,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 224,
+   "type": "N",
+   "year": 1881,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

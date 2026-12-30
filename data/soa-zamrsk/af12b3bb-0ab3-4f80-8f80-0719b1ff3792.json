@@ -7,14 +7,28 @@
  "signature": "Sbírka matrik Východočeského kraje",
  "parish": "Sbírka matrik Východočeského kraje",
  "records": {
-  "N": "1807–1827"
+  "N": "1804–1827"
  },
  "points": [
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1804,
+   "months": "VI",
+   "by": "matriky-index"
+  },
   {
    "scan": 182,
    "type": "N",
    "year": 1807,
    "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 196,
+   "type": "N",
+   "year": 1824,
+   "months": "II",
    "by": "matriky-index"
   },
   {

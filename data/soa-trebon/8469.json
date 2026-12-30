@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8469",
+ "url": "https://digi.ceskearchivy.cz/8469",
+ "signature": "Vojslavice 14, matrika Z 1784–1825",
+ "parish": "Vojslavice",
+ "records": {
+  "Z": "1784–1825"
+ },
+ "points": [
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1791,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1810,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1813,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1820,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

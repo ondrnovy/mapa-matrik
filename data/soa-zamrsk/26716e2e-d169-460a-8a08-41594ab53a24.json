@@ -30,6 +30,13 @@
  "order": "by_village",
  "points": [
   {
+   "scan": 9,
+   "type": "O",
+   "year": 1837,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 59,
    "type": "O",
    "year": 1841,
@@ -50,6 +57,10 @@
   {
    "by": "RadekSourek",
    "date": "2026-12-26"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
   }
  ]
 }

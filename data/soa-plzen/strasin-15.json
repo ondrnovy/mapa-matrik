@@ -7,7 +7,7 @@
  "signature": "Strašín 15",
  "parish": "Strašín",
  "records": {
-  "N": "1848"
+  "N": "1848–1853"
  },
  "scans": 96,
  "points": [
@@ -17,6 +17,20 @@
    "year": 1848,
    "months": "VI",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1851,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1853,
+   "months": "III",
+   "by": "matriky-index"
   }
  ],
  "notes": [
@@ -26,6 +40,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
   }
  ]
 }

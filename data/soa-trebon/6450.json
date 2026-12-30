@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6450",
+ "url": "https://digi.ceskearchivy.cz/6450",
+ "signature": "Pištín 15, matrika O 1849–1882",
+ "parish": "Pištín",
+ "records": {
+  "O": "1849–1882"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1862,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1870,
+   "year_to": 1871,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1873,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

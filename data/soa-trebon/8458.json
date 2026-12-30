@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8458",
+ "url": "https://digi.ceskearchivy.cz/8458",
+ "signature": "Vojslavice 3, matrika N 1784–1808",
+ "parish": "Vojslavice",
+ "records": {
+  "N": "1784–1808"
+ },
+ "points": [
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1797,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

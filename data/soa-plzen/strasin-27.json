@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "strasin-27",
+ "url": "https://www.portafontium.eu/register/soap-pn/strasin-27",
+ "signature": "Strašín 27, Matrika zemřelých",
+ "parish": "Strašín",
+ "records": {
+  "Z": "1901–1945"
+ },
+ "points": [
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1904,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 131,
+   "type": "Z",
+   "year": 1915,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 266,
+   "type": "Z",
+   "year": 1939,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

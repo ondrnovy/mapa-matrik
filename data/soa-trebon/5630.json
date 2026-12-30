@@ -7,7 +7,8 @@
  "signature": "Mladá Vožice 3 1685-1733",
  "parish": "Mladá Vožice",
  "records": {
-  "N": "1685–1733"
+  "N": "1685–1733",
+  "Z": "1689–1728"
  },
  "points": [
   {
@@ -944,6 +945,13 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 231,
+   "type": "Z",
+   "year": 1695,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
    "scan": 232,
    "type": "Z",
    "year": 1696,
@@ -1004,6 +1012,13 @@
    "months": "XII–III",
    "page": "454–455",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 238,
+   "type": "Z",
+   "year": 1710,
+   "months": "XI",
+   "by": "matriky-index"
   },
   {
    "scan": 239,
@@ -1156,6 +1171,13 @@
    "months": "VI–VI",
    "page": "484–485",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 256,
+   "type": "Z",
+   "year": 1728,
+   "months": "III",
+   "by": "matriky-index"
   },
   {
    "scan": 257,

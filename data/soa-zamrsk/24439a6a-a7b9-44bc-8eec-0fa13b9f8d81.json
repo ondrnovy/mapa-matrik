@@ -7,7 +7,8 @@
  "signature": "70-20",
  "parish": "Jičín",
  "records": {
-  "N": "1771–1784"
+  "N": "1771–1784",
+  "O": "1773"
  },
  "points": [
   {
@@ -15,6 +16,13 @@
    "type": "N",
    "year": 1779,
    "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 81,
+   "type": "O",
+   "year": 1773,
+   "months": "VII",
    "by": "matriky-index"
   }
  ],

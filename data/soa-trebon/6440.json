@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6440",
+ "url": "https://digi.ceskearchivy.cz/6440",
+ "signature": "Pištín 5, N 1765–1784",
+ "parish": "Pištín",
+ "records": {
+  "N": "1765–1784"
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1767,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1772,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1772,
+   "months": "VII–VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

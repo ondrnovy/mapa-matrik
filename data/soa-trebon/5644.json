@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5644",
+ "url": "https://digi.ceskearchivy.cz/5644",
+ "signature": "Mladá Vožice 17 1861-1880",
+ "parish": "Mladá Vožice",
+ "records": {
+  "N": "1861–1880"
+ },
+ "points": [
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1863,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

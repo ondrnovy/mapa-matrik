@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7807",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7807",
+ "signature": "Líšnice 02, N 1725–1744",
+ "parish": "Líšnice",
+ "records": {
+  "N": "1725–1744"
+ },
+ "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1728,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1731,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1736,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1738,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}
