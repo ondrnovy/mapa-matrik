@@ -142,6 +142,20 @@
    "by": "patekova"
   },
   {
+   "scan": 8,
+   "type": "O",
+   "year": 1795,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1796,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
    "scan": 13,
    "type": "O",
    "year": 1789,
@@ -156,6 +170,13 @@
    "place": "Podol",
    "note": "začátek oddílu, pravá strana",
    "by": "patekova"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1801,
+   "months": "VI",
+   "by": "matriky-index"
   },
   {
    "scan": 19,
@@ -258,6 +279,10 @@
  "sources": [
   {
    "by": "patekova",
+   "date": "2026-12-30"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-30"
   }
  ]
