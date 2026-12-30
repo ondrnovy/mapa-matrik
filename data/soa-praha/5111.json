@@ -23,6 +23,20 @@
    "year": 1828,
    "months": "I",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 329,
+   "type": "N",
+   "year": 1820,
+   "year_to": 1821,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 330,
+   "type": "N",
+   "year": 1821,
+   "year_to": 1822,
+   "by": "matriky-index"
   }
  ],
  "sources": [
@@ -33,6 +47,10 @@
   {
    "by": "schranka",
    "date": "2026-12-21"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
   }
  ]
 }
