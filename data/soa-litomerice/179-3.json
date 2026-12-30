@@ -1,0 +1,74 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "179-3",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/permalink/09ddd7cea03b9b8d:-1b1ffbd2:1261cfe24ad:-7e46",
+ "signature": "179/3",
+ "parish": "Verneřice",
+ "district": "Děčín",
+ "places": [
+  "Verneřice"
+ ],
+ "place_codes": {
+  "Verneřice": 180149
+ },
+ "aliases": {
+  "Verneřice": [
+   "Wernstadt",
+   "Wernstadtl"
+  ]
+ },
+ "records": {
+  "N": "1766–1786"
+ },
+ "scans": 274,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1772,
+   "months": "IV–V",
+   "page": "152–153",
+   "by": "patekova"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1773,
+   "months": "XI–XII",
+   "page": "186–187",
+   "by": "patekova"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1775,
+   "year_to": 1776,
+   "months": "XII–I",
+   "by": "patekova"
+  },
+  {
+   "scan": 177,
+   "type": "N",
+   "year": 1779,
+   "months": "XII",
+   "by": "patekova"
+  },
+  {
+   "scan": 234,
+   "type": "N",
+   "year": 1783,
+   "months": "III–IV",
+   "by": "patekova"
+  }
+ ],
+ "sources": [
+  {
+   "by": "patekova",
+   "date": "2026-12-30"
+  }
+ ]
+}

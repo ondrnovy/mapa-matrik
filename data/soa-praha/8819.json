@@ -1,0 +1,264 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8819",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8819",
+ "signature": "Mnichovo Hradiště 08",
+ "parish": "Mnichovo Hradiště",
+ "district": "Mladá Boleslav",
+ "places": [
+  "Mnichovo Hradiště",
+  "Hoškovice",
+  "Podol",
+  "Mohelnice nad Jizerou",
+  "Podhora",
+  "Sychrov",
+  "Klášter",
+  "Velký Ptýrov",
+  "Malý Ptýrov",
+  "Maníkovice",
+  "Bílá Hlína",
+  "Habr",
+  "Bukovina",
+  "Pod Bukovinou"
+ ],
+ "place_codes": {
+  "Mnichovo Hradiště": 402770,
+  "Hoškovice": 97560,
+  "Mohelnice nad Jizerou": 61301,
+  "Podhora": 402834,
+  "Sychrov": 402788,
+  "Maníkovice": 136646,
+  "Bílá Hlína": 42641
+ },
+ "records": {
+  "O": "1789–1803"
+ },
+ "scans": 48,
+ "language": "čeština",
+ "order": "by_village",
+ "sections": [
+  {
+   "scans": "3–13",
+   "type": "O",
+   "place": "Mnichovo Hradiště",
+   "years": "1789–1800"
+  },
+  {
+   "scans": "15–16",
+   "type": "O",
+   "place": "Mnichovo Hradiště",
+   "years": "1800–1801"
+  },
+  {
+   "scans": "21–22",
+   "type": "O",
+   "place": "Mnichovo Hradiště",
+   "years": "1802"
+  },
+  {
+   "scans": "45–47",
+   "type": "O",
+   "place": "Mnichovo Hradiště",
+   "years": "1802–1803"
+  },
+  {
+   "scans": "13–15",
+   "type": "O",
+   "place": "Hoškovice"
+  },
+  {
+   "scans": "16–18",
+   "type": "O",
+   "place": "Podol"
+  },
+  {
+   "scans": "19–20",
+   "type": "O",
+   "place": "Mohelnice nad Jizerou"
+  },
+  {
+   "scans": "22–23",
+   "type": "O",
+   "place": "Podhora"
+  },
+  {
+   "scans": "24–26",
+   "type": "O",
+   "place": "Sychrov"
+  },
+  {
+   "scans": "27–31",
+   "type": "O",
+   "place": "Klášter"
+  },
+  {
+   "scans": "31–32",
+   "type": "O",
+   "place": "Velký Ptýrov"
+  },
+  {
+   "scans": "33–34",
+   "type": "O",
+   "place": "Malý Ptýrov"
+  },
+  {
+   "scans": "35–36",
+   "type": "O",
+   "place": "Maníkovice"
+  },
+  {
+   "scans": "37–38",
+   "type": "O",
+   "place": "Bílá Hlína"
+  },
+  {
+   "scans": "39–40",
+   "type": "O",
+   "place": "Habr"
+  },
+  {
+   "scans": "41–42",
+   "type": "O",
+   "place": "Bukovina"
+  },
+  {
+   "scans": "43–44",
+   "type": "O",
+   "place": "Pod Bukovinou"
+  }
+ ],
+ "notes": [
+  "Město a každá ves mají vlastní oddíl od roku 1789; kniha nemá rejstřík.",
+  "Oddíl města pokračuje na volných stranách za vesnicemi: sn. 15–16, 21–22 a 45–47."
+ ],
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1789,
+   "place": "Mnichovo Hradiště",
+   "by": "patekova"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1789,
+   "place": "Hoškovice",
+   "note": "začátek oddílu, pravá strana",
+   "by": "patekova"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1789,
+   "place": "Podol",
+   "note": "začátek oddílu, pravá strana",
+   "by": "patekova"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1789,
+   "place": "Mohelnice nad Jizerou",
+   "note": "začátek oddílu, pravá strana",
+   "by": "patekova"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1789,
+   "place": "Podhora",
+   "note": "začátek oddílu, pravá strana",
+   "by": "patekova"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1789,
+   "place": "Sychrov",
+   "note": "začátek oddílu, pravá strana",
+   "by": "patekova"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1789,
+   "place": "Klášter",
+   "note": "začátek oddílu, pravá strana",
+   "by": "patekova"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1789,
+   "place": "Velký Ptýrov",
+   "note": "začátek oddílu, pravá strana",
+   "by": "patekova"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1789,
+   "place": "Malý Ptýrov",
+   "note": "začátek oddílu, pravá strana",
+   "by": "patekova"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1789,
+   "place": "Maníkovice",
+   "note": "začátek oddílu, pravá strana",
+   "by": "patekova"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1789,
+   "place": "Bílá Hlína",
+   "note": "začátek oddílu, pravá strana",
+   "by": "patekova"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1789,
+   "place": "Habr",
+   "note": "začátek oddílu, pravá strana",
+   "by": "patekova"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1789,
+   "place": "Bukovina",
+   "note": "začátek oddílu, pravá strana",
+   "by": "patekova"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1789,
+   "place": "Pod Bukovinou",
+   "note": "začátek oddílu, pravá strana",
+   "by": "patekova"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1802,
+   "year_to": 1803,
+   "page": "14–15",
+   "place": "Mnichovo Hradiště",
+   "by": "patekova"
+  }
+ ],
+ "sources": [
+  {
+   "by": "patekova",
+   "date": "2026-12-30"
+  }
+ ]
+}

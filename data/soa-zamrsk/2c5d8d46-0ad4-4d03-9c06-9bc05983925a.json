@@ -1,0 +1,181 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "2c5d8d46-0ad4-4d03-9c06-9bc05983925a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/2c5d8d46-0ad4-4d03-9c06-9bc05983925a",
+ "signature": "142-3",
+ "parish": "Rychnov nad Kněžnou",
+ "district": "Rychnov nad Kněžnou",
+ "places": [
+  "Solnice",
+  "Ještětice",
+  "Kvasiny",
+  "Litohrady",
+  "Skuhrov nad Bělou",
+  "Brocná",
+  "Debřece",
+  "Hraštice",
+  "Klečkov",
+  "Proloh",
+  "Rybníčky",
+  "Svinná",
+  "Velký Uhřínov",
+  "Malý Uhřínov",
+  "Benátky",
+  "Bukový",
+  "Podolí",
+  "Tisovec",
+  "Bělá",
+  "Deštné",
+  "Jedlová v Orlických horách",
+  "Rychnov nad Kněžnou",
+  "Lukavice",
+  "Bílý Újezd",
+  "Roudné",
+  "Černíkovice",
+  "Byzhradec",
+  "Domašín",
+  "Třebešov",
+  "Dobré",
+  "Hlinné",
+  "Hoděčín",
+  "Lično"
+ ],
+ "place_codes": {
+  "Solnice": 152421,
+  "Ještětice": 152412,
+  "Kvasiny": 78191,
+  "Litohrady": 84735,
+  "Skuhrov nad Bělou": 149101,
+  "Brocná": 12602,
+  "Debřece": 149055,
+  "Hraštice": 149063,
+  "Proloh": 112828,
+  "Rybníčky": 149098,
+  "Svinná": 12629,
+  "Bělá": 82503,
+  "Rychnov nad Kněžnou": 410667,
+  "Lukavice": 88854,
+  "Bílý Újezd": 4715,
+  "Roudné": 4740,
+  "Černíkovice": 20206,
+  "Byzhradec": 17264,
+  "Domašín": 20214,
+  "Třebešov": 169676,
+  "Dobré": 27197,
+  "Hlinné": 27201,
+  "Hoděčín": 110370,
+  "Lično": 83593
+ },
+ "records": {
+  "N": "1656–1662"
+ },
+ "scans": 43,
+ "language": "čeština",
+ "order": "chronological",
+ "notes": [
+  "Převážně křty ze Solnice, Skuhrova, Kvasin, Uhřínova a okolí; z ostatních uvedených farností jen jednotlivé zápisy.",
+  "Na konci (sn. 43) je poznámka, že od roku 1663 pokračuje jiná kniha."
+ ],
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1656,
+   "months": "IV–V",
+   "by": "patekova"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1656,
+   "months": "VI–VIII",
+   "by": "patekova"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1657,
+   "months": "I–II",
+   "by": "patekova"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1657,
+   "months": "VIII–IX",
+   "by": "patekova"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1658,
+   "months": "VI–VIII",
+   "by": "patekova"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1659,
+   "months": "II–III",
+   "by": "patekova"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1659,
+   "months": "XI–XII",
+   "by": "patekova"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1660,
+   "months": "II–III",
+   "by": "patekova"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1660,
+   "months": "VI–VII",
+   "by": "patekova"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1660,
+   "months": "XI–XII",
+   "by": "patekova"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1661,
+   "months": "VIII–IX",
+   "by": "patekova"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1662,
+   "months": "VI–VII",
+   "by": "patekova"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1662,
+   "months": "XII",
+   "note": "konec knihy, pravá strana prázdná",
+   "by": "patekova"
+  }
+ ],
+ "sources": [
+  {
+   "by": "patekova",
+   "date": "2026-12-30"
+  }
+ ]
+}

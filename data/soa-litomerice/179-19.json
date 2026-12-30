@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "179-19",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/permalink/09ddd7cea03b9b8d:-1b1ffbd2:1261cfe24ad:-7e36",
+ "signature": "179/19",
+ "parish": "Verneřice",
+ "district": "Děčín",
+ "places": [
+  "Verneřice"
+ ],
+ "place_codes": {
+  "Verneřice": 180149
+ },
+ "aliases": {
+  "Verneřice": [
+   "Wernstadt",
+   "Wernstadtl"
+  ]
+ },
+ "records": {
+  "Z": "1809–1871"
+ },
+ "scans": 235,
+ "language": "němčina",
+ "points": [
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1812,
+   "months": "X",
+   "by": "patekova"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1812,
+   "months": "XI–XII",
+   "by": "patekova"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1814,
+   "year_to": 1815,
+   "by": "patekova"
+  }
+ ],
+ "sources": [
+  {
+   "by": "patekova",
+   "date": "2026-12-30"
+  }
+ ]
+}

@@ -35,11 +35,39 @@
  },
  "points": [
   {
+   "scan": 20,
+   "type": "O",
+   "year": 1676,
+   "months": "VII",
+   "by": "patekova"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1692,
+   "months": "II",
+   "by": "patekova"
+  },
+  {
    "scan": 45,
    "type": "O",
    "year": 1693,
    "months": "I",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1697,
+   "months": "II",
+   "by": "patekova"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1706,
+   "months": "V",
+   "by": "patekova"
   },
   {
    "scan": 59,
@@ -78,6 +106,10 @@
   {
    "by": "RadekSourek",
    "date": "2026-12-26"
+  },
+  {
+   "by": "patekova",
+   "date": "2026-12-30"
   }
  ]
 }

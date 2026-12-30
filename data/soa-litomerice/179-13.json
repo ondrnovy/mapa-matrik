@@ -1,0 +1,97 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "179-13",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/permalink/09ddd7cea03b9b8d:-1b1ffbd2:1261cfe24ad:-7e37",
+ "signature": "179/13",
+ "parish": "Verneřice",
+ "district": "Děčín",
+ "places": [
+  "Verneřice"
+ ],
+ "place_codes": {
+  "Verneřice": 180149
+ },
+ "aliases": {
+  "Verneřice": [
+   "Wernstadt",
+   "Wernstadtl"
+  ]
+ },
+ "records": {
+  "Z": "1766–1809"
+ },
+ "scans": 188,
+ "language": "latina",
+ "points": [
+  {
+   "scan": 2,
+   "type": "Z",
+   "year": 1766,
+   "months": "I",
+   "page": "1",
+   "note": "titul, začátek zemřelých",
+   "by": "patekova"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1767,
+   "year_to": 1768,
+   "page": "16–17",
+   "by": "patekova"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1770,
+   "months": "XI–XII",
+   "page": "38–39",
+   "by": "patekova"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1772,
+   "months": "II",
+   "page": "56–57",
+   "by": "patekova"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1772,
+   "months": "IX",
+   "page": "76–77",
+   "by": "patekova"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1774,
+   "months": "VII–VIII",
+   "by": "patekova"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "note": "vpravo začíná oddíl „Schönauer Sterberegister“",
+   "by": "patekova"
+  },
+  {
+   "scan": 173,
+   "type": "Z",
+   "year": 1806,
+   "year_to": 1807,
+   "place": "Verneřice",
+   "by": "patekova"
+  }
+ ],
+ "sources": [
+  {
+   "by": "patekova",
+   "date": "2026-12-30"
+  }
+ ]
+}

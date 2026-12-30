@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "179-11",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/permalink/09ddd7cea03b9b8d:-1b1ffbd2:1261cfe24ad:-7e3b",
+ "signature": "179/11",
+ "parish": "Verneřice",
+ "district": "Děčín",
+ "places": [
+  "Verneřice"
+ ],
+ "place_codes": {
+  "Verneřice": 180149
+ },
+ "aliases": {
+  "Verneřice": [
+   "Wernstadt",
+   "Wernstadtl"
+  ]
+ },
+ "records": {
+  "O": "1766–1809"
+ },
+ "scans": 133,
+ "language": "latina",
+ "notes": [
+  "Na začátku latinsky, zápisy z roku 1802 už německy v předtištěných tabulkách."
+ ],
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1766,
+   "months": "V",
+   "page": "2–3",
+   "by": "patekova"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1767,
+   "months": "I–IV",
+   "page": "6–7",
+   "by": "patekova"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1769,
+   "page": "14–15",
+   "by": "patekova"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1770,
+   "page": "22–23",
+   "by": "patekova"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1772,
+   "months": "X–XI",
+   "page": "36–37",
+   "by": "patekova"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1774,
+   "months": "I–II",
+   "page": "46–47",
+   "by": "patekova"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1779,
+   "months": "IX–XI",
+   "page": "92–93",
+   "by": "patekova"
+  }
+ ],
+ "sources": [
+  {
+   "by": "patekova",
+   "date": "2026-12-30"
+  }
+ ]
+}

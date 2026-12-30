@@ -440,11 +440,26 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 202,
+   "type": "Z",
+   "year": 1692,
+   "months": "III",
+   "by": "patekova"
+  },
+  {
    "scan": 212,
    "type": "Z",
    "year": 1699,
    "months": "IV",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 216,
+   "type": "Z",
+   "year": 1702,
+   "months": "XII",
+   "note": "konec zemřelých",
+   "by": "patekova"
   }
  ],
  "sources": [
@@ -459,6 +474,10 @@
   {
    "by": "RadekSourek",
    "date": "2026-12-26"
+  },
+  {
+   "by": "patekova",
+   "date": "2026-12-30"
   }
  ]
 }

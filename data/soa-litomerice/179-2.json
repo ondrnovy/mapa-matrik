@@ -1,0 +1,234 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "179-2",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/permalink/09ddd7cea03b9b8d:-1b1ffbd2:1261cfe24ad:-7e48",
+ "signature": "179/2",
+ "parish": "Verneřice",
+ "district": "Děčín",
+ "places": [
+  "Verneřice"
+ ],
+ "place_codes": {
+  "Verneřice": 180149
+ },
+ "aliases": {
+  "Verneřice": [
+   "Wernstadt",
+   "Wernstadtl"
+  ]
+ },
+ "records": {
+  "N": "1684–1765",
+  "O": "1684–1765",
+  "Z": "1684–1765"
+ },
+ "scans": 535,
+ "language": "latina",
+ "notes": [
+  "Křty, sňatky a úmrtí mají samostatné oddíly s vlastním číslováním stran.",
+  "V křtech chybí část IX.–XI. 1692 a zbytek roku 1694 po 8. 3.",
+  "Rejstřík je v samostatném svazku 179/A."
+ ],
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1685,
+   "months": "VIII–X",
+   "by": "patekova"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1690,
+   "year_to": 1691,
+   "by": "patekova"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1696,
+   "months": "III–VI",
+   "by": "patekova"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1700,
+   "months": "III–VI",
+   "page": "82–83",
+   "by": "patekova"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1709,
+   "page": "139–140",
+   "by": "patekova"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1713,
+   "page": "169–170",
+   "by": "patekova"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1716,
+   "page": "197–198",
+   "by": "patekova"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1722,
+   "months": "III",
+   "by": "patekova"
+  },
+  {
+   "scan": 214,
+   "type": "N",
+   "year": 1743,
+   "page": "417–418",
+   "by": "patekova"
+  },
+  {
+   "scan": 224,
+   "type": "N",
+   "year": 1746,
+   "page": "437–438",
+   "by": "patekova"
+  },
+  {
+   "scan": 237,
+   "type": "N",
+   "year": 1749,
+   "page": "463–464",
+   "by": "patekova"
+  },
+  {
+   "scan": 245,
+   "type": "N",
+   "year": 1751,
+   "page": "479–480",
+   "by": "patekova"
+  },
+  {
+   "scan": 370,
+   "type": "O",
+   "year": 1727,
+   "year_to": 1728,
+   "page": "74–75",
+   "by": "patekova"
+  },
+  {
+   "scan": 376,
+   "type": "O",
+   "year": 1732,
+   "year_to": 1733,
+   "page": "86–87",
+   "by": "patekova"
+  },
+  {
+   "scan": 382,
+   "type": "O",
+   "year": 1737,
+   "year_to": 1738,
+   "page": "98–99",
+   "by": "patekova"
+  },
+  {
+   "scan": 388,
+   "type": "O",
+   "year": 1743,
+   "year_to": 1744,
+   "page": "110–111",
+   "by": "patekova"
+  },
+  {
+   "scan": 392,
+   "type": "O",
+   "year": 1747,
+   "page": "118–119",
+   "by": "patekova"
+  },
+  {
+   "scan": 430,
+   "type": "Z",
+   "year": 1702,
+   "year_to": 1703,
+   "months": "X–I",
+   "page": "24–25",
+   "by": "patekova"
+  },
+  {
+   "scan": 450,
+   "type": "Z",
+   "year": 1718,
+   "months": "I–VI",
+   "by": "patekova"
+  },
+  {
+   "scan": 460,
+   "type": "Z",
+   "year": 1725,
+   "page": "84–85",
+   "by": "patekova"
+  },
+  {
+   "scan": 470,
+   "type": "Z",
+   "year": 1732,
+   "page": "104–105",
+   "by": "patekova"
+  },
+  {
+   "scan": 480,
+   "type": "Z",
+   "year": 1738,
+   "year_to": 1739,
+   "page": "124–125",
+   "by": "patekova"
+  },
+  {
+   "scan": 490,
+   "type": "Z",
+   "year": 1745,
+   "year_to": 1746,
+   "page": "144–145",
+   "by": "patekova"
+  },
+  {
+   "scan": 500,
+   "type": "Z",
+   "year": 1751,
+   "page": "163–164",
+   "by": "patekova"
+  },
+  {
+   "scan": 510,
+   "type": "Z",
+   "year": 1758,
+   "page": "183–184",
+   "by": "patekova"
+  },
+  {
+   "scan": 533,
+   "type": "Z",
+   "year": 1765,
+   "months": "X",
+   "note": "konec zemřelých, poslední zápis 8. 10.",
+   "by": "patekova"
+  }
+ ],
+ "sources": [
+  {
+   "by": "patekova",
+   "date": "2026-12-30"
+  }
+ ]
+}

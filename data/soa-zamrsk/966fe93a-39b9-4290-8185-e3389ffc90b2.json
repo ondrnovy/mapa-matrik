@@ -8,9 +8,18 @@
  "parish": "Velký Uhřínov",
  "records": {
   "N": "1665–1717",
-  "O": "1692–1715"
+  "O": "1665–1715",
+  "Z": "1665–1717"
  },
  "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1665,
+   "months": "XII",
+   "note": "začátek křtů",
+   "by": "patekova"
+  },
   {
    "scan": 16,
    "type": "N",
@@ -264,6 +273,14 @@
    "by": "pe-pan"
   },
   {
+   "scan": 53,
+   "type": "O",
+   "year": 1665,
+   "months": "X",
+   "note": "začátek sňatků",
+   "by": "patekova"
+  },
+  {
    "scan": 59,
    "type": "O",
    "year": 1692,
@@ -297,12 +314,43 @@
    "year": 1709,
    "year_to": 1715,
    "by": "pe-pan"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1665,
+   "months": "VI",
+   "note": "začátek zemřelých",
+   "by": "patekova"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1683,
+   "months": "VI",
+   "by": "patekova"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1700,
+   "months": "XII",
+   "by": "patekova"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "patekova",
+   "date": "2026-12-30"
   }
+ ],
+ "scans": 97,
+ "district": "Rychnov nad Kněžnou",
+ "notes": [
+  "Sňatky: od 18. 8. 1669 do 28. 1. 1674 není zapsaný žádný."
  ]
 }

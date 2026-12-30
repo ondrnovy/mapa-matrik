@@ -1,0 +1,161 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "edb8c4a6-5a38-4329-a747-0faa9806a9fb",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/edb8c4a6-5a38-4329-a747-0faa9806a9fb",
+ "signature": "17-2761",
+ "parish": "Černíkovice",
+ "district": "Rychnov nad Kněžnou",
+ "places": [
+  "Černíkovice",
+  "Byzhradec",
+  "Domašín",
+  "Habrová",
+  "Hroška",
+  "Obora",
+  "Třebešov"
+ ],
+ "place_codes": {
+  "Černíkovice": 20206,
+  "Byzhradec": 17264,
+  "Domašín": 20214,
+  "Hroška": 4723,
+  "Třebešov": 169676
+ },
+ "records": {
+  "N": "1681–1705",
+  "O": "1680–1705",
+  "Z": "1680–1705"
+ },
+ "scans": 94,
+ "language": "čeština",
+ "sections": [
+  {
+   "scans": "8–12",
+   "type": "O",
+   "years": "1680–1687"
+  },
+  {
+   "scans": "12–65",
+   "type": "N",
+   "years": "1681–1705"
+  },
+  {
+   "scans": "66–79",
+   "type": "O",
+   "years": "1687–1705"
+  },
+  {
+   "scans": "80–93",
+   "type": "Z",
+   "years": "1680–1705"
+  }
+ ],
+ "notes": [
+  "Křty sn. 55 vpravo – 57 vlevo: tužkou připsaný rok 1702 je chybný, listy jsou přeložené a patří do roku 1700."
+ ],
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1680,
+   "months": "I",
+   "by": "patekova"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1681,
+   "months": "I",
+   "by": "patekova"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1687,
+   "months": "II",
+   "note": "vpravo začínají křty",
+   "by": "patekova"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1689,
+   "months": "XI–XII",
+   "by": "patekova"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1693,
+   "months": "I",
+   "by": "patekova"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1698,
+   "year_to": 1699,
+   "by": "patekova"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1704,
+   "year_to": 1705,
+   "by": "patekova"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1705,
+   "note": "konec křtů, pravá strana prázdná",
+   "by": "patekova"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1694,
+   "year_to": 1695,
+   "months": "XI–I",
+   "by": "patekova"
+  },
+  {
+   "scan": 76,
+   "type": "O",
+   "year": 1701,
+   "year_to": 1702,
+   "by": "patekova"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1680,
+   "months": "I",
+   "note": "začátek zemřelých",
+   "by": "patekova"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1689,
+   "months": "II–III",
+   "by": "patekova"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1697,
+   "year_to": 1698,
+   "months": "II–I",
+   "by": "patekova"
+  }
+ ],
+ "sources": [
+  {
+   "by": "patekova",
+   "date": "2026-12-30"
+  }
+ ]
+}
