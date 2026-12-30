@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9331",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9331",
+ "signature": "Libice nad Cidlinou-ev 03",
+ "parish": "Libice nad Cidlinou-ev",
+ "records": {
+  "Z": "1845–1864"
+ },
+ "points": [
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1849,
+   "by": "schranka"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1849,
+   "by": "schranka"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1851,
+   "by": "schranka"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1851,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
+  }
+ ]
+}

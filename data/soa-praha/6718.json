@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6718",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6718",
+ "signature": "Kolín 47",
+ "parish": "Kolín",
+ "records": {
+  "Z": "1860–1873"
+ },
+ "points": [
+  {
+   "scan": 368,
+   "type": "Z",
+   "year": 1871,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
+  }
+ ]
+}

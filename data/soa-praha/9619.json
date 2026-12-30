@@ -7,9 +7,53 @@
  "signature": "Zvoleněves 17, kniha oddaných 1798–1850, narozených 1797–1839 a zemřelých 1797–1872",
  "parish": "Zvoleněves",
  "records": {
-  "Z": "1797–1872"
+  "Z": "1797–1872",
+  "N": "1797–1839",
+  "O": "1798–1850"
  },
  "points": [
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1807,
+   "by": "schranka"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1817,
+   "by": "schranka"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1822,
+   "by": "schranka"
+  },
+  {
+   "scan": 235,
+   "type": "Z",
+   "year": 1826,
+   "by": "schranka"
+  },
+  {
+   "scan": 237,
+   "type": "Z",
+   "year": 1828,
+   "by": "schranka"
+  },
+  {
+   "scan": 245,
+   "type": "Z",
+   "year": 1832,
+   "by": "schranka"
+  },
+  {
+   "scan": 246,
+   "type": "Z",
+   "year": 1832,
+   "by": "schranka"
+  },
   {
    "scan": 338,
    "type": "Z",
@@ -22,6 +66,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
   }
  ]
 }

@@ -7,7 +7,7 @@
  "signature": "Středokluky 03",
  "parish": "Středokluky",
  "records": {
-  "O": "1821"
+  "O": "1792–1826"
  },
  "points": [
   {
@@ -15,12 +15,28 @@
    "type": "O",
    "year": 1821,
    "by": "schranka"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1819,
+   "by": "schranka"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1822,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
   }
  ]
 }

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12573",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12573",
+ "signature": "Středokluky 02",
+ "parish": "Středokluky",
+ "records": {
+  "N": "1824–1852"
+ },
+ "points": [
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1832,
+   "by": "schranka"
+  },
+  {
+   "scan": 206,
+   "type": "N",
+   "year": 1830,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
+  }
+ ]
+}

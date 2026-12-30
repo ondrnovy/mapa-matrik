@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12566",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12566",
+ "signature": "Středokluky 09",
+ "parish": "Středokluky",
+ "records": {
+  "O": "1846–1898"
+ },
+ "points": [
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1852,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "7c8dc65a-72e5-4404-923e-bd4f64338e84",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7c8dc65a-72e5-4404-923e-bd4f64338e84",
+ "signature": "2592",
+ "parish": "Přibyslav",
+ "records": {
+  "N": "1784–1863",
+  "Z": "1784–1863",
+  "O": "1784–1863"
+ },
+ "points": [
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1812,
+   "by": "schranka"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1815,
+   "by": "schranka"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1852,
+   "by": "schranka"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1789,
+   "by": "schranka"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1805,
+   "by": "schranka"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1812,
+   "by": "schranka"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1845,
+   "by": "schranka"
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1851,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
+  }
+ ]
+}

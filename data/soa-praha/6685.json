@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6685",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6685",
+ "signature": "Kolín 14",
+ "parish": "Kolín",
+ "records": {
+  "N": "1833–1837"
+ },
+ "points": [
+  {
+   "scan": 221,
+   "type": "N",
+   "year": 1837,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
+  }
+ ]
+}

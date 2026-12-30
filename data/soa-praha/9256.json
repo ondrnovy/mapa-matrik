@@ -8,7 +8,8 @@
  "parish": "Krakovany ev.",
  "records": {
   "N": "1805–1856",
-  "O": "1805–1856"
+  "O": "1805–1856",
+  "Z": "1805–1826"
  },
  "points": [
   {
@@ -24,12 +25,22 @@
    "year": 1813,
    "months": "I",
    "by": "pe-pan"
+  },
+  {
+   "scan": 250,
+   "type": "Z",
+   "year": 1819,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
   }
  ]
 }
