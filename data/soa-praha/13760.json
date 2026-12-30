@@ -7,9 +7,21 @@
  "signature": "Vlašim 05 – N 1719–1748 (chronologicky celá fara; 10/1735 = sn. 100",
  "parish": "Vlašim 05 – N 1719–1748 (chronologicky celá fara; 10/1735 = sn.",
  "records": {
-  "N": "1741–1748"
+  "N": "1719–1748"
  },
  "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1719,
+   "by": "schranka"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1723,
+   "by": "schranka"
+  },
   {
    "scan": 138,
    "type": "N",
@@ -43,6 +55,10 @@
   {
    "by": "schranka",
    "date": "2026-12-29"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
   }
  ]
 }
