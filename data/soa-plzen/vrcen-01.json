@@ -8,9 +8,45 @@
  "parish": "Vrčeň",
  "records": {
   "O": "1652–1682",
-  "N": "1661–1681"
+  "N": "1652–1682",
+  "Z": "1671–1677"
  },
  "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1652,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1657,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1659,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1660,
+   "year_to": 1661,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1661,
+   "months": "X",
+   "by": "pe-pan"
+  },
   {
    "scan": 17,
    "type": "N",
@@ -30,6 +66,27 @@
    "type": "N",
    "year": 1663,
    "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1663,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1664,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1666,
+   "months": "V",
    "by": "pe-pan"
   },
   {
@@ -82,10 +139,38 @@
    "by": "pe-pan"
   },
   {
+   "scan": 74,
+   "type": "N",
+   "year": 1681,
+   "months": "I–III",
+   "by": "pe-pan"
+  },
+  {
    "scan": 75,
    "type": "N",
    "year": 1681,
    "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1681,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1682,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1682,
+   "months": "XI",
    "by": "pe-pan"
   },
   {
@@ -156,6 +241,20 @@
    "type": "O",
    "year": 1682,
    "months": "IX–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1671,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1677,
+   "months": "II",
    "by": "pe-pan"
   }
  ],

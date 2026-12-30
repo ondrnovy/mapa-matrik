@@ -7,23 +7,86 @@
  "signature": "Kotouň 01",
  "parish": "Kotouň",
  "records": {
-  "N": "1665–1679",
-  "O": "1676–1679",
-  "Z": "1675–1676"
+  "N": "1662–1679",
+  "O": "1662–1679",
+  "Z": "1662–1679"
  },
  "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1662,
+   "months": "V–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1663,
+   "months": "II–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1663,
+   "year_to": 1664,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1665,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1665,
+   "year_to": 1670,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1673,
+   "year_to": 1674,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1674,
+   "year_to": 1677,
+   "by": "pe-pan"
+  },
   {
    "scan": 10,
    "type": "O",
    "year": 1676,
-   "months": "X",
+   "year_to": 1678,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1678,
+   "months": "II–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1678,
+   "months": "X–XI",
    "by": "pe-pan"
   },
   {
    "scan": 13,
    "type": "O",
-   "year": 1679,
-   "months": "VIII",
+   "year": 1678,
+   "year_to": 1679,
    "by": "pe-pan"
   },
   {
@@ -34,38 +97,318 @@
    "by": "pe-pan"
   },
   {
+   "scan": 15,
+   "type": "N",
+   "year": 1662,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1662,
+   "months": "VI–VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1662,
+   "months": "VIII–XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1663,
+   "months": "I–IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1663,
+   "months": "V–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1663,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1663,
+   "year_to": 1664,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1664,
+   "months": "II–V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1664,
+   "months": "VII–XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1664,
+   "year_to": 1665,
+   "by": "pe-pan"
+  },
+  {
    "scan": 25,
    "type": "N",
    "year": 1665,
-   "months": "V",
+   "months": "V–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1665,
+   "year_to": 1666,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1666,
+   "year_to": 1667,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1667,
+   "year_to": 1673,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1673,
+   "year_to": 1674,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1674,
+   "months": "III–VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1674,
+   "months": "VII–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1674,
+   "year_to": 1675,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1675,
+   "months": "I–III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1675,
+   "months": "IV–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1675,
+   "year_to": 1676,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1676,
+   "year_to": 1677,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1677,
+   "months": "I–III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1677,
+   "months": "IV–VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1677,
+   "months": "VII–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1677,
+   "year_to": 1678,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1678,
+   "months": "III–VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1678,
+   "months": "VI–IX",
    "by": "pe-pan"
   },
   {
    "scan": 43,
    "type": "N",
    "year": 1678,
-   "months": "X",
+   "months": "IX–X",
    "by": "pe-pan"
   },
   {
    "scan": 44,
    "type": "N",
    "year": 1678,
-   "months": "XII",
+   "months": "X–XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1678,
+   "year_to": 1679,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1679,
+   "months": "I–IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1679,
+   "months": "V–VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1679,
+   "months": "VII–IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1679,
+   "months": "IX–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1662,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1662,
+   "months": "I–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1663,
+   "year_to": 1664,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1665,
+   "year_to": 1674,
    "by": "pe-pan"
   },
   {
    "scan": 54,
    "type": "Z",
-   "year": 1675,
-   "months": "VI",
+   "year": 1674,
+   "year_to": 1676,
    "by": "pe-pan"
   },
   {
    "scan": 55,
    "type": "Z",
    "year": 1676,
-   "months": "III",
+   "months": "I–XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1677,
+   "year_to": 1678,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1678,
+   "year_to": 1679,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1679,
+   "months": "V–IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1679,
+   "months": "XI",
    "by": "pe-pan"
   }
  ],

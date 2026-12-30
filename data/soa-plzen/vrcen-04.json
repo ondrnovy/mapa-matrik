@@ -8,7 +8,8 @@
  "parish": "Vrčeň",
  "records": {
   "N": "1697–1728",
-  "O": "1697–1728"
+  "O": "1697–1728",
+  "Z": "1703–1718"
  },
  "points": [
   {
@@ -254,6 +255,27 @@
    "type": "O",
    "year": 1728,
    "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1703,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1706,
+   "year_to": 1708,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1718,
+   "months": "IV",
    "by": "pe-pan"
   },
   {
