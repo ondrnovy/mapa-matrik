@@ -7,9 +7,27 @@
  "signature": "Libice nad Cidlinou-ev 04",
  "parish": "Libice nad Cidlinou-ev",
  "records": {
-  "N": "1875"
+  "N": "1859–1875"
  },
  "points": [
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1861,
+   "by": "schranka"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1865,
+   "by": "schranka"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1868,
+   "by": "schranka"
+  },
   {
    "scan": 275,
    "type": "N",
@@ -21,6 +39,10 @@
   {
    "by": "schranka",
    "date": "2026-11-16"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
   }
  ]
 }

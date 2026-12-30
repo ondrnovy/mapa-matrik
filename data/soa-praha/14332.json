@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14332",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14332",
+ "signature": "Kolín-ev 04",
+ "parish": "Kolín-ev",
+ "records": {
+  "N": "1888–1915"
+ },
+ "points": [
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1891,
+   "by": "schranka"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1894,
+   "by": "schranka"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1897,
+   "by": "schranka"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1900,
+   "by": "schranka"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1902,
+   "by": "schranka"
+  },
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1905,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
+  }
+ ]
+}

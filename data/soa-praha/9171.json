@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9171",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9171",
+ "signature": "Kolín-ev 02",
+ "parish": "Kolín-ev",
+ "records": {
+  "O": "1869–1920"
+ },
+ "points": [
+  {
+   "scan": 98,
+   "type": "O",
+   "year": 1891,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
+  }
+ ]
+}

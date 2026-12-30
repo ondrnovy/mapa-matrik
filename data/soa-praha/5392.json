@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5392",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5392",
+ "signature": "Grunta 01",
+ "parish": "Grunta",
+ "records": {
+  "O": "1784–1900"
+ },
+ "points": [
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1786,
+   "by": "schranka"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1818,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10578",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10578",
+ "signature": "Ohaře 13",
+ "parish": "Ohaře",
+ "records": {
+  "O": "1787–1850"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1790,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
+  }
+ ]
+}
