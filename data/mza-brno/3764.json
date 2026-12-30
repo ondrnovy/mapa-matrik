@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3764",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3764",
+ "signature": "kniha č. 1002, Babice nad Svitavou, narození 1871–1887",
+ "parish": "Babice nad Svitavou",
+ "records": {
+  "N": "1871–1887"
+ },
+ "points": [
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1883,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1884,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

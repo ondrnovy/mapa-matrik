@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1586",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1586",
+ "signature": "kniha č. 12807, Luleč, narození 1815–1844",
+ "parish": "Luleč",
+ "records": {
+  "N": "1815–1844"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1815,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1817,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1820,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1821,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1823,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

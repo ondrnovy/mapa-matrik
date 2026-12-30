@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5701",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5701",
+ "signature": "kniha č. 9075, Konice, narození 1834–1846",
+ "parish": "Konice",
+ "records": {
+  "N": "1834–1846"
+ },
+ "points": [
+  {
+   "scan": 293,
+   "type": "N",
+   "year": 1838,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

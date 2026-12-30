@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1601",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1601",
+ "signature": "kniha č. 12818, Luleč, zemřelí 1797–1814",
+ "parish": "Luleč",
+ "records": {
+  "Z": "1797–1814"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1813,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

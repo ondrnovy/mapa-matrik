@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6699",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6699",
+ "signature": "kniha č. 10893, Stařeč, zemřelí 1784–1868",
+ "parish": "Stařeč",
+ "records": {
+  "Z": "1784–1868"
+ },
+ "points": [
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1823,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1841,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1847,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

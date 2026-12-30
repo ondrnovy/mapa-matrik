@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1593",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1593",
+ "signature": "kniha č. 12812, Luleč, oddaní 1784–1796",
+ "parish": "Luleč",
+ "records": {
+  "O": "1784–1796"
+ },
+ "points": [
+  {
+   "scan": 1,
+   "type": "O",
+   "year": 1785,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

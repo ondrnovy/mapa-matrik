@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6416",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6416",
+ "signature": "kniha č. 10457, Jinošov, narození 1784–1842",
+ "parish": "Jinošov",
+ "records": {
+  "N": "1784–1842"
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1808,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

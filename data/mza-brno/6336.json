@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6336",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6336",
+ "signature": "kniha č. 10272, Horní Újezd , zemřelí 1682–1764",
+ "parish": "Horní Újezd",
+ "records": {
+  "Z": "1682–1764"
+ },
+ "points": [
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1757,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

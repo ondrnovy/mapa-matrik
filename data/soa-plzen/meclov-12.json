@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "meclov-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/meclov-12",
+ "signature": "Meclov 12, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Meclov",
+ "records": {
+  "N": "1803–1813",
+  "O": "1803–1813",
+  "Z": "1803–1813"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1808,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1810,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1803,
+   "months": "I–V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

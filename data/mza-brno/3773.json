@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3773",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3773",
+ "signature": "kniha č. 1014, Babice nad Svitavou, zemřelí 1871–1907",
+ "parish": "Babice nad Svitavou",
+ "records": {
+  "Z": "1871–1907"
+ },
+ "points": [
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1883,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

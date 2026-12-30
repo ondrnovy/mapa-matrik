@@ -7,7 +7,7 @@
  "signature": "Malý Bor 09",
  "parish": "Malý Bor",
  "records": {
-  "Z": "1782"
+  "Z": "1782–1793"
  },
  "scans": 113,
  "points": [
@@ -17,6 +17,27 @@
    "year": 1782,
    "months": "XII",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1788,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1791,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1793,
+   "months": "I",
+   "by": "matriky-index"
   }
  ],
  "notes": [
@@ -26,6 +47,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
   }
  ]
 }

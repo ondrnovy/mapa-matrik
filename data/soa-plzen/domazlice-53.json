@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "domazlice-53",
+ "url": "https://www.portafontium.eu/register/soap-pn/domazlice-53",
+ "signature": "Domažlice 53, Matrika zemřelých",
+ "parish": "Domažlice",
+ "records": {
+  "Z": "1848–1863"
+ },
+ "points": [
+  {
+   "scan": 301,
+   "type": "Z",
+   "year": 1858,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

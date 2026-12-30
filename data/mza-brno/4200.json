@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4200",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4200",
+ "signature": "kniha č. 1577, Pozořice, oddaní 1784–1822",
+ "parish": "Pozořice",
+ "records": {
+  "O": "1784–1822"
+ },
+ "points": [
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1820,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8335",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8335",
+ "signature": "kniha č. 17650, Brno-Obřany, narození 1818–1861",
+ "parish": "Brno-Obřany",
+ "records": {
+  "N": "1818–1861"
+ },
+ "points": [
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1831,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

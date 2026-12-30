@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "domazlice-86",
+ "url": "https://www.portafontium.eu/register/soap-pn/domazlice-86",
+ "signature": "Domažlice 86, Matrika zemřelých",
+ "parish": "Domažlice",
+ "records": {
+  "Z": "1900–1912"
+ },
+ "points": [
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1907,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

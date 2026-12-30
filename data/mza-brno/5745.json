@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5745",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5745",
+ "signature": "kniha č. 9121, Konice, zemřelí 1825–1842",
+ "parish": "Konice",
+ "records": {
+  "Z": "1825–1842"
+ },
+ "points": [
+  {
+   "scan": 131,
+   "type": "Z",
+   "year": 1839,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

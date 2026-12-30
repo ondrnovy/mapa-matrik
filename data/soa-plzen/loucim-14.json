@@ -23,6 +23,13 @@
  },
  "points": [
   {
+   "scan": 6,
+   "type": "N",
+   "year": 1797,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
    "scan": 33,
    "type": "Z",
    "year": 1796,
@@ -31,6 +38,13 @@
    "page": "59–60",
    "place": "Libkov",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1799,
+   "months": "III",
+   "by": "matriky-index"
   },
   {
    "scan": 36,
@@ -63,6 +77,13 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 38,
+   "type": "Z",
+   "year": 1809,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 39,
    "type": "Z",
    "year": 1810,
@@ -76,6 +97,10 @@
  "sources": [
   {
    "by": "HonzinaThor",
+   "date": "2026-12-30"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-30"
   }
  ]

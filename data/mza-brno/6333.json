@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6333",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6333",
+ "signature": "kniha č. 10268, Horní Újezd , oddaní 1682–1784",
+ "parish": "Horní Újezd",
+ "records": {
+  "O": "1682–1784"
+ },
+ "points": [
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1736,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1757,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

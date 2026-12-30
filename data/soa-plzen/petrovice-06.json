@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "petrovice-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/petrovice-06",
+ "signature": "Petrovice 06, Matrika oddaných 1769–1784",
+ "parish": "Petrovice",
+ "records": {
+  "O": "1769–1784"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1770,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

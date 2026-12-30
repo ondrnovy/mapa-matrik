@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "loucim-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/loucim-04",
+ "signature": "Loučim 04, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Loučim",
+ "records": {
+  "N": "1740–1754",
+  "O": "1740–1754"
+ },
+ "points": [
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1750,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1752,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1754,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 157,
+   "type": "O",
+   "year": 1749,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

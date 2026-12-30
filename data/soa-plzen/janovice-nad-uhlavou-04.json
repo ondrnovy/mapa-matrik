@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "janovice-nad-uhlavou-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/janovice-nad-uhlavou-04",
+ "signature": "Janovice nad Úhlavou 04, Matrika oddaných Index oddaných",
+ "parish": "Janovice nad Úhlavou",
+ "records": {
+  "O": "1772–1793"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1786,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

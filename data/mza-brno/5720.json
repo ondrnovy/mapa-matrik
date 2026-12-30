@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5720",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5720",
+ "signature": "kniha č. 9101, Konice, oddaní 1817–1838",
+ "parish": "Konice",
+ "records": {
+  "O": "1817–1838"
+ },
+ "points": [
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1835,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

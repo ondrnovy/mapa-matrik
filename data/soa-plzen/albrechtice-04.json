@@ -8,7 +8,8 @@
  "parish": "Albrechtice",
  "records": {
   "N": "1770–1784",
-  "O": "1772–1784"
+  "O": "1772–1784",
+  "Z": "1771"
  },
  "points": [
   {
@@ -22,7 +23,7 @@
    "scan": 17,
    "type": "N",
    "year": 1773,
-   "months": "IV",
+   "months": "IV–V",
    "by": "matriky-index"
   },
   {
@@ -57,7 +58,7 @@
    "scan": 74,
    "type": "O",
    "year": 1772,
-   "months": "IX",
+   "months": "III–IX",
    "by": "matriky-index"
   },
   {
@@ -79,6 +80,13 @@
    "type": "O",
    "year": 1779,
    "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1771,
+   "months": "X",
    "by": "matriky-index"
   }
  ],

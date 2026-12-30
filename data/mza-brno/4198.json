@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4198",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4198",
+ "signature": "kniha č. 1565a, Pozořice, narození 1803–1834",
+ "parish": "Pozořice",
+ "records": {
+  "N": "1803–1834"
+ },
+ "points": [
+  {
+   "scan": 233,
+   "type": "N",
+   "year": 1823,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 357,
+   "type": "N",
+   "year": 1803,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 360,
+   "type": "N",
+   "year": 1807,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

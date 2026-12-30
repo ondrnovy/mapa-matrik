@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6693",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6693",
+ "signature": "kniha č. 10882, Stařeč, narození 1784–1844",
+ "parish": "Stařeč",
+ "records": {
+  "N": "1784–1844"
+ },
+ "points": [
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1812,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

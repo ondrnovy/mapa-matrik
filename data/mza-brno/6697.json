@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6697",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6697",
+ "signature": "kniha č. 10890, Stařeč, oddaní 1784–1854",
+ "parish": "Stařeč",
+ "records": {
+  "O": "1784–1854"
+ },
+ "points": [
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1837,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

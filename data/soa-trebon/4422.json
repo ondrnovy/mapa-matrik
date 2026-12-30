@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4422",
+ "url": "https://digi.ceskearchivy.cz/4422",
+ "signature": "Jinín 7, N, O, Z 1759–1784",
+ "parish": "Jinín",
+ "records": {
+  "N": "1759–1784",
+  "O": "1759–1784",
+  "Z": "1759–1784"
+ },
+ "points": [
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1774,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1776,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 152,
+   "type": "O",
+   "year": 1763,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 180,
+   "type": "O",
+   "year": 1779,
+   "months": "I–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 251,
+   "type": "Z",
+   "year": 1783,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

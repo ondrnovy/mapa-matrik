@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5746",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5746",
+ "signature": "kniha č. 9122, Konice, zemřelí 1843–1858",
+ "parish": "Konice",
+ "records": {
+  "Z": "1843–1858"
+ },
+ "points": [
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1846,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

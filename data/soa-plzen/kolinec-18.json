@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "kolinec-18",
+ "url": "https://www.portafontium.eu/register/soap-pn/kolinec-18",
+ "signature": "kolinec-18",
+ "parish": "Kolinec",
+ "records": {
+  "Z": "1697–1733"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1698,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

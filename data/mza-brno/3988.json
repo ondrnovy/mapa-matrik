@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3988",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3988",
+ "signature": "kniha č. 1258, Kuřim, N, O, Z 1740–1779",
+ "parish": "Kuřim",
+ "records": {
+  "N": "1740–1779",
+  "Z": "1740–1779"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1741,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1743,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1745,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1749,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 266,
+   "type": "Z",
+   "year": 1748,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

@@ -22,6 +22,34 @@
  },
  "points": [
   {
+   "scan": 17,
+   "type": "Z",
+   "year": 1899,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1899,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1904,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1919,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 117,
    "type": "Z",
    "year": 1923,
@@ -44,6 +72,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-28"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
   }
  ]
 }

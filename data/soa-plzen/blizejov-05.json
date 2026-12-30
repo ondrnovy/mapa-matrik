@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "blizejov-05",
+ "url": "https://www.portafontium.eu/register/soap-pn/blizejov-05",
+ "signature": "Blížejov 05, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Blížejov",
+ "records": {
+  "Z": "1785–1899"
+ },
+ "points": [
+  {
+   "scan": 193,
+   "type": "Z",
+   "year": 1793,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

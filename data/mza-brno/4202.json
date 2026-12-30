@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4202",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4202",
+ "signature": "kniha č. 1585, Pozořice, zemřelí 1784–1823",
+ "parish": "Pozořice",
+ "records": {
+  "Z": "1784–1823"
+ },
+ "points": [
+  {
+   "scan": 224,
+   "type": "Z",
+   "year": 1790,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 233,
+   "type": "Z",
+   "year": 1800,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 245,
+   "type": "Z",
+   "year": 1814,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

@@ -7,10 +7,30 @@
  "signature": "N O Z Volyně 1663–1784",
  "parish": "N O Z Volyně 1663–1784",
  "records": {
-  "O": "1746",
+  "O": "1717–1746",
   "N": "1663–1784"
  },
  "points": [
+  {
+   "scan": 380,
+   "type": "N",
+   "year": 1725,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 540,
+   "type": "O",
+   "year": 1717,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 606,
+   "type": "O",
+   "year": 1743,
+   "months": "XI",
+   "by": "matriky-index"
+  },
   {
    "scan": 617,
    "type": "O",
@@ -22,6 +42,10 @@
   {
    "by": "schranka",
    "date": "2026-11-25"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
   }
  ]
 }

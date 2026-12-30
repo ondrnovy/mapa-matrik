@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "13864",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/13864",
+ "signature": "kniha č. 1999, Tvarožná, zemřelí 1889–1949",
+ "parish": "Tvarožná",
+ "records": {
+  "Z": "1889–1949"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1897,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

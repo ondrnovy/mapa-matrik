@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4484",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4484",
+ "signature": "kniha č. 1998, Tvarožná, zemřelí 1835–1888",
+ "parish": "Tvarožná",
+ "records": {
+  "Z": "1835–1888"
+ },
+ "points": [
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1861,
+   "year_to": 1862,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1867,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1880,
+   "year_to": 1881,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

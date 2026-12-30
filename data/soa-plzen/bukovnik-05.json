@@ -9,7 +9,7 @@
  "records": {
   "N": "1721–1758",
   "O": "1728–1761",
-  "Z": "1721–1728"
+  "Z": "1721–1753"
  },
  "scans": 349,
  "points": [
@@ -102,6 +102,13 @@
    "by": "schranka"
   },
   {
+   "scan": 122,
+   "type": "N",
+   "year": 1756,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 128,
    "type": "N",
    "year": 1727,
@@ -168,6 +175,13 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 262,
+   "type": "O",
+   "year": 1741,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 268,
    "type": "O",
    "year": 1751,
@@ -206,6 +220,20 @@
    "type": "Z",
    "year": 1728,
    "by": "schranka"
+  },
+  {
+   "scan": 311,
+   "type": "Z",
+   "year": 1733,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 337,
+   "type": "Z",
+   "year": 1753,
+   "months": "V",
+   "by": "matriky-index"
   }
  ],
  "notes": [

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6334",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6334",
+ "signature": "kniha č. 10269, Horní Újezd , oddaní 1784–1840",
+ "parish": "Horní Újezd",
+ "records": {
+  "O": "1784–1840"
+ },
+ "points": [
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1786,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

@@ -583,6 +583,13 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 122,
+   "type": "N",
+   "year": 1765,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 188,
    "type": "O",
    "year": 1767,
@@ -614,6 +621,13 @@
    "type": "Z",
    "year": 1740,
    "by": "ondrnovy"
+  },
+  {
+   "scan": 255,
+   "type": "Z",
+   "year": 1764,
+   "months": "V",
+   "by": "matriky-index"
   }
  ],
  "sources": [
@@ -628,6 +642,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-28"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
   }
  ]
 }

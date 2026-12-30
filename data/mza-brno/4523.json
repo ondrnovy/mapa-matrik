@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4523",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4523",
+ "signature": "kniha č. 2036, Veverská Bítýška, narození, oddaní, zemřelí 1719–1784",
+ "parish": "Veverská Bítýška",
+ "records": {
+  "N": "1719–1784",
+  "O": "1719–1784"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1720,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 257,
+   "type": "O",
+   "year": 1756,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

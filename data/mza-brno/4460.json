@@ -19,7 +19,7 @@
   "Popůvky": 125873
  },
  "records": {
-  "N": "1784–1832"
+  "N": "1784–1834"
  },
  "scans": 276,
  "order": "by_village",
@@ -44,6 +44,13 @@
    "by": "Jenik5"
   },
   {
+   "scan": 8,
+   "type": "N",
+   "year": 1786,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
    "scan": 12,
    "type": "N",
    "year": 1788,
@@ -51,6 +58,34 @@
    "page": "fol. 21",
    "place": "Troubsko",
    "by": "Jenik5"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1796,
+   "year_to": 1798,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1797,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1826,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1831,
+   "months": "VII",
+   "by": "matriky-index"
   },
   {
    "scan": 86,
@@ -141,12 +176,29 @@
    "page": "fol. 92",
    "place": "Bosonohy",
    "by": "Jenik5"
+  },
+  {
+   "scan": 185,
+   "type": "N",
+   "year": 1810,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 216,
+   "type": "N",
+   "year": 1834,
+   "months": "XI",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "Jenik5",
    "date": "2026-12-26"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
   }
  ]
 }

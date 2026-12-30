@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3987",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3987",
+ "signature": "kniha č. 1257, Kuřim, N, O, Z 1704–1739",
+ "parish": "Kuřim",
+ "records": {
+  "N": "1704–1739",
+  "O": "1704–1739",
+  "Z": "1704–1739"
+ },
+ "points": [
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1724,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1727,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1727,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1731,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1733,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1735,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1736,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1739,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1724,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1729,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}
