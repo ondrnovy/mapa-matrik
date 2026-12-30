@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9445",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9445",
+ "signature": "Nebovidy 12",
+ "parish": "Nebovidy",
+ "records": {
+  "Z": "1851–1888"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1856,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
+  }
+ ]
+}

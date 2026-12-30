@@ -7,7 +7,8 @@
  "signature": "Krakovany ev. 03",
  "parish": "Krakovany ev.",
  "records": {
-  "N": "1830–1858"
+  "N": "1830–1858",
+  "Z": "1839"
  },
  "points": [
   {
@@ -16,12 +17,22 @@
    "year": 1832,
    "months": "X",
    "by": "pe-pan"
+  },
+  {
+   "scan": 227,
+   "type": "Z",
+   "year": 1839,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
   }
  ]
 }

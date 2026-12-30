@@ -7,9 +7,15 @@
  "signature": "Sbírka Východočeského",
  "parish": "Sbírka Východočeského",
  "records": {
-  "N": "1827–1836"
+  "N": "1821–1837"
  },
  "points": [
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1825,
+   "by": "schranka"
+  },
   {
    "scan": 26,
    "type": "N",
@@ -17,9 +23,21 @@
    "by": "schranka"
   },
   {
+   "scan": 30,
+   "type": "N",
+   "year": 1828,
+   "by": "schranka"
+  },
+  {
    "scan": 31,
    "type": "N",
    "year": 1828,
+   "by": "schranka"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1831,
    "by": "schranka"
   },
   {
@@ -39,6 +57,10 @@
   {
    "by": "schranka",
    "date": "2026-12-24"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
   }
  ],
  "scans": 98

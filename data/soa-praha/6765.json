@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6765",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6765",
+ "signature": "Konárovice 14",
+ "parish": "Konárovice",
+ "records": {
+  "Z": "1784–1845"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1792,
+   "by": "schranka"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1819,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
+  }
+ ]
+}

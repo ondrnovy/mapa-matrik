@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12569",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12569",
+ "signature": "Středokluky 06",
+ "parish": "Středokluky",
+ "records": {
+  "Z": "1852–1877"
+ },
+ "points": [
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1866,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
+  }
+ ]
+}

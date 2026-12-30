@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9441",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9441",
+ "signature": "Nebovidy 08",
+ "parish": "Nebovidy",
+ "records": {
+  "Z": "1784–1831"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1786,
+   "by": "schranka"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1794,
+   "by": "schranka"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1829,
+   "by": "schranka"
+  },
+  {
+   "scan": 152,
+   "type": "Z",
+   "year": 1799,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
+  }
+ ]
+}
