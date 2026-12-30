@@ -7,12 +7,18 @@
  "signature": "2590",
  "parish": "Přibyslav",
  "records": {
-  "N": "1798",
-  "O": "1787",
-  "Z": "1826–1828"
+  "N": "1795–1830",
+  "O": "1787–1818",
+  "Z": "1786–1866"
  },
  "scans": 89,
  "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1795,
+   "by": "schranka"
+  },
   {
    "scan": 9,
    "type": "N",
@@ -21,11 +27,35 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 20,
+   "type": "N",
+   "year": 1830,
+   "by": "schranka"
+  },
+  {
    "scan": 48,
    "type": "O",
    "year": 1787,
    "months": "I",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1818,
+   "by": "schranka"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1786,
+   "by": "schranka"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1797,
+   "by": "schranka"
   },
   {
    "scan": 72,
@@ -40,6 +70,18 @@
    "year": 1828,
    "months": "II",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1832,
+   "by": "schranka"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1866,
+   "by": "schranka"
   }
  ],
  "notes": [
@@ -49,6 +91,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
   }
  ]
 }

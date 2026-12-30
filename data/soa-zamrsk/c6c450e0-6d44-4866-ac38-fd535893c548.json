@@ -7,12 +7,48 @@
  "signature": "2587",
  "parish": "Přibyslav",
  "records": {
-  "N": "1751–1753",
-  "O": "1758",
-  "Z": "1758"
+  "N": "1744–1765",
+  "O": "1744–1767",
+  "Z": "1747–1758"
  },
  "scans": 454,
  "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1744,
+   "by": "schranka"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1745,
+   "by": "schranka"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1747,
+   "by": "schranka"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1747,
+   "by": "schranka"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1749,
+   "by": "schranka"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1749,
+   "by": "schranka"
+  },
   {
    "scan": 53,
    "type": "N",
@@ -42,6 +78,18 @@
    "by": "RadekSourek"
   },
   {
+   "scan": 71,
+   "type": "N",
+   "year": 1752,
+   "by": "schranka"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1752,
+   "by": "schranka"
+  },
+  {
    "scan": 75,
    "type": "N",
    "year": 1753,
@@ -56,11 +104,89 @@
    "by": "RadekSourek"
   },
   {
+   "scan": 77,
+   "type": "N",
+   "year": 1753,
+   "by": "schranka"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1754,
+   "by": "schranka"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1755,
+   "by": "schranka"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1756,
+   "by": "schranka"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1757,
+   "by": "schranka"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1757,
+   "by": "schranka"
+  },
+  {
    "scan": 109,
    "type": "N",
    "year": 1757,
    "months": "XII",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1759,
+   "by": "schranka"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1759,
+   "by": "schranka"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1759,
+   "by": "schranka"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1762,
+   "by": "schranka"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1764,
+   "by": "schranka"
+  },
+  {
+   "scan": 171,
+   "type": "N",
+   "year": 1765,
+   "by": "schranka"
+  },
+  {
+   "scan": 208,
+   "type": "O",
+   "year": 1744,
+   "by": "schranka"
   },
   {
    "scan": 232,
@@ -98,6 +224,12 @@
    "by": "RadekSourek"
   },
   {
+   "scan": 295,
+   "type": "O",
+   "year": 1763,
+   "by": "schranka"
+  },
+  {
    "scan": 315,
    "type": "O",
    "year": 1766,
@@ -119,11 +251,29 @@
    "by": "RadekSourek"
   },
   {
+   "scan": 327,
+   "type": "O",
+   "year": 1767,
+   "by": "schranka"
+  },
+  {
    "scan": 344,
    "type": "Z",
    "year": 1747,
    "months": "III",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 348,
+   "type": "Z",
+   "year": 1747,
+   "by": "schranka"
+  },
+  {
+   "scan": 349,
+   "type": "Z",
+   "year": 1748,
+   "by": "schranka"
   },
   {
    "scan": 353,
@@ -133,11 +283,35 @@
    "by": "RadekSourek"
   },
   {
+   "scan": 356,
+   "type": "Z",
+   "year": 1750,
+   "by": "schranka"
+  },
+  {
    "scan": 357,
    "type": "Z",
    "year": 1750,
    "months": "XII",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 361,
+   "type": "Z",
+   "year": 1751,
+   "by": "schranka"
+  },
+  {
+   "scan": 364,
+   "type": "Z",
+   "year": 1752,
+   "by": "schranka"
+  },
+  {
+   "scan": 365,
+   "type": "Z",
+   "year": 1752,
+   "by": "schranka"
   },
   {
    "scan": 367,
@@ -172,6 +346,10 @@
   {
    "by": "RadekSourek",
    "date": "2026-12-26"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
   }
  ]
 }

@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12570",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12570",
+ "signature": "Středokluky 05",
+ "parish": "Středokluky",
+ "records": {
+  "Z": "1827–1851"
+ },
+ "points": [
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1835,
+   "by": "schranka"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1838,
+   "by": "schranka"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1840,
+   "by": "schranka"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1849,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
+  }
+ ]
+}

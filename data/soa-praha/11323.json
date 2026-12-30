@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11323",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11323",
+ "signature": "Tursko 01",
+ "parish": "Tursko",
+ "records": {
+  "N": "1690–1759",
+  "O": "1721–1756",
+  "Z": "1732"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1690,
+   "by": "schranka"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1692,
+   "by": "schranka"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1694,
+   "by": "schranka"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1701,
+   "by": "schranka"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1723,
+   "by": "schranka"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1724,
+   "by": "schranka"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1726,
+   "by": "schranka"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1728,
+   "by": "schranka"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1730,
+   "by": "schranka"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1732,
+   "by": "schranka"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1733,
+   "by": "schranka"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1736,
+   "by": "schranka"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1757,
+   "by": "schranka"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1759,
+   "by": "schranka"
+  },
+  {
+   "scan": 145,
+   "type": "O",
+   "year": 1721,
+   "by": "schranka"
+  },
+  {
+   "scan": 163,
+   "type": "O",
+   "year": 1756,
+   "by": "schranka"
+  },
+  {
+   "scan": 186,
+   "type": "Z",
+   "year": 1732,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
+  }
+ ]
+}

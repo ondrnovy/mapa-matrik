@@ -1,0 +1,106 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11082",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11082",
+ "signature": "Rataje nad Sázavou 02",
+ "parish": "Rataje nad Sázavou",
+ "records": {
+  "N": "1673–1698",
+  "O": "1676–1723",
+  "Z": "1676–1685"
+ },
+ "points": [
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1673,
+   "by": "schranka"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1677,
+   "by": "schranka"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1677,
+   "by": "schranka"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1687,
+   "by": "schranka"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1698,
+   "by": "schranka"
+  },
+  {
+   "scan": 99,
+   "type": "O",
+   "year": 1676,
+   "by": "schranka"
+  },
+  {
+   "scan": 99,
+   "type": "O",
+   "year": 1677,
+   "by": "schranka"
+  },
+  {
+   "scan": 108,
+   "type": "O",
+   "year": 1692,
+   "by": "schranka"
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1701,
+   "by": "schranka"
+  },
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1710,
+   "by": "schranka"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1721,
+   "by": "schranka"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1723,
+   "by": "schranka"
+  },
+  {
+   "scan": 145,
+   "type": "Z",
+   "year": 1676,
+   "by": "schranka"
+  },
+  {
+   "scan": 149,
+   "type": "Z",
+   "year": 1685,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
+  }
+ ]
+}
