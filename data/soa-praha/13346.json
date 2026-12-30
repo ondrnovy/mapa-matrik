@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13346",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13346",
+ "signature": "Únětice 03",
+ "parish": "Únětice",
+ "records": {
+  "N": "1745–1762",
+  "O": "1745–1762",
+  "Z": "1745–1762"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1746,
+   "by": "schranka"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1750,
+   "by": "schranka"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1756,
+   "by": "schranka"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1759,
+   "by": "schranka"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1761,
+   "by": "schranka"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1755,
+   "by": "schranka"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1745,
+   "by": "schranka"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1751,
+   "by": "schranka"
+  },
+  {
+   "scan": 142,
+   "type": "Z",
+   "year": 1759,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
+  }
+ ]
+}

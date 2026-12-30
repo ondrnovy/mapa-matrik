@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11331",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11331",
+ "signature": "Tursko 02",
+ "parish": "Tursko",
+ "records": {
+  "O": "1771–1785",
+  "N": "1771–1785",
+  "Z": "1771–1785"
+ },
+ "points": [
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1777,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
+  }
+ ]
+}

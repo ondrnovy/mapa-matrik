@@ -7,7 +7,7 @@
  "signature": "Středokluky 01",
  "parish": "Středokluky",
  "records": {
-  "N": "1800"
+  "N": "1792–1824"
  },
  "points": [
   {
@@ -15,12 +15,58 @@
    "type": "N",
    "year": 1800,
    "by": "schranka"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1792,
+   "by": "schranka"
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1794,
+   "by": "schranka"
+  },
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1796,
+   "by": "schranka"
+  },
+  {
+   "scan": 157,
+   "type": "N",
+   "year": 1797,
+   "by": "schranka"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1798,
+   "by": "schranka"
+  },
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1800,
+   "by": "schranka"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1802,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
   }
  ]
 }

@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13345",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13345",
+ "signature": "Únětice 02",
+ "parish": "Únětice",
+ "records": {
+  "N": "1716–1744",
+  "O": "1716–1744",
+  "Z": "1721–1744"
+ },
+ "points": [
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1735,
+   "by": "schranka"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1734,
+   "by": "schranka"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1737,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
+  }
+ ]
+}

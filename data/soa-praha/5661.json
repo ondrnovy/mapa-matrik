@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5661",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5661",
+ "signature": "Hostouň 15",
+ "parish": "Hostouň",
+ "records": {
+  "Z": "1792–1826"
+ },
+ "points": [
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1799,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
+  }
+ ]
+}

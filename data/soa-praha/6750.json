@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6750",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6750",
+ "signature": "Kolín 79",
+ "parish": "Kolín",
+ "records": {
+  "Z": "1901–1915"
+ },
+ "points": [
+  {
+   "scan": 195,
+   "type": "Z",
+   "year": 1908,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
+  }
+ ]
+}

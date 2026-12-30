@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5650",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5650",
+ "signature": "Hostouň 04",
+ "parish": "Hostouň",
+ "records": {
+  "N": "1765–1792",
+  "O": "1765–1770",
+  "Z": "1765–1770"
+ },
+ "points": [
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1781,
+   "by": "schranka"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1782,
+   "by": "schranka"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1783,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-30"
+  }
+ ]
+}
