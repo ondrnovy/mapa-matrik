@@ -1,0 +1,392 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3099",
+ "url": "https://digi.ceskearchivy.cz/3099",
+ "signature": "Dačice 14",
+ "places": [
+  "Dačice",
+  "Hradišťko",
+  "Toužín",
+  "Bílkov",
+  "Budíškovice",
+  "Borek",
+  "Hříšice",
+  "Chlumec",
+  "Malý Pěčín",
+  "Manešovice",
+  "Dobrohošť",
+  "Kostelní Vydří",
+  "Prostřední Vydří",
+  "Velký Pěčín",
+  "Řečice"
+ ],
+ "place_codes": {
+  "Hradišťko": 51772,
+  "Toužín": 24457,
+  "Bílkov": 4375,
+  "Budíškovice": 15458,
+  "Borek": 7536,
+  "Hříšice": 49077,
+  "Chlumec": 51781,
+  "Malý Pěčín": 91413,
+  "Manešovice": 169684,
+  "Dobrohošť": 4383,
+  "Kostelní Vydří": 70556,
+  "Prostřední Vydří": 70564,
+  "Velký Pěčín": 179698,
+  "Řečice": 144819
+ },
+ "records": {
+  "Z": "1716–1761"
+ },
+ "language": "latina",
+ "order": "chronological",
+ "notes": [
+  "Každý rok má tři části: hřbitovy v Dačicích, Bílkov s okolními vesnicemi a Kostelní Vydří. Od roku 1753 je Vydří někdy před Bílkovem.",
+  "Strany 132–133 na snímcích chybí."
+ ],
+ "parish": "Dačice",
+ "district": "Jindřichův Hradec",
+ "points": [
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1716,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1717,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1718,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1719,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1720,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1721,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1722,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1723,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1724,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 25,
+   "note": "opakuje sn. 24",
+   "by": "xerus"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1725,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1726,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1727,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1728,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1728,
+   "page": "66–67",
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1729,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 40,
+   "note": "opakuje sn. 39",
+   "by": "xerus"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1730,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1731,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1732,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1733,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1734,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1735,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1740,
+   "page": "126–127",
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1741,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1742,
+   "page": "136–137",
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1742,
+   "page": "138–139",
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1743,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1744,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1745,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1746,
+   "page": "160–161",
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1747,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1748,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1749,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1749,
+   "page": "182–183",
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1750,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1750,
+   "page": "186–187",
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1751,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1752,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1752,
+   "page": "196–197",
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1753,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1754,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1755,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 114,
+   "note": "opakuje sn. 113",
+   "by": "xerus"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1756,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1757,
+   "note": "oddíl Bílkov",
+   "by": "xerus"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1757,
+   "year_to": 1758,
+   "note": "vpravo začíná rok 1758",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "13362",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/13362",
+ "signature": "6943",
+ "places": [
+  "Stonařov"
+ ],
+ "place_codes": {
+  "Stonařov": 155608
+ },
+ "records": {
+  "iO": "1784–1943"
+ },
+ "scans": 110,
+ "parish": "Stonařov",
+ "district": "Jihlava",
+ "points": [
+  {
+   "scan": 50,
+   "type": "iO",
+   "year": 1933,
+   "year_to": 1942,
+   "letters": "K",
+   "by": "xerus"
+  },
+  {
+   "scan": 51,
+   "type": "iO",
+   "year": 1784,
+   "year_to": 1813,
+   "letters": "L",
+   "by": "xerus"
+  },
+  {
+   "scan": 52,
+   "type": "iO",
+   "year": 1814,
+   "year_to": 1857,
+   "letters": "L",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

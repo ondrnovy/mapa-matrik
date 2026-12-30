@@ -38,6 +38,182 @@
  "district": "Olomouc",
  "points": [
   {
+   "scan": 2,
+   "type": "N",
+   "year": 1682,
+   "by": "xerus"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1682,
+   "year_to": 1683,
+   "by": "xerus"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1683,
+   "year_to": 1684,
+   "by": "xerus"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1684,
+   "year_to": 1685,
+   "by": "xerus"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1685,
+   "year_to": 1686,
+   "by": "xerus"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1687,
+   "by": "xerus"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1687,
+   "year_to": 1688,
+   "by": "xerus"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1688,
+   "year_to": 1689,
+   "by": "xerus"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1689,
+   "year_to": 1690,
+   "by": "xerus"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1690,
+   "year_to": 1691,
+   "by": "xerus"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1691,
+   "year_to": 1692,
+   "by": "xerus"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1692,
+   "year_to": 1693,
+   "by": "xerus"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1694,
+   "by": "xerus"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1694,
+   "year_to": 1695,
+   "by": "xerus"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1695,
+   "year_to": 1696,
+   "by": "xerus"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1696,
+   "year_to": 1697,
+   "by": "xerus"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1697,
+   "year_to": 1698,
+   "by": "xerus"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1699,
+   "by": "xerus"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1700,
+   "by": "xerus"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1700,
+   "year_to": 1701,
+   "by": "xerus"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1701,
+   "year_to": 1702,
+   "by": "xerus"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1702,
+   "year_to": 1703,
+   "by": "xerus"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1704,
+   "by": "xerus"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1704,
+   "year_to": 1705,
+   "by": "xerus"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1705,
+   "year_to": 1706,
+   "by": "xerus"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1706,
+   "year_to": 1707,
+   "by": "xerus"
+  },
+  {
    "scan": 160,
    "type": "N",
    "year": 1707,
@@ -137,6 +313,27 @@
    "type": "N",
    "year": 1716,
    "months": "I–IX",
+   "by": "xerus"
+  },
+  {
+   "scan": 238,
+   "type": "N",
+   "year": 1721,
+   "months": "IV–VII",
+   "by": "xerus"
+  },
+  {
+   "scan": 246,
+   "type": "N",
+   "year": 1722,
+   "months": "II–V",
+   "by": "xerus"
+  },
+  {
+   "scan": 258,
+   "type": "N",
+   "year": 1723,
+   "months": "VIII–X",
    "by": "xerus"
   },
   {
@@ -732,12 +929,209 @@
    "type": "O",
    "year": 1750,
    "by": "xerus"
+  },
+  {
+   "scan": 800,
+   "type": "Z",
+   "year": 1699,
+   "months": "IV–X",
+   "by": "xerus"
+  },
+  {
+   "scan": 852,
+   "type": "Z",
+   "year": 1720,
+   "by": "xerus"
+  },
+  {
+   "scan": 857,
+   "type": "Z",
+   "year": 1721,
+   "by": "xerus"
+  },
+  {
+   "scan": 858,
+   "type": "Z",
+   "year": 1721,
+   "months": "IV–VI",
+   "by": "xerus"
+  },
+  {
+   "scan": 859,
+   "type": "Z",
+   "year": 1721,
+   "months": "VI–X",
+   "by": "xerus"
+  },
+  {
+   "scan": 860,
+   "type": "Z",
+   "year": 1721,
+   "year_to": 1722,
+   "months": "X–III",
+   "by": "xerus"
+  },
+  {
+   "scan": 861,
+   "type": "Z",
+   "year": 1722,
+   "months": "III–IX",
+   "by": "xerus"
+  },
+  {
+   "scan": 862,
+   "type": "Z",
+   "year": 1722,
+   "months": "IX–XII",
+   "by": "xerus"
+  },
+  {
+   "scan": 863,
+   "type": "Z",
+   "year": 1723,
+   "months": "I–IV",
+   "by": "xerus"
+  },
+  {
+   "scan": 866,
+   "type": "Z",
+   "year": 1723,
+   "year_to": 1724,
+   "months": "XI–I",
+   "by": "xerus"
+  },
+  {
+   "scan": 869,
+   "type": "Z",
+   "year": 1724,
+   "year_to": 1725,
+   "months": "XI–III",
+   "by": "xerus"
+  },
+  {
+   "scan": 872,
+   "type": "Z",
+   "year": 1726,
+   "months": "I–IV",
+   "by": "xerus"
+  },
+  {
+   "scan": 875,
+   "type": "Z",
+   "year": 1726,
+   "year_to": 1727,
+   "months": "XII–I",
+   "by": "xerus"
+  },
+  {
+   "scan": 878,
+   "type": "Z",
+   "year": 1727,
+   "months": "V–IX",
+   "by": "xerus"
+  },
+  {
+   "scan": 880,
+   "type": "Z",
+   "year": 1727,
+   "year_to": 1728,
+   "months": "XI–I",
+   "by": "xerus"
+  },
+  {
+   "scan": 884,
+   "type": "Z",
+   "year": 1728,
+   "year_to": 1729,
+   "months": "XI–I",
+   "by": "xerus"
+  },
+  {
+   "scan": 889,
+   "type": "Z",
+   "year": 1730,
+   "months": "I–III",
+   "by": "xerus"
+  },
+  {
+   "scan": 893,
+   "type": "Z",
+   "year": 1731,
+   "months": "I–III",
+   "by": "xerus"
+  },
+  {
+   "scan": 897,
+   "type": "Z",
+   "year": 1731,
+   "months": "XI–XII",
+   "by": "xerus"
+  },
+  {
+   "scan": 898,
+   "type": "Z",
+   "year": 1731,
+   "year_to": 1732,
+   "months": "XII–I",
+   "by": "xerus"
+  },
+  {
+   "scan": 905,
+   "type": "Z",
+   "year": 1732,
+   "year_to": 1733,
+   "months": "XII–I",
+   "by": "xerus"
+  },
+  {
+   "scan": 910,
+   "type": "Z",
+   "year": 1733,
+   "months": "X–XII",
+   "by": "xerus"
+  },
+  {
+   "scan": 911,
+   "type": "Z",
+   "year": 1734,
+   "by": "xerus"
+  },
+  {
+   "scan": 915,
+   "type": "Z",
+   "year": 1734,
+   "year_to": 1735,
+   "by": "xerus"
+  },
+  {
+   "scan": 920,
+   "type": "Z",
+   "year": 1736,
+   "by": "xerus"
+  },
+  {
+   "scan": 926,
+   "type": "Z",
+   "year": 1736,
+   "year_to": 1737,
+   "by": "xerus"
+  },
+  {
+   "scan": 932,
+   "type": "Z",
+   "year": 1737,
+   "months": "IX–XII",
+   "by": "xerus"
   }
  ],
  "sources": [
   {
    "by": "xerus",
    "date": "2026-12-27"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
   }
  ]
 }

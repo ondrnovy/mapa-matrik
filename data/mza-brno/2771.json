@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2771",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2771",
+ "signature": "2781",
+ "places": [
+  "Klobouky u Brna",
+  "Bohumilice",
+  "Krumvíř",
+  "Kašnice"
+ ],
+ "place_codes": {
+  "Klobouky u Brna": 66401,
+  "Bohumilice": 6386,
+  "Krumvíř": 75213,
+  "Kašnice": 64351
+ },
+ "records": {
+  "iN": "1789–1819"
+ },
+ "scans": 23,
+ "order": "chronological",
+ "notes": [
+  "Řazeno podle let a obcí, uvnitř roku abecedně."
+ ],
+ "parish": "Klobouky u Brna",
+ "district": "Břeclav",
+ "points": [
+  {
+   "scan": 2,
+   "type": "iN",
+   "year": 1789,
+   "by": "xerus"
+  },
+  {
+   "scan": 3,
+   "type": "iN",
+   "year": 1789,
+   "year_to": 1791,
+   "by": "xerus"
+  },
+  {
+   "scan": 4,
+   "type": "iN",
+   "year": 1791,
+   "year_to": 1792,
+   "by": "xerus"
+  },
+  {
+   "scan": 5,
+   "type": "iN",
+   "year": 1792,
+   "year_to": 1793,
+   "by": "xerus"
+  },
+  {
+   "scan": 6,
+   "type": "iN",
+   "year": 1793,
+   "year_to": 1795,
+   "by": "xerus"
+  },
+  {
+   "scan": 7,
+   "type": "iN",
+   "year": 1795,
+   "year_to": 1796,
+   "by": "xerus"
+  },
+  {
+   "scan": 8,
+   "type": "iN",
+   "year": 1796,
+   "year_to": 1797,
+   "by": "xerus"
+  },
+  {
+   "scan": 9,
+   "type": "iN",
+   "year": 1797,
+   "year_to": 1799,
+   "by": "xerus"
+  },
+  {
+   "scan": 10,
+   "type": "iN",
+   "year": 1799,
+   "year_to": 1800,
+   "by": "xerus"
+  },
+  {
+   "scan": 11,
+   "type": "iN",
+   "year": 1800,
+   "year_to": 1802,
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

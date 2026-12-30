@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005031647",
+ "url": "https://www.familysearch.org/search/film/005031647",
+ "kind": "land_book",
+ "signature": "Archiv města Olomouce, inv. č. 5162",
+ "years": "1842–1885",
+ "language": "němčina",
+ "parish": "Blatec",
+ "district": "Olomouc",
+ "places": [
+  "Blatec"
+ ],
+ "place_codes": {
+  "Blatec": 5207
+ },
+ "notes": [
+  "Snímek = číslo snímku na FamilySearch."
+ ],
+ "points": [
+  {
+   "scan": 86,
+   "page": "fol. 62",
+   "house": "33",
+   "by": "xerus"
+  },
+  {
+   "scan": 125,
+   "page": "fol. 81",
+   "house": "33",
+   "by": "xerus"
+  },
+  {
+   "scan": 136,
+   "page": "fol. 87",
+   "house": "33",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1816",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1816",
+ "signature": "13019",
+ "places": [
+  "Pustiměř",
+  "Drysice",
+  "Podivice",
+  "Želeč",
+  "Zelená Hora"
+ ],
+ "place_codes": {
+  "Pustiměř": 136913,
+  "Drysice": 32727,
+  "Podivice": 123820,
+  "Želeč": 195847,
+  "Zelená Hora": 192724
+ },
+ "records": {
+  "O": "1758–1794"
+ },
+ "scans": 91,
+ "order": "by_village",
+ "parish": "Pustiměř",
+ "district": "Vyškov",
+ "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1758,
+   "months": "I–XI",
+   "page": "1",
+   "place": "Pustiměř",
+   "by": "xerus"
+  },
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1780,
+   "year_to": 1786,
+   "place": "Podivice",
+   "note": "vpravo začíná nové stránkování",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "aron",
+ "portal_id": "d4d97239-7d5d-4026-9a6c-e42c27458627",
+ "url": "https://www.mza.cz/aron/apu/d4d97239-7d5d-4026-9a6c-e42c27458627",
+ "kind": "land_book",
+ "signature": "D 6, kniha 1292 (a)",
+ "scans": 75,
+ "notes": [
+  "Josefínský katastr, výnos půdy podle držitelů; jen domy s pozemky."
+ ],
+ "parish": "Studnice",
+ "district": "Vyškov",
+ "places": [
+  "Studnice"
+ ],
+ "place_codes": {
+  "Studnice": 158607
+ },
+ "years": "1787–1789",
+ "points": [
+  {
+   "scan": 50,
+   "house": "45",
+   "by": "xerus"
+  },
+  {
+   "scan": 63,
+   "house": "57",
+   "by": "xerus"
+  },
+  {
+   "scan": 64,
+   "house": "58",
+   "by": "xerus"
+  },
+  {
+   "scan": 65,
+   "house": "62",
+   "by": "xerus"
+  },
+  {
+   "scan": 66,
+   "type": "blank",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

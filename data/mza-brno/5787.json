@@ -14,9 +14,30 @@
   "Soběsuky": 151891
  },
  "records": {
-  "N": "1862–1872"
+  "N": "1818–1877",
+  "O": "1818–1859",
+  "Z": "1818–1877",
+  "iN": "1818–1877",
+  "iO": "1818–1861",
+  "iZ": "1818–1877"
  },
  "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1824,
+   "year_to": 1825,
+   "page": "18–19",
+   "by": "xerus"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1860,
+   "months": "IX–XII",
+   "page": "fol. 119",
+   "by": "xerus"
+  },
   {
    "scan": 85,
    "type": "N",
@@ -24,9 +45,78 @@
    "by": "xerus"
   },
   {
+   "scan": 108,
+   "type": "iN",
+   "year": 1818,
+   "year_to": 1877,
+   "letters": "P, R, S",
+   "note": "S jen do roku 1836",
+   "by": "xerus"
+  },
+  {
    "scan": 109,
    "year": 1862,
    "year_to": 1877,
+   "by": "xerus"
+  },
+  {
+   "scan": 127,
+   "type": "O",
+   "year": 1849,
+   "year_to": 1850,
+   "page": "fol. 30–31",
+   "by": "xerus"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1858,
+   "year_to": 1859,
+   "page": "fol. 46–47",
+   "by": "xerus"
+  },
+  {
+   "scan": 141,
+   "type": "iO",
+   "year": 1818,
+   "year_to": 1861,
+   "letters": "O, P, R, S",
+   "by": "xerus"
+  },
+  {
+   "scan": 149,
+   "type": "Z",
+   "year": 1827,
+   "year_to": 1829,
+   "page": "10–11",
+   "by": "xerus"
+  },
+  {
+   "scan": 162,
+   "type": "Z",
+   "year": 1851,
+   "page": "fol. 36–37",
+   "by": "xerus"
+  },
+  {
+   "scan": 167,
+   "type": "Z",
+   "year": 1858,
+   "year_to": 1859,
+   "page": "fol. 46–47",
+   "by": "xerus"
+  },
+  {
+   "scan": 174,
+   "type": "Z",
+   "year": 1867,
+   "page": "60–61",
+   "by": "xerus"
+  },
+  {
+   "scan": 189,
+   "type": "iZ",
+   "letters": "S",
    "by": "xerus"
   }
  ],
@@ -34,6 +124,10 @@
   {
    "by": "xerus",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
   }
  ]
 }

@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "aron",
+ "portal_id": "58ab3a7c-0991-48a5-8f9f-a896b4efcc80",
+ "url": "https://www.mza.cz/aron/apu/58ab3a7c-0991-48a5-8f9f-a896b4efcc80",
+ "kind": "land_book",
+ "signature": "C 17, kniha 15347",
+ "parish": "Rozstání",
+ "district": "Prostějov",
+ "places": [
+  "Rozstání"
+ ],
+ "place_codes": {
+  "Rozstání": 142492
+ },
+ "years": "1783–1819",
+ "scans": 171,
+ "notes": [
+  "Řazeno podle čísel domů. Čp. 70 a 95 v knize nejsou."
+ ],
+ "points": [
+  {
+   "scan": 3,
+   "topic": "soupis čísel domů bez listů",
+   "by": "xerus"
+  },
+  {
+   "scan": 150,
+   "place": "Rozstání",
+   "house": "35",
+   "by": "xerus"
+  },
+  {
+   "scan": 169,
+   "place": "Rozstání",
+   "house": "68",
+   "note": "poslední popsaný dům",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

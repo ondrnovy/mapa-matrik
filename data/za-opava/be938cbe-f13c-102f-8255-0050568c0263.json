@@ -16,9 +16,18 @@
   "Březce": 163414
  },
  "records": {
-  "Z": "1852–1881"
+  "iN": "1852–1881",
+  "iO": "1852–1881",
+  "iZ": "1852–1881"
  },
  "points": [
+  {
+   "scan": 39,
+   "type": "iN",
+   "page": "101",
+   "letters": "U",
+   "by": "xerus"
+  },
   {
    "scan": 66,
    "year": 1852,
@@ -30,12 +39,32 @@
    "year": 1853,
    "year_to": 1879,
    "by": "xerus"
+  },
+  {
+   "scan": 103,
+   "type": "iZ",
+   "year": 1852,
+   "year_to": 1869,
+   "letters": "W",
+   "by": "xerus"
+  },
+  {
+   "scan": 104,
+   "type": "iZ",
+   "year": 1870,
+   "year_to": 1881,
+   "letters": "V",
+   "by": "xerus"
   }
  ],
  "sources": [
   {
    "by": "xerus",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
   }
  ]
 }

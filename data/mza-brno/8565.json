@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8565",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8565",
+ "signature": "7197",
+ "places": [
+  "Zhoř"
+ ],
+ "place_codes": {
+  "Zhoř": 192929
+ },
+ "records": {
+  "iN": "1765–1799",
+  "iO": "1765–1799",
+  "iZ": "1765–1799"
+ },
+ "scans": 77,
+ "parish": "Zhoř",
+ "district": "Jihlava",
+ "points": [
+  {
+   "scan": 28,
+   "type": "iN",
+   "year": 1766,
+   "year_to": 1799,
+   "page": "54",
+   "letters": "R",
+   "by": "xerus"
+  },
+  {
+   "scan": 47,
+   "type": "iO",
+   "year": 1769,
+   "year_to": 1798,
+   "page": "14–15",
+   "letters": "P, R",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

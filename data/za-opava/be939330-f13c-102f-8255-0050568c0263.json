@@ -18,6 +18,23 @@
  },
  "points": [
   {
+   "scan": 16,
+   "type": "O",
+   "year": 1800,
+   "year_to": 1801,
+   "months": "VI–XI",
+   "page": "14",
+   "by": "xerus"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1802,
+   "months": "I–IX",
+   "page": "15",
+   "by": "xerus"
+  },
+  {
    "scan": 32,
    "type": "O",
    "year": 1831,
@@ -50,6 +67,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
   }
  ]
 }

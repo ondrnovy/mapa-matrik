@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7746",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7746",
+ "signature": "6933",
+ "places": [
+  "Suchá"
+ ],
+ "place_codes": {
+  "Suchá": 159018
+ },
+ "records": {
+  "O": "1785–1896"
+ },
+ "language": "němčina",
+ "scans": 186,
+ "order": "by_village",
+ "index": {
+  "volume": "mza-brno/13362"
+ },
+ "notes": [
+  "Šest vsí farnosti, každá má vlastní stránkování."
+ ],
+ "parish": "Stonařov",
+ "district": "Jihlava",
+ "points": [
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1807,
+   "year_to": 1813,
+   "page": "6–7",
+   "place": "Suchá",
+   "by": "xerus"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1834,
+   "year_to": 1836,
+   "page": "20–21",
+   "place": "Suchá",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "aron",
+ "portal_id": "257b55b5-fe31-4bba-976f-eece92d6bb94",
+ "url": "https://www.mza.cz/aron/apu/257b55b5-fe31-4bba-976f-eece92d6bb94",
+ "kind": "land_book",
+ "signature": "C 17, kniha 9336A",
+ "parish": "Předboř",
+ "district": "Jihlava",
+ "places": [
+  "Předboř",
+  "Otín",
+  "Svatoslav"
+ ],
+ "place_codes": {
+  "Předboř": 88722,
+  "Otín": 88714,
+  "Svatoslav": 88731
+ },
+ "years": "1754–1878",
+ "points": [
+  {
+   "scan": 3,
+   "page": "1",
+   "place": "Předboř",
+   "house": "5",
+   "by": "xerus"
+  },
+  {
+   "scan": 4,
+   "page": "3",
+   "place": "Předboř",
+   "house": "5",
+   "by": "xerus"
+  },
+  {
+   "scan": 5,
+   "page": "4–5",
+   "place": "Předboř",
+   "house": "5",
+   "by": "xerus"
+  },
+  {
+   "scan": 7,
+   "page": "9",
+   "place": "Předboř",
+   "note": "grunt č. 3",
+   "by": "xerus"
+  },
+  {
+   "scan": 131,
+   "topic": "rejstřík",
+   "note": "podle křestních jmen",
+   "by": "xerus"
+  },
+  {
+   "scan": 137,
+   "page": "305",
+   "note": "odtud jeden list na snímek",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

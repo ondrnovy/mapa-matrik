@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8566",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8566",
+ "signature": "7198",
+ "places": [
+  "Zhoř"
+ ],
+ "place_codes": {
+  "Zhoř": 192929
+ },
+ "records": {
+  "iN": "1800–1841",
+  "iO": "1800–1841",
+  "iZ": "1800–1841"
+ },
+ "scans": 92,
+ "notes": [
+  "U sňatků jsou do roku 1810 ženich a nevěsta zapsáni zvlášť."
+ ],
+ "parish": "Zhoř",
+ "district": "Jihlava",
+ "points": [
+  {
+   "scan": 12,
+   "type": "iO",
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
+   "scan": 49,
+   "type": "iN",
+   "year": 1801,
+   "year_to": 1820,
+   "letters": "P, R",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be93b554-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be93b554-f13c-102f-8255-0050568c0263",
+ "signature": "Št IV 20",
+ "parish": "Hnojice",
+ "district": "Olomouc",
+ "places": [
+  "Moravská Huzová",
+  "Benátky"
+ ],
+ "place_codes": {
+  "Moravská Huzová": 98752
+ },
+ "records": {
+  "N": "1875–1878",
+  "O": "1875–1878",
+  "Z": "1875–1878"
+ },
+ "language": "čeština",
+ "scans": 44,
+ "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1877,
+   "page": "7",
+   "place": "Moravská Huzová",
+   "note": "od I.",
+   "by": "xerus"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1877,
+   "months": "X–XII",
+   "page": "9",
+   "place": "Moravská Huzová",
+   "by": "xerus"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1878,
+   "months": "V–X",
+   "page": "12",
+   "place": "Moravská Huzová",
+   "by": "xerus"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1878,
+   "page": "13",
+   "place": "Moravská Huzová",
+   "note": "do XII.",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

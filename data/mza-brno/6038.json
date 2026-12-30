@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6038",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6038",
+ "signature": "9674",
+ "parish": "Přemyslovice",
+ "district": "Prostějov",
+ "places": [
+  "Přemyslovice",
+  "Stražisko"
+ ],
+ "place_codes": {
+  "Přemyslovice": 134651,
+  "Stražisko": 412490
+ },
+ "records": {
+  "N": "1787–1820"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1789,
+   "year_to": 1790,
+   "page": "2–3",
+   "place": "Stražisko",
+   "by": "xerus"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1791,
+   "year_to": 1792,
+   "months": "X–XII",
+   "page": "4–5",
+   "place": "Stražisko",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

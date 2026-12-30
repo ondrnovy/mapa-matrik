@@ -1,0 +1,80 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8563",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8563",
+ "signature": "7193",
+ "places": [
+  "Zhoř",
+  "Arnolec",
+  "Nadějov",
+  "Stáj",
+  "Jamné",
+  "Rybné",
+  "Lipina"
+ ],
+ "place_codes": {
+  "Zhoř": 192929,
+  "Arnolec": 426,
+  "Nadějov": 101109,
+  "Stáj": 153443,
+  "Jamné": 56618,
+  "Rybné": 143880,
+  "Lipina": 198153
+ },
+ "records": {
+  "Z": "1765–1799"
+ },
+ "scans": 59,
+ "order": "mixed",
+ "index": {
+  "volume": "mza-brno/8565"
+ },
+ "notes": [
+  "Do roku 1784 všechny obce společně."
+ ],
+ "parish": "Zhoř",
+ "district": "Jihlava",
+ "points": [
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1773,
+   "year_to": 1774,
+   "page": "19–20",
+   "by": "xerus"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1776,
+   "year_to": 1777,
+   "months": "IV–II",
+   "page": "25–26",
+   "by": "xerus"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1777,
+   "year_to": 1778,
+   "page": "27–28",
+   "by": "xerus"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1782,
+   "months": "III–VI",
+   "page": "41–42",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

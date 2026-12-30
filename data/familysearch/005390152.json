@@ -1,0 +1,133 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005390152",
+ "url": "https://www.familysearch.org/search/film/005390152",
+ "signature": "Zá IX 1",
+ "places": [
+  "Zvole",
+  "Rájec",
+  "Jestřebí",
+  "Skalička"
+ ],
+ "place_codes": {
+  "Zvole": 194093,
+  "Rájec": 138886,
+  "Jestřebí": 59111
+ },
+ "records": {
+  "N": "1659–1706",
+  "O": "1659–1706",
+  "Z": "1659–1706"
+ },
+ "scans": 183,
+ "notes": [
+  "Snímek = číslo snímku na FamilySearch.",
+  "Dva listy křtů jsou převázané: s. 15–16 patří mezi s. 12 a 13, s. 37–38 mezi s. 14 a 17."
+ ],
+ "parish": "Zvole",
+ "district": "Šumperk",
+ "points": [
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1700,
+   "months": "XII",
+   "by": "xerus"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1701,
+   "by": "xerus"
+  },
+  {
+   "scan": 105,
+   "type": "O",
+   "year": 1683,
+   "year_to": 1684,
+   "months": "VIII–IV",
+   "page": "202–203",
+   "by": "xerus"
+  },
+  {
+   "scan": 107,
+   "type": "O",
+   "year": 1686,
+   "months": "I–VIII",
+   "page": "206–207",
+   "by": "xerus"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1689,
+   "months": "I–XI",
+   "page": "212–213",
+   "by": "xerus"
+  },
+  {
+   "scan": 111,
+   "type": "O",
+   "year": 1689,
+   "year_to": 1690,
+   "page": "214–215",
+   "by": "xerus"
+  },
+  {
+   "scan": 112,
+   "type": "O",
+   "year": 1690,
+   "year_to": 1691,
+   "months": "XI–XI",
+   "page": "216–217",
+   "by": "xerus"
+  },
+  {
+   "scan": 113,
+   "type": "O",
+   "year": 1691,
+   "year_to": 1692,
+   "months": "XI–VII",
+   "page": "218–219",
+   "by": "xerus"
+  },
+  {
+   "scan": 114,
+   "type": "O",
+   "year": 1692,
+   "year_to": 1693,
+   "page": "220–221",
+   "by": "xerus"
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1693,
+   "year_to": 1694,
+   "page": "222–223",
+   "by": "xerus"
+  },
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1699,
+   "page": "234–235",
+   "by": "xerus"
+  },
+  {
+   "scan": 127,
+   "type": "O",
+   "year": 1706,
+   "page": "246–247",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

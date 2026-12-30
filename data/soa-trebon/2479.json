@@ -88,18 +88,18 @@
   {
    "scan": 70,
    "type": "N",
+   "year": 1764,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 70,
+   "type": "N",
    "year": 1763,
    "year_to": 1764,
    "page": "fol. 37–38",
    "place": "Knínice",
    "by": "xerus"
-  },
-  {
-   "scan": 70,
-   "type": "N",
-   "year": 1764,
-   "months": "VIII",
-   "by": "matriky-index"
   },
   {
    "scan": 76,
@@ -180,6 +180,15 @@
    "by": "xerus"
   },
   {
+   "scan": 134,
+   "type": "O",
+   "year": 1765,
+   "year_to": 1766,
+   "page": "fol. 40–41",
+   "note": "do 23. 11. 1766",
+   "by": "xerus"
+  },
+  {
    "scan": 135,
    "type": "O",
    "year": 1767,
@@ -252,6 +261,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
   }
  ]
 }

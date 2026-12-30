@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7752",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7752",
+ "signature": "6940a",
+ "places": [
+  "Stonařov"
+ ],
+ "place_codes": {
+  "Stonařov": 155608
+ },
+ "records": {
+  "iN": "1723–1784"
+ },
+ "scans": 42,
+ "notes": [
+  "Strojopisný rejstřík ke knize 6924, bez vsí a rodičů."
+ ],
+ "parish": "Stonařov",
+ "district": "Jihlava",
+ "points": [
+  {
+   "scan": 12,
+   "type": "iN",
+   "letters": "K",
+   "by": "xerus"
+  },
+  {
+   "scan": 13,
+   "type": "iN",
+   "letters": "K",
+   "by": "xerus"
+  },
+  {
+   "scan": 14,
+   "type": "iN",
+   "page": "24–25",
+   "letters": "K",
+   "by": "xerus"
+  },
+  {
+   "scan": 18,
+   "type": "iN",
+   "page": "32–33",
+   "letters": "L",
+   "by": "xerus"
+  },
+  {
+   "scan": 20,
+   "type": "iN",
+   "page": "36–37",
+   "letters": "M",
+   "by": "xerus"
+  },
+  {
+   "scan": 21,
+   "type": "iN",
+   "page": "38–39",
+   "letters": "M",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

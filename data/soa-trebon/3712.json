@@ -35,6 +35,32 @@
    "year": 1772,
    "page": "4–5",
    "by": "xerus"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1774,
+   "year_to": 1775,
+   "months": "X–XI",
+   "page": "6–7",
+   "by": "xerus"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1775,
+   "year_to": 1776,
+   "months": "XI–XI",
+   "page": "8–9",
+   "by": "xerus"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1779,
+   "year_to": 1780,
+   "page": "12–13",
+   "by": "xerus"
   }
  ],
  "sources": [
@@ -45,6 +71,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
   }
  ]
 }

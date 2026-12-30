@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7619",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7619",
+ "signature": "6664",
+ "places": [
+  "Luka nad Jihlavou"
+ ],
+ "place_codes": {
+  "Luka nad Jihlavou": 88706
+ },
+ "records": {
+  "N": "1704–1745",
+  "O": "1704–1745",
+  "Z": "1704–1745"
+ },
+ "scans": 400,
+ "notes": [
+  "Narození, oddaní a zemřelí mají každý vlastní stránkování."
+ ],
+ "parish": "Luka nad Jihlavou",
+ "district": "Jihlava",
+ "points": [
+  {
+   "scan": 294,
+   "type": "O",
+   "year": 1739,
+   "year_to": 1740,
+   "page": "142–143",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

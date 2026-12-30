@@ -23,6 +23,22 @@
  },
  "points": [
   {
+   "scan": 4,
+   "type": "N",
+   "year": 1745,
+   "months": "IV–VIII",
+   "page": "4–5",
+   "by": "xerus"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1745,
+   "months": "VIII–XII",
+   "page": "6–7",
+   "by": "xerus"
+  },
+  {
    "scan": 12,
    "type": "N",
    "year": 1747,
@@ -31,11 +47,44 @@
    "by": "xerus"
   },
   {
+   "scan": 14,
+   "type": "N",
+   "year": 1748,
+   "months": "I–V",
+   "page": "24–25",
+   "by": "xerus"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1762,
+   "months": "V–VIII",
+   "page": "190–191",
+   "by": "xerus"
+  },
+  {
    "scan": 107,
    "type": "N",
    "year": 1763,
    "months": "VIII–IX",
    "page": "208–209",
+   "by": "xerus"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1765,
+   "year_to": 1766,
+   "months": "XI–I",
+   "page": "248–249",
+   "by": "xerus"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1766,
+   "months": "I–II",
+   "page": "250–251",
    "by": "xerus"
   },
   {
@@ -117,6 +166,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
   }
  ]
 }

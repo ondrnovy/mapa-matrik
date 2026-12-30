@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5786",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5786",
+ "signature": "9214",
+ "places": [
+  "Soběsuky"
+ ],
+ "place_codes": {
+  "Soběsuky": 151891
+ },
+ "records": {
+  "N": "1785–1817",
+  "O": "1785–1817",
+  "Z": "1785–1817"
+ },
+ "language": "němčina",
+ "parish": "Krumsín",
+ "district": "Prostějov",
+ "points": [
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1796,
+   "months": "III–X",
+   "page": "28–29",
+   "by": "xerus"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1786,
+   "year_to": 1787,
+   "page": "2–3",
+   "by": "xerus"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1817,
+   "page": "28–29",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

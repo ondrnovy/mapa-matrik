@@ -31,6 +31,35 @@
    "type": "N",
    "year": 1794,
    "by": "xerus"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1784,
+   "year_to": 1785,
+   "page": "fol. 1",
+   "place": "Vesce",
+   "by": "xerus"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1785,
+   "year_to": 1786,
+   "months": "IX–IX",
+   "page": "fol. 2",
+   "place": "Vesce",
+   "by": "xerus"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1787,
+   "year_to": 1788,
+   "months": "I–III",
+   "page": "fol. 3",
+   "place": "Vesce",
+   "by": "xerus"
   }
  ],
  "sources": [
@@ -41,6 +70,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
   }
  ]
 }

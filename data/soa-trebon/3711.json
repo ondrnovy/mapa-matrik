@@ -43,6 +43,14 @@
    "by": "xerus"
   },
   {
+   "scan": 8,
+   "type": "N",
+   "year": 1732,
+   "page": "10–11",
+   "place": "Horní Slatina",
+   "by": "xerus"
+  },
+  {
    "scan": 9,
    "type": "N",
    "year": 1733,
@@ -96,6 +104,61 @@
    "by": "xerus"
   },
   {
+   "scan": 29,
+   "type": "N",
+   "year": 1717,
+   "year_to": 1720,
+   "page": "1",
+   "place": "Vesce",
+   "by": "xerus"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1720,
+   "year_to": 1726,
+   "page": "2–3",
+   "place": "Vesce",
+   "by": "xerus"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1726,
+   "year_to": 1731,
+   "page": "4–5",
+   "place": "Vesce",
+   "by": "xerus"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1731,
+   "year_to": 1736,
+   "page": "6–7",
+   "place": "Vesce",
+   "by": "xerus"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1736,
+   "year_to": 1742,
+   "page": "8–9",
+   "place": "Vesce",
+   "by": "xerus"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1766,
+   "year_to": 1767,
+   "months": "V–VIII",
+   "page": "28–29",
+   "place": "Vesce",
+   "by": "xerus"
+  },
+  {
    "scan": 45,
    "type": "N",
    "year": 1768,
@@ -139,6 +202,31 @@
    "type": "O",
    "year": 1742,
    "year_to": 1745,
+   "by": "xerus"
+  },
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1746,
+   "year_to": 1749,
+   "months": "X–I",
+   "page": "16–17",
+   "by": "xerus"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1749,
+   "year_to": 1753,
+   "page": "18–19",
+   "by": "xerus"
+  },
+  {
+   "scan": 79,
+   "type": "O",
+   "year": 1754,
+   "year_to": 1755,
+   "note": "vpravo prázdná",
    "by": "xerus"
   },
   {
@@ -194,6 +282,22 @@
    "by": "xerus"
   },
   {
+   "scan": 89,
+   "type": "Z",
+   "year": 1719,
+   "year_to": 1721,
+   "months": "VIII–V",
+   "page": "2–3",
+   "by": "xerus"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1721,
+   "year_to": 1727,
+   "by": "xerus"
+  },
+  {
    "scan": 94,
    "type": "Z",
    "year": 1748,
@@ -242,6 +346,14 @@
    "by": "xerus"
   },
   {
+   "scan": 109,
+   "type": "Z",
+   "year": 1769,
+   "year_to": 1770,
+   "page": "40–41",
+   "by": "xerus"
+  },
+  {
    "scan": 111,
    "type": "N",
    "year": 1717,
@@ -265,6 +377,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
   }
  ]
 }

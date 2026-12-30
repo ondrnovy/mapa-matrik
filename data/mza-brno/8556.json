@@ -4,12 +4,50 @@
  "portal": "actapublica",
  "portal_id": "8556",
  "url": "https://www.mza.cz/actapublica/matrika/detail/8556",
- "signature": "Matrika, MZA Acta Publica detail 8556",
- "parish": "Matrika",
  "records": {
-  "N": "1782–1797"
+  "N": "1765–1799"
  },
  "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1766,
+   "year_to": 1767,
+   "months": "XII–III",
+   "page": "7–8",
+   "by": "xerus"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1767,
+   "page": "10",
+   "by": "xerus"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1772,
+   "months": "III–VIII",
+   "page": "30–31",
+   "by": "xerus"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1780,
+   "months": "III–VI",
+   "page": "74–75",
+   "by": "xerus"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1781,
+   "months": "I–IV",
+   "page": "80–81",
+   "by": "xerus"
+  },
   {
    "scan": 50,
    "type": "N",
@@ -29,6 +67,31 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
   }
- ]
+ ],
+ "signature": "7182",
+ "places": [
+  "Zhoř",
+  "Arnolec",
+  "Nadějov",
+  "Stáj",
+  "Jamné",
+  "Rybné",
+  "Lipina"
+ ],
+ "place_codes": {
+  "Zhoř": 192929,
+  "Arnolec": 426,
+  "Nadějov": 101109,
+  "Stáj": 153443,
+  "Jamné": 56618,
+  "Rybné": 143880,
+  "Lipina": 198153
+ },
+ "parish": "Zhoř",
+ "district": "Jihlava"
 }

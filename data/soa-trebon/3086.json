@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3086",
+ "url": "https://digi.ceskearchivy.cz/3086",
+ "signature": "Dačice 1",
+ "places": [
+  "Dačice",
+  "Budíškovice"
+ ],
+ "place_codes": {
+  "Budíškovice": 15458
+ },
+ "records": {
+  "N": "1662–1702"
+ },
+ "language": "čeština",
+ "index": {
+  "volume": "soa-trebon/3103"
+ },
+ "parish": "Dačice",
+ "district": "Jindřichův Hradec",
+ "points": [
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1695,
+   "months": "I–IV",
+   "page": "305–306",
+   "by": "xerus"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1695,
+   "months": "IV–VI",
+   "page": "307–308",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

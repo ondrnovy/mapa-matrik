@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3095",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3095",
+ "signature": "3214",
+ "records": {
+  "N": "1772–1784",
+  "O": "1772–1784",
+  "Z": "1772–1784"
+ },
+ "language": "latina",
+ "scans": 40,
+ "parish": "Pohořelice",
+ "district": "Brno-venkov",
+ "places": [
+  "Pohořelice"
+ ],
+ "place_codes": {
+  "Pohořelice": 124869
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1772,
+   "months": "IV–VIII",
+   "page": "72–73",
+   "by": "xerus"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1772,
+   "months": "VIII–XII",
+   "page": "74–75",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

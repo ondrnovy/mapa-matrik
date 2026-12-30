@@ -4,10 +4,8 @@
  "portal": "actapublica",
  "portal_id": "7621",
  "url": "https://www.mza.cz/actapublica/matrika/detail/7621",
- "signature": "Matrika, MZA Acta Publica detail 7621",
- "parish": "Matrika",
  "records": {
-  "N": "1796–1810"
+  "N": "1784–1819"
  },
  "points": [
   {
@@ -16,6 +14,24 @@
    "year": 1810,
    "months": "IX",
    "by": "matriky-index"
+  },
+  {
+   "scan": 183,
+   "type": "N",
+   "year": 1808,
+   "year_to": 1811,
+   "page": "11–12",
+   "place": "Předboř",
+   "by": "xerus"
+  },
+  {
+   "scan": 184,
+   "type": "N",
+   "year": 1811,
+   "year_to": 1815,
+   "page": "13–14",
+   "place": "Předboř",
+   "by": "xerus"
   },
   {
    "scan": 240,
@@ -29,6 +45,22 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
   }
- ]
+ ],
+ "signature": "6666",
+ "places": [
+  "Luka nad Jihlavou",
+  "Předboř"
+ ],
+ "place_codes": {
+  "Luka nad Jihlavou": 88706,
+  "Předboř": 88722
+ },
+ "scans": 255,
+ "parish": "Luka nad Jihlavou",
+ "district": "Jihlava"
 }

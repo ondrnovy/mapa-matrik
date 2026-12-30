@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "100433490",
+ "url": "https://www.familysearch.org/search/film/100433490",
+ "kind": "land_book",
+ "signature": "Velkostatek Lipník, kniha 13500",
+ "years": "1760–1882",
+ "language": "němčina",
+ "parish": "Bohuslávky",
+ "district": "Přerov",
+ "places": [
+  "Bohuslávky"
+ ],
+ "place_codes": {
+  "Bohuslávky": 6599
+ },
+ "notes": [
+  "Snímek = číslo snímku na FamilySearch."
+ ],
+ "points": [
+  {
+   "scan": 14,
+   "page": "fol. 12",
+   "by": "xerus"
+  },
+  {
+   "scan": 121,
+   "page": "fol. 153",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

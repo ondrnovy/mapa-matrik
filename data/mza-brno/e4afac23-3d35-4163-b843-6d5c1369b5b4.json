@@ -1,0 +1,185 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "aron",
+ "portal_id": "e4afac23-3d35-4163-b843-6d5c1369b5b4",
+ "url": "https://www.mza.cz/aron/apu/e4afac23-3d35-4163-b843-6d5c1369b5b4",
+ "kind": "land_book",
+ "signature": "C 17, kniha 8195",
+ "parish": "Strachoňovice",
+ "district": "Jihlava",
+ "places": [
+  "Strachoňovice",
+  "Radkov",
+  "Černíč",
+  "Slaviboř"
+ ],
+ "place_codes": {
+  "Strachoňovice": 155861,
+  "Radkov": 137987,
+  "Černíč": 20133,
+  "Slaviboř": 20150
+ },
+ "years": "1579–1884",
+ "scans": 502,
+ "notes": [
+  "Každý grunt má jedno číslo listu, které se opakuje na několika dvojstranách."
+ ],
+ "points": [
+  {
+   "scan": 3,
+   "topic": "rejstřík gruntů podle obcí a čísel domů",
+   "by": "xerus"
+  },
+  {
+   "scan": 5,
+   "page": "list 1",
+   "place": "Strachoňovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 15,
+   "page": "list 2",
+   "place": "Strachoňovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 24,
+   "page": "list 3",
+   "place": "Strachoňovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 33,
+   "page": "list 4",
+   "place": "Strachoňovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 41,
+   "page": "list 5",
+   "place": "Strachoňovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 47,
+   "page": "list 6",
+   "place": "Strachoňovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 55,
+   "page": "list 7",
+   "place": "Strachoňovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 64,
+   "page": "list 8",
+   "place": "Strachoňovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 70,
+   "page": "list 9",
+   "place": "Strachoňovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 75,
+   "page": "list 10",
+   "place": "Strachoňovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 83,
+   "page": "list 11",
+   "place": "Strachoňovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 89,
+   "page": "list 12",
+   "place": "Strachoňovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 101,
+   "page": "list 13",
+   "place": "Strachoňovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 109,
+   "page": "list 14",
+   "place": "Strachoňovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 126,
+   "page": "list 16",
+   "place": "Strachoňovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 134,
+   "page": "list 17",
+   "place": "Strachoňovice",
+   "by": "xerus"
+  },
+  {
+   "scan": 369,
+   "page": "list 43",
+   "place": "Černíč",
+   "by": "xerus"
+  },
+  {
+   "scan": 374,
+   "page": "list 43",
+   "place": "Černíč",
+   "by": "xerus"
+  },
+  {
+   "scan": 440,
+   "page": "list 50",
+   "place": "Slaviboř",
+   "by": "xerus"
+  },
+  {
+   "scan": 443,
+   "page": "list 50",
+   "place": "Slaviboř",
+   "by": "xerus"
+  },
+  {
+   "scan": 448,
+   "page": "list 51",
+   "place": "Slaviboř",
+   "by": "xerus"
+  },
+  {
+   "scan": 451,
+   "page": "list 51",
+   "place": "Slaviboř",
+   "by": "xerus"
+  },
+  {
+   "scan": 464,
+   "page": "list 52",
+   "place": "Slaviboř",
+   "by": "xerus"
+  },
+  {
+   "scan": 467,
+   "page": "list 53",
+   "place": "Slaviboř",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

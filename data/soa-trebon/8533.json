@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8533",
+ "url": "https://digi.ceskearchivy.cz/8533",
+ "signature": "Volfířov 2",
+ "parish": "Volfířov",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Volfířov",
+  "Dolní Němčice",
+  "Řečice",
+  "Radlice",
+  "Brandlín",
+  "Šach"
+ ],
+ "place_codes": {
+  "Volfířov": 184926,
+  "Dolní Němčice": 29840,
+  "Řečice": 144819,
+  "Radlice": 138061,
+  "Brandlín": 9024,
+  "Šach": 184918
+ },
+ "records": {
+  "N": "1733–1789"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1744,
+   "months": "VII–XII",
+   "by": "xerus"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1744,
+   "year_to": 1745,
+   "months": "XII–IV",
+   "by": "xerus"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1745,
+   "months": "V–VIII",
+   "by": "xerus"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1745,
+   "months": "IX–XII",
+   "by": "xerus"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1746,
+   "months": "VI–IX",
+   "by": "xerus"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1748,
+   "year_to": 1749,
+   "note": "do III.",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

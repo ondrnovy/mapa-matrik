@@ -4,12 +4,28 @@
  "portal": "actapublica",
  "portal_id": "8564",
  "url": "https://www.mza.cz/actapublica/matrika/detail/8564",
- "signature": "Matrika, MZA Acta Publica detail 8564",
- "parish": "Matrika",
  "records": {
-  "Z": "1815"
+  "Z": "1800–1858"
  },
  "points": [
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1804,
+   "year_to": 1806,
+   "page": "4–5",
+   "place": "Rybné",
+   "by": "xerus"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1806,
+   "year_to": 1809,
+   "page": "6–7",
+   "place": "Rybné",
+   "by": "xerus"
+  },
   {
    "scan": 117,
    "type": "Z",
@@ -22,6 +38,31 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
   }
- ]
+ ],
+ "signature": "7194",
+ "places": [
+  "Zhoř",
+  "Arnolec",
+  "Nadějov",
+  "Stáj",
+  "Jamné",
+  "Rybné",
+  "Lipina"
+ ],
+ "place_codes": {
+  "Zhoř": 192929,
+  "Arnolec": 426,
+  "Nadějov": 101109,
+  "Stáj": 153443,
+  "Jamné": 56618,
+  "Rybné": 143880,
+  "Lipina": 198153
+ },
+ "parish": "Zhoř",
+ "district": "Jihlava"
 }

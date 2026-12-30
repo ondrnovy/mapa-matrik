@@ -1,0 +1,123 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2774",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2774",
+ "signature": "2785",
+ "places": [
+  "Klobouky u Brna",
+  "Bohumilice",
+  "Krumvíř",
+  "Kašnice"
+ ],
+ "place_codes": {
+  "Klobouky u Brna": 66401,
+  "Bohumilice": 6386,
+  "Krumvíř": 75213,
+  "Kašnice": 64351
+ },
+ "records": {
+  "iO": "1819–1882"
+ },
+ "scans": 56,
+ "notes": [
+  "Abecedně, uvnitř písmene podle let. Do roku 1848 jen jedno jméno na řádek, později oba snoubenci."
+ ],
+ "parish": "Klobouky u Brna",
+ "district": "Břeclav",
+ "points": [
+  {
+   "scan": 3,
+   "type": "iO",
+   "year": 1819,
+   "year_to": 1826,
+   "letters": "B",
+   "by": "xerus"
+  },
+  {
+   "scan": 4,
+   "type": "iO",
+   "year": 1827,
+   "year_to": 1848,
+   "letters": "B",
+   "by": "xerus"
+  },
+  {
+   "scan": 5,
+   "type": "iO",
+   "year": 1848,
+   "year_to": 1870,
+   "letters": "B",
+   "by": "xerus"
+  },
+  {
+   "scan": 41,
+   "type": "iO",
+   "year": 1819,
+   "year_to": 1822,
+   "letters": "S, Š",
+   "by": "xerus"
+  },
+  {
+   "scan": 42,
+   "type": "iO",
+   "year": 1823,
+   "year_to": 1829,
+   "letters": "S, Š",
+   "by": "xerus"
+  },
+  {
+   "scan": 43,
+   "type": "iO",
+   "year": 1829,
+   "year_to": 1842,
+   "letters": "S, Š",
+   "by": "xerus"
+  },
+  {
+   "scan": 44,
+   "type": "iO",
+   "year": 1843,
+   "year_to": 1853,
+   "letters": "S, Š",
+   "by": "xerus"
+  },
+  {
+   "scan": 45,
+   "type": "iO",
+   "year": 1854,
+   "year_to": 1868,
+   "letters": "S, Š",
+   "by": "xerus"
+  },
+  {
+   "scan": 46,
+   "type": "iO",
+   "year": 1868,
+   "year_to": 1879,
+   "letters": "S, Š",
+   "by": "xerus"
+  },
+  {
+   "scan": 47,
+   "type": "iO",
+   "year": 1879,
+   "year_to": 1882,
+   "letters": "S, Š",
+   "by": "xerus"
+  },
+  {
+   "scan": 48,
+   "type": "iO",
+   "letters": "T",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

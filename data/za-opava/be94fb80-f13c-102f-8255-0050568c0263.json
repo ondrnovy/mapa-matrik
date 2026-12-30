@@ -1,0 +1,115 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be94fb80-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be94fb80-f13c-102f-8255-0050568c0263",
+ "signature": "Mh I 25",
+ "parish": "Mohelnice",
+ "district": "Šumperk",
+ "places": [
+  "Mohelnice",
+  "Libivá",
+  "Květín",
+  "Slavoňov",
+  "Vlachov",
+  "Lukavice",
+  "Křemačov",
+  "Řepová",
+  "Mírov",
+  "Stavenice"
+ ],
+ "place_codes": {
+  "Mohelnice": 414689,
+  "Libivá": 82929,
+  "Květín": 78247,
+  "Slavoňov": 88889,
+  "Vlachov": 88897,
+  "Lukavice": 88871,
+  "Křemačov": 75728,
+  "Řepová": 145297,
+  "Mírov": 95524,
+  "Stavenice": 155357
+ },
+ "records": {
+  "O": "1678–1704"
+ },
+ "scans": 86,
+ "order": "by_village",
+ "notes": [
+  "Stránkování v knize bylo přečíslováno, starší čísla jsou škrtnutá."
+ ],
+ "points": [
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1686,
+   "year_to": 1691,
+   "place": "Slavoňov",
+   "by": "xerus"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1692,
+   "year_to": 1697,
+   "months": "X–I",
+   "place": "Slavoňov",
+   "by": "xerus"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1698,
+   "year_to": 1703,
+   "place": "Slavoňov",
+   "by": "xerus"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1678,
+   "year_to": 1681,
+   "place": "Vlachov",
+   "by": "xerus"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1682,
+   "year_to": 1687,
+   "months": "XI–I",
+   "place": "Vlachov",
+   "by": "xerus"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1687,
+   "year_to": 1696,
+   "place": "Vlachov",
+   "by": "xerus"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1697,
+   "year_to": 1703,
+   "place": "Vlachov",
+   "by": "xerus"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1704,
+   "place": "Vlachov",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

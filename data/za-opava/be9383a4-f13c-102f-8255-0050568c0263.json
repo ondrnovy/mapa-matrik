@@ -18,9 +18,42 @@
  },
  "points": [
   {
+   "scan": 85,
+   "type": "Z",
+   "year": 1871,
+   "months": "X–XI",
+   "page": "425–426",
+   "by": "xerus"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1873,
+   "months": "III–IV",
+   "page": "447–448",
+   "by": "xerus"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1873,
+   "year_to": 1874,
+   "months": "XI–I",
+   "page": "461–462",
+   "by": "xerus"
+  },
+  {
    "scan": 108,
    "type": "Z",
    "year": 1874,
+   "by": "xerus"
+  },
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1875,
+   "months": "XI–XII",
+   "page": "491–492",
    "by": "xerus"
   }
  ],
@@ -32,6 +65,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
   }
  ]
 }

@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2743",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2743",
+ "signature": "2733",
+ "places": [
+  "Klobouky u Brna"
+ ],
+ "place_codes": {
+  "Klobouky u Brna": 66401
+ },
+ "records": {
+  "N": "1819–1837"
+ },
+ "scans": 101,
+ "order": "chronological",
+ "index": {
+  "volume": "mza-brno/2772"
+ },
+ "parish": "Klobouky u Brna",
+ "district": "Břeclav",
+ "points": [
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1819,
+   "months": "VIII–X",
+   "page": "8–9",
+   "by": "xerus"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1819,
+   "page": "10–11",
+   "by": "xerus"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1822,
+   "months": "V–VII",
+   "page": "40–41",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be959fc2-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be959fc2-f13c-102f-8255-0050568c0263",
+ "signature": "L I 15",
+ "parish": "Lipník nad Bečvou",
+ "district": "Přerov",
+ "places": [
+  "Bohuslávky"
+ ],
+ "place_codes": {
+  "Bohuslávky": 6599
+ },
+ "records": {
+  "N": "1784–1825"
+ },
+ "language": "němčina",
+ "scans": 48,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1814,
+   "year_to": 1815,
+   "months": "IX–VIII",
+   "page": "70–71",
+   "by": "xerus"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1816,
+   "page": "74–75",
+   "by": "xerus"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1817,
+   "page": "76–77",
+   "by": "xerus"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1820,
+   "page": "82–83",
+   "by": "xerus"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1821,
+   "page": "84–85",
+   "by": "xerus"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1822,
+   "page": "88–89",
+   "by": "xerus"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1824,
+   "year_to": 1825,
+   "page": "92–93",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

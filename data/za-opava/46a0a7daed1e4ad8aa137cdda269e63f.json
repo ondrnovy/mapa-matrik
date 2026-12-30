@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "46a0a7daed1e4ad8aa137cdda269e63f",
+ "url": "https://digi.archives.cz/da/permalink?xid=46a0a7daed1e4ad8aa137cdda269e63f",
+ "kind": "land_book",
+ "signature": "Archiv města Olomouce, inv. č. 5084",
+ "places": [
+  "Hněvotín",
+  "Blatec"
+ ],
+ "place_codes": {
+  "Hněvotín": 40151,
+  "Blatec": 5207
+ },
+ "years": "1655",
+ "language": "němčina",
+ "scans": 268,
+ "notes": [
+  "Urbář statků města Olomouce, usedlosti číslované po vsích."
+ ],
+ "parish": "Olomouc",
+ "district": "Olomouc",
+ "points": [
+  {
+   "scan": 5,
+   "place": "Hněvotín",
+   "by": "xerus"
+  },
+  {
+   "scan": 41,
+   "place": "Blatec",
+   "by": "xerus"
+  },
+  {
+   "scan": 48,
+   "place": "Blatec",
+   "by": "xerus"
+  },
+  {
+   "scan": 51,
+   "place": "Blatec",
+   "by": "xerus"
+  },
+  {
+   "scan": 266,
+   "topic": "souhrn všech vsí",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

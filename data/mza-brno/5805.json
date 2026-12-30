@@ -23,7 +23,7 @@
  },
  "records": {
   "N": "1744–1775",
-  "iN": "1744–1775"
+  "iN": "1744–1784"
  },
  "points": [
   {
@@ -90,6 +90,14 @@
    "by": "xerus"
   },
   {
+   "scan": 293,
+   "type": "iN",
+   "year": 1757,
+   "year_to": 1784,
+   "letters": "H",
+   "by": "xerus"
+  },
+  {
    "scan": 299,
    "type": "iN",
    "year": 1744,
@@ -132,6 +140,22 @@
    "by": "xerus"
   },
   {
+   "scan": 319,
+   "type": "iN",
+   "year": 1744,
+   "year_to": 1752,
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
+   "scan": 320,
+   "type": "iN",
+   "year": 1752,
+   "year_to": 1757,
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
    "scan": 325,
    "year": 1757,
    "year_to": 1784,
@@ -158,6 +182,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
   }
  ]
 }

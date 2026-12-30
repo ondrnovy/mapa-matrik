@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4674",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4674",
+ "signature": "15374",
+ "places": [
+  "Bohdalov"
+ ],
+ "place_codes": {
+  "Bohdalov": 6084
+ },
+ "records": {
+  "N": "1642–1796"
+ },
+ "scans": 368,
+ "order": "mixed",
+ "notes": [
+  "Do 20. let 18. století po obcích, od roku 1747 všechny obce společně. Do roku 1765 sem patřily i Jamné, Rybné a Zhoř u Jihlavy."
+ ],
+ "parish": "Bohdalov",
+ "district": "Žďár nad Sázavou",
+ "points": [
+  {
+   "scan": 215,
+   "type": "N",
+   "year": 1709,
+   "year_to": 1717,
+   "page": "284–285",
+   "place": "Jamné",
+   "by": "xerus"
+  },
+  {
+   "scan": 232,
+   "type": "N",
+   "year": 1749,
+   "months": "VI–XI",
+   "page": "318–319",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

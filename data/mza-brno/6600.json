@@ -4,11 +4,10 @@
  "portal": "actapublica",
  "portal_id": "6600",
  "url": "https://www.mza.cz/actapublica/matrika/detail/6600",
- "signature": "Matrika, MZA Acta Publica detail 6600",
- "parish": "Matrika",
  "records": {
-  "N": "1732–1751",
-  "O": "1732–1751"
+  "N": "1732–1760",
+  "O": "1732–1765",
+  "Z": "1732–1747"
  },
  "points": [
   {
@@ -31,6 +30,14 @@
    "year": 1744,
    "months": "VI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1745,
+   "months": "I–III",
+   "page": "102–103",
+   "by": "xerus"
   },
   {
    "scan": 55,
@@ -100,6 +107,27 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
   }
- ]
+ ],
+ "signature": "15774",
+ "places": [
+  "Měřín",
+  "Pohořílky",
+  "Dědkov",
+  "Meziříčko"
+ ],
+ "place_codes": {
+  "Měřín": 93246,
+  "Pohořílky": 116548,
+  "Dědkov": 5614,
+  "Meziříčko": 93751
+ },
+ "language": "latina",
+ "scans": 240,
+ "parish": "Měřín",
+ "district": "Žďár nad Sázavou"
 }

@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7740",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7740",
+ "signature": "6924",
+ "places": [
+  "Stonařov",
+  "Suchá",
+  "Prostředkovice",
+  "Otín"
+ ],
+ "place_codes": {
+  "Stonařov": 155608,
+  "Suchá": 159018,
+  "Prostředkovice": 159000,
+  "Otín": 116513
+ },
+ "records": {
+  "N": "1723–1784"
+ },
+ "language": "latina",
+ "scans": 196,
+ "order": "chronological",
+ "index": {
+  "volume": "mza-brno/7752"
+ },
+ "parish": "Stonařov",
+ "district": "Jihlava",
+ "points": [
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1778,
+   "months": "VI–IX",
+   "page": "312–313",
+   "by": "xerus"
+  },
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1779,
+   "months": "V–VII",
+   "page": "318–319",
+   "by": "xerus"
+  },
+  {
+   "scan": 168,
+   "type": "N",
+   "year": 1779,
+   "months": "VII–IX",
+   "page": "320–321",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

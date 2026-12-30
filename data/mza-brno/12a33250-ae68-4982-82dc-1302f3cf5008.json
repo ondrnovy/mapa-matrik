@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "aron",
+ "portal_id": "12a33250-ae68-4982-82dc-1302f3cf5008",
+ "url": "https://www.mza.cz/aron/apu/12a33250-ae68-4982-82dc-1302f3cf5008",
+ "kind": "land_book",
+ "signature": "Archiv města Velké Meziříčí, sign. D/25",
+ "years": "1835",
+ "scans": 100,
+ "notes": [
+  "Přehled přípisů k domům čp. 1–394. Čísla domů jsou starší než číslování od roku 1836."
+ ],
+ "parish": "Velké Meziříčí",
+ "district": "Žďár nad Sázavou",
+ "places": [
+  "Velké Meziříčí"
+ ],
+ "place_codes": {
+  "Velké Meziříčí": 413038
+ },
+ "points": [
+  {
+   "scan": 69,
+   "house": "268",
+   "note": "starší číslování: „268 neu, 244 alt“",
+   "by": "xerus"
+  },
+  {
+   "scan": 74,
+   "house": "288",
+   "note": "starší číslování: „288 neu, 280 alt“",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5592",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5592",
+ "signature": "8919",
+ "parish": "Horní Otaslavice",
+ "district": "Prostějov",
+ "places": [
+  "Horní Otaslavice",
+  "Dolní Otaslavice",
+  "Vincencov"
+ ],
+ "place_codes": {
+  "Vincencov": 116467
+ },
+ "records": {
+  "O": "1784–1865"
+ },
+ "order": "by_village",
+ "index": {
+  "volume": "mza-brno/5598"
+ },
+ "points": [
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1818,
+   "year_to": 1823,
+   "page": "332–333",
+   "place": "Vincencov",
+   "by": "xerus"
+  },
+  {
+   "scan": 119,
+   "type": "O",
+   "year": 1824,
+   "year_to": 1826,
+   "page": "334–335",
+   "place": "Vincencov",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

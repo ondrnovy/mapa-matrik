@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "aron",
+ "portal_id": "80ad8ce2-222b-478d-8e0d-9da12e5842f8",
+ "url": "https://www.mza.cz/aron/apu/80ad8ce2-222b-478d-8e0d-9da12e5842f8",
+ "kind": "land_book",
+ "signature": "D 6, kniha 1292 (b)",
+ "scans": 114,
+ "notes": [
+  "Josefínský katastr. Na začátku popis hranic, pak ves dům po domu podle čísel popisných."
+ ],
+ "parish": "Studnice",
+ "district": "Vyškov",
+ "places": [
+  "Studnice"
+ ],
+ "place_codes": {
+  "Studnice": 158607
+ },
+ "years": "1787–1789",
+ "points": [
+  {
+   "scan": 18,
+   "note": "začátek první trati (ves)",
+   "by": "xerus"
+  },
+  {
+   "scan": 20,
+   "house": "6–10",
+   "by": "xerus"
+  },
+  {
+   "scan": 26,
+   "house": "35–39",
+   "by": "xerus"
+  },
+  {
+   "scan": 31,
+   "house": "59–63",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

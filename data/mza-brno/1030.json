@@ -18,6 +18,30 @@
  },
  "points": [
   {
+   "scan": 64,
+   "type": "iZ",
+   "year": 1902,
+   "year_to": 1907,
+   "letters": "R",
+   "by": "xerus"
+  },
+  {
+   "scan": 65,
+   "type": "iZ",
+   "year": 1907,
+   "year_to": 1920,
+   "letters": "R",
+   "by": "xerus"
+  },
+  {
+   "scan": 67,
+   "type": "iZ",
+   "year": 1920,
+   "year_to": 1933,
+   "letters": "R",
+   "by": "xerus"
+  },
+  {
    "scan": 77,
    "year": 1902,
    "year_to": 1933,
@@ -40,6 +64,10 @@
   {
    "by": "xerus",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
   }
  ]
 }

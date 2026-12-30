@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "aron",
+ "portal_id": "d27aa602-7faa-4f8d-980c-7f92499cac6a",
+ "url": "https://www.mza.cz/aron/apu/d27aa602-7faa-4f8d-980c-7f92499cac6a",
+ "kind": "land_book",
+ "signature": "Archiv města Velké Meziříčí, i. č. 11618",
+ "years": "1836–1887",
+ "scans": 641,
+ "notes": [
+  "Kniha domů čp. 251–300. Každá strana je na dvou snímcích, dům má asi 12 snímků."
+ ],
+ "parish": "Velké Meziříčí",
+ "district": "Žďár nad Sázavou",
+ "places": [
+  "Velké Meziříčí"
+ ],
+ "place_codes": {
+  "Velké Meziříčí": 413038
+ },
+ "points": [
+  {
+   "scan": 472,
+   "house": "287",
+   "by": "xerus"
+  },
+  {
+   "scan": 484,
+   "page": "1",
+   "house": "288",
+   "by": "xerus"
+  },
+  {
+   "scan": 495,
+   "house": "288",
+   "note": "konec čp. 288",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

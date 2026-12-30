@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "aron",
+ "portal_id": "337e18e0-247f-4743-8e9e-d61c96d07461",
+ "url": "https://www.mza.cz/aron/apu/337e18e0-247f-4743-8e9e-d61c96d07461",
+ "kind": "land_book",
+ "signature": "C 17, kniha 527",
+ "parish": "Jamné",
+ "district": "Jihlava",
+ "places": [
+  "Jamné",
+  "Lipina"
+ ],
+ "place_codes": {
+  "Jamné": 56618,
+  "Lipina": 198153
+ },
+ "years": "1731–1811",
+ "scans": 122,
+ "language": "němčina",
+ "notes": [
+  "Prázdné strany nejsou nafocené."
+ ],
+ "points": [
+  {
+   "scan": 4,
+   "topic": "rejstřík podle čísel domů",
+   "by": "xerus"
+  },
+  {
+   "scan": 29,
+   "page": "50–51",
+   "by": "xerus"
+  },
+  {
+   "scan": 94,
+   "page": "316–317",
+   "place": "Jamné",
+   "by": "xerus"
+  },
+  {
+   "scan": 95,
+   "page": "318–319",
+   "place": "Jamné",
+   "house": "7",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

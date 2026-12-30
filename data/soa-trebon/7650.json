@@ -1,0 +1,191 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7650",
+ "url": "https://digi.ceskearchivy.cz/7650",
+ "signature": "Studená 10",
+ "places": [
+  "Studená",
+  "Horní Němčice",
+  "Jilem",
+  "Skrýchov",
+  "Horní Pole"
+ ],
+ "place_codes": {
+  "Studená": 158194,
+  "Horní Němčice": 43605,
+  "Jilem": 59943,
+  "Skrýchov": 148717,
+  "Horní Pole": 43818
+ },
+ "records": {
+  "Z": "1781–1818"
+ },
+ "scans": 158,
+ "order": "mixed",
+ "notes": [
+  "Do dubna 1784 latinsky, všechny obce společně; od května 1784 německy po obcích, každá má vlastní stránkování."
+ ],
+ "parish": "Studená",
+ "district": "Jindřichův Hradec",
+ "points": [
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1781,
+   "note": "od I.; obce společně",
+   "by": "xerus"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1781,
+   "year_to": 1782,
+   "note": "obce společně",
+   "by": "xerus"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1782,
+   "year_to": 1783,
+   "note": "obce společně",
+   "by": "xerus"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1783,
+   "year_to": 1784,
+   "note": "obce společně",
+   "by": "xerus"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1784,
+   "note": "do IV.; obce společně",
+   "by": "xerus"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1800,
+   "place": "Studená",
+   "by": "xerus"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1807,
+   "year_to": 1808,
+   "place": "Studená",
+   "by": "xerus"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1786,
+   "place": "Horní Němčice",
+   "note": "od V. 1784",
+   "by": "xerus"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1787,
+   "year_to": 1789,
+   "place": "Horní Němčice",
+   "by": "xerus"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1790,
+   "year_to": 1791,
+   "place": "Horní Němčice",
+   "by": "xerus"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1792,
+   "year_to": 1793,
+   "place": "Horní Němčice",
+   "by": "xerus"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1794,
+   "year_to": 1797,
+   "place": "Horní Němčice",
+   "by": "xerus"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1797,
+   "year_to": 1799,
+   "place": "Horní Němčice",
+   "by": "xerus"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1800,
+   "year_to": 1801,
+   "place": "Horní Němčice",
+   "by": "xerus"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1801,
+   "year_to": 1802,
+   "months": "IV–IX",
+   "place": "Horní Němčice",
+   "by": "xerus"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1814,
+   "year_to": 1817,
+   "place": "Jilem",
+   "by": "xerus"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1814,
+   "year_to": 1815,
+   "place": "Studená",
+   "by": "xerus"
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1810,
+   "place": "Skrýchov",
+   "note": "od XI.",
+   "by": "xerus"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1811,
+   "year_to": 1815,
+   "place": "Horní Pole",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

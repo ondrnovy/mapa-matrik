@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2757",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2757",
+ "signature": "2758",
+ "places": [
+  "Bohumilice"
+ ],
+ "place_codes": {
+  "Bohumilice": 6386
+ },
+ "records": {
+  "O": "1819–1849"
+ },
+ "scans": 21,
+ "order": "chronological",
+ "index": {
+  "volume": "mza-brno/2774"
+ },
+ "parish": "Klobouky u Brna",
+ "district": "Břeclav",
+ "points": [
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1847,
+   "year_to": 1848,
+   "months": "X–X",
+   "page": "38–39",
+   "by": "xerus"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1848,
+   "year_to": 1849,
+   "months": "XI–XI",
+   "page": "40–41",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

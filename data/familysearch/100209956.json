@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "100209956",
+ "url": "https://www.familysearch.org/search/film/100209956",
+ "signature": "L X 18",
+ "parish": "Osek nad Bečvou",
+ "district": "Přerov",
+ "places": [
+  "Osek nad Bečvou"
+ ],
+ "place_codes": {
+  "Osek nad Bečvou": 113018
+ },
+ "records": {
+  "iN": "1792–1890",
+  "iO": "1792–1890",
+  "iZ": "1792–1890"
+ },
+ "scans": 185,
+ "notes": [
+  "Snímek = číslo snímku na FamilySearch.",
+  "Rejstřík oddaných je podle ženicha."
+ ],
+ "points": [
+  {
+   "scan": 16,
+   "type": "iO",
+   "letters": "J",
+   "by": "xerus"
+  },
+  {
+   "scan": 18,
+   "type": "iO",
+   "letters": "K",
+   "by": "xerus"
+  },
+  {
+   "scan": 60,
+   "type": "iN",
+   "letters": "F",
+   "by": "xerus"
+  },
+  {
+   "scan": 150,
+   "type": "iZ",
+   "letters": "K",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

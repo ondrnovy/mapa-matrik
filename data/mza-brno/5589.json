@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5589",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5589",
+ "signature": "8914",
+ "parish": "Horní Otaslavice",
+ "district": "Prostějov",
+ "places": [
+  "Horní Otaslavice",
+  "Kobylničky",
+  "Myslejovice",
+  "Ondratice",
+  "Brodek u Prostějova"
+ ],
+ "place_codes": {
+  "Kobylničky": 100510,
+  "Myslejovice": 100536,
+  "Ondratice": 111261,
+  "Brodek u Prostějova": 12734
+ },
+ "records": {
+  "N": "1755–1784",
+  "O": "1755–1784",
+  "Z": "1755–1784"
+ },
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1766,
+   "months": "VII–X",
+   "page": "129",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

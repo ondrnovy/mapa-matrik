@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "7435c4dae6794d4187af2feb7330b3af",
+ "url": "https://digi.archives.cz/da/permalink?xid=7435c4dae6794d4187af2feb7330b3af",
+ "kind": "land_book",
+ "signature": "Archiv města Olomouce, inv. č. 5085",
+ "places": [
+  "Blatec",
+  "Dubčany",
+  "Cholina",
+  "Hlušovice",
+  "Hněvotín",
+  "Křelov",
+  "Nemilany"
+ ],
+ "place_codes": {
+  "Blatec": 5207,
+  "Dubčany": 52345,
+  "Cholina": 52353,
+  "Hlušovice": 39942,
+  "Hněvotín": 40151,
+  "Křelov": 75639,
+  "Nemilany": 103101
+ },
+ "years": "1726",
+ "language": "němčina",
+ "scans": 235,
+ "notes": [
+  "Urbář statků města Olomouce, bez rejstříku."
+ ],
+ "parish": "Olomouc",
+ "district": "Olomouc",
+ "points": [
+  {
+   "scan": 2,
+   "place": "Blatec",
+   "by": "xerus"
+  },
+  {
+   "scan": 9,
+   "place": "Blatec",
+   "by": "xerus"
+  },
+  {
+   "scan": 65,
+   "page": "list 76",
+   "place": "Dubčany",
+   "by": "xerus"
+  },
+  {
+   "scan": 67,
+   "page": "list 78",
+   "place": "Dubčany",
+   "by": "xerus"
+  },
+  {
+   "scan": 69,
+   "page": "list 80",
+   "place": "Dubčany",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

@@ -30,6 +30,67 @@
  "district": "Jindřichův Hradec",
  "points": [
   {
+   "scan": 50,
+   "type": "N",
+   "year": 1730,
+   "year_to": 1731,
+   "page": "96–97",
+   "by": "xerus"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1731,
+   "months": "V–VII",
+   "page": "104–105",
+   "by": "xerus"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1732,
+   "months": "I",
+   "page": "112–113",
+   "by": "xerus"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1732,
+   "months": "XII",
+   "page": "120–121",
+   "by": "xerus"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1733,
+   "page": "126–127",
+   "by": "xerus"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1733,
+   "months": "X–XII",
+   "page": "128–129",
+   "by": "xerus"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1735,
+   "months": "I",
+   "page": "142–143",
+   "by": "xerus"
+  },
+  {
+   "scan": 79,
+   "page": "152–153",
+   "note": "opakuje sn. 78",
+   "by": "xerus"
+  },
+  {
    "scan": 80,
    "type": "N",
    "year": 1735,
@@ -59,6 +120,28 @@
    "year": 1737,
    "months": "IX",
    "by": "matriky-index"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1738,
+   "months": "IV–VII",
+   "page": "186–187",
+   "by": "xerus"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1740,
+   "page": "206–207",
+   "by": "xerus"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1743,
+   "page": "224–225",
+   "by": "xerus"
   }
  ],
  "sources": [
@@ -69,6 +152,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
   }
  ]
 }

@@ -33,6 +33,50 @@
  },
  "points": [
   {
+   "scan": 50,
+   "type": "Z",
+   "year": 1788,
+   "year_to": 1789,
+   "page": "2–3",
+   "place": "Drahany",
+   "by": "xerus"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1789,
+   "year_to": 1790,
+   "page": "4–5",
+   "place": "Drahany",
+   "by": "xerus"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1790,
+   "year_to": 1791,
+   "page": "6–7",
+   "place": "Drahany",
+   "by": "xerus"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1792,
+   "year_to": 1794,
+   "page": "10–11",
+   "place": "Drahany",
+   "by": "xerus"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1798,
+   "page": "20–21",
+   "place": "Drahany",
+   "by": "xerus"
+  },
+  {
    "scan": 144,
    "type": "Z",
    "year": 1817,
@@ -71,6 +115,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
   }
  ]
 }

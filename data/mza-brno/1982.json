@@ -4,23 +4,84 @@
  "portal": "actapublica",
  "portal_id": "1982",
  "url": "https://www.mza.cz/actapublica/matrika/detail/1982",
- "signature": "N/O/Z Studnice 1731–1757",
- "parish": "N/O/Z Studnice 1731–1757",
+ "signature": "13163",
+ "parish": "Studnice",
  "records": {
-  "N": "1736"
+  "N": "1731–1757",
+  "O": "1731–1757",
+  "Z": "1731–1757"
  },
  "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1733,
+   "year_to": 1734,
+   "page": "4–5",
+   "by": "xerus"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1734,
+   "year_to": 1736,
+   "page": "6–7",
+   "by": "xerus"
+  },
   {
    "scan": 7,
    "type": "N",
    "year": 1736,
    "by": "schranka"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1741,
+   "year_to": 1743,
+   "page": "12–13",
+   "by": "xerus"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1743,
+   "year_to": 1745,
+   "page": "14–15",
+   "by": "xerus"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1745,
+   "year_to": 1748,
+   "page": "16–17",
+   "by": "xerus"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1753,
+   "year_to": 1757,
+   "page": "8–9",
+   "by": "xerus"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-23"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
   }
- ]
+ ],
+ "district": "Vyškov",
+ "places": [
+  "Studnice"
+ ],
+ "place_codes": {
+  "Studnice": 158607
+ }
 }

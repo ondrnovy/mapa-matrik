@@ -1,0 +1,210 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7642",
+ "url": "https://digi.ceskearchivy.cz/7642",
+ "signature": "Studená 2",
+ "places": [
+  "Studená",
+  "Horní Němčice"
+ ],
+ "place_codes": {
+  "Studená": 158194,
+  "Horní Němčice": 43605
+ },
+ "records": {
+  "N": "1756–1780",
+  "O": "1756–1780",
+  "Z": "1756–1780"
+ },
+ "language": "latina",
+ "scans": 291,
+ "order": "chronological",
+ "notes": [
+  "Zemřelí mají čísla domů od listopadu 1770 (sn. 249)."
+ ],
+ "parish": "Studená",
+ "district": "Jindřichův Hradec",
+ "points": [
+  {
+   "scan": 237,
+   "type": "Z",
+   "year": 1765,
+   "year_to": 1766,
+   "months": "XII–IV",
+   "by": "xerus"
+  },
+  {
+   "scan": 238,
+   "type": "Z",
+   "year": 1766,
+   "by": "xerus"
+  },
+  {
+   "scan": 239,
+   "type": "Z",
+   "year": 1766,
+   "year_to": 1767,
+   "by": "xerus"
+  },
+  {
+   "scan": 240,
+   "type": "Z",
+   "year": 1767,
+   "by": "xerus"
+  },
+  {
+   "scan": 242,
+   "type": "Z",
+   "year": 1767,
+   "year_to": 1768,
+   "by": "xerus"
+  },
+  {
+   "scan": 243,
+   "type": "Z",
+   "year": 1768,
+   "by": "xerus"
+  },
+  {
+   "scan": 245,
+   "type": "Z",
+   "year": 1769,
+   "by": "xerus"
+  },
+  {
+   "scan": 246,
+   "type": "Z",
+   "year": 1769,
+   "months": "VI–XI",
+   "by": "xerus"
+  },
+  {
+   "scan": 247,
+   "type": "Z",
+   "year": 1769,
+   "year_to": 1770,
+   "by": "xerus"
+  },
+  {
+   "scan": 248,
+   "type": "Z",
+   "year": 1770,
+   "months": "IV–X",
+   "by": "xerus"
+  },
+  {
+   "scan": 249,
+   "type": "Z",
+   "year": 1770,
+   "year_to": 1771,
+   "months": "XI–III",
+   "by": "xerus"
+  },
+  {
+   "scan": 250,
+   "type": "Z",
+   "year": 1771,
+   "by": "xerus"
+  },
+  {
+   "scan": 253,
+   "type": "Z",
+   "year": 1771,
+   "year_to": 1772,
+   "months": "XII–II",
+   "by": "xerus"
+  },
+  {
+   "scan": 254,
+   "type": "Z",
+   "year": 1772,
+   "by": "xerus"
+  },
+  {
+   "scan": 260,
+   "type": "Z",
+   "year": 1772,
+   "year_to": 1773,
+   "by": "xerus"
+  },
+  {
+   "scan": 261,
+   "type": "Z",
+   "year": 1773,
+   "by": "xerus"
+  },
+  {
+   "scan": 263,
+   "type": "Z",
+   "year": 1774,
+   "by": "xerus"
+  },
+  {
+   "scan": 265,
+   "type": "Z",
+   "year": 1774,
+   "year_to": 1775,
+   "by": "xerus"
+  },
+  {
+   "scan": 266,
+   "type": "Z",
+   "year": 1775,
+   "by": "xerus"
+  },
+  {
+   "scan": 269,
+   "type": "Z",
+   "year": 1775,
+   "year_to": 1776,
+   "by": "xerus"
+  },
+  {
+   "scan": 270,
+   "type": "Z",
+   "year": 1776,
+   "by": "xerus"
+  },
+  {
+   "scan": 274,
+   "type": "Z",
+   "year": 1777,
+   "by": "xerus"
+  },
+  {
+   "scan": 278,
+   "type": "Z",
+   "year": 1777,
+   "year_to": 1778,
+   "by": "xerus"
+  },
+  {
+   "scan": 279,
+   "type": "Z",
+   "year": 1778,
+   "by": "xerus"
+  },
+  {
+   "scan": 282,
+   "type": "Z",
+   "year": 1779,
+   "by": "xerus"
+  },
+  {
+   "scan": 290,
+   "type": "Z",
+   "year": 1779,
+   "year_to": 1780,
+   "months": "XII–II",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

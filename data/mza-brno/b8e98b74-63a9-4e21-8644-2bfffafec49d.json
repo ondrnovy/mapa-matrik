@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "aron",
+ "portal_id": "b8e98b74-63a9-4e21-8644-2bfffafec49d",
+ "url": "https://www.mza.cz/aron/apu/b8e98b74-63a9-4e21-8644-2bfffafec49d",
+ "kind": "land_book",
+ "signature": "C 17, kniha 554",
+ "parish": "Rybné",
+ "district": "Jihlava",
+ "places": [
+  "Rybné"
+ ],
+ "place_codes": {
+  "Rybné": 143880
+ },
+ "years": "1731–1811",
+ "language": "němčina",
+ "notes": [
+  "Domy čp. 1–14. Prázdné strany nejsou nafocené."
+ ],
+ "points": [
+  {
+   "scan": 4,
+   "page": "11",
+   "place": "Rybné",
+   "note": "vlevo rejstřík z roku 1800",
+   "by": "xerus"
+  },
+  {
+   "scan": 5,
+   "page": "12",
+   "place": "Rybné",
+   "by": "xerus"
+  },
+  {
+   "scan": 63,
+   "page": "194–195",
+   "place": "Rybné",
+   "by": "xerus"
+  },
+  {
+   "scan": 65,
+   "page": "206–207",
+   "place": "Rybné",
+   "house": "12",
+   "by": "xerus"
+  },
+  {
+   "scan": 66,
+   "page": "208",
+   "place": "Rybné",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

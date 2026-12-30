@@ -22,11 +22,45 @@
   "Odrůvky": 158593
  },
  "records": {
-  "N": "1764–1780",
-  "O": "1764–1776",
-  "Z": "1768–1776"
+  "N": "1758–1780",
+  "O": "1761–1776",
+  "Z": "1758–1780"
  },
  "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1758,
+   "months": "I–VIII",
+   "page": "1",
+   "by": "xerus"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1759,
+   "year_to": 1760,
+   "months": "XI–IX",
+   "page": "4–5",
+   "by": "xerus"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1760,
+   "year_to": 1761,
+   "page": "6–7",
+   "by": "xerus"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1763,
+   "year_to": 1764,
+   "months": "V–III",
+   "page": "12–13",
+   "by": "xerus"
+  },
   {
    "scan": 10,
    "type": "N",
@@ -34,10 +68,42 @@
    "by": "schranka"
   },
   {
+   "scan": 12,
+   "type": "N",
+   "year": 1766,
+   "year_to": 1767,
+   "page": "18–19",
+   "by": "xerus"
+  },
+  {
    "scan": 13,
    "type": "N",
    "year": 1767,
    "by": "schranka"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1768,
+   "year_to": 1769,
+   "page": "22–23",
+   "by": "xerus"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1769,
+   "year_to": 1770,
+   "page": "24–25",
+   "by": "xerus"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1771,
+   "year_to": 1772,
+   "page": "26–27",
+   "by": "xerus"
   },
   {
    "scan": 17,
@@ -58,6 +124,22 @@
    "by": "schranka"
   },
   {
+   "scan": 21,
+   "type": "N",
+   "year": 1779,
+   "year_to": 1780,
+   "page": "35–36",
+   "by": "xerus"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1761,
+   "year_to": 1764,
+   "page": "4–5",
+   "by": "xerus"
+  },
+  {
    "scan": 31,
    "type": "O",
    "year": 1764,
@@ -76,9 +158,50 @@
    "by": "xerus"
   },
   {
+   "scan": 39,
+   "type": "Z",
+   "year": 1758,
+   "year_to": 1759,
+   "months": "X–VI",
+   "page": "2–3",
+   "by": "xerus"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1768,
+   "year_to": 1770,
+   "page": "18–19",
+   "by": "xerus"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1771,
+   "year_to": 1772,
+   "page": "20–21",
+   "by": "xerus"
+  },
+  {
    "scan": 50,
    "type": "Z",
    "year": 1775,
+   "by": "xerus"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1777,
+   "year_to": 1778,
+   "page": "26–27",
+   "by": "xerus"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1779,
+   "year_to": 1780,
+   "page": "28–29",
    "by": "xerus"
   }
  ],
@@ -94,6 +217,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
   }
  ]
 }

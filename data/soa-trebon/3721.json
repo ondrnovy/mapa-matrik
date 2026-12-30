@@ -18,6 +18,27 @@
  },
  "points": [
   {
+   "scan": 1,
+   "type": "iN",
+   "year": 1784,
+   "letters": "A–M",
+   "by": "xerus"
+  },
+  {
+   "scan": 3,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1786,
+   "by": "xerus"
+  },
+  {
+   "scan": 5,
+   "type": "iN",
+   "year": 1788,
+   "year_to": 1789,
+   "by": "xerus"
+  },
+  {
    "scan": 13,
    "type": "iN",
    "year": 1794,
@@ -95,6 +116,10 @@
   {
    "by": "xerus",
    "date": "2026-12-23"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
   }
  ]
 }

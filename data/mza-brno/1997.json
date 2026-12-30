@@ -14,7 +14,9 @@
   "Studnice": 158607
  },
  "records": {
-  "N": "1731–1785"
+  "iN": "1731–1855",
+  "iO": "1731–1855",
+  "iZ": "1731–1855"
  },
  "points": [
   {
@@ -42,6 +44,15 @@
    "by": "xerus"
   },
   {
+   "scan": 65,
+   "type": "iN",
+   "year": 1753,
+   "year_to": 1768,
+   "page": "201–202",
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
    "scan": 66,
    "year": 1768,
    "year_to": 1783,
@@ -60,9 +71,36 @@
    "by": "xerus"
   },
   {
+   "scan": 110,
+   "type": "iZ",
+   "year": 1731,
+   "year_to": 1756,
+   "page": "263",
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
    "scan": 111,
    "year": 1731,
    "year_to": 1781,
+   "by": "xerus"
+  },
+  {
+   "scan": 112,
+   "type": "iZ",
+   "year": 1782,
+   "year_to": 1785,
+   "page": "266–267",
+   "letters": "S",
+   "by": "xerus"
+  },
+  {
+   "scan": 113,
+   "type": "iZ",
+   "year": 1785,
+   "year_to": 1833,
+   "page": "268–269",
+   "letters": "S",
    "by": "xerus"
   }
  ],
@@ -70,6 +108,10 @@
   {
    "by": "xerus",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
   }
  ]
 }

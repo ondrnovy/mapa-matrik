@@ -1,0 +1,138 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "714b40e7edd441b1ac7ad5dc95baf02c",
+ "url": "https://digi.archives.cz/da/permalink?xid=714b40e7edd441b1ac7ad5dc95baf02c",
+ "kind": "land_book",
+ "signature": "NAD 1547, inv. č. 356, sign. 18271",
+ "parish": "Moravská Huzová",
+ "district": "Olomouc",
+ "places": [
+  "Moravská Huzová",
+  "Benátky"
+ ],
+ "place_codes": {
+  "Moravská Huzová": 98752
+ },
+ "years": "1799–1878",
+ "language": "němčina",
+ "scans": 373,
+ "points": [
+  {
+   "scan": 217,
+   "place": "Moravská Huzová",
+   "house": "58",
+   "by": "xerus"
+  },
+  {
+   "scan": 219,
+   "place": "Moravská Huzová",
+   "house": "59",
+   "by": "xerus"
+  },
+  {
+   "scan": 222,
+   "place": "Moravská Huzová",
+   "house": "61",
+   "by": "xerus"
+  },
+  {
+   "scan": 226,
+   "place": "Moravská Huzová",
+   "house": "65",
+   "by": "xerus"
+  },
+  {
+   "scan": 230,
+   "place": "Moravská Huzová",
+   "house": "68",
+   "by": "xerus"
+  },
+  {
+   "scan": 233,
+   "place": "Moravská Huzová",
+   "house": "69",
+   "by": "xerus"
+  },
+  {
+   "scan": 256,
+   "place": "Moravská Huzová",
+   "house": "9",
+   "by": "xerus"
+  },
+  {
+   "scan": 267,
+   "place": "Moravská Huzová",
+   "house": "67",
+   "by": "xerus"
+  },
+  {
+   "scan": 272,
+   "place": "Moravská Huzová",
+   "house": "64",
+   "by": "xerus"
+  },
+  {
+   "scan": 276,
+   "place": "Moravská Huzová",
+   "house": "62",
+   "by": "xerus"
+  },
+  {
+   "scan": 280,
+   "place": "Moravská Huzová",
+   "house": "46",
+   "by": "xerus"
+  },
+  {
+   "scan": 285,
+   "place": "Moravská Huzová",
+   "house": "63",
+   "by": "xerus"
+  },
+  {
+   "scan": 289,
+   "page": "list 310",
+   "place": "Benátky",
+   "by": "xerus"
+  },
+  {
+   "scan": 320,
+   "page": "list 337",
+   "place": "Benátky",
+   "house": "8",
+   "by": "xerus"
+  },
+  {
+   "scan": 343,
+   "page": "list 363",
+   "topic": "obecní majetek",
+   "by": "xerus"
+  },
+  {
+   "scan": 345,
+   "place": "Moravská Huzová",
+   "house": "48",
+   "by": "xerus"
+  },
+  {
+   "scan": 348,
+   "topic": "souhrn držitelů",
+   "note": "asi 1799–1800",
+   "by": "xerus"
+  },
+  {
+   "scan": 351,
+   "topic": "rejstřík",
+   "note": "podle příjmení",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

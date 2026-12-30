@@ -1,0 +1,106 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7743",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7743",
+ "signature": "6929",
+ "places": [
+  "Suchá"
+ ],
+ "place_codes": {
+  "Suchá": 159018
+ },
+ "records": {
+  "N": "1785–1903"
+ },
+ "language": "němčina",
+ "scans": 191,
+ "order": "by_village",
+ "notes": [
+  "Tři vsi farnosti, každá má vlastní stránkování."
+ ],
+ "parish": "Stonařov",
+ "district": "Jihlava",
+ "points": [
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1786,
+   "year_to": 1787,
+   "page": "2–3",
+   "place": "Suchá",
+   "by": "xerus"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1810,
+   "year_to": 1813,
+   "months": "XII–III",
+   "page": "20–21",
+   "place": "Suchá",
+   "by": "xerus"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1815,
+   "year_to": 1817,
+   "months": "III–VIII",
+   "page": "24–25",
+   "place": "Suchá",
+   "by": "xerus"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1824,
+   "year_to": 1825,
+   "page": "38–39",
+   "place": "Suchá",
+   "by": "xerus"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1836,
+   "year_to": 1838,
+   "page": "56–57",
+   "place": "Suchá",
+   "by": "xerus"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1839,
+   "year_to": 1840,
+   "page": "60–61",
+   "place": "Suchá",
+   "by": "xerus"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1842,
+   "page": "64–65",
+   "place": "Suchá",
+   "by": "xerus"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1842,
+   "year_to": 1843,
+   "page": "66–67",
+   "place": "Suchá",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

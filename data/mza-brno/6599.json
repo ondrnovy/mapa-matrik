@@ -4,11 +4,10 @@
  "portal": "actapublica",
  "portal_id": "6599",
  "url": "https://www.mza.cz/actapublica/matrika/detail/6599",
- "signature": "Matrika, MZA Acta Publica detail 6599",
- "parish": "Matrika",
  "records": {
-  "N": "1708–1715",
-  "O": "1708–1715"
+  "N": "1702–1731",
+  "O": "1702–1731",
+  "Z": "1702–1731"
  },
  "points": [
   {
@@ -31,6 +30,22 @@
    "year": 1711,
    "months": "XII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1711,
+   "months": "I–VI",
+   "page": "148–149",
+   "by": "xerus"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1711,
+   "months": "VI–IX",
+   "page": "150–151",
+   "by": "xerus"
   },
   {
    "scan": 75,
@@ -65,6 +80,30 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
   }
- ]
+ ],
+ "signature": "15773",
+ "places": [
+  "Měřín",
+  "Pohořílky",
+  "Dědkov",
+  "Meziříčko",
+  "Pavlínov",
+  "Černá"
+ ],
+ "place_codes": {
+  "Měřín": 93246,
+  "Pohořílky": 116548,
+  "Dědkov": 5614,
+  "Meziříčko": 93751,
+  "Pavlínov": 118338,
+  "Černá": 19801
+ },
+ "language": "čeština",
+ "parish": "Měřín",
+ "district": "Žďár nad Sázavou"
 }

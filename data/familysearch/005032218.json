@@ -1,0 +1,126 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005032218",
+ "url": "https://www.familysearch.org/search/film/005032218",
+ "kind": "land_book",
+ "signature": "Archiv města Olomouce, inv. č. 5160",
+ "years": "1697–1850",
+ "language": "němčina",
+ "parish": "Blatec",
+ "district": "Olomouc",
+ "places": [
+  "Blatec"
+ ],
+ "place_codes": {
+  "Blatec": 5207
+ },
+ "notes": [
+  "Snímek = číslo snímku na FamilySearch.",
+  "Dva oddíly s vlastní foliací: pololány, od sn. 760 zahradníci a domkáři."
+ ],
+ "points": [
+  {
+   "scan": 4,
+   "topic": "rejstřík",
+   "note": "pololány, podle křestních jmen",
+   "by": "xerus"
+  },
+  {
+   "scan": 54,
+   "page": "fol. 1",
+   "note": "pololány",
+   "by": "xerus"
+  },
+  {
+   "scan": 58,
+   "page": "fol. 2",
+   "note": "pololány",
+   "by": "xerus"
+  },
+  {
+   "scan": 59,
+   "page": "fol. 2",
+   "note": "pololány",
+   "by": "xerus"
+  },
+  {
+   "scan": 60,
+   "page": "fol. 2",
+   "note": "pololány",
+   "by": "xerus"
+  },
+  {
+   "scan": 61,
+   "page": "fol. 2",
+   "note": "pololány",
+   "by": "xerus"
+  },
+  {
+   "scan": 360,
+   "page": "fol. 58",
+   "note": "pololány",
+   "by": "xerus"
+  },
+  {
+   "scan": 408,
+   "page": "fol. 74",
+   "house": "32",
+   "note": "pololány",
+   "by": "xerus"
+  },
+  {
+   "scan": 432,
+   "page": "fol. 85",
+   "house": "32",
+   "note": "pololány",
+   "by": "xerus"
+  },
+  {
+   "scan": 502,
+   "page": "fol. 121",
+   "house": "32",
+   "note": "pololány",
+   "by": "xerus"
+  },
+  {
+   "scan": 760,
+   "topic": "rejstřík",
+   "note": "zahradníci a domkáři",
+   "by": "xerus"
+  },
+  {
+   "scan": 860,
+   "page": "fol. 14",
+   "note": "zahradníci a domkáři",
+   "by": "xerus"
+  },
+  {
+   "scan": 964,
+   "page": "fol. 50",
+   "note": "zahradníci a domkáři",
+   "by": "xerus"
+  },
+  {
+   "scan": 992,
+   "page": "fol. 64",
+   "house": "33",
+   "note": "zahradníci a domkáři",
+   "by": "xerus"
+  },
+  {
+   "scan": 1122,
+   "page": "fol. 128",
+   "house": "33",
+   "note": "zahradníci a domkáři",
+   "by": "xerus"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  }
+ ]
+}

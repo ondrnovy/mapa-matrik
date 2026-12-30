@@ -29,6 +29,31 @@
  },
  "points": [
   {
+   "scan": 15,
+   "type": "Z",
+   "year": 1715,
+   "year_to": 1716,
+   "months": "V–III",
+   "page": "26–27",
+   "by": "xerus"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1719,
+   "months": "I–V",
+   "page": "40–41",
+   "by": "xerus"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1723,
+   "months": "I–VIII",
+   "page": "56–57",
+   "by": "xerus"
+  },
+  {
    "scan": 36,
    "type": "Z",
    "year": 1728,
@@ -39,6 +64,47 @@
    "scan": 46,
    "type": "Z",
    "year": 1734,
+   "by": "xerus"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1737,
+   "year_to": 1738,
+   "months": "IX–V",
+   "page": "100–101",
+   "by": "xerus"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1741,
+   "year_to": 1742,
+   "page": "106–107",
+   "by": "xerus"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1746,
+   "year_to": 1747,
+   "page": "114–115",
+   "by": "xerus"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1747,
+   "months": "I–IX",
+   "page": "116–117",
+   "by": "xerus"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1750,
+   "months": "VI–XII",
+   "page": "124–125",
    "by": "xerus"
   },
   {
@@ -72,6 +138,10 @@
   {
    "by": "xerus",
    "date": "2026-12-25"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
   }
  ]
 }
