@@ -42,12 +42,35 @@
    "year": 1801,
    "months": "X",
    "by": "patekova"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1809,
+   "months": "IX",
+   "page": "13",
+   "place": "Jahodov",
+   "by": "patekova"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1809,
+   "year_to": 1810,
+   "months": "VII–IV",
+   "page": "36",
+   "place": "Merklovice",
+   "by": "patekova"
   }
  ],
  "sources": [
   {
    "by": "patekova",
    "date": "2026-12-20"
+  },
+  {
+   "by": "patekova",
+   "date": "2026-12-31"
   }
  ]
 }

@@ -20,6 +20,64 @@
  "order": "chronological",
  "points": [
   {
+   "scan": 7,
+   "type": "O",
+   "year": 1706,
+   "months": "VIII–XI",
+   "page": "10–11",
+   "by": "patekova"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1709,
+   "year_to": 1710,
+   "months": "X–VI",
+   "page": "24–25",
+   "by": "patekova"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1710,
+   "months": "VI–XI",
+   "page": "26–27",
+   "by": "patekova"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1712,
+   "months": "V–XI",
+   "page": "34–35",
+   "by": "patekova"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1714,
+   "months": "II–XI",
+   "page": "40–41",
+   "by": "patekova"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1715,
+   "year_to": 1716,
+   "months": "X–IX",
+   "page": "44–45",
+   "by": "patekova"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1716,
+   "months": "IX–XI",
+   "page": "46–47",
+   "by": "patekova"
+  },
+  {
    "scan": 29,
    "type": "O",
    "year": 1718,
@@ -53,6 +111,71 @@
    "months": "I–X",
    "page": "58–59",
    "by": "gadamcz"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1727,
+   "months": "X–XI",
+   "page": "88–89",
+   "by": "patekova"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1730,
+   "months": "V–VII",
+   "page": "110–111",
+   "by": "patekova"
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1732,
+   "months": "IX–X",
+   "page": "132–133",
+   "by": "patekova"
+  },
+  {
+   "scan": 97,
+   "type": "O",
+   "year": 1736,
+   "months": "VII–IX",
+   "page": "188–189",
+   "by": "patekova"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1745,
+   "months": "V–VIII",
+   "page": "268–269",
+   "by": "patekova"
+  },
+  {
+   "scan": 147,
+   "type": "O",
+   "year": 1748,
+   "months": "VII–XI",
+   "page": "288–289",
+   "by": "patekova"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1749,
+   "months": "X–XI",
+   "page": "294–295",
+   "by": "patekova"
+  },
+  {
+   "scan": 171,
+   "type": "O",
+   "year": 1756,
+   "year_to": 1757,
+   "months": "IX–I",
+   "page": "336–337",
+   "by": "patekova"
   },
   {
    "scan": 180,
@@ -805,6 +928,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-28"
+  },
+  {
+   "by": "patekova",
+   "date": "2026-12-31"
   }
  ]
 }

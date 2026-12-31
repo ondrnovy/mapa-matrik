@@ -29,9 +29,17 @@
  "notes": [
   "Křty, sňatky a úmrtí mají samostatné oddíly s vlastním číslováním stran.",
   "V křtech chybí část IX.–XI. 1692 a zbytek roku 1694 po 8. 3.",
-  "Rejstřík je v samostatném svazku 179/A."
+  "Rejstřík je v samostatném svazku 179/A.",
+  "V úmrtích chybí nebo jsou jen zlomkové: konec roku 1691, IV.–XII. 1693, většina roku 1694, roky 1698 a 1699 a začátek roku 1700."
  ],
  "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1685,
+   "months": "II",
+   "by": "patekova"
+  },
   {
    "scan": 6,
    "type": "N",
@@ -40,10 +48,24 @@
    "by": "patekova"
   },
   {
+   "scan": 18,
+   "type": "N",
+   "year": 1690,
+   "months": "IV",
+   "by": "patekova"
+  },
+  {
    "scan": 20,
    "type": "N",
    "year": 1690,
    "year_to": 1691,
+   "by": "patekova"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1693,
+   "months": "I",
    "by": "patekova"
   },
   {
@@ -73,6 +95,14 @@
    "type": "N",
    "year": 1713,
    "page": "169–170",
+   "by": "patekova"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1714,
+   "months": "I",
+   "page": "174",
    "by": "patekova"
   },
   {
@@ -115,6 +145,50 @@
    "type": "N",
    "year": 1751,
    "page": "479–480",
+   "by": "patekova"
+  },
+  {
+   "scan": 333,
+   "type": "O",
+   "year": 1684,
+   "months": "I",
+   "note": "začátek sňatků",
+   "by": "patekova"
+  },
+  {
+   "scan": 341,
+   "type": "O",
+   "year": 1696,
+   "months": "II",
+   "by": "patekova"
+  },
+  {
+   "scan": 345,
+   "type": "O",
+   "year": 1702,
+   "months": "II",
+   "by": "patekova"
+  },
+  {
+   "scan": 355,
+   "type": "O",
+   "year": 1713,
+   "months": "VII",
+   "by": "patekova"
+  },
+  {
+   "scan": 357,
+   "type": "O",
+   "year": 1715,
+   "months": "X",
+   "by": "patekova"
+  },
+  {
+   "scan": 365,
+   "type": "O",
+   "year": 1722,
+   "months": "X",
+   "page": "64",
    "by": "patekova"
   },
   {
@@ -173,6 +247,21 @@
    "by": "patekova"
   },
   {
+   "scan": 454,
+   "type": "Z",
+   "year": 1721,
+   "months": "III",
+   "by": "patekova"
+  },
+  {
+   "scan": 456,
+   "type": "Z",
+   "year": 1722,
+   "months": "V",
+   "page": "77",
+   "by": "patekova"
+  },
+  {
    "scan": 460,
    "type": "Z",
    "year": 1725,
@@ -184,6 +273,14 @@
    "type": "Z",
    "year": 1732,
    "page": "104–105",
+   "by": "patekova"
+  },
+  {
+   "scan": 474,
+   "type": "Z",
+   "year": 1735,
+   "months": "X",
+   "page": "113",
    "by": "patekova"
   },
   {
@@ -229,6 +326,10 @@
   {
    "by": "patekova",
    "date": "2026-12-30"
+  },
+  {
+   "by": "patekova",
+   "date": "2026-12-31"
   }
  ]
 }

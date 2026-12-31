@@ -47,12 +47,96 @@
    "year": 1811,
    "months": "VI",
    "by": "patekova"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1795,
+   "months": "VIII",
+   "place": "Peklo",
+   "by": "patekova"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1796,
+   "months": "XII",
+   "place": "Peklo",
+   "by": "patekova"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1798,
+   "months": "XII",
+   "place": "Peklo",
+   "by": "patekova"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1799,
+   "months": "II",
+   "place": "Peklo",
+   "by": "patekova"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1801,
+   "months": "X",
+   "place": "Peklo",
+   "by": "patekova"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1802,
+   "months": "III",
+   "place": "Peklo",
+   "by": "patekova"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1804,
+   "months": "XII",
+   "place": "Peklo",
+   "by": "patekova"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1807,
+   "months": "VIII",
+   "place": "Peklo",
+   "by": "patekova"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1810,
+   "months": "XI",
+   "place": "Peklo",
+   "by": "patekova"
   }
  ],
  "sources": [
   {
    "by": "patekova",
    "date": "2026-12-20"
+  },
+  {
+   "by": "patekova",
+   "date": "2026-12-31"
+  }
+ ],
+ "sections": [
+  {
+   "scans": "99–119",
+   "type": "N",
+   "place": "Peklo",
+   "years": "1795–1811"
   }
  ]
 }

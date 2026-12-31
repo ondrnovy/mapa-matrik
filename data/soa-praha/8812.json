@@ -11,6 +11,22 @@
  },
  "points": [
   {
+   "scan": 13,
+   "type": "N",
+   "year": 1685,
+   "months": "IX–XI",
+   "page": "22–23",
+   "by": "patekova"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1687,
+   "months": "IV–VI",
+   "page": "40–41",
+   "by": "patekova"
+  },
+  {
    "scan": 25,
    "type": "N",
    "year": 1687,
@@ -28,11 +44,92 @@
    "by": "gadamcz"
   },
   {
+   "scan": 32,
+   "type": "N",
+   "year": 1689,
+   "months": "III–V",
+   "page": "60–61",
+   "by": "patekova"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1694,
+   "year_to": 1695,
+   "months": "XI–II",
+   "page": "114–115",
+   "by": "patekova"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1696,
+   "months": "III–V",
+   "page": "128–129",
+   "by": "patekova"
+  },
+  {
    "scan": 193,
    "type": "N",
    "year": 1713,
    "months": "IX",
    "by": "matriky-index"
+  },
+  {
+   "scan": 218,
+   "type": "N",
+   "year": 1717,
+   "months": "VII–X",
+   "page": "433–434",
+   "by": "patekova"
+  },
+  {
+   "scan": 237,
+   "type": "N",
+   "year": 1720,
+   "months": "VIII–XI",
+   "page": "471–472",
+   "by": "patekova"
+  },
+  {
+   "scan": 242,
+   "type": "N",
+   "year": 1722,
+   "months": "I–IV",
+   "page": "481–482",
+   "by": "patekova"
+  },
+  {
+   "scan": 268,
+   "type": "N",
+   "year": 1725,
+   "months": "V–VI",
+   "page": "533–534",
+   "by": "patekova"
+  },
+  {
+   "scan": 272,
+   "type": "N",
+   "year": 1725,
+   "months": "X",
+   "page": "541–542",
+   "by": "patekova"
+  },
+  {
+   "scan": 304,
+   "type": "N",
+   "year": 1728,
+   "months": "V",
+   "page": "605–606",
+   "by": "patekova"
+  },
+  {
+   "scan": 321,
+   "type": "N",
+   "year": 1729,
+   "months": "X–XI",
+   "page": "639–640",
+   "by": "patekova"
   },
   {
    "scan": 338,
@@ -41,6 +138,14 @@
    "months": "X–XI",
    "page": "673–674",
    "by": "gadamcz"
+  },
+  {
+   "scan": 445,
+   "type": "N",
+   "year": 1738,
+   "months": "VIII–IX",
+   "page": "887–888",
+   "by": "patekova"
   }
  ],
  "sources": [
@@ -51,6 +156,13 @@
   {
    "by": "matriky-index",
    "date": "2026-12-28"
+  },
+  {
+   "by": "patekova",
+   "date": "2026-12-31"
   }
- ]
+ ],
+ "index": {
+  "volume": "soa-praha/8825"
+ }
 }
