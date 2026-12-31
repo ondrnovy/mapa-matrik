@@ -8,13 +8,21 @@
  "parish": "Přepychy",
  "records": {
   "N": "1663–1707",
-  "O": "1663–1706"
+  "O": "1663–1706",
+  "Z": "1706"
  },
  "points": [
   {
    "scan": 27,
    "type": "N",
    "year": 1670,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1681,
+   "year_to": 1683,
    "by": "pe-pan"
   },
   {
@@ -693,6 +701,48 @@
    "type": "N",
    "year": 1665,
    "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1706,
+   "months": "V–XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 181,
+   "type": "N",
+   "year": 1663,
+   "year_to": 1706,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 182,
+   "type": "N",
+   "year": 1699,
+   "months": "II–IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 183,
+   "type": "N",
+   "year": 1699,
+   "year_to": 1702,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 184,
+   "type": "N",
+   "year": 1701,
+   "year_to": 1704,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 185,
+   "type": "N",
+   "year": 1704,
+   "year_to": 1705,
    "by": "pe-pan"
   }
  ],

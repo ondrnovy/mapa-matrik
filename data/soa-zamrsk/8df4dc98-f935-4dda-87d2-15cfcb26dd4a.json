@@ -23,7 +23,7 @@
    "scan": 7,
    "type": "N",
    "year": 1721,
-   "months": "VI–VII",
+   "months": "VI–VIII",
    "by": "pe-pan"
   },
   {
@@ -41,9 +41,17 @@
    "by": "pe-pan"
   },
   {
+   "scan": 11,
+   "type": "N",
+   "year": 1722,
+   "months": "VI–VII",
+   "by": "pe-pan"
+  },
+  {
    "scan": 13,
    "type": "N",
    "year": 1722,
+   "year_to": 1723,
    "by": "pe-pan"
   },
   {
@@ -78,7 +86,7 @@
    "scan": 18,
    "type": "N",
    "year": 1724,
-   "months": "III",
+   "months": "II–III",
    "by": "pe-pan"
   },
   {
@@ -99,7 +107,7 @@
    "scan": 22,
    "type": "N",
    "year": 1725,
-   "months": "V",
+   "months": "V–VI",
    "by": "pe-pan"
   },
   {
@@ -107,6 +115,13 @@
    "type": "N",
    "year": 1725,
    "months": "VII–IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1726,
+   "months": "V",
    "by": "pe-pan"
   },
   {
@@ -124,10 +139,17 @@
    "by": "pe-pan"
   },
   {
+   "scan": 29,
+   "type": "N",
+   "year": 1727,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
    "scan": 30,
    "type": "N",
    "year": 1727,
-   "months": "IX–X",
+   "year_to": 1728,
    "by": "pe-pan"
   },
   {
@@ -143,6 +165,13 @@
    "year": 1729,
    "months": "IX",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1729,
+   "months": "XI",
+   "by": "pe-pan"
   },
   {
    "scan": 36,
@@ -202,7 +231,7 @@
    "scan": 48,
    "type": "N",
    "year": 1735,
-   "months": "III–IV",
+   "months": "III–V",
    "by": "pe-pan"
   },
   {
@@ -243,7 +272,7 @@
    "scan": 56,
    "type": "N",
    "year": 1738,
-   "months": "IV",
+   "months": "IV–VI",
    "by": "pe-pan"
   },
   {
@@ -272,6 +301,13 @@
    "year": 1740,
    "months": "III",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1740,
+   "months": "XI",
+   "by": "pe-pan"
   },
   {
    "scan": 64,
@@ -326,6 +362,7 @@
    "scan": 74,
    "type": "N",
    "year": 1743,
+   "months": "X",
    "by": "pe-pan"
   },
   {
@@ -503,6 +540,13 @@
    "by": "RadekSourek"
   },
   {
+   "scan": 99,
+   "type": "N",
+   "year": 1750,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
    "scan": 100,
    "type": "N",
    "year": 1751,
@@ -588,6 +632,19 @@
    "scan": 119,
    "type": "N",
    "year": 1755,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1755,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1756,
    "by": "pe-pan"
   },
   {
@@ -804,6 +861,13 @@
    "by": "pe-pan"
   },
   {
+   "scan": 189,
+   "type": "N",
+   "year": 1770,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
    "scan": 193,
    "type": "O",
    "year": 1769,
@@ -839,6 +903,13 @@
    "by": "pe-pan"
   },
   {
+   "scan": 199,
+   "type": "O",
+   "year": 1722,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
    "scan": 201,
    "type": "O",
    "year": 1723,
@@ -857,6 +928,20 @@
    "type": "O",
    "year": 1725,
    "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 204,
+   "type": "O",
+   "year": 1726,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 205,
+   "type": "O",
+   "year": 1727,
+   "months": "I",
    "by": "pe-pan"
   },
   {
@@ -926,7 +1011,7 @@
    "scan": 214,
    "type": "O",
    "year": 1738,
-   "months": "XI",
+   "year_to": 1739,
    "by": "pe-pan"
   },
   {
@@ -993,6 +1078,13 @@
    "by": "pe-pan"
   },
   {
+   "scan": 222,
+   "type": "O",
+   "year": 1746,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
    "scan": 223,
    "type": "O",
    "year": 1746,
@@ -1039,6 +1131,13 @@
    "type": "O",
    "year": 1751,
    "year_to": 1752,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 231,
+   "type": "O",
+   "year": 1753,
+   "months": "I",
    "by": "pe-pan"
   },
   {
@@ -1093,7 +1192,7 @@
    "scan": 252,
    "type": "O",
    "year": 1765,
-   "months": "XI",
+   "months": "VII–XI",
    "by": "pe-pan"
   },
   {
@@ -1145,6 +1244,13 @@
    "by": "RadekSourek"
   },
   {
+   "scan": 260,
+   "type": "Z",
+   "year": 1723,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
    "scan": 262,
    "type": "Z",
    "year": 1724,
@@ -1159,10 +1265,24 @@
    "by": "RadekSourek"
   },
   {
+   "scan": 266,
+   "type": "Z",
+   "year": 1728,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
    "scan": 267,
    "type": "Z",
    "year": 1729,
    "year_to": 1730,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 268,
+   "type": "Z",
+   "year": 1730,
+   "months": "XII",
    "by": "pe-pan"
   },
   {
@@ -1194,6 +1314,20 @@
    "by": "pe-pan"
   },
   {
+   "scan": 272,
+   "type": "Z",
+   "year": 1734,
+   "year_to": 1735,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 273,
+   "type": "Z",
+   "year": 1735,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
    "scan": 275,
    "type": "Z",
    "year": 1737,
@@ -1204,7 +1338,7 @@
    "scan": 276,
    "type": "Z",
    "year": 1737,
-   "months": "XI",
+   "months": "XI–XII",
    "by": "pe-pan"
   },
   {
@@ -1246,7 +1380,7 @@
    "scan": 282,
    "type": "Z",
    "year": 1742,
-   "months": "V",
+   "months": "III–V",
    "by": "pe-pan"
   },
   {
@@ -1372,7 +1506,7 @@
    "scan": 296,
    "type": "Z",
    "year": 1751,
-   "months": "IX",
+   "months": "IX–X",
    "by": "pe-pan"
   },
   {
@@ -1397,10 +1531,17 @@
    "by": "pe-pan"
   },
   {
+   "scan": 300,
+   "type": "Z",
+   "year": 1756,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
    "scan": 301,
    "type": "Z",
    "year": 1757,
-   "months": "II",
+   "months": "II–XII",
    "by": "pe-pan"
   },
   {
@@ -1416,6 +1557,13 @@
    "year": 1759,
    "months": "II",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 304,
+   "type": "Z",
+   "year": 1760,
+   "months": "I",
+   "by": "pe-pan"
   },
   {
    "scan": 306,
@@ -1435,7 +1583,7 @@
    "scan": 308,
    "type": "Z",
    "year": 1762,
-   "months": "XI",
+   "year_to": 1763,
    "by": "pe-pan"
   },
   {
@@ -1450,6 +1598,13 @@
    "type": "Z",
    "year": 1763,
    "year_to": 1764,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 311,
+   "type": "Z",
+   "year": 1765,
+   "year_to": 1766,
    "by": "pe-pan"
   },
   {
@@ -1485,6 +1640,13 @@
    "type": "Z",
    "year": 1770,
    "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 317,
+   "type": "Z",
+   "year": 1770,
+   "months": "VI–IX",
    "by": "pe-pan"
   }
  ],
