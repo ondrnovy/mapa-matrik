@@ -27,6 +27,15 @@
  "scan_url": "https://ebadatelna.soapraha.cz/d/10720/{scan}",
  "points": [
   {
+   "scan": 42,
+   "type": "O",
+   "year": 1846,
+   "months": "XI",
+   "page": "78",
+   "note": "levá strana; jeden zápis na stranu",
+   "by": "romanschulz"
+  },
+  {
    "scan": 44,
    "type": "O",
    "year": 1847,
@@ -47,6 +56,10 @@
   {
    "by": "romanschulz",
    "date": "2026-12-30"
+  },
+  {
+   "by": "romanschulz",
+   "date": "2026-12-31"
   }
  ]
 }

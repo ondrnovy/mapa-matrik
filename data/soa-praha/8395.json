@@ -13,6 +13,15 @@
  "scan_url": "https://ebadatelna.soapraha.cz/d/8395/{scan}",
  "points": [
   {
+   "scan": 40,
+   "type": "Z",
+   "year": 1837,
+   "months": "I–III",
+   "page": "fol. 74–75",
+   "note": "číslo fol. na každé straně; zde str. = 2 × sním. − 6 (L)",
+   "by": "romanschulz"
+  },
+  {
    "scan": 89,
    "type": "Z",
    "year": 1851,
@@ -33,6 +42,10 @@
   {
    "by": "romanschulz",
    "date": "2026-12-29"
+  },
+  {
+   "by": "romanschulz",
+   "date": "2026-12-31"
   }
  ]
 }

@@ -59,6 +59,56 @@
  "scans": 405,
  "points": [
   {
+   "scan": 6,
+   "type": "O",
+   "year": 1746,
+   "months": "II–VI",
+   "note": "pravá strana",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1748,
+   "months": "I",
+   "note": "pravá strana",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1748,
+   "months": "IX–X",
+   "note": "levá strana nahoře",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1750,
+   "months": "X–XI",
+   "note": "pravá strana",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1752,
+   "year_to": 1753,
+   "months": "XII–I",
+   "note": "pravá strana",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1753,
+   "year_to": 1754,
+   "months": "XII–I",
+   "note": "levá strana",
+   "by": "romanschulz"
+  },
+  {
    "scan": 129,
    "type": "O",
    "year": 1766,
@@ -182,6 +232,14 @@
    "year": 1767,
    "months": "VIII",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 392,
+   "type": "Z",
+   "year": 1772,
+   "months": "VIII",
+   "note": "pravá strana 20.–25. 8. 1772, tabulka s Num. Domus a věkem",
+   "by": "romanschulz"
   }
  ],
  "sources": [

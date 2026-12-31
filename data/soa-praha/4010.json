@@ -11,6 +11,15 @@
  },
  "points": [
   {
+   "scan": 14,
+   "type": "N",
+   "year": 1779,
+   "months": "X",
+   "page": "12",
+   "note": "jedna strana na snímek, tabulka; nadpis In Octob. 1779",
+   "by": "romanschulz"
+  },
+  {
    "scan": 160,
    "type": "N",
    "year": 1797,
@@ -32,15 +41,22 @@
    "scan": 183,
    "type": "N",
    "year": 1790,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 183,
+   "type": "N",
+   "year": 1790,
    "year_to": 1792,
    "page": "str. 229",
    "place": "Hlohov",
    "by": "bchts"
   },
   {
-   "scan": 183,
+   "scan": 185,
    "type": "N",
-   "year": 1790,
+   "year": 1795,
+   "months": "III",
    "by": "matriky-index"
   },
   {
@@ -51,13 +67,6 @@
    "page": "str. 231",
    "place": "Hlohov",
    "by": "bchts"
-  },
-  {
-   "scan": 185,
-   "type": "N",
-   "year": 1795,
-   "months": "III",
-   "by": "matriky-index"
   },
   {
    "scan": 231,
@@ -77,6 +86,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-28"
+  },
+  {
+   "by": "romanschulz",
+   "date": "2026-12-31"
   }
  ],
  "scans": 297
