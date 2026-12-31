@@ -13,11 +13,18 @@
   "Kateřinice": 64483
  },
  "records": {
-  "O": "1785–1863"
+  "O": "1785–1875"
  },
  "scans": 46,
  "language": "němčina, čeština",
  "points": [
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1785,
+   "year_to": 1875,
+   "by": "pe-pan"
+  },
   {
    "scan": 44,
    "type": "iO",
@@ -29,6 +36,10 @@
  "sources": [
   {
    "by": "bergermarcel",
+   "date": "2026-12-31"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-31"
   }
  ]
