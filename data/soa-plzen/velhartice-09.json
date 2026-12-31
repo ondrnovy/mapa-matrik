@@ -19,6 +19,13 @@
    "by": "xrojar-byte"
   },
   {
+   "scan": 54,
+   "type": "N",
+   "year": 1770,
+   "months": "III",
+   "by": "xrojar-byte"
+  },
+  {
    "scan": 58,
    "type": "N",
    "year": 1770,
@@ -31,6 +38,13 @@
    "year": 1774,
    "months": "I–II",
    "by": "matriky-index"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1776,
+   "months": "II–IV",
+   "by": "xrojar-byte"
   },
   {
    "scan": 98,
@@ -72,6 +86,13 @@
    "year": 1776,
    "months": "XI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 231,
+   "type": "Z",
+   "year": 1776,
+   "months": "X–XI",
+   "by": "xrojar-byte"
   }
  ],
  "sources": [
@@ -86,6 +107,10 @@
   {
    "by": "xrojar-byte",
    "date": "2026-12-28"
+  },
+  {
+   "by": "xrojar-byte",
+   "date": "2026-12-31"
   }
  ]
 }
