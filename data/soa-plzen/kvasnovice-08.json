@@ -7,9 +7,142 @@
  "signature": "Kvášňovice 08",
  "parish": "Kvášňovice",
  "records": {
-  "Z": "1822–1829"
+  "Z": "1815–1835"
  },
  "points": [
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1815,
+   "year_to": 1816,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1816,
+   "year_to": 1817,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1817,
+   "year_to": 1818,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1818,
+   "year_to": 1819,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1819,
+   "year_to": 1820,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1820,
+   "year_to": 1821,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1822,
+   "months": "I–VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1822,
+   "year_to": 1823,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1824,
+   "months": "I–VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1824,
+   "year_to": 1825,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1825,
+   "year_to": 1826,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1826,
+   "year_to": 1827,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1827,
+   "year_to": 1828,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1828,
+   "year_to": 1829,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1829,
+   "year_to": 1830,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1831,
+   "year_to": 1832,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1832,
+   "year_to": 1834,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1821,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1823,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
   {
    "scan": 90,
    "type": "Z",
@@ -20,17 +153,66 @@
    "by": "jindraj"
   },
   {
+   "scan": 91,
+   "type": "Z",
+   "year": 1818,
+   "year_to": 1821,
+   "by": "pe-pan"
+  },
+  {
    "scan": 92,
    "type": "Z",
    "year": 1822,
-   "months": "IV",
+   "year_to": 1823,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1823,
+   "year_to": 1825,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1825,
+   "year_to": 1828,
    "by": "pe-pan"
   },
   {
    "scan": 95,
    "type": "Z",
-   "year": 1829,
-   "months": "XII",
+   "year": 1828,
+   "year_to": 1831,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1832,
+   "year_to": 1834,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1834,
+   "year_to": 1835,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1834,
+   "year_to": 1835,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1835,
+   "months": "X–XI",
    "by": "pe-pan"
   }
  ],

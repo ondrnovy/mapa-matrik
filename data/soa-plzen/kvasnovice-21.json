@@ -7,7 +7,7 @@
  "signature": "Kvášňovice 21",
  "parish": "Kvášňovice",
  "records": {
-  "Z": "1883"
+  "Z": "1883–1887"
  },
  "points": [
   {
@@ -15,6 +15,20 @@
    "type": "Z",
    "year": 1883,
    "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1887,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1887,
+   "months": "V",
    "by": "pe-pan"
   }
  ],

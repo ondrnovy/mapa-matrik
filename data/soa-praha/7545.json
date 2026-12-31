@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7545",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7545",
+ "signature": "Lány 10",
+ "parish": "Lány",
+ "records": {
+  "Z": "1787–1825"
+ },
+ "points": [
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1798,
+   "months": "X–XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1806,
+   "year_to": 1807,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1807,
+   "year_to": 1809,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1814,
+   "year_to": 1815,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-31"
+  }
+ ]
+}
