@@ -7,7 +7,8 @@
  "signature": "1086",
  "parish": "Damníkov",
  "records": {
-  "O": "1784–1843"
+  "O": "1784–1843",
+  "Z": "1784–1801"
  },
  "points": [
   {
@@ -16,6 +17,181 @@
    "year": 1787,
    "months": "XI",
    "by": "pe-pan"
+  },
+  {
+   "scan": 217,
+   "type": "Z",
+   "year": 1784,
+   "months": "VI–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 218,
+   "type": "Z",
+   "year": 1785,
+   "months": "I–V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 219,
+   "type": "Z",
+   "year": 1785,
+   "year_to": 1786,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 220,
+   "type": "Z",
+   "year": 1786,
+   "year_to": 1787,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 221,
+   "type": "Z",
+   "year": 1787,
+   "months": "II–V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 222,
+   "type": "Z",
+   "year": 1787,
+   "months": "V–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 223,
+   "type": "Z",
+   "year": 1788,
+   "months": "I–V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 224,
+   "type": "Z",
+   "year": 1788,
+   "months": "V–X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 225,
+   "type": "Z",
+   "year": 1789,
+   "months": "I–VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 226,
+   "type": "Z",
+   "year": 1789,
+   "year_to": 1790,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 227,
+   "type": "Z",
+   "year": 1790,
+   "months": "V–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 228,
+   "type": "Z",
+   "year": 1791,
+   "months": "I–III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 229,
+   "type": "Z",
+   "year": 1791,
+   "year_to": 1792,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 230,
+   "type": "Z",
+   "year": 1792,
+   "year_to": 1793,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 231,
+   "type": "Z",
+   "year": 1793,
+   "months": "II–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 232,
+   "type": "Z",
+   "year": 1793,
+   "year_to": 1794,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 233,
+   "type": "Z",
+   "year": 1794,
+   "months": "VI–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 234,
+   "type": "Z",
+   "year": 1795,
+   "months": "I–V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 235,
+   "type": "Z",
+   "year": 1795,
+   "year_to": 1796,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 236,
+   "type": "Z",
+   "year": 1796,
+   "months": "V–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 237,
+   "type": "Z",
+   "year": 1797,
+   "months": "I–VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 238,
+   "type": "Z",
+   "year": 1797,
+   "months": "VII–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 239,
+   "type": "Z",
+   "year": 1797,
+   "year_to": 1799,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 240,
+   "type": "Z",
+   "year": 1799,
+   "year_to": 1800,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 241,
+   "type": "Z",
+   "year": 1800,
+   "year_to": 1801,
+   "by": "matriky-index"
   }
  ],
  "sources": [
