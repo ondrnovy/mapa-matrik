@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal_id": "10720",
+ "signature": "Třebonín 07",
+ "parish": "Třebonín",
+ "records": {
+  "O": "1784–1878"
+ },
+ "places": [
+  "Hološiny",
+  "Hraběšín",
+  "Lomec",
+  "Lomeček",
+  "Nová Lhota"
+ ],
+ "place_codes": {
+  "Hološiny": 120197,
+  "Hraběšín": 46426,
+  "Lomec": 174254,
+  "Lomeček": 174262
+ },
+ "scans": 199,
+ "district": "Kutná Hora",
+ "portal": "ebadatelna",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10720",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/10720/{scan}",
+ "points": [
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1847,
+   "page": "82–83",
+   "place": "Hraběšín",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1870,
+   "page": "149–150",
+   "place": "Hraběšín",
+   "by": "romanschulz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "romanschulz",
+   "date": "2026-12-30"
+  }
+ ]
+}

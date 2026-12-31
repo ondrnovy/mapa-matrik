@@ -1,0 +1,98 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal_id": "7247",
+ "signature": "Krchleby 03",
+ "parish": "Krchleby",
+ "records": {
+  "N": "1773–1819"
+ },
+ "scans": 339,
+ "order": "by_village",
+ "district": "Kutná Hora",
+ "places": [
+  "Čejkovice",
+  "Chlum",
+  "Damírov",
+  "Dobrovítov",
+  "Klucké Chvalovice",
+  "Kluky",
+  "Krchlebská Lhota",
+  "Krchleby",
+  "Močovice",
+  "Opatovice",
+  "Šebestěnice",
+  "Zbýšov"
+ ],
+ "place_codes": {
+  "Čejkovice": 192015,
+  "Chlum": 192058,
+  "Damírov": 192023,
+  "Dobrovítov": 192040,
+  "Klucké Chvalovice": 192066,
+  "Kluky": 66681,
+  "Krchlebská Lhota": 192074,
+  "Krchleby": 74446,
+  "Močovice": 74454,
+  "Opatovice": 192082,
+  "Šebestěnice": 162159,
+  "Zbýšov": 192091
+ },
+ "portal": "ebadatelna",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7247",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/7247/{scan}",
+ "points": [
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1784,
+   "place": "Klucké Chvalovice",
+   "note": "levá: konec oddílu Chlum (fol. XLVIII, prázdná); pravá: titulní list oddílu Klucké Chvalovice od 1. 1. 1784 (78 stran)",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1809,
+   "months": "II–VIII",
+   "page": "52–53",
+   "place": "Klucké Chvalovice",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1809,
+   "year_to": 1810,
+   "page": "54–55",
+   "place": "Klucké Chvalovice",
+   "note": "IX/1809 – X/1810",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1810,
+   "year_to": 1811,
+   "page": "56–57",
+   "place": "Klucké Chvalovice",
+   "note": "od XI/1810",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1794,
+   "year_to": 1796,
+   "page": "fol. XVI–XVII",
+   "place": "Damírov",
+   "by": "romanschulz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "romanschulz",
+   "date": "2026-12-30"
+  }
+ ]
+}

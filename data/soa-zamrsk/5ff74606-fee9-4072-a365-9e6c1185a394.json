@@ -78,12 +78,31 @@
    "type": "N",
    "year": 1765,
    "by": "bchts"
+  },
+  {
+   "scan": 380,
+   "type": "N",
+   "year": 1781,
+   "months": "X–XI",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 381,
+   "type": "N",
+   "year": 1781,
+   "months": "XII",
+   "note": "levá strana nadpis In Mense Decembri 1781",
+   "by": "romanschulz"
   }
  ],
  "sources": [
   {
    "by": "RadekSourek",
    "date": "2026-12-26"
+  },
+  {
+   "by": "romanschulz",
+   "date": "2026-12-30"
   }
  ]
 }

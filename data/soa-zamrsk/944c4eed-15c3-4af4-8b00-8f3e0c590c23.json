@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "944c4eed-15c3-4af4-8b00-8f3e0c590c23",
+ "signature": "2489",
+ "parish": "Číhošť",
+ "records": {
+  "O": "1786–1811"
+ },
+ "places": [
+  "Číhošť",
+  "Tunochody",
+  "Kynice",
+  "Hroznětín",
+  "Zdeslavice",
+  "Nezdín",
+  "Horní Prosíčka",
+  "Dolní Prosíčka",
+  "Vlkanov"
+ ],
+ "place_codes": {
+  "Číhošť": 23663,
+  "Tunochody": 23698,
+  "Kynice": 78573,
+  "Hroznětín": 23680,
+  "Zdeslavice": 23701,
+  "Nezdín": 133451,
+  "Horní Prosíčka": 133442,
+  "Dolní Prosíčka": 133434,
+  "Vlkanov": 183997
+ },
+ "scans": 53,
+ "order": "by_village",
+ "district": "Havlíčkův Brod",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/944c4eed-15c3-4af4-8b00-8f3e0c590c23",
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1798,
+   "months": "X–XI",
+   "page": "5",
+   "place": "Číhošť",
+   "by": "romanschulz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "romanschulz",
+   "date": "2026-12-30"
+  }
+ ]
+}

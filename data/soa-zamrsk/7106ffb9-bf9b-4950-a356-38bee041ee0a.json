@@ -19,6 +19,14 @@
  "scans": 217,
  "points": [
   {
+   "scan": 10,
+   "type": "iN",
+   "year": 1749,
+   "letters": "B",
+   "note": "levá strana (část), od 1743 bez rodičů a obce",
+   "by": "romanschulz"
+  },
+  {
    "scan": 11,
    "type": "iN",
    "year": 1760,
@@ -33,6 +41,14 @@
    "year_to": 1782,
    "letters": "B",
    "by": "mikerCZ"
+  },
+  {
+   "scan": 12,
+   "type": "iN",
+   "year": 1771,
+   "year_to": 1782,
+   "letters": "B",
+   "by": "romanschulz"
   },
   {
    "scan": 13,
@@ -370,6 +386,10 @@
   {
    "by": "romanschulz",
    "date": "2026-12-29"
+  },
+  {
+   "by": "romanschulz",
+   "date": "2026-12-30"
   }
  ]
 }

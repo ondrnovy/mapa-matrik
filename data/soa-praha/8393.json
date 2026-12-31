@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal_id": "8393",
+ "signature": "Opatovice-ev 07",
+ "parish": "Opatovice-ev",
+ "records": {
+  "O": "1843–1858"
+ },
+ "scans": 48,
+ "district": "Kutná Hora",
+ "portal": "ebadatelna",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8393",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/8393/{scan}",
+ "points": [
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1847,
+   "months": "IX–XI",
+   "page": "fol. 13",
+   "by": "romanschulz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "romanschulz",
+   "date": "2026-12-30"
+  }
+ ]
+}

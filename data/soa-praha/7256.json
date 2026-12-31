@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal_id": "7256",
+ "signature": "Krchleby 12",
+ "parish": "Krchleby",
+ "records": {
+  "iN": "1784–1826",
+  "iO": "1746–1840",
+  "iZ": "1784–1837"
+ },
+ "district": "Kutná Hora",
+ "portal": "ebadatelna",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7256",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/7256/{scan}",
+ "points": [
+  {
+   "scan": 20,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1825,
+   "letters": "M–N",
+   "note": "levá M, pravá N; 1784–1800 s vsí a římským foliem, 1801–1825 jen Krchleby",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 21,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1825,
+   "letters": "N–P",
+   "note": "levá N (pokračování) a O, pravá P",
+   "by": "romanschulz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "romanschulz",
+   "date": "2026-12-30"
+  }
+ ]
+}

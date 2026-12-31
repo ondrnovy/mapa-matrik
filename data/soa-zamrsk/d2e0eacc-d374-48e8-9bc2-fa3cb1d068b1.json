@@ -35,6 +35,75 @@
  "order": "by_village",
  "points": [
   {
+   "scan": 5,
+   "type": "Z",
+   "year": 1788,
+   "year_to": 1790,
+   "page": "2",
+   "place": "Číhošť",
+   "note": "VI/1788 – VIII/1790",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1790,
+   "year_to": 1791,
+   "place": "Číhošť",
+   "note": "IX/1790 – III/1791",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1791,
+   "year_to": 1792,
+   "place": "Číhošť",
+   "note": "III/1791 – VII/1792",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1794,
+   "months": "VI–VIII",
+   "place": "Číhošť",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1794,
+   "months": "X–XII",
+   "place": "Číhošť",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1794,
+   "year_to": 1795,
+   "place": "Číhošť",
+   "note": "XII/1794 – III/1795",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1795,
+   "months": "III–XI",
+   "place": "Číhošť",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1796,
+   "months": "I–VII",
+   "place": "Číhošť",
+   "by": "romanschulz"
+  },
+  {
    "scan": 51,
    "type": "Z",
    "year": 1794,
@@ -47,6 +116,10 @@
   {
    "by": "RadekSourek",
    "date": "2026-12-26"
+  },
+  {
+   "by": "romanschulz",
+   "date": "2026-12-30"
   }
  ]
 }

@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal_id": "10737",
+ "signature": "Třebonín 14",
+ "parish": "Třebonín",
+ "records": {
+  "iO": "1816–1856",
+  "iZ": "1816–1856"
+ },
+ "district": "Kutná Hora",
+ "portal": "ebadatelna",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10737",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/10737/{scan}",
+ "points": [
+  {
+   "scan": 12,
+   "type": "iO",
+   "year": 1847,
+   "year_to": 1848,
+   "letters": "H",
+   "note": "levá strana, konec písmene; pravá prázdná",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 16,
+   "type": "iO",
+   "year": 1816,
+   "year_to": 1854,
+   "letters": "L",
+   "note": "pravá strana; levá prázdná",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 20,
+   "type": "iO",
+   "year": 1817,
+   "year_to": 1854,
+   "letters": "O",
+   "note": "pravá strana, začátek písmene; levá prázdná",
+   "by": "romanschulz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "romanschulz",
+   "date": "2026-12-30"
+  }
+ ]
+}

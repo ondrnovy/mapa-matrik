@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "8bb90374-9fce-43be-85d3-c0609e239f35",
+ "signature": "2495",
+ "parish": "Číhošť",
+ "records": {
+  "iO": "1786–1857"
+ },
+ "scans": 28,
+ "district": "Havlíčkův Brod",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/8bb90374-9fce-43be-85d3-c0609e239f35",
+ "points": [
+  {
+   "scan": 25,
+   "type": "iO",
+   "year": 1786,
+   "year_to": 1821,
+   "letters": "W",
+   "note": "pravá strana, začátek písmene",
+   "by": "romanschulz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "romanschulz",
+   "date": "2026-12-30"
+  }
+ ]
+}

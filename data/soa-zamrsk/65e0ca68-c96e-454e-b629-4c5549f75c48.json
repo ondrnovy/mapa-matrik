@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "65e0ca68-c96e-454e-b629-4c5549f75c48",
+ "signature": "2380",
+ "parish": "Lipnice nad Sázavou",
+ "records": {
+  "iN": "1694–1743"
+ },
+ "scans": 79,
+ "district": "Havlíčkův Brod",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/65e0ca68-c96e-454e-b629-4c5549f75c48",
+ "points": [
+  {
+   "scan": 4,
+   "type": "iN",
+   "year": 1694,
+   "year_to": 1740,
+   "letters": "A–B",
+   "note": "levá konec A 1739–1740, pravá B od 1694",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 5,
+   "type": "iN",
+   "year": 1704,
+   "year_to": 1725,
+   "letters": "B",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 6,
+   "type": "iN",
+   "year": 1725,
+   "year_to": 1743,
+   "letters": "B",
+   "note": "konec písmene na pravé straně",
+   "by": "romanschulz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "romanschulz",
+   "date": "2026-12-30"
+  }
+ ]
+}
