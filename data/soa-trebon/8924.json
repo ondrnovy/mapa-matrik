@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8924",
+ "url": "https://digi.ceskearchivy.cz/8924",
+ "signature": "Žirovnice 1 1685-1744",
+ "parish": "Žirovnice 1",
+ "records": {
+  "N": "1685–1744",
+  "O": "1685–1744"
+ },
+ "points": [
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1739,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1738,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1741,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 240,
+   "type": "O",
+   "year": 1731,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-31"
+  }
+ ]
+}

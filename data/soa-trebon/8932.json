@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8932",
+ "url": "https://digi.ceskearchivy.cz/8932",
+ "signature": "Žirovnice 9 1745-1790",
+ "parish": "Žirovnice 9",
+ "records": {
+  "O": "1745–1790"
+ },
+ "points": [
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1766,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1769,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1775,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-31"
+  }
+ ]
+}

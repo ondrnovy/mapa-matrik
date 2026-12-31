@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5141",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5141",
+ "signature": "Dolní Jirčany 03, N 1735–1788, O a Z 1736–1788",
+ "parish": "Dolní Jirčany",
+ "records": {
+  "N": "1735–1788",
+  "O": "1735–1788"
+ },
+ "points": [
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1759,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 184,
+   "type": "O",
+   "year": 1752,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-31"
+  }
+ ]
+}

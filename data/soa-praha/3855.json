@@ -7,7 +7,7 @@
  "signature": "Benešov 15",
  "parish": "Benešov",
  "records": {
-  "O": "1739–1753",
+  "O": "1739–1757",
   "Z": "1745"
  },
  "points": [
@@ -48,10 +48,24 @@
    "by": "schranka"
   },
   {
+   "scan": 310,
+   "type": "O",
+   "year": 1749,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
    "scan": 352,
    "type": "O",
    "year": 1753,
    "by": "schranka"
+  },
+  {
+   "scan": 380,
+   "type": "O",
+   "year": 1757,
+   "months": "XI",
+   "by": "pe-pan"
   }
  ],
  "sources": [
@@ -62,6 +76,10 @@
   {
    "by": "schranka",
    "date": "2026-12-24"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-31"
   }
  ]
 }

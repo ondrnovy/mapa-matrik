@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7203",
+ "url": "https://digi.ceskearchivy.cz/7203",
+ "signature": "Skočice 14 1784-1862",
+ "parish": "Skočice 14",
+ "records": {
+  "N": "1784–1862"
+ },
+ "points": [
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1815,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-31"
+  }
+ ]
+}

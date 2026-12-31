@@ -9,7 +9,7 @@
  "records": {
   "N": "1728–1751",
   "Z": "1728–1751",
-  "O": "1742–1743"
+  "O": "1735–1747"
  },
  "points": [
   {
@@ -90,11 +90,39 @@
    "by": "matriky-index"
   },
   {
+   "scan": 191,
+   "type": "N",
+   "year": 1748,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 215,
+   "type": "N",
+   "year": 1750,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
    "scan": 232,
    "type": "N",
    "year": 1751,
    "months": "III",
    "by": "matriky-index"
+  },
+  {
+   "scan": 267,
+   "type": "O",
+   "year": 1735,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 277,
+   "type": "O",
+   "year": 1738,
+   "months": "XI",
+   "by": "pe-pan"
   },
   {
    "scan": 283,
@@ -109,6 +137,13 @@
    "year": 1743,
    "months": "XI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 297,
+   "type": "O",
+   "year": 1747,
+   "months": "XI",
+   "by": "pe-pan"
   },
   {
    "scan": 321,

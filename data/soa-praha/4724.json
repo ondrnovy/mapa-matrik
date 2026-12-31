@@ -8,14 +8,28 @@
  "parish": "Čelákovice",
  "records": {
   "O": "1756–1784",
-  "N": "1757"
+  "N": "1756–1757"
  },
  "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1756,
+   "months": "II",
+   "by": "pe-pan"
+  },
   {
    "scan": 6,
    "type": "N",
    "year": 1757,
    "by": "schranka"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1757,
+   "months": "VII",
+   "by": "pe-pan"
   },
   {
    "scan": 56,

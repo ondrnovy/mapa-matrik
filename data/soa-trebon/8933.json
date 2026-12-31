@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8933",
+ "url": "https://digi.ceskearchivy.cz/8933",
+ "signature": "Žirovnice 10 1784-1813",
+ "parish": "Žirovnice 10",
+ "records": {
+  "O": "1784–1813"
+ },
+ "points": [
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1803,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-31"
+  }
+ ]
+}

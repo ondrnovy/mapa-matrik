@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8926",
+ "url": "https://digi.ceskearchivy.cz/8926",
+ "signature": "Žirovnice 3 1784-1813",
+ "parish": "Žirovnice 3",
+ "records": {
+  "N": "1784–1813"
+ },
+ "points": [
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1804,
+   "months": "VII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-31"
+  }
+ ]
+}

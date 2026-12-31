@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4534",
+ "url": "https://digi.ceskearchivy.cz/4534",
+ "signature": "Jistebnice 37 1790-1829",
+ "parish": "Jistebnice 37",
+ "records": {
+  "N": "1790–1829"
+ },
+ "points": [
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1803,
+   "months": "VIII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-31"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2023",
+ "url": "https://digi.ceskearchivy.cz/2023",
+ "signature": "Bavorov 9 1731-1785",
+ "parish": "Bavorov 9",
+ "records": {
+  "O": "1731–1785"
+ },
+ "points": [
+  {
+   "scan": 143,
+   "type": "O",
+   "year": 1761,
+   "months": "X",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-31"
+  }
+ ]
+}

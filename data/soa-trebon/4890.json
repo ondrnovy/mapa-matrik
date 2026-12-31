@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4890",
+ "url": "https://digi.ceskearchivy.cz/4890",
+ "signature": "Košetice 4 1738-1767",
+ "parish": "Košetice 4",
+ "records": {
+  "N": "1738–1767"
+ },
+ "points": [
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1758,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1760,
+   "months": "VII",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-31"
+  }
+ ]
+}

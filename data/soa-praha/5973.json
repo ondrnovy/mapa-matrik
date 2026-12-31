@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5973",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5973",
+ "signature": "Chotusice 03, N 1784–1810",
+ "parish": "Chotusice",
+ "records": {
+  "N": "1784–1810"
+ },
+ "points": [
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1803,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 194,
+   "type": "N",
+   "year": 1785,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 203,
+   "type": "N",
+   "year": 1792,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 211,
+   "type": "N",
+   "year": 1798,
+   "months": "II",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-31"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "f68fb0f4-04d4-4d7b-bb0f-d9d2f7faa488",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/f68fb0f4-04d4-4d7b-bb0f-d9d2f7faa488",
+ "signature": "56-8332",
+ "parish": "Chodovice",
+ "records": {
+  "O": "1787–1894"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1862,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1869,
+   "months": "I",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-31"
+  }
+ ]
+}

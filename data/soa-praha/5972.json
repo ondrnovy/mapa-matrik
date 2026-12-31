@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5972",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5972",
+ "signature": "Chotusice 02, N 1750–1783",
+ "parish": "Chotusice",
+ "records": {
+  "N": "1750–1783"
+ },
+ "points": [
+  {
+   "scan": 223,
+   "type": "N",
+   "year": 1783,
+   "months": "I",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-31"
+  }
+ ]
+}

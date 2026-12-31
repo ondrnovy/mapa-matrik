@@ -7,10 +7,17 @@
  "signature": "Votice 05 – N/O/Z 1771–1787 (Vrchotovy Janovice s Radotínem; N chronologicky",
  "parish": "Votice 05 – N/O/Z 1771–1787 (Vrchotovy Janovice s Radotínem; N chronologicky",
  "records": {
-  "N": "1773",
+  "N": "1773–1784",
   "O": "1772"
  },
  "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1773,
+   "months": "III",
+   "by": "pe-pan"
+  },
   {
    "scan": 12,
    "type": "N",
@@ -18,16 +25,34 @@
    "by": "schranka"
   },
   {
+   "scan": 41,
+   "type": "N",
+   "year": 1784,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
    "scan": 52,
    "type": "O",
    "year": 1772,
    "by": "schranka"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1772,
+   "months": "XI",
+   "by": "pe-pan"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-21"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-31"
   }
  ]
 }

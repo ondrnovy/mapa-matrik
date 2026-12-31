@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4521",
+ "url": "https://digi.ceskearchivy.cz/4521",
+ "signature": "Jistebnice 24 1784-1799",
+ "parish": "Jistebnice 24",
+ "records": {
+  "Z": "1784–1799"
+ },
+ "points": [
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1795,
+   "months": "IV",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-31"
+  }
+ ]
+}

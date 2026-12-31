@@ -8,7 +8,8 @@
  "parish": "Teplice nad Metují",
  "records": {
   "N": "1785–1812",
-  "O": "1785–1812"
+  "O": "1785–1812",
+  "Z": "1811"
  },
  "points": [
   {
@@ -17,6 +18,13 @@
    "year": 1785,
    "months": "VI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1811,
+   "months": "VIII",
+   "by": "pe-pan"
   },
   {
    "scan": 186,

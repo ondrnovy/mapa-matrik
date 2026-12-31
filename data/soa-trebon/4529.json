@@ -12,12 +12,26 @@
  },
  "points": [
   {
+   "scan": 63,
+   "type": "Z",
+   "year": 1761,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
    "scan": 103,
    "type": "Z",
    "year": 1771,
    "months": "I–III",
    "page": "fol. 49",
    "by": "gadamcz"
+  },
+  {
+   "scan": 114,
+   "type": "O",
+   "year": 1763,
+   "months": "XI",
+   "by": "pe-pan"
   },
   {
    "scan": 135,
@@ -32,6 +46,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-31"
   }
  ]
 }

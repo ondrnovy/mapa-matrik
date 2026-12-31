@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4514",
+ "url": "https://digi.ceskearchivy.cz/4514",
+ "signature": "Jistebnice 17 1711-1759",
+ "parish": "Jistebnice 17",
+ "records": {
+  "O": "1711–1759"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1712,
+   "months": "X",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-31"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13068",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13068",
+ "signature": "Prčice 13, Z 1790–1831",
+ "parish": "Prčice",
+ "records": {
+  "Z": "1790–1831"
+ },
+ "points": [
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1796,
+   "months": "I",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-31"
+  }
+ ]
+}

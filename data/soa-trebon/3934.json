@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3934",
+ "url": "https://digi.ceskearchivy.cz/3934",
+ "signature": "Humpolec 4 1806-1828",
+ "parish": "Humpolec 4",
+ "records": {
+  "N": "1806–1828"
+ },
+ "points": [
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1822,
+   "months": "XI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-31"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8299",
+ "url": "https://digi.ceskearchivy.cz/8299",
+ "signature": "Vimperk 18 1821-1844",
+ "parish": "Vimperk 18",
+ "records": {
+  "O": "1821–1844"
+ },
+ "points": [
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1828,
+   "months": "VI",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-31"
+  }
+ ]
+}

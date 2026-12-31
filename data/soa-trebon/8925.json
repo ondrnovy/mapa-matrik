@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8925",
+ "url": "https://digi.ceskearchivy.cz/8925",
+ "signature": "Žirovnice 2 1745-1790",
+ "parish": "Žirovnice 2",
+ "records": {
+  "N": "1745–1790"
+ },
+ "points": [
+  {
+   "scan": 230,
+   "type": "N",
+   "year": 1752,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 261,
+   "type": "N",
+   "year": 1745,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 281,
+   "type": "N",
+   "year": 1771,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 290,
+   "type": "N",
+   "year": 1778,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 292,
+   "type": "N",
+   "year": 1779,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 303,
+   "type": "N",
+   "year": 1749,
+   "months": "III",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-31"
+  }
+ ]
+}

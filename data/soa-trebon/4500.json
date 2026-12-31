@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4500",
+ "url": "https://digi.ceskearchivy.cz/4500",
+ "signature": "Jistebnice 3 1681-1688",
+ "parish": "Jistebnice 3",
+ "records": {
+  "N": "1681–1688"
+ },
+ "points": [
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1684,
+   "months": "II",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-31"
+  }
+ ]
+}

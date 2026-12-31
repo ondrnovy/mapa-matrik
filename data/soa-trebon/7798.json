@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7798",
+ "url": "https://digi.ceskearchivy.cz/7798",
+ "signature": "Ševětín 15 1761-1796",
+ "parish": "Ševětín 15",
+ "records": {
+  "O": "1761–1796"
+ },
+ "points": [
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1792,
+   "months": "II",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-31"
+  }
+ ]
+}
