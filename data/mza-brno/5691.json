@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5691",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5691",
+ "signature": "N, O, Z Konice 1632–1679, kniha 9065",
+ "parish": "N",
+ "records": {
+  "N": "1632–1679",
+  "O": "1632–1679"
+ },
+ "points": [
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1632,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1635,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1649,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1655,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1655,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1679,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 196,
+   "type": "O",
+   "year": 1679,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

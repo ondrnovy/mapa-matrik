@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5692",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5692",
+ "signature": "N, O, Z Konice 1656–1663, kniha 9066",
+ "parish": "N",
+ "records": {
+  "N": "1656–1663",
+  "Z": "1656–1663"
+ },
+ "points": [
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1657,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1659,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1661,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1661,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1662,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}
