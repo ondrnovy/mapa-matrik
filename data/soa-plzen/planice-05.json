@@ -8,7 +8,8 @@
  "parish": "Plánice",
  "records": {
   "N": "1720–1770",
-  "O": "1720–1770"
+  "O": "1720–1770",
+  "Z": "1733–1747"
  },
  "points": [
   {
@@ -625,6 +626,41 @@
    "type": "O",
    "year": 1760,
    "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 368,
+   "type": "Z",
+   "year": 1733,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 372,
+   "type": "Z",
+   "year": 1734,
+   "months": "X–XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 383,
+   "type": "Z",
+   "year": 1738,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 385,
+   "type": "Z",
+   "year": 1739,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 399,
+   "type": "Z",
+   "year": 1747,
+   "months": "X",
    "by": "pe-pan"
   }
  ],

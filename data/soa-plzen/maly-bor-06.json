@@ -107,7 +107,7 @@
    "scan": 61,
    "type": "N",
    "year": 1775,
-   "months": "IV",
+   "months": "III–IV",
    "by": "pe-pan"
   },
   {
@@ -167,17 +167,31 @@
    "by": "matriky-index"
   },
   {
+   "scan": 132,
+   "type": "Z",
+   "year": 1764,
+   "months": "I–II",
+   "by": "pe-pan"
+  },
+  {
    "scan": 133,
    "type": "Z",
    "year": 1764,
-   "months": "VI–VIII",
+   "months": "III–X",
    "by": "pe-pan"
   },
   {
    "scan": 134,
    "type": "Z",
    "year": 1764,
-   "months": "X–XI",
+   "year_to": 1765,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1765,
+   "months": "III–VIII",
    "by": "pe-pan"
   },
   {
@@ -191,49 +205,350 @@
    "scan": 137,
    "type": "Z",
    "year": 1766,
-   "months": "IV",
+   "months": "I–IV",
    "by": "pe-pan"
   },
   {
    "scan": 138,
    "type": "Z",
    "year": 1766,
-   "months": "VII",
-   "by": "matriky-index"
+   "months": "VI–IX",
+   "by": "pe-pan"
   },
   {
    "scan": 139,
    "type": "Z",
    "year": 1766,
+   "months": "X–XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1767,
+   "months": "I–IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 141,
+   "type": "Z",
+   "year": 1767,
+   "months": "V–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 142,
+   "type": "Z",
+   "year": 1767,
+   "year_to": 1768,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 143,
+   "type": "Z",
+   "year": 1768,
+   "months": "III–IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 144,
+   "type": "Z",
+   "year": 1768,
+   "months": "V–IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 145,
+   "type": "Z",
+   "year": 1768,
+   "year_to": 1769,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 146,
+   "type": "Z",
+   "year": 1769,
+   "months": "II–V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1769,
+   "months": "VI–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1769,
    "months": "XI–XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 149,
+   "type": "Z",
+   "year": 1770,
+   "months": "I–II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1770,
+   "months": "III–VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 151,
+   "type": "Z",
+   "year": 1770,
+   "months": "VII–XII",
    "by": "pe-pan"
   },
   {
    "scan": 152,
    "type": "Z",
    "year": 1771,
-   "months": "IV",
+   "months": "I–IV",
    "by": "pe-pan"
   },
   {
    "scan": 153,
    "type": "Z",
    "year": 1771,
-   "months": "IV",
+   "months": "IV–VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 154,
+   "type": "Z",
+   "year": 1771,
+   "months": "VII–VIII",
    "by": "pe-pan"
   },
   {
    "scan": 155,
    "type": "Z",
    "year": 1771,
-   "months": "X",
+   "months": "VIII–X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 156,
+   "type": "Z",
+   "year": 1771,
+   "months": "XI–XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 157,
+   "type": "Z",
+   "year": 1771,
+   "year_to": 1772,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 158,
+   "type": "Z",
+   "year": 1772,
+   "months": "I–II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 159,
+   "type": "Z",
+   "year": 1772,
+   "months": "III–IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1772,
+   "months": "IV–V",
    "by": "pe-pan"
   },
   {
    "scan": 161,
    "type": "Z",
    "year": 1772,
-   "months": "VI",
+   "months": "V–VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 162,
+   "type": "Z",
+   "year": 1772,
+   "year_to": 1773,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 163,
+   "type": "Z",
+   "year": 1774,
+   "year_to": 1776,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 164,
+   "type": "Z",
+   "year": 1776,
+   "year_to": 1777,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 165,
+   "type": "Z",
+   "year": 1772,
+   "year_to": 1773,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 166,
+   "type": "Z",
+   "year": 1774,
+   "year_to": 1776,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 167,
+   "type": "Z",
+   "year": 1777,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 168,
+   "type": "Z",
+   "year": 1772,
+   "year_to": 1774,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 169,
+   "type": "Z",
+   "year": 1775,
+   "year_to": 1777,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1772,
+   "year_to": 1775,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 171,
+   "type": "Z",
+   "year": 1772,
+   "year_to": 1773,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 172,
+   "type": "Z",
+   "year": 1773,
+   "year_to": 1777,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 174,
+   "type": "Z",
+   "year": 1776,
+   "year_to": 1777,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 175,
+   "type": "Z",
+   "year": 1772,
+   "year_to": 1774,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 176,
+   "type": "Z",
+   "year": 1775,
+   "year_to": 1777,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 177,
+   "type": "Z",
+   "year": 1776,
+   "year_to": 1777,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 178,
+   "type": "Z",
+   "year": 1773,
+   "year_to": 1776,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1776,
+   "year_to": 1777,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1772,
+   "year_to": 1774,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 181,
+   "type": "Z",
+   "year": 1775,
+   "year_to": 1777,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 182,
+   "type": "Z",
+   "year": 1772,
+   "year_to": 1773,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 184,
+   "type": "Z",
+   "year": 1772,
+   "months": "VII–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 185,
+   "type": "Z",
+   "year": 1772,
+   "year_to": 1777,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 186,
+   "type": "Z",
+   "year": 1777,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 187,
+   "type": "Z",
+   "year": 1772,
+   "year_to": 1777,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 189,
+   "type": "Z",
+   "year": 1772,
+   "year_to": 1777,
    "by": "pe-pan"
   }
  ],

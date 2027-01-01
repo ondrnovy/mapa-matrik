@@ -7,7 +7,7 @@
  "signature": "Kvášňovice 12",
  "parish": "Kvášňovice",
  "records": {
-  "N": "1839–1852"
+  "N": "1839–1857"
  },
  "points": [
   {
@@ -57,6 +57,13 @@
    "type": "N",
    "year": 1852,
    "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 187,
+   "type": "N",
+   "year": 1857,
+   "months": "II",
    "by": "pe-pan"
   }
  ],

@@ -9,7 +9,7 @@
  "records": {
   "N": "1724–1752",
   "O": "1724–1752",
-  "Z": "1729–1750"
+  "Z": "1724–1750"
  },
  "points": [
   {
@@ -22,8 +22,8 @@
   {
    "scan": 8,
    "type": "N",
-   "year": 1726,
-   "months": "I",
+   "year": 1725,
+   "year_to": 1726,
    "by": "pe-pan"
   },
   {
@@ -38,6 +38,13 @@
    "type": "N",
    "year": 1729,
    "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1730,
+   "months": "IV",
    "by": "pe-pan"
   },
   {
@@ -65,7 +72,7 @@
    "scan": 29,
    "type": "N",
    "year": 1741,
-   "months": "VIII",
+   "months": "VIII–XII",
    "by": "pe-pan"
   },
   {
@@ -132,10 +139,24 @@
    "by": "pe-pan"
   },
   {
+   "scan": 49,
+   "type": "O",
+   "year": 1726,
+   "months": "I–VIII",
+   "by": "pe-pan"
+  },
+  {
    "scan": 50,
    "type": "O",
    "year": 1728,
-   "months": "I–II",
+   "months": "I–IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1729,
+   "months": "II–VI",
    "by": "pe-pan"
   },
   {
@@ -206,6 +227,13 @@
    "type": "O",
    "year": 1752,
    "months": "VIII–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1724,
+   "months": "XII",
    "by": "pe-pan"
   },
   {

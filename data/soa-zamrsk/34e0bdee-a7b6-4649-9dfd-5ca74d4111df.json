@@ -8,7 +8,7 @@
  "parish": "Přepychy",
  "records": {
   "O": "1636–1678",
-  "N": "1669–1677"
+  "N": "1659–1678"
  },
  "points": [
   {
@@ -33,11 +33,18 @@
    "by": "matriky-index"
   },
   {
+   "scan": 73,
+   "type": "N",
+   "year": 1671,
+   "months": "III–VI",
+   "by": "pe-pan"
+  },
+  {
    "scan": 74,
    "type": "N",
    "year": 1671,
-   "months": "XI",
-   "by": "matriky-index"
+   "year_to": 1672,
+   "by": "pe-pan"
   },
   {
    "scan": 78,
@@ -52,6 +59,48 @@
    "year": 1677,
    "months": "IX",
    "by": "matriky-index"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1662,
+   "year_to": 1666,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1666,
+   "year_to": 1668,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1668,
+   "year_to": 1671,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1671,
+   "year_to": 1675,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1675,
+   "year_to": 1678,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1659,
+   "year_to": 1660,
+   "by": "pe-pan"
   }
  ],
  "sources": [

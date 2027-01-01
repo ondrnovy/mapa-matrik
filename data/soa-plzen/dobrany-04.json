@@ -8,7 +8,8 @@
  "parish": "Dobřany",
  "records": {
   "N": "1714–1747",
-  "O": "1714–1747"
+  "O": "1714–1747",
+  "Z": "1724–1739"
  },
  "points": [
   {
@@ -401,6 +402,27 @@
    "type": "N",
    "year": 1729,
    "months": "III–VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1724,
+   "months": "VII–VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1727,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 175,
+   "type": "Z",
+   "year": 1739,
+   "months": "V",
    "by": "pe-pan"
   },
   {

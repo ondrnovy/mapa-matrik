@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "velky-bor-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/velky-bor-12",
+ "signature": "Velký Bor 12",
+ "parish": "Velký Bor",
+ "records": {
+  "Z": "1771–1815"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1771,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1780,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1780,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1788,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1807,
+   "months": "III",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

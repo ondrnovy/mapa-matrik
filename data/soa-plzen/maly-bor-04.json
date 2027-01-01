@@ -9,7 +9,7 @@
  "records": {
   "N": "1727–1745",
   "O": "1727–1745",
-  "Z": "1727–1744"
+  "Z": "1727–1745"
  },
  "points": [
   {
@@ -572,6 +572,13 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 98,
+   "type": "Z",
+   "year": 1737,
+   "year_to": 1739,
+   "by": "pe-pan"
+  },
+  {
    "scan": 99,
    "type": "Z",
    "year": 1739,
@@ -581,7 +588,7 @@
   {
    "scan": 99,
    "type": "Z",
-   "year": 1740,
+   "year": 1739,
    "year_to": 1742,
    "by": "pe-pan"
   },
@@ -589,7 +596,7 @@
    "scan": 100,
    "type": "Z",
    "year": 1742,
-   "months": "IX",
+   "year_to": 1745,
    "by": "pe-pan"
   },
   {
@@ -607,6 +614,13 @@
    "by": "pe-pan"
   },
   {
+   "scan": 102,
+   "type": "Z",
+   "year": 1740,
+   "year_to": 1744,
+   "by": "pe-pan"
+  },
+  {
    "scan": 103,
    "type": "Z",
    "year": 1727,
@@ -616,8 +630,8 @@
   {
    "scan": 104,
    "type": "Z",
-   "year": 1728,
-   "months": "VIII–IX",
+   "year": 1727,
+   "year_to": 1729,
    "by": "pe-pan"
   },
   {
@@ -631,13 +645,13 @@
    "scan": 106,
    "type": "Z",
    "year": 1731,
-   "months": "IV–VI",
+   "year_to": 1732,
    "by": "pe-pan"
   },
   {
    "scan": 107,
    "type": "Z",
-   "year": 1733,
+   "year": 1732,
    "year_to": 1734,
    "by": "pe-pan"
   },
@@ -666,7 +680,7 @@
    "scan": 111,
    "type": "Z",
    "year": 1738,
-   "months": "II–IV",
+   "months": "I–VI",
    "by": "pe-pan"
   },
   {
@@ -715,7 +729,7 @@
    "scan": 118,
    "type": "Z",
    "year": 1743,
-   "months": "IX",
+   "year_to": 1744,
    "by": "pe-pan"
   }
  ],

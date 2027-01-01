@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "planice-08",
+ "url": "https://www.portafontium.eu/register/soap-pn/planice-08",
+ "signature": "Plánice 08",
+ "parish": "Plánice",
+ "records": {
+  "Z": "1749–1768"
+ },
+ "points": [
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1750,
+   "year_to": 1753,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1755,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1757,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 158,
+   "type": "Z",
+   "year": 1758,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 173,
+   "type": "Z",
+   "year": 1761,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 185,
+   "type": "Z",
+   "year": 1763,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 202,
+   "type": "Z",
+   "year": 1765,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 203,
+   "type": "Z",
+   "year": 1765,
+   "months": "X",
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

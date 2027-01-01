@@ -7,14 +7,70 @@
  "signature": "Velký Bor 13",
  "parish": "Velký Bor",
  "records": {
-  "Z": "1816"
+  "Z": "1815–1838"
  },
  "points": [
+  {
+   "scan": 2,
+   "type": "Z",
+   "year": 1815,
+   "months": "III",
+   "by": "pe-pan"
+  },
   {
    "scan": 3,
    "type": "Z",
    "year": 1816,
    "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1823,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1824,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1825,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1827,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1828,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1836,
+   "months": "VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1838,
+   "months": "VIII",
    "by": "pe-pan"
   }
  ],
