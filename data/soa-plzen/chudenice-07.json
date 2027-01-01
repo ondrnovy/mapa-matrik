@@ -85,6 +85,13 @@
    "by": "BorgDogCZ"
   },
   {
+   "scan": 9,
+   "type": "Z",
+   "year": 1697,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 10,
    "type": "Z",
    "year": 1698,
@@ -104,6 +111,13 @@
    "year": 1703,
    "year_to": 1704,
    "by": "BorgDogCZ"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1704,
+   "months": "II",
+   "by": "matriky-index"
   },
   {
    "scan": 13,
@@ -146,6 +160,13 @@
    "year": 1713,
    "year_to": 1716,
    "by": "BorgDogCZ"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1715,
+   "months": "I",
+   "by": "matriky-index"
   },
   {
    "scan": 22,
@@ -792,6 +813,10 @@
  "sources": [
   {
    "by": "BorgDogCZ",
+   "date": "2027-01-01"
+  },
+  {
+   "by": "matriky-index",
    "date": "2027-01-01"
   }
  ]
