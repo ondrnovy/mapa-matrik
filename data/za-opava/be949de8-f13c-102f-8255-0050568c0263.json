@@ -8,7 +8,8 @@
  "parish": "N",
  "records": {
   "N": "1711–1784",
-  "O": "1711–1779"
+  "O": "1711–1779",
+  "Z": "1725–1726"
  },
  "points": [
   {
@@ -16,6 +17,13 @@
    "type": "O",
    "year": 1711,
    "year_to": 1712,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1725,
+   "months": "I–IX",
    "by": "matriky-index"
   },
   {
@@ -86,6 +94,13 @@
    "type": "N",
    "year": 1783,
    "year_to": 1784,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 280,
+   "type": "Z",
+   "year": 1725,
+   "year_to": 1726,
    "by": "matriky-index"
   }
  ],
