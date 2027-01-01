@@ -1,0 +1,196 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be9609b2-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be9609b2-f13c-102f-8255-0050568c0263",
+ "signature": "Ch X 1, inv. č. 6460",
+ "parish": "Senice na Hané",
+ "records": {
+  "N": "1714–1758",
+  "O": "1714–1758",
+  "Z": "1714–1758"
+ },
+ "places": [
+  "Senice na Hané",
+  "Loučany",
+  "Senička"
+ ],
+ "place_codes": {
+  "Senice na Hané": 147451,
+  "Loučany": 86924,
+  "Senička": 147478
+ },
+ "district": "Olomouc",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1724,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 187,
+   "type": "N",
+   "year": 1744,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 188,
+   "type": "N",
+   "year": 1746,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 191,
+   "type": "N",
+   "year": 1748,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 193,
+   "type": "N",
+   "year": 1749,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 196,
+   "type": "N",
+   "year": 1753,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 199,
+   "type": "N",
+   "year": 1755,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 202,
+   "type": "N",
+   "year": 1758,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 206,
+   "type": "O",
+   "year": 1717,
+   "year_to": 1742,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 222,
+   "type": "Z",
+   "year": 1717,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 223,
+   "type": "Z",
+   "year": 1720,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 225,
+   "type": "Z",
+   "year": 1723,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 226,
+   "type": "Z",
+   "year": 1725,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 227,
+   "type": "Z",
+   "year": 1728,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 228,
+   "type": "Z",
+   "year": 1730,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 229,
+   "type": "Z",
+   "year": 1733,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 235,
+   "type": "Z",
+   "year": 1748,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 236,
+   "type": "Z",
+   "year": 1750,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 237,
+   "type": "Z",
+   "year": 1753,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 238,
+   "type": "Z",
+   "year": 1755,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 239,
+   "type": "Z",
+   "year": 1756,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 240,
+   "type": "Z",
+   "year": 1757,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 241,
+   "type": "Z",
+   "year": 1758,
+   "place": "Loučany",
+   "by": "betuliejana"
+  }
+ ],
+ "sources": [
+  {
+   "by": "betuliejana",
+   "date": "2027-01-01"
+  }
+ ]
+}

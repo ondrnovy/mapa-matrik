@@ -1,0 +1,141 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be965bb0-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be965bb0-f13c-102f-8255-0050568c0263",
+ "signature": "Ch I 3",
+ "parish": "Cholina",
+ "records": {
+  "N": "1708–1719"
+ },
+ "places": [
+  "Cholina",
+  "Dubčany",
+  "Bílsko",
+  "Loučka",
+  "Haňovice",
+  "Chudobín",
+  "Sobáčov",
+  "Chořelice",
+  "Rozvadovice"
+ ],
+ "place_codes": {
+  "Cholina": 52353,
+  "Dubčany": 52345,
+  "Bílsko": 4588,
+  "Loučka": 4600,
+  "Haňovice": 37133,
+  "Chudobín": 37150,
+  "Sobáčov": 96865,
+  "Rozvadovice": 174335
+ },
+ "district": "Olomouc",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 26,
+   "type": "N",
+   "place": "Cholina",
+   "note": "začátek oddílu obce",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1710,
+   "place": "Cholina",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1713,
+   "place": "Cholina",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1716,
+   "place": "Cholina",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1718,
+   "place": "Cholina",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1719,
+   "place": "Cholina",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "place": "Dubčany",
+   "note": "začátek oddílu obce",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "place": "Bílsko",
+   "note": "začátek oddílu obce",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "place": "Loučka",
+   "note": "začátek oddílu obce",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "place": "Haňovice",
+   "note": "začátek oddílu obce",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "place": "Chudobín",
+   "note": "začátek oddílu obce",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "place": "Sobáčov",
+   "note": "začátek oddílu obce",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "place": "Chořelice",
+   "note": "začátek oddílu obce",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "place": "Rozvadovice",
+   "note": "začátek oddílu obce",
+   "by": "betuliejana"
+  }
+ ],
+ "sources": [
+  {
+   "by": "betuliejana",
+   "date": "2027-01-01"
+  }
+ ]
+}

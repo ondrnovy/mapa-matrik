@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be960c0a-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be960c0a-f13c-102f-8255-0050568c0263",
+ "signature": "Ch IX 7",
+ "parish": "Náměšť na Hané",
+ "records": {
+  "N": "1838–1888",
+  "iN": "1838–1888"
+ },
+ "places": [
+  "Biskupství"
+ ],
+ "district": "Olomouc",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 30,
+   "type": "N",
+   "page": "54",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "page": "96",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "page": "186",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 128,
+   "type": "iN",
+   "letters": "P",
+   "by": "betuliejana"
+  }
+ ],
+ "sources": [
+  {
+   "by": "betuliejana",
+   "date": "2027-01-01"
+  }
+ ]
+}

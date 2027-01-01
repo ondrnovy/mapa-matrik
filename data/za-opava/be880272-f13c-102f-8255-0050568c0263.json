@@ -1,0 +1,97 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be880272-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be880272-f13c-102f-8255-0050568c0263",
+ "signature": "Vs VII 4, inv. č. 2466",
+ "parish": "Pržno",
+ "records": {
+  "O": "1744–1784"
+ },
+ "places": [
+  "Pržno",
+  "Hošťálková",
+  "Mikulůvka",
+  "Jablůnka",
+  "Kateřinice",
+  "Ratiboř",
+  "Růžďka",
+  "Bystřička"
+ ],
+ "place_codes": {
+  "Pržno": 134066,
+  "Hošťálková": 46051,
+  "Mikulůvka": 94471,
+  "Jablůnka": 56260,
+  "Kateřinice": 64491,
+  "Ratiboř": 139840,
+  "Růžďka": 143731,
+  "Bystřička": 17141
+ },
+ "scans": 78,
+ "district": "Vsetín",
+ "order": "chronological",
+ "notes": [
+  "Hošťálková jen do roku 1768."
+ ],
+ "language": "latina",
+ "points": [
+  {
+   "scan": 1,
+   "type": "O",
+   "year": 1744,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1745,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1746,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1747,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1748,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1749,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1750,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1768,
+   "year_to": 1769,
+   "months": "XI–V",
+   "by": "betuliejana"
+  }
+ ],
+ "sources": [
+  {
+   "by": "betuliejana",
+   "date": "2027-01-01"
+  }
+ ]
+}

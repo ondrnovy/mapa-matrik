@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be9603fe-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be9603fe-f13c-102f-8255-0050568c0263",
+ "signature": "Ch X 9, inv. č. 6468",
+ "parish": "Senice na Hané",
+ "records": {
+  "N": "1798–1849",
+  "O": "1798–1849",
+  "Z": "1798–1849"
+ },
+ "places": [
+  "Loučany"
+ ],
+ "place_codes": {
+  "Loučany": 86924
+ },
+ "district": "Olomouc",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1806,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "place": "Loučany",
+   "note": "začátek narozených",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1812,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1819,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1830,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "place": "Loučany",
+   "note": "začátek zemřelých",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1823,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1824,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 204,
+   "type": "Z",
+   "year": 1827,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 242,
+   "type": "Z",
+   "year": 1844,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 246,
+   "type": "Z",
+   "year": 1846,
+   "place": "Loučany",
+   "by": "betuliejana"
+  }
+ ],
+ "sources": [
+  {
+   "by": "betuliejana",
+   "date": "2027-01-01"
+  }
+ ]
+}

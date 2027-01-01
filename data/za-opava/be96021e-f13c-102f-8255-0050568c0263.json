@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be96021e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be96021e-f13c-102f-8255-0050568c0263",
+ "signature": "Ch X 10, inv. č. 6469",
+ "parish": "Senice na Hané",
+ "records": {
+  "N": "1833–1895"
+ },
+ "places": [
+  "Loučany"
+ ],
+ "place_codes": {
+  "Loučany": 86924
+ },
+ "district": "Olomouc",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1834,
+   "place": "Loučany",
+   "by": "betuliejana"
+  }
+ ],
+ "sources": [
+  {
+   "by": "betuliejana",
+   "date": "2027-01-01"
+  }
+ ]
+}

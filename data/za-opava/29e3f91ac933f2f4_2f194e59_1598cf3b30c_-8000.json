@@ -1,0 +1,185 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:2f194e59:1598cf3b30c:-8000",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:2f194e59:1598cf3b30c:-8000",
+ "signature": "VK IV 1O 1",
+ "parish": "Lidečko",
+ "records": {
+  "N": "1688–1710",
+  "O": "1688–1710"
+ },
+ "places": [
+  "Lidečko",
+  "Horní Lideč",
+  "Pulčín",
+  "Střelná",
+  "Valašská Senice",
+  "Francova Lhota"
+ ],
+ "place_codes": {
+  "Lidečko": 83674,
+  "Horní Lideč": 43354,
+  "Pulčín": 136786,
+  "Střelná": 157473,
+  "Valašská Senice": 176290,
+  "Francova Lhota": 34584
+ },
+ "scans": 106,
+ "district": "Vsetín",
+ "order": "chronological",
+ "notes": [
+  "Chybí roky 1696 a 1699–1708.",
+  "Sešity po letech, v každém nejdřív narození, pak oddaní."
+ ],
+ "points": [
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1688,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1688,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1689,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1689,
+   "note": "začíná vpravo",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1690,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1690,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1692,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1692,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1693,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1693,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1694,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1694,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1695,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1695,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1697,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1697,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1698,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 93,
+   "type": "O",
+   "year": 1698,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1709,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1709,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1710,
+   "note": "začíná vpravo",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1710,
+   "note": "začíná vpravo",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "note": "zemřelí na konci knihy",
+   "by": "betuliejana"
+  }
+ ],
+ "sources": [
+  {
+   "by": "betuliejana",
+   "date": "2027-01-01"
+  }
+ ]
+}

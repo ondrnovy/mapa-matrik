@@ -1,0 +1,97 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8ac4a8-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8ac4a8-f13c-102f-8255-0050568c0263",
+ "signature": "ČV XIII 2, inv. č. 3759",
+ "parish": "Vsetín (evang. h. v.)",
+ "records": {
+  "N": "1787–1792"
+ },
+ "places": [
+  "Hošťálková",
+  "Ratiboř",
+  "Kateřinice",
+  "Jablůnka",
+  "Leskovec",
+  "Halenkov"
+ ],
+ "place_codes": {
+  "Hošťálková": 46051,
+  "Ratiboř": 139840,
+  "Kateřinice": 64491,
+  "Jablůnka": 56260,
+  "Leskovec": 80004,
+  "Halenkov": 36871
+ },
+ "scans": 38,
+ "district": "Vsetín",
+ "order": "chronological",
+ "language": "latina",
+ "points": [
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1787,
+   "months": "II–V",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1787,
+   "months": "V–VII",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1787,
+   "months": "VII–X",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1787,
+   "months": "X–XII",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1787,
+   "year_to": 1788,
+   "months": "XII–I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1788,
+   "months": "II–III",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1788,
+   "months": "III–IV",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1788,
+   "months": "IV–VI",
+   "by": "betuliejana"
+  }
+ ],
+ "sources": [
+  {
+   "by": "betuliejana",
+   "date": "2027-01-01"
+  }
+ ]
+}

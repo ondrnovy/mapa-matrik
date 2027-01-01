@@ -48,6 +48,13 @@
    "by": "atomioweb"
   },
   {
+   "scan": 37,
+   "type": "O",
+   "year": 1694,
+   "year_to": 1695,
+   "by": "betuliejana"
+  },
+  {
    "scan": 41,
    "type": "O",
    "year": 1699,
@@ -68,6 +75,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 59,
+   "type": "Z",
+   "year": 1680,
+   "year_to": 1681,
+   "by": "betuliejana"
+  },
+  {
    "scan": 76,
    "type": "Z",
    "year": 1690,
@@ -81,6 +95,41 @@
    "by": "atomioweb"
   },
   {
+   "scan": 82,
+   "type": "Z",
+   "year": 1693,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1693,
+   "year_to": 1694,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1694,
+   "months": "III–IX",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1694,
+   "year_to": 1695,
+   "months": "IX–III",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1695,
+   "months": "III–XII",
+   "by": "betuliejana"
+  },
+  {
    "scan": 91,
    "type": "Z",
    "year": 1698,
@@ -91,6 +140,30 @@
    "type": "Z",
    "year": 1704,
    "by": "atomioweb"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1708,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1716,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1718,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1719,
+   "by": "betuliejana"
   }
  ],
  "sources": [
@@ -101,6 +174,11 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "betuliejana",
+   "date": "2027-01-01"
   }
- ]
+ ],
+ "district": "Olomouc"
 }

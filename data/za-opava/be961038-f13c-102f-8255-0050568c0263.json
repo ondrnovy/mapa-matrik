@@ -1,0 +1,145 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be961038-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be961038-f13c-102f-8255-0050568c0263",
+ "signature": "Ch IX 1, inv. č. 6445",
+ "parish": "Náměšť na Hané",
+ "records": {
+  "N": "1709–1753",
+  "Z": "1709–1752",
+  "O": "1709–1753",
+  "iN": "1709–1753"
+ },
+ "places": [
+  "Náměšť na Hané",
+  "Biskupství",
+  "Nové Dvory"
+ ],
+ "place_codes": {
+  "Náměšť na Hané": 101541
+ },
+ "scans": 324,
+ "district": "Olomouc",
+ "order": "chronological",
+ "notes": [
+  "Jeden snímek je jedna strana."
+ ],
+ "points": [
+  {
+   "scan": 260,
+   "type": "O",
+   "year": 1716,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 264,
+   "type": "O",
+   "year": 1719,
+   "year_to": 1720,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 266,
+   "type": "O",
+   "year": 1721,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 267,
+   "type": "O",
+   "year": 1721,
+   "year_to": 1722,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 269,
+   "type": "O",
+   "year": 1722,
+   "year_to": 1723,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 271,
+   "type": "O",
+   "year": 1723,
+   "year_to": 1724,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 273,
+   "type": "O",
+   "year": 1725,
+   "year_to": 1726,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 274,
+   "type": "O",
+   "year": 1727,
+   "year_to": 1728,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 276,
+   "type": "O",
+   "year": 1729,
+   "year_to": 1730,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 278,
+   "type": "O",
+   "year": 1732,
+   "year_to": 1733,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 280,
+   "type": "O",
+   "year": 1734,
+   "year_to": 1736,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 281,
+   "type": "O",
+   "year": 1736,
+   "year_to": 1737,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 282,
+   "type": "O",
+   "year": 1738,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 283,
+   "type": "O",
+   "year": 1739,
+   "year_to": 1740,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 285,
+   "type": "O",
+   "year": 1740,
+   "year_to": 1741,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 286,
+   "type": "O",
+   "year": 1742,
+   "by": "betuliejana"
+  }
+ ],
+ "sources": [
+  {
+   "by": "betuliejana",
+   "date": "2027-01-01"
+  }
+ ]
+}

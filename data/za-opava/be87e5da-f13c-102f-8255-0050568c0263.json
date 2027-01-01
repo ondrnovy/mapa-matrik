@@ -1,0 +1,134 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be87e5da-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be87e5da-f13c-102f-8255-0050568c0263",
+ "signature": "Vs III 4, inv. č. 2408",
+ "parish": "Hošťálková",
+ "records": {
+  "Z": "1769–1782",
+  "O": "1782–1839",
+  "iO": "1816–1839"
+ },
+ "places": [
+  "Hošťálková",
+  "Kotáry"
+ ],
+ "place_codes": {
+  "Hošťálková": 46051
+ },
+ "scans": 87,
+ "district": "Vsetín",
+ "order": "chronological",
+ "notes": [
+  "Zapsané i evangelické svatby."
+ ],
+ "language": "němčina",
+ "points": [
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1777,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1777,
+   "year_to": 1778,
+   "months": "X–XI",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1778,
+   "year_to": 1780,
+   "months": "XII–V",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1780,
+   "year_to": 1781,
+   "months": "VI–XI",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1781,
+   "year_to": 1782,
+   "months": "XII–IX",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "note": "začátek oddaných",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1790,
+   "year_to": 1792,
+   "months": "X–VII",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1792,
+   "year_to": 1794,
+   "months": "VIII–XI",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1795,
+   "year_to": 1796,
+   "months": "II–XI",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1797,
+   "year_to": 1798,
+   "months": "II–VII",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1798,
+   "year_to": 1800,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1800,
+   "year_to": 1802,
+   "months": "–III",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1815,
+   "year_to": 1816,
+   "by": "betuliejana"
+  }
+ ],
+ "sources": [
+  {
+   "by": "betuliejana",
+   "date": "2027-01-01"
+  }
+ ]
+}

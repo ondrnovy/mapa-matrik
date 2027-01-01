@@ -44,6 +44,19 @@
  "parish": "Cholina",
  "points": [
   {
+   "scan": 61,
+   "type": "N",
+   "year": 1666,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1667,
+   "year_to": 1673,
+   "by": "betuliejana"
+  },
+  {
    "scan": 64,
    "type": "N",
    "year": 1683,
@@ -68,6 +81,14 @@
    "by": "atomioweb"
   },
   {
+   "scan": 66,
+   "type": "N",
+   "year": 1693,
+   "year_to": 1707,
+   "place": "Bílsko",
+   "by": "betuliejana"
+  },
+  {
    "scan": 115,
    "type": "N",
    "year": 1702,
@@ -89,6 +110,11 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "betuliejana",
+   "date": "2027-01-01"
   }
- ]
+ ],
+ "district": "Olomouc"
 }

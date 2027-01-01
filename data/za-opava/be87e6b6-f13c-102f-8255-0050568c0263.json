@@ -1,0 +1,164 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be87e6b6-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be87e6b6-f13c-102f-8255-0050568c0263",
+ "signature": "Vs III 6, inv. č. 2410",
+ "parish": "Hošťálková",
+ "records": {
+  "Z": "1769–1838",
+  "O": "1769–1782",
+  "iZ": "1816–1838"
+ },
+ "places": [
+  "Hošťálková",
+  "Kotáry"
+ ],
+ "place_codes": {
+  "Hošťálková": 46051
+ },
+ "scans": 124,
+ "district": "Vsetín",
+ "order": "chronological",
+ "notes": [
+  "Do roku 1785 zapsaní i evangelíci."
+ ],
+ "points": [
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1783,
+   "year_to": 1784,
+   "months": "II–IV",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1785,
+   "months": "V–VI",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1785,
+   "months": "VI–XII",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1786,
+   "year_to": 1787,
+   "months": "I–I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1787,
+   "months": "II–XII",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1788,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1789,
+   "months": "I–X",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1789,
+   "year_to": 1790,
+   "months": "X–VII",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1790,
+   "year_to": 1791,
+   "months": "VII–III",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1791,
+   "year_to": 1792,
+   "months": "III–II",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1792,
+   "year_to": 1793,
+   "months": "II–II",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1793,
+   "year_to": 1794,
+   "months": "II–IV",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1794,
+   "year_to": 1795,
+   "months": "IV–III",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1795,
+   "months": "III–XI",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1795,
+   "year_to": 1797,
+   "months": "XII–I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1797,
+   "months": "II–XI",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1797,
+   "year_to": 1798,
+   "months": "XI–VIII",
+   "by": "betuliejana"
+  }
+ ],
+ "sources": [
+  {
+   "by": "betuliejana",
+   "date": "2027-01-01"
+  }
+ ]
+}

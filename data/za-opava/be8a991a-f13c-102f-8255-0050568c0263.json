@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8a991a-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8a991a-f13c-102f-8255-0050568c0263",
+ "signature": "ČV II, inv. č. 3688",
+ "parish": "Hošťálková (evang. a. v.)",
+ "records": {
+  "N": "1827–1885"
+ },
+ "places": [
+  "Hošťálková",
+  "Kotáry"
+ ],
+ "place_codes": {
+  "Hošťálková": 46051
+ },
+ "scans": 357,
+ "district": "Vsetín",
+ "order": "by_village",
+ "language": "němčina",
+ "points": [
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1828,
+   "months": "I",
+   "place": "Hošťálková",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1828,
+   "months": "III–VI",
+   "place": "Hošťálková",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 276,
+   "type": "N",
+   "year": 1828,
+   "year_to": 1829,
+   "place": "Kotáry",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 277,
+   "type": "N",
+   "year": 1829,
+   "year_to": 1831,
+   "place": "Kotáry",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 290,
+   "type": "N",
+   "year": 1850,
+   "year_to": 1852,
+   "place": "Kotáry",
+   "by": "betuliejana"
+  }
+ ],
+ "sources": [
+  {
+   "by": "betuliejana",
+   "date": "2027-01-01"
+  }
+ ]
+}

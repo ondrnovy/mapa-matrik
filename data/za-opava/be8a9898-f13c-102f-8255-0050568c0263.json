@@ -11,6 +11,15 @@
  },
  "points": [
   {
+   "scan": 2,
+   "type": "Z",
+   "year": 1782,
+   "year_to": 1783,
+   "months": "XII–X",
+   "place": "Hošťálková",
+   "by": "betuliejana"
+  },
+  {
    "scan": 3,
    "type": "Z",
    "year": 1783,
@@ -18,10 +27,27 @@
    "by": "schranka"
   },
   {
+   "scan": 3,
+   "type": "Z",
+   "year": 1783,
+   "year_to": 1785,
+   "months": "XI–II",
+   "place": "Hošťálková",
+   "by": "betuliejana"
+  },
+  {
    "scan": 4,
    "type": "Z",
    "year": 1785,
    "by": "schranka"
+  },
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1785,
+   "months": "II–XI",
+   "place": "Hošťálková",
+   "by": "betuliejana"
   },
   {
    "scan": 5,
@@ -31,12 +57,30 @@
    "by": "schranka"
   },
   {
+   "scan": 5,
+   "type": "Z",
+   "year": 1785,
+   "year_to": 1786,
+   "months": "XII–VII",
+   "place": "Hošťálková",
+   "by": "betuliejana"
+  },
+  {
    "scan": 6,
    "type": "Z",
    "year": 1786,
    "year_to": 1787,
    "page": "pag. 10",
    "by": "schranka"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1786,
+   "year_to": 1787,
+   "months": "VIII–X",
+   "place": "Hošťálková",
+   "by": "betuliejana"
   },
   {
    "scan": 7,
@@ -53,12 +97,80 @@
    "year_to": 1789,
    "page": "pag. 14",
    "by": "schranka"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1802,
+   "year_to": 1807,
+   "place": "Kotáry",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1808,
+   "year_to": 1814,
+   "months": "–IV",
+   "place": "Kotáry",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1814,
+   "year_to": 1820,
+   "months": "VIII–IV",
+   "place": "Kotáry",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1820,
+   "year_to": 1826,
+   "months": "X–XII",
+   "place": "Kotáry",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1827,
+   "year_to": 1829,
+   "place": "Kotáry",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1829,
+   "year_to": 1830,
+   "months": "–IV",
+   "place": "Kotáry",
+   "by": "betuliejana"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-10"
+  },
+  {
+   "by": "betuliejana",
+   "date": "2027-01-01"
   }
- ]
+ ],
+ "places": [
+  "Hošťálková",
+  "Kotáry",
+  "Rajnochovice"
+ ],
+ "place_codes": {
+  "Hošťálková": 46051
+ },
+ "scans": 99,
+ "district": "Vsetín",
+ "order": "by_village",
+ "language": "němčina"
 }

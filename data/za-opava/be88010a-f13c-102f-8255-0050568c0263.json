@@ -1,0 +1,928 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be88010a-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be88010a-f13c-102f-8255-0050568c0263",
+ "signature": "Vs VII 1, inv. č. 2463",
+ "parish": "Pržno",
+ "records": {
+  "N": "1684–1744",
+  "O": "1684–1744",
+  "Z": "1684–1744"
+ },
+ "places": [
+  "Pržno",
+  "Hošťálková",
+  "Mikulůvka",
+  "Jablůnka",
+  "Kateřinice",
+  "Ratiboř",
+  "Růžďka",
+  "Bystřička"
+ ],
+ "place_codes": {
+  "Pržno": 134066,
+  "Hošťálková": 46051,
+  "Mikulůvka": 94471,
+  "Jablůnka": 56260,
+  "Kateřinice": 64491,
+  "Ratiboř": 139840,
+  "Růžďka": 143731,
+  "Bystřička": 17141
+ },
+ "scans": 553,
+ "district": "Vsetín",
+ "order": "chronological",
+ "notes": [
+  "Všechny obce dohromady.",
+  "Křty 1733–1744 jsou až za zemřelými, od sn. 473 vpravo.",
+  "U oddaných chybí folio 255 (únor–srpen 1710).",
+  "Snímky 240 a 241 jsou tatáž dvoustrana."
+ ],
+ "points": [
+  {
+   "scan": 1,
+   "type": "N",
+   "year": 1684,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1685,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1686,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1687,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1688,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1689,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1703,
+   "year_to": 1704,
+   "months": "XI–I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1704,
+   "months": "V–IX",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1704,
+   "year_to": 1705,
+   "months": "IX–I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1705,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1706,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1707,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1707,
+   "months": "II",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1708,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1709,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1710,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1712,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1713,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1714,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1715,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1715,
+   "months": "X",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1716,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1717,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1718,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1719,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1720,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1721,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1722,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1723,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1723,
+   "months": "III",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1724,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1725,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 173,
+   "type": "N",
+   "year": 1726,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 179,
+   "type": "N",
+   "year": 1726,
+   "year_to": 1727,
+   "months": "XII–I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 181,
+   "type": "N",
+   "year": 1727,
+   "months": "III–IV",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 183,
+   "type": "N",
+   "year": 1727,
+   "months": "VII–IX",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 185,
+   "type": "N",
+   "year": 1727,
+   "year_to": 1728,
+   "months": "XII–III",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 188,
+   "type": "N",
+   "year": 1728,
+   "months": "VIII",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 191,
+   "type": "N",
+   "year": 1729,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 195,
+   "type": "N",
+   "year": 1729,
+   "months": "IV–V",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 199,
+   "type": "N",
+   "year": 1730,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 207,
+   "type": "N",
+   "year": 1731,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 214,
+   "type": "N",
+   "year": 1732,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 219,
+   "type": "N",
+   "year": 1732,
+   "months": "XI",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 230,
+   "type": "O",
+   "year": 1693,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 231,
+   "type": "O",
+   "year": 1694,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 232,
+   "type": "O",
+   "year": 1695,
+   "months": "I",
+   "note": "vlevo",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 232,
+   "type": "O",
+   "year": 1696,
+   "months": "I",
+   "note": "začíná vpravo",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 233,
+   "type": "O",
+   "year": 1697,
+   "months": "I",
+   "note": "začíná vpravo",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 234,
+   "type": "O",
+   "year": 1698,
+   "months": "I",
+   "note": "začíná vpravo",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 235,
+   "type": "O",
+   "year": 1699,
+   "months": "I",
+   "note": "vlevo",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 236,
+   "type": "O",
+   "year": 1700,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 237,
+   "type": "O",
+   "year": 1701,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 239,
+   "type": "O",
+   "year": 1702,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 241,
+   "type": "O",
+   "year": 1703,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 243,
+   "type": "O",
+   "year": 1704,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 245,
+   "type": "O",
+   "year": 1705,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 246,
+   "type": "O",
+   "year": 1706,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 248,
+   "type": "O",
+   "year": 1707,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 250,
+   "type": "O",
+   "year": 1708,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 252,
+   "type": "O",
+   "year": 1709,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 254,
+   "type": "O",
+   "year": 1710,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 255,
+   "type": "O",
+   "year": 1711,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 257,
+   "type": "O",
+   "year": 1712,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 259,
+   "type": "O",
+   "year": 1713,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 270,
+   "type": "O",
+   "year": 1718,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 325,
+   "type": "O",
+   "year": 1735,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 350,
+   "type": "O",
+   "year": 1743,
+   "months": "I–II",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 354,
+   "type": "O",
+   "year": 1744,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 355,
+   "type": "Z",
+   "year": 1684,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 357,
+   "type": "Z",
+   "year": 1686,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 359,
+   "type": "Z",
+   "year": 1687,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 360,
+   "type": "Z",
+   "year": 1688,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 361,
+   "type": "Z",
+   "year": 1689,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 363,
+   "type": "Z",
+   "year": 1690,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 364,
+   "type": "Z",
+   "year": 1691,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 366,
+   "type": "Z",
+   "year": 1692,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 367,
+   "type": "Z",
+   "year": 1693,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 368,
+   "type": "Z",
+   "year": 1694,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 372,
+   "type": "Z",
+   "year": 1697,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 373,
+   "type": "Z",
+   "year": 1698,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 374,
+   "type": "Z",
+   "year": 1699,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 375,
+   "type": "Z",
+   "year": 1701,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 376,
+   "type": "Z",
+   "year": 1702,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 377,
+   "type": "Z",
+   "year": 1703,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 378,
+   "type": "Z",
+   "year": 1704,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 379,
+   "type": "Z",
+   "year": 1705,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 380,
+   "type": "Z",
+   "year": 1707,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 381,
+   "type": "Z",
+   "year": 1709,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 382,
+   "type": "Z",
+   "year": 1710,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 383,
+   "type": "Z",
+   "year": 1711,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 384,
+   "type": "Z",
+   "year": 1712,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 385,
+   "type": "Z",
+   "year": 1713,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 386,
+   "type": "Z",
+   "year": 1714,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 387,
+   "type": "Z",
+   "year": 1715,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 388,
+   "type": "Z",
+   "year": 1716,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 389,
+   "type": "Z",
+   "year": 1717,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 391,
+   "type": "Z",
+   "year": 1718,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 392,
+   "type": "Z",
+   "year": 1719,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 394,
+   "type": "Z",
+   "year": 1720,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 395,
+   "type": "Z",
+   "year": 1721,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 396,
+   "type": "Z",
+   "year": 1722,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 398,
+   "type": "Z",
+   "year": 1723,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 401,
+   "type": "Z",
+   "year": 1724,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 404,
+   "type": "Z",
+   "year": 1725,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 408,
+   "type": "Z",
+   "year": 1726,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 409,
+   "type": "Z",
+   "year": 1727,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 413,
+   "type": "Z",
+   "year": 1728,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 415,
+   "type": "Z",
+   "year": 1729,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 419,
+   "type": "Z",
+   "year": 1730,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 422,
+   "type": "Z",
+   "year": 1731,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 425,
+   "type": "Z",
+   "year": 1732,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 429,
+   "type": "Z",
+   "year": 1733,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 433,
+   "type": "Z",
+   "year": 1733,
+   "months": "X",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 436,
+   "type": "Z",
+   "year": 1735,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 440,
+   "type": "Z",
+   "year": 1736,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 443,
+   "type": "Z",
+   "year": 1737,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 447,
+   "type": "Z",
+   "year": 1738,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 451,
+   "type": "Z",
+   "year": 1739,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 453,
+   "type": "Z",
+   "year": 1740,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 457,
+   "type": "Z",
+   "year": 1741,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 461,
+   "type": "Z",
+   "year": 1742,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 468,
+   "type": "Z",
+   "year": 1743,
+   "months": "I",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 473,
+   "type": "N",
+   "year": 1733,
+   "months": "II",
+   "note": "začíná vpravo",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 473,
+   "type": "Z",
+   "year": 1743,
+   "months": "VIII",
+   "note": "vlevo",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 480,
+   "type": "N",
+   "year": 1734,
+   "by": "betuliejana"
+  }
+ ],
+ "sources": [
+  {
+   "by": "betuliejana",
+   "date": "2027-01-01"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be9608b8-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be9608b8-f13c-102f-8255-0050568c0263",
+ "signature": "Ch X 3, inv. č. 6462",
+ "parish": "Senice na Hané",
+ "records": {
+  "N": "1784–1797",
+  "O": "1784–1797",
+  "Z": "1784–1797"
+ },
+ "places": [
+  "Senice na Hané",
+  "Loučany",
+  "Senička"
+ ],
+ "place_codes": {
+  "Senice na Hané": 147451,
+  "Loučany": 86924,
+  "Senička": 147478
+ },
+ "district": "Olomouc",
+ "order": "by_village",
+ "language": "němčina",
+ "points": [
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1788,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1790,
+   "months": "IV",
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1791,
+   "place": "Loučany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1797,
+   "place": "Senice na Hané",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1785,
+   "place": "Loučany",
+   "note": "začíná vpravo",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 149,
+   "type": "Z",
+   "year": 1786,
+   "place": "Loučany",
+   "note": "začíná vpravo",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1787,
+   "place": "Loučany",
+   "note": "začíná vpravo",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 162,
+   "type": "Z",
+   "year": 1785,
+   "place": "Senička",
+   "by": "betuliejana"
+  }
+ ],
+ "sources": [
+  {
+   "by": "betuliejana",
+   "date": "2027-01-01"
+  }
+ ]
+}

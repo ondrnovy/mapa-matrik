@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be94c552-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be94c552-f13c-102f-8255-0050568c0263",
+ "signature": "Mh VII 3, inv. č. 7092",
+ "parish": "Bohdalov",
+ "records": {
+  "N": "1861–1890"
+ },
+ "places": [
+  "Bohdalov"
+ ],
+ "place_codes": {
+  "Bohdalov": 6076
+ },
+ "district": "Svitavy",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1873,
+   "months": "IV",
+   "by": "betuliejana"
+  }
+ ],
+ "sources": [
+  {
+   "by": "betuliejana",
+   "date": "2027-01-01"
+  }
+ ]
+}

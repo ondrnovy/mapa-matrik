@@ -1,0 +1,326 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be9651b0-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be9651b0-f13c-102f-8255-0050568c0263",
+ "signature": "Ch I 23, inv. č. 6319",
+ "parish": "Cholina",
+ "records": {
+  "Z": "1720–1758"
+ },
+ "places": [
+  "Cholina",
+  "Dubčany",
+  "Odrlice",
+  "Bílsko",
+  "Loučka",
+  "Myslechovice"
+ ],
+ "place_codes": {
+  "Cholina": 52353,
+  "Dubčany": 52345,
+  "Odrlice": 147460,
+  "Bílsko": 4588,
+  "Loučka": 4600,
+  "Myslechovice": 37168
+ },
+ "scans": 232,
+ "district": "Olomouc",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1722,
+   "place": "Cholina",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1730,
+   "place": "Cholina",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1737,
+   "place": "Cholina",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1740,
+   "place": "Cholina",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1746,
+   "place": "Cholina",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1748,
+   "place": "Cholina",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1750,
+   "place": "Cholina",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1752,
+   "place": "Cholina",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1754,
+   "place": "Cholina",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1756,
+   "place": "Cholina",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "place": "Dubčany",
+   "note": "začátek oddílu obce vpravo",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1725,
+   "place": "Dubčany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1730,
+   "place": "Dubčany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1735,
+   "place": "Dubčany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1738,
+   "place": "Dubčany",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "place": "Odrlice",
+   "note": "začátek oddílu obce vpravo",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1725,
+   "place": "Odrlice",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1730,
+   "place": "Odrlice",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1736,
+   "place": "Odrlice",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1720,
+   "place": "Bílsko",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1729,
+   "place": "Bílsko",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1737,
+   "place": "Bílsko",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1745,
+   "place": "Bílsko",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1754,
+   "place": "Bílsko",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "place": "Loučka",
+   "note": "začátek oddílu obce vpravo",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1725,
+   "place": "Loučka",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1730,
+   "place": "Loučka",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1738,
+   "place": "Loučka",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1741,
+   "place": "Loučka",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1743,
+   "year_to": 1744,
+   "place": "Loučka",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1745,
+   "year_to": 1746,
+   "place": "Loučka",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1747,
+   "year_to": 1748,
+   "place": "Loučka",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1749,
+   "year_to": 1752,
+   "place": "Loučka",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1753,
+   "year_to": 1754,
+   "place": "Loučka",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1755,
+   "year_to": 1757,
+   "place": "Loučka",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1758,
+   "place": "Loučka",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1720,
+   "place": "Myslechovice",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1731,
+   "place": "Myslechovice",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1735,
+   "place": "Myslechovice",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1737,
+   "year_to": 1739,
+   "place": "Myslechovice",
+   "by": "betuliejana"
+  }
+ ],
+ "sources": [
+  {
+   "by": "betuliejana",
+   "date": "2027-01-01"
+  }
+ ]
+}

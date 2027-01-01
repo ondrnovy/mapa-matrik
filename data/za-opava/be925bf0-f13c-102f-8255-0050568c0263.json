@@ -28,6 +28,13 @@
  },
  "points": [
   {
+   "scan": 1,
+   "type": "N",
+   "year": 1808,
+   "place": "Svatý Kopeček",
+   "by": "betuliejana"
+  },
+  {
    "scan": 37,
    "type": "N",
    "year": 1814,
@@ -39,14 +46,14 @@
   {
    "scan": 53,
    "type": "N",
-   "page": "108–109",
-   "place": "Droždín",
+   "year": 1822,
    "by": "xerus"
   },
   {
    "scan": 53,
    "type": "N",
-   "year": 1822,
+   "page": "108–109",
+   "place": "Droždín",
    "by": "xerus"
   },
   {
@@ -68,6 +75,28 @@
    "type": "N",
    "year": 1824,
    "by": "xerus"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1820,
+   "place": "Lošov",
+   "note": "začíná vpravo",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1822,
+   "place": "Lošov",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1823,
+   "place": "Lošov",
+   "by": "betuliejana"
   }
  ],
  "sources": [
@@ -82,6 +111,12 @@
   {
    "by": "xerus",
    "date": "2026-12-23"
+  },
+  {
+   "by": "betuliejana",
+   "date": "2027-01-01"
   }
- ]
+ ],
+ "scans": 165,
+ "order": "by_village"
 }
