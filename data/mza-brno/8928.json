@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8928",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8928",
+ "signature": "N Kroměříž – Panny Marie 1888–1900, kniha č. 7952",
+ "parish": "Kroměříž – Panny Marie",
+ "records": {
+  "N": "1888–1900"
+ },
+ "places": [
+  "Kroměříž"
+ ],
+ "place_codes": {
+  "Kroměříž": 412422
+ },
+ "scans": 213,
+ "district": "Kroměříž",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 144,
+   "type": "N",
+   "page": "296",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1898,
+   "months": "VI",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1898,
+   "months": "VIII",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1899,
+   "months": "XII",
+   "by": "betuliejana"
+  }
+ ],
+ "sources": [
+  {
+   "by": "betuliejana",
+   "date": "2027-01-01"
+  }
+ ]
+}

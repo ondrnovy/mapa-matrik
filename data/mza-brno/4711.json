@@ -1,0 +1,81 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4711",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4711",
+ "signature": "N/O/Z Kostelec 1850–1874, kniha č. 4716",
+ "parish": "Štípa",
+ "records": {
+  "N": "1850–1874",
+  "O": "1850–1874",
+  "Z": "1850–1874"
+ },
+ "places": [
+  "Kostelec"
+ ],
+ "place_codes": {
+  "Kostelec": 70131
+ },
+ "district": "Zlín",
+ "language": "němčina",
+ "points": [
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1861,
+   "months": "IV",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1862,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1863,
+   "months": "III",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "page": "86",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "page": "102",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 88,
+   "type": "iN",
+   "letters": "K",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 93,
+   "type": "iN",
+   "letters": "T–U",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 166,
+   "type": "Z",
+   "year": 1867,
+   "months": "II",
+   "by": "betuliejana"
+  }
+ ],
+ "sources": [
+  {
+   "by": "betuliejana",
+   "date": "2027-01-01"
+  }
+ ]
+}

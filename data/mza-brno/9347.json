@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9347",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9347",
+ "signature": "iN/iO/iZ Podhradní Lhota a Rajnochovice 1784–1908, kniha č. 8264a",
+ "parish": "Rajnochovice",
+ "records": {
+  "iN": "1784–1908",
+  "iO": "1784–1908",
+  "iZ": "1784–1908"
+ },
+ "places": [
+  "Podhradní Lhota",
+  "Rajnochovice"
+ ],
+ "place_codes": {
+  "Podhradní Lhota": 123790,
+  "Rajnochovice": 139009
+ },
+ "scans": 212,
+ "district": "Kroměříž",
+ "points": [
+  {
+   "scan": 1,
+   "type": "iN",
+   "note": "přehled písmen narozených s listy",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 80,
+   "type": "iN",
+   "letters": "R",
+   "note": "do 1827",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 81,
+   "type": "iN",
+   "letters": "R–U",
+   "note": "vlevo U do 1878, vpravo R od 1828",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 94,
+   "type": "iN",
+   "letters": "P",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 106,
+   "type": "iN",
+   "letters": "U",
+   "note": "od 1878",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 158,
+   "type": "iZ",
+   "letters": "M",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 200,
+   "type": "iZ",
+   "letters": "S",
+   "note": "konec písmene",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 201,
+   "type": "iZ",
+   "letters": "W",
+   "by": "betuliejana"
+  }
+ ],
+ "sources": [
+  {
+   "by": "betuliejana",
+   "date": "2027-01-01"
+  }
+ ]
+}

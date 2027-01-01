@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "14595",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/14595",
+ "signature": "Z Skřípov 1884–1950, kniha č. 9797",
+ "parish": "Skřípov",
+ "records": {
+  "Z": "1884–1950"
+ },
+ "places": [
+  "Skřípov"
+ ],
+ "place_codes": {
+  "Skřípov": 148920
+ },
+ "district": "Prostějov",
+ "points": [
+  {
+   "scan": 237,
+   "type": "Z",
+   "year": 1943,
+   "by": "betuliejana"
+  }
+ ],
+ "sources": [
+  {
+   "by": "betuliejana",
+   "date": "2027-01-01"
+  }
+ ]
+}

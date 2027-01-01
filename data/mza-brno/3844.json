@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3844",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3844",
+ "signature": "O Fryšták 1856–1906, kniha č. 4087",
+ "parish": "Fryšták",
+ "records": {
+  "O": "1856–1906",
+  "iO": "1856–1906"
+ },
+ "places": [
+  "Fryšták"
+ ],
+ "place_codes": {
+  "Fryšták": 35351
+ },
+ "scans": 121,
+ "district": "Zlín",
+ "language": "němčina",
+ "points": [
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1862,
+   "months": "VIII–X",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 119,
+   "type": "iO",
+   "letters": "S–T",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 120,
+   "type": "iO",
+   "letters": "U–W",
+   "by": "betuliejana"
+  }
+ ],
+ "sources": [
+  {
+   "by": "betuliejana",
+   "date": "2027-01-01"
+  }
+ ]
+}

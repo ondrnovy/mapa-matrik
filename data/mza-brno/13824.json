@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "13824",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/13824",
+ "signature": "O Kostelec 1875–1949, kniha č. 4722",
+ "parish": "Štípa",
+ "records": {
+  "O": "1875–1949",
+  "iO": "1875–1949"
+ },
+ "places": [
+  "Kostelec"
+ ],
+ "place_codes": {
+  "Kostelec": 70131
+ },
+ "district": "Zlín",
+ "notes": [
+  "Strana 31 je v knize dvakrát (sn. 32 a 37)."
+ ],
+ "points": [
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1886,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1887,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1888,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 311,
+   "type": "iO",
+   "note": "začátek rejstříku",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 318,
+   "type": "iO",
+   "letters": "U–V",
+   "by": "betuliejana"
+  }
+ ],
+ "sources": [
+  {
+   "by": "betuliejana",
+   "date": "2027-01-01"
+  }
+ ]
+}

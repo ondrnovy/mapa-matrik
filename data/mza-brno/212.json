@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "212",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/212",
+ "signature": "N Kostelec 1875–1906, kniha č. 4717",
+ "parish": "Štípa",
+ "records": {
+  "N": "1875–1906"
+ },
+ "places": [
+  "Kostelec"
+ ],
+ "place_codes": {
+  "Kostelec": 70131
+ },
+ "district": "Zlín",
+ "points": [
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1888,
+   "months": "V",
+   "by": "betuliejana"
+  }
+ ],
+ "sources": [
+  {
+   "by": "betuliejana",
+   "date": "2027-01-01"
+  }
+ ]
+}

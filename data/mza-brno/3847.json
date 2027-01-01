@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3847",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3847",
+ "signature": "O Horní Ves 1784–1855, kniha č. 4094",
+ "parish": "Fryšták",
+ "records": {
+  "O": "1784–1855",
+  "iO": "1784–1855"
+ },
+ "places": [
+  "Horní Ves u Fryštáku"
+ ],
+ "district": "Zlín",
+ "points": [
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1806,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1847,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1848,
+   "by": "betuliejana"
+  },
+  {
+   "scan": 51,
+   "type": "iO",
+   "letters": "B–C",
+   "by": "betuliejana"
+  },
+  {
+   "scan": 55,
+   "type": "iO",
+   "letters": "K–L",
+   "by": "betuliejana"
+  }
+ ],
+ "sources": [
+  {
+   "by": "betuliejana",
+   "date": "2027-01-01"
+  }
+ ]
+}
