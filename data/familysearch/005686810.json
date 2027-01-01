@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005686810",
+ "url": "https://www.familysearch.org/search/film/005686810",
+ "signature": "FamilySearch DGS 005686810 (Radomyšl 2)",
+ "parish": "Radomyšl",
+ "district": "Strakonice",
+ "places": [
+  "Radomyšl"
+ ],
+ "place_codes": {
+  "Radomyšl": 138223
+ },
+ "records": {
+  "N": "1692–1732",
+  "O": "1692–1732"
+ },
+ "notes": [
+  "Snímek = číslo snímku ve filmu FamilySearch (originál SOA Třeboň)."
+ ],
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1699,
+   "months": "VIII",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1709,
+   "months": "I",
+   "page": "19",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 220,
+   "type": "O",
+   "year": 1701,
+   "months": "VI",
+   "page": "400",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 221,
+   "type": "O",
+   "year": 1701,
+   "months": "X",
+   "page": "401",
+   "by": "xrojar-byte"
+  },
+  {
+   "scan": 222,
+   "type": "O",
+   "year": 1702,
+   "months": "XI",
+   "page": "404",
+   "by": "xrojar-byte"
+  }
+ ],
+ "sources": [
+  {
+   "by": "xrojar-byte",
+   "date": "2027-01-01"
+  }
+ ]
+}
