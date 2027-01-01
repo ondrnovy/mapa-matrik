@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8e8052-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8e8052-f13c-102f-8255-0050568c0263",
+ "signature": "Bi VI 34",
+ "parish": "Klimkovice",
+ "records": {
+  "O": "1880–1921"
+ },
+ "points": [
+  {
+   "scan": 1,
+   "type": "O",
+   "year": 1880,
+   "months": "VIII–IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1880,
+   "months": "X–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1881,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1881,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1881,
+   "months": "VIII–IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}
