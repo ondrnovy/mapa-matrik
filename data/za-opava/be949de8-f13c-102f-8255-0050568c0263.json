@@ -9,7 +9,7 @@
  "records": {
   "N": "1711–1784",
   "O": "1711–1779",
-  "Z": "1725–1763"
+  "Z": "1725–1771"
  },
  "points": [
   {
@@ -97,6 +97,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 120,
+   "type": "N",
+   "year": 1734,
+   "months": "III–VI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 200,
    "type": "N",
    "year": 1761,
@@ -164,6 +171,13 @@
    "type": "Z",
    "year": 1762,
    "year_to": 1763,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 330,
+   "type": "Z",
+   "year": 1771,
+   "months": "I–IX",
    "by": "matriky-index"
   }
  ],
