@@ -631,16 +631,16 @@
   {
    "scan": 72,
    "type": "Z",
-   "year": 1735,
-   "months": "I–IX",
-   "by": "ochaloup"
+   "year": 1734,
+   "place": "farnost",
+   "by": "ondrnovy"
   },
   {
    "scan": 72,
    "type": "Z",
-   "year": 1734,
-   "place": "farnost",
-   "by": "ondrnovy"
+   "year": 1735,
+   "months": "I–IX",
+   "by": "ochaloup"
   },
   {
    "scan": 73,
@@ -801,6 +801,10 @@
   {
    "by": "ondrnovy",
    "date": "2026-12-26"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
   }
  ]
 }
