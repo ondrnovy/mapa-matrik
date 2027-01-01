@@ -557,14 +557,6 @@
   {
    "scan": 38,
    "type": "Z",
-   "year": 1883,
-   "place": "Svinčany",
-   "months": "XI–XII",
-   "by": "ochaloup"
-  },
-  {
-   "scan": 38,
-   "type": "Z",
    "year": 1851,
    "place": "Horní Raškovice",
    "months": "V–VIII",
@@ -576,6 +568,14 @@
    "year": 1852,
    "place": "Horní Raškovice",
    "months": "III–IV",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1883,
+   "place": "Svinčany",
+   "months": "XI–XII",
    "by": "ochaloup"
   },
   {
@@ -1409,6 +1409,10 @@
   },
   {
    "by": "ochaloup",
+   "date": "2027-01-01"
+  },
+  {
+   "by": "matriky-index",
    "date": "2027-01-01"
   }
  ]
