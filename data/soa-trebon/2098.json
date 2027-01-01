@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2098",
+ "url": "https://digi.ceskearchivy.cz/2098",
+ "signature": "Bělčice, kniha 11, oddaní 1847–1896",
+ "parish": "Bělčice",
+ "records": {
+  "O": "1847–1896"
+ },
+ "points": [
+  {
+   "scan": 145,
+   "type": "O",
+   "year": 1883,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

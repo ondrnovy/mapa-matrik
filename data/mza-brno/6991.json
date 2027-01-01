@@ -11,6 +11,13 @@
  },
  "points": [
   {
+   "scan": 80,
+   "type": "Z",
+   "year": 1846,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
    "scan": 106,
    "type": "Z",
    "year": 1857
@@ -20,6 +27,10 @@
   {
    "by": "michal-source",
    "date": "2026-11-24"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
   }
  ]
 }

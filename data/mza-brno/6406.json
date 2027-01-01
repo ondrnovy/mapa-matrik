@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6406",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6406",
+ "signature": "O Jemnice 1784–1803, inv. č. 10435",
+ "parish": "Jemnice",
+ "records": {
+  "O": "1784–1803"
+ },
+ "points": [
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1786,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1793,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1793,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1801,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

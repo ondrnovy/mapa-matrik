@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6234",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6234",
+ "signature": "N O Z Batelov 1621–1670",
+ "parish": "Batelov",
+ "records": {
+  "N": "1621–1670",
+  "O": "1621–1670"
+ },
+ "points": [
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1642,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1667,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1668,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1663,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

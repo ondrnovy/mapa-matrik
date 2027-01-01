@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stankov-14",
+ "url": "https://www.portafontium.eu/register/soap-pn/stankov-14",
+ "signature": "Staňkov 14, Matrika oddaných",
+ "parish": "Staňkov",
+ "records": {
+  "O": "1796–1822"
+ },
+ "points": [
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1818,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 112,
+   "type": "O",
+   "year": 1807,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1803,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1803,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1808,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 171,
+   "type": "O",
+   "year": 1817,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 185,
+   "type": "O",
+   "year": 1796,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 186,
+   "type": "O",
+   "year": 1801,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 189,
+   "type": "O",
+   "year": 1812,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 191,
+   "type": "O",
+   "year": 1822,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 196,
+   "type": "O",
+   "year": 1796,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 204,
+   "type": "O",
+   "year": 1808,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

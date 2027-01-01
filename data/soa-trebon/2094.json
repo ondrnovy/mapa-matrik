@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2094",
+ "url": "https://digi.ceskearchivy.cz/2094",
+ "signature": "Bělčice, kniha 7, narození 1858–1883",
+ "parish": "Bělčice",
+ "records": {
+  "N": "1858–1883"
+ },
+ "points": [
+  {
+   "scan": 205,
+   "type": "N",
+   "year": 1861,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

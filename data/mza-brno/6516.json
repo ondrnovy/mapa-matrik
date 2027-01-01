@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6516",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6516",
+ "signature": "N Martínkov 1814–1878, inv. č. 10618",
+ "parish": "Martínkov",
+ "records": {
+  "N": "1814–1878"
+ },
+ "points": [
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1843,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1843,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1863,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1873,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

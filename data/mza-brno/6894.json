@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6894",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6894",
+ "signature": "O Brtnice 1804–1837, inv. č. 6291",
+ "parish": "Brtnice",
+ "records": {
+  "O": "1804–1837"
+ },
+ "points": [
+  {
+   "scan": 103,
+   "type": "O",
+   "year": 1814,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1817,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

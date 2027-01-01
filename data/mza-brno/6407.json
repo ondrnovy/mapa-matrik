@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6407",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6407",
+ "signature": "O Jemnice 1804–1836, inv. č. 10436",
+ "parish": "Jemnice",
+ "records": {
+  "O": "1804–1836"
+ },
+ "points": [
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1824,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 98,
+   "type": "O",
+   "year": 1822,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 147,
+   "type": "O",
+   "year": 1823,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

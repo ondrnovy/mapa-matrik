@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6409",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6409",
+ "signature": "Z Jemnice 1784–1803, inv. č. 10442, německy, tištěné rubriky, po obcích",
+ "parish": "Jemnice",
+ "records": {
+  "Z": "1784–1803"
+ },
+ "points": [
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1785,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1788,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1794,
+   "year_to": 1795,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1799,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1803,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

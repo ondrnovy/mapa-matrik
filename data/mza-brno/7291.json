@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7291",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7291",
+ "signature": "Z Velké Meziříčí 1764–1781, inv. č. 16477",
+ "parish": "Velké Meziříčí",
+ "records": {
+  "Z": "1764–1781"
+ },
+ "points": [
+  {
+   "scan": 143,
+   "type": "Z",
+   "year": 1775,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

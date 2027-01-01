@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "574",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/574",
+ "signature": "O Benetice 1839–1911, inv. č. 10039",
+ "parish": "Benetice",
+ "records": {
+  "O": "1839–1911"
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1875,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1905,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1845,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 75,
+   "type": "O",
+   "year": 1848,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

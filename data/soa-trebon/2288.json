@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2288",
+ "url": "https://digi.ceskearchivy.cz/2288",
+ "signature": "Blatná, kniha 21, oddaní 1824–1860",
+ "parish": "Blatná",
+ "records": {
+  "O": "1824–1860"
+ },
+ "points": [
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1848,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

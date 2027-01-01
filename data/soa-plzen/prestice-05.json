@@ -7,9 +7,16 @@
  "signature": "Přeštice 05, Matrika zemřelých",
  "parish": "Přeštice",
  "records": {
-  "Z": "1758–1776"
+  "Z": "1757–1776"
  },
  "points": [
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1757,
+   "months": "X",
+   "by": "matriky-index"
+  },
   {
    "scan": 16,
    "type": "Z",
@@ -22,6 +29,13 @@
    "type": "Z",
    "year": 1758,
    "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1760,
+   "months": "I",
    "by": "matriky-index"
   },
   {

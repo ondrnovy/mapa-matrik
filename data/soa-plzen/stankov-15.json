@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stankov-15",
+ "url": "https://www.portafontium.eu/register/soap-pn/stankov-15",
+ "signature": "Staňkov 15, Matrika oddaných Index oddaných",
+ "parish": "Staňkov",
+ "records": {
+  "O": "1837–1849"
+ },
+ "points": [
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1837,
+   "months": "X–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1838,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1838,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1840,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1842,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1849,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -7,13 +7,27 @@
  "signature": "Matrika, MZA Acta Publica detail 7594",
  "parish": "Matrika",
  "records": {
-  "O": "1773"
+  "O": "1772–1775"
  },
  "points": [
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1772,
+   "months": "XI",
+   "by": "matriky-index"
+  },
   {
    "scan": 15,
    "type": "O",
    "year": 1773,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1775,
    "months": "XI",
    "by": "matriky-index"
   }

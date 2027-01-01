@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stankov-28",
+ "url": "https://www.portafontium.eu/register/soap-pn/stankov-28",
+ "signature": "Staňkov 28, Matrika oddaných",
+ "parish": "Staňkov",
+ "records": {
+  "O": "1868–1870"
+ },
+ "points": [
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1868,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 105,
+   "type": "O",
+   "year": 1870,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

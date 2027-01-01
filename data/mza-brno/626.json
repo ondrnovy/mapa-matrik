@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "626",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/626",
+ "signature": "Z Kněžice 1867–1923, inv. č. 10527",
+ "parish": "Kněžice",
+ "records": {
+  "Z": "1867–1923"
+ },
+ "points": [
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1868,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1871,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1876,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 143,
+   "type": "Z",
+   "year": 1881,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1888,
+   "months": "II–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1891,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 149,
+   "type": "Z",
+   "year": 1893,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

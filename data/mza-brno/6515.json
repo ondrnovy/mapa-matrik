@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6515",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6515",
+ "signature": "Z Martínkov 1816–1907, inv. č. 10626",
+ "parish": "Martínkov",
+ "records": {
+  "Z": "1816–1907"
+ },
+ "points": [
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1845,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1904,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

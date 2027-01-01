@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2273",
+ "url": "https://digi.ceskearchivy.cz/2273",
+ "signature": "Blatná, kniha 6, narození 1798–1812",
+ "parish": "Blatná",
+ "records": {
+  "N": "1798–1812"
+ },
+ "points": [
+  {
+   "scan": 242,
+   "type": "N",
+   "year": 1803,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7661",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7661",
+ "signature": "N Pavlov 1797–1840, inv. č. 6743",
+ "parish": "Pavlov",
+ "records": {
+  "N": "1797–1840"
+ },
+ "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1809,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1837,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1811,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

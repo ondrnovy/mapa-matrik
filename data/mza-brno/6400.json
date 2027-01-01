@@ -1,0 +1,77 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6400",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6400",
+ "signature": "N+O+Z Jemnice 1736–1784, inv. č. 10424, 413 snímků, latinsky, po obcích, bez rejstříku",
+ "parish": "Jemnice",
+ "records": {
+  "N": "1736–1784",
+  "O": "1736–1784",
+  "Z": "1736–1784"
+ },
+ "points": [
+  {
+   "scan": 239,
+   "type": "N",
+   "year": 1762,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 240,
+   "type": "N",
+   "year": 1764,
+   "year_to": 1766,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 242,
+   "type": "N",
+   "year": 1773,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 251,
+   "type": "O",
+   "year": 1755,
+   "year_to": 1758,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 252,
+   "type": "O",
+   "year": 1760,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 256,
+   "type": "Z",
+   "year": 1737,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 258,
+   "type": "Z",
+   "year": 1755,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 260,
+   "type": "Z",
+   "year": 1767,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

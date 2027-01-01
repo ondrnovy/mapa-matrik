@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6579",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6579",
+ "signature": "O Batelov 1804–1840, inv. č. 6198",
+ "parish": "Batelov",
+ "records": {
+  "O": "1804–1840"
+ },
+ "points": [
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1826,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 107,
+   "type": "O",
+   "year": 1837,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6235",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6235",
+ "signature": "N O Z Batelov 1671–1712, inv. č. 6186",
+ "parish": "Batelov",
+ "records": {
+  "N": "1671–1712",
+  "O": "1671–1712"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1671,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1676,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1683,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1709,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 171,
+   "type": "N",
+   "year": 1710,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 211,
+   "type": "O",
+   "year": 1703,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 217,
+   "type": "O",
+   "year": 1709,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

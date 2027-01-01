@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "12721",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/12721",
+ "signature": "Z Kněžice 1924–1949, inv. č. 10528",
+ "parish": "Kněžice",
+ "records": {
+  "Z": "1924–1949"
+ },
+ "points": [
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1930,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1934,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1949,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

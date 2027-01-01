@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "515",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/515",
+ "signature": "Z Brtnice 1857–1925, inv. č. 6304",
+ "parish": "Brtnice",
+ "records": {
+  "Z": "1857–1925"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1868,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

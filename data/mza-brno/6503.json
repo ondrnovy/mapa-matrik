@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6503",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6503",
+ "signature": "N Lukov 1722–1784, inv. č. 10599",
+ "parish": "Lukov",
+ "records": {
+  "N": "1722–1784",
+  "O": "1722–1784"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1725,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1727,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1745,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1752,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1761,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1773,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1781,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 184,
+   "type": "O",
+   "year": 1742,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 188,
+   "type": "O",
+   "year": 1750,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 205,
+   "type": "O",
+   "year": 1770,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 216,
+   "type": "O",
+   "year": 1778,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

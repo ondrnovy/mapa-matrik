@@ -7,9 +7,23 @@
  "signature": "Kněžice kn. 10521",
  "parish": "Kněžice kn.",
  "records": {
-  "O": "1792–1847"
+  "O": "1776–1847"
  },
  "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1776,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1783,
+   "months": "II",
+   "by": "matriky-index"
+  },
   {
    "scan": 21,
    "type": "O",
@@ -27,12 +41,23 @@
    "type": "O",
    "year": 1819,
    "by": "schranka"
+  },
+  {
+   "scan": 148,
+   "type": "O",
+   "year": 1847,
+   "months": "XI",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-21"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
   }
  ]
 }

@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7163",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7163",
+ "signature": "N Želetava 1781–1829, inv. č. 11117",
+ "parish": "Želetava",
+ "records": {
+  "N": "1781–1829"
+ },
+ "points": [
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1818,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1820,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

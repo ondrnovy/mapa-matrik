@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6737",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6737",
+ "signature": "Z Netín 1829–1868, inv. č. 15859",
+ "parish": "Netín",
+ "records": {
+  "Z": "1829–1868"
+ },
+ "points": [
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1832,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1853,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

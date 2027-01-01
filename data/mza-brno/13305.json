@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "13305",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/13305",
+ "signature": "O Velký Újezd 1889–1949, inv. č. 11088",
+ "parish": "Velký Újezd",
+ "records": {
+  "O": "1889–1949"
+ },
+ "points": [
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1911,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 111,
+   "type": "O",
+   "year": 1946,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

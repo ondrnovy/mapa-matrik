@@ -7,7 +7,7 @@
  "signature": "Kněžice kn. 10516",
  "parish": "Kněžice kn.",
  "records": {
-  "N": "1822"
+  "N": "1822–1856"
  },
  "points": [
   {
@@ -15,12 +15,44 @@
    "type": "N",
    "year": 1822,
    "by": "schranka"
+  },
+  {
+   "scan": 268,
+   "type": "N",
+   "year": 1824,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 269,
+   "type": "N",
+   "year": 1827,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 270,
+   "type": "N",
+   "year": 1829,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 295,
+   "type": "N",
+   "year": 1856,
+   "months": "IX",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-21"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
   }
  ]
 }

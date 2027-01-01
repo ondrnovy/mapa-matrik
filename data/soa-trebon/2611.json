@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2611",
+ "url": "https://digi.ceskearchivy.cz/2611",
+ "signature": "Černívsko, kniha 2, narození 1807–1839",
+ "parish": "Černívsko",
+ "records": {
+  "N": "1807–1839"
+ },
+ "points": [
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1818,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7166",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7166",
+ "signature": "O Želetava 1740–1784, inv. č. 11123",
+ "parish": "Želetava",
+ "records": {
+  "O": "1740–1784"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1742,
+   "year_to": 1743,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1749,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1759,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1774,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1780,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

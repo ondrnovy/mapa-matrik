@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6829",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6829",
+ "signature": "N Brtnice 1784–1802, inv. č. 6277",
+ "parish": "Brtnice",
+ "records": {
+  "N": "1784–1802"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1784,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1796,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1790,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

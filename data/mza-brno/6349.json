@@ -11,26 +11,6 @@
  },
  "points": [
   {
-   "scan": 22,
-   "type": "N",
-   "year": 1811
-  },
-  {
-   "scan": 22,
-   "type": "N",
-   "year": 1813
-  },
-  {
-   "scan": 97,
-   "type": "N",
-   "year": 1803
-  },
-  {
-   "scan": 106,
-   "type": "N",
-   "year": 1812
-  },
-  {
    "scan": 14,
    "type": "N",
    "year": 1799,
@@ -41,6 +21,16 @@
    "type": "N",
    "year": 1802,
    "by": "michal-source"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1811
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1813
   },
   {
    "scan": 33,
@@ -55,16 +45,33 @@
    "by": "michal-source"
   },
   {
-   "scan": 102,
+   "scan": 97,
    "type": "N",
-   "year": 1808,
-   "by": "michal-source"
+   "year": 1803
   },
   {
    "scan": 98,
    "type": "N",
    "year": 1804,
    "by": "michal-source"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1808,
+   "by": "michal-source"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1812
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1808,
+   "months": "XII",
+   "by": "matriky-index"
   }
  ],
  "order": "mixed",
@@ -72,6 +79,10 @@
   {
    "by": "michal-source",
    "date": "2026-11-24"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
   }
  ]
 }

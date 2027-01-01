@@ -14,11 +14,52 @@
  "scans": 304,
  "points": [
   {
+   "scan": 5,
+   "type": "N",
+   "year": 1760,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1763,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 99,
    "type": "N",
    "year": 1776,
    "months": "VII",
    "by": "lukinslezak"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1776,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1779,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1781,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 162,
+   "type": "O",
+   "year": 1760,
+   "months": "XI",
+   "by": "matriky-index"
   },
   {
    "scan": 181,
@@ -35,11 +76,45 @@
    "by": "lukinslezak"
   },
   {
+   "scan": 189,
+   "type": "O",
+   "year": 1773,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 192,
+   "type": "O",
+   "year": 1774,
+   "by": "michal-source"
+  },
+  {
+   "scan": 195,
+   "type": "O",
+   "year": 1776,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 201,
    "type": "O",
    "year": 1779,
    "months": "IX",
    "by": "lukinslezak"
+  },
+  {
+   "scan": 236,
+   "type": "Z",
+   "year": 1765,
+   "months": "VI–VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 237,
+   "type": "Z",
+   "year": 1766,
+   "months": "III",
+   "by": "matriky-index"
   },
   {
    "scan": 239,
@@ -49,6 +124,13 @@
    "by": "lukinslezak"
   },
   {
+   "scan": 241,
+   "type": "Z",
+   "year": 1767,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 244,
    "type": "Z",
    "year": 1768,
@@ -56,11 +138,25 @@
    "by": "lukinslezak"
   },
   {
+   "scan": 246,
+   "type": "Z",
+   "year": 1769,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 252,
    "type": "Z",
    "year": 1771,
    "months": "VI",
    "by": "lukinslezak"
+  },
+  {
+   "scan": 266,
+   "type": "Z",
+   "year": 1773,
+   "months": "I",
+   "by": "matriky-index"
   },
   {
    "scan": 274,
@@ -77,16 +173,21 @@
    "by": "lukinslezak"
   },
   {
-   "scan": 192,
-   "type": "O",
-   "year": 1774,
-   "by": "michal-source"
+   "scan": 299,
+   "type": "Z",
+   "year": 1783,
+   "months": "IX",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "lukinslezak",
    "date": "2026-12-21"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
   }
  ]
 }

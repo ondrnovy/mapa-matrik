@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2272",
+ "url": "https://digi.ceskearchivy.cz/2272",
+ "signature": "Blatná, kniha 5, narození 1784–1802",
+ "parish": "Blatná",
+ "records": {
+  "N": "1784–1802"
+ },
+ "points": [
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1790,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1792,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 210,
+   "type": "N",
+   "year": 1791,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 216,
+   "type": "N",
+   "year": 1785,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

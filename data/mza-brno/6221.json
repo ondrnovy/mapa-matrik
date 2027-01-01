@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6221",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6221",
+ "signature": "N Budišov 1740–1787, inv. č. 10091",
+ "parish": "Budišov",
+ "records": {
+  "N": "1740–1787"
+ },
+ "points": [
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1758,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1759,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1764,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1771,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1783,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

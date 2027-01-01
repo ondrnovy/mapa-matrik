@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7760",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7760",
+ "signature": "N Střížov 1853–1880, inv. č. 6960",
+ "parish": "Střížov",
+ "records": {
+  "N": "1853–1880"
+ },
+ "points": [
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1857,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1869,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

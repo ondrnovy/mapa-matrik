@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6239",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6239",
+ "signature": "N O Z Batelov 1712–1770, inv. č. 6187",
+ "parish": "Batelov",
+ "records": {
+  "N": "1712–1770",
+  "O": "1712–1770",
+  "Z": "1712–1770"
+ },
+ "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1716,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1743,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1744,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1746,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 256,
+   "type": "O",
+   "year": 1735,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 260,
+   "type": "O",
+   "year": 1737,
+   "year_to": 1738,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 275,
+   "type": "O",
+   "year": 1750,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 327,
+   "type": "Z",
+   "year": 1722,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 357,
+   "type": "Z",
+   "year": 1737,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

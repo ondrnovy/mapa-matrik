@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2616",
+ "url": "https://digi.ceskearchivy.cz/2616",
+ "signature": "Černívsko, kniha 7, oddaní 1807–1866",
+ "parish": "Černívsko",
+ "records": {
+  "O": "1807–1866"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1807,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

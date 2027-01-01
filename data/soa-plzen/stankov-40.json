@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stankov-40",
+ "url": "https://www.portafontium.eu/register/soap-pn/stankov-40",
+ "signature": "Staňkov 40, Matrika oddaných",
+ "parish": "Staňkov",
+ "records": {
+  "O": "1928"
+ },
+ "points": [
+  {
+   "scan": 145,
+   "type": "O",
+   "year": 1928,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

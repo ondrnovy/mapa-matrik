@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6691",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6691",
+ "signature": "NOZ Stařeč 1695–1734, inv. č. 10880",
+ "parish": "NOZ Stařeč",
+ "records": {
+  "N": "1695–1734",
+  "O": "1695–1734",
+  "Z": "1695–1734"
+ },
+ "points": [
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1715,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1709,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1720,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

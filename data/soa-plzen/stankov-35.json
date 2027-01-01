@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stankov-35",
+ "url": "https://www.portafontium.eu/register/soap-pn/stankov-35",
+ "signature": "Staňkov 35, Matrika oddaných",
+ "parish": "Staňkov",
+ "records": {
+  "O": "1906"
+ },
+ "points": [
+  {
+   "scan": 75,
+   "type": "O",
+   "year": 1906,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

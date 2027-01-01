@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6404",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6404",
+ "signature": "N Jemnice 1848–1871, inv. č. 10428",
+ "parish": "Jemnice",
+ "records": {
+  "N": "1848–1871"
+ },
+ "points": [
+  {
+   "scan": 300,
+   "type": "N",
+   "year": 1859,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

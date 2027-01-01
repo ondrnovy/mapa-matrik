@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2289",
+ "url": "https://digi.ceskearchivy.cz/2289",
+ "signature": "Blatná, kniha 22, oddaní 1861–1881",
+ "parish": "Blatná",
+ "records": {
+  "O": "1861–1881"
+ },
+ "points": [
+  {
+   "scan": 113,
+   "type": "O",
+   "year": 1875,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

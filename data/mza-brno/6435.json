@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6435",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6435",
+ "signature": "N Kdousov 1861–1891, inv. č. 10494",
+ "parish": "Kdousov",
+ "records": {
+  "N": "1861–1891"
+ },
+ "points": [
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1861,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1862,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1886,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

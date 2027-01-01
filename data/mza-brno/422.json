@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "422",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/422",
+ "signature": "O Rudíkov 1851–1929, inv. č. 10872",
+ "parish": "Rudíkov",
+ "records": {
+  "O": "1851–1929"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1856,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2610",
+ "url": "https://digi.ceskearchivy.cz/2610",
+ "signature": "Černívsko, kniha 1, narození 1787–1807",
+ "parish": "Černívsko",
+ "records": {
+  "N": "1787–1807"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1787,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

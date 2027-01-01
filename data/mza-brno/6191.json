@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6191",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6191",
+ "signature": "N Benetice 1839–1887, inv. č. 10032",
+ "parish": "Benetice",
+ "records": {
+  "N": "1839–1887"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1846,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1872,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1876,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1877,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1863,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

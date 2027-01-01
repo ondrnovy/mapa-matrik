@@ -39,12 +39,30 @@
    "type": "N",
    "year": 1800,
    "by": "schranka"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1789,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1795,
+   "months": "XI",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-21"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
   }
  ]
 }

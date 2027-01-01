@@ -7,14 +7,28 @@
  "signature": "Střížov kn. 6964",
  "parish": "Střížov kn.",
  "records": {
-  "O": "1886–1893"
+  "O": "1879–1893"
  },
  "points": [
+  {
+   "scan": 79,
+   "type": "O",
+   "year": 1879,
+   "months": "IX",
+   "by": "matriky-index"
+  },
   {
    "scan": 82,
    "type": "O",
    "year": 1886,
    "by": "schranka"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1891,
+   "months": "XI",
+   "by": "matriky-index"
   },
   {
    "scan": 83,
@@ -27,6 +41,10 @@
   {
    "by": "schranka",
    "date": "2026-12-21"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
   }
  ]
 }

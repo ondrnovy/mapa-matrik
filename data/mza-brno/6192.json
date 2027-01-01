@@ -11,21 +11,60 @@
  },
  "points": [
   {
+   "scan": 2,
+   "type": "O",
+   "year": 1794,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1832,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
    "scan": 42,
    "type": "O",
    "year": 1811
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1825,
+   "months": "VII",
+   "by": "matriky-index"
   },
   {
    "scan": 63,
    "type": "O",
    "year": 1837,
    "by": "michal-source"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1794,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1813,
+   "months": "V",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "michal-source",
    "date": "2026-11-24"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
   }
  ]
 }

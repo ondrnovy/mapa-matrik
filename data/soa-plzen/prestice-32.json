@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "prestice-32",
+ "url": "https://www.portafontium.eu/register/soap-pn/prestice-32",
+ "signature": "Přeštice 32, matrika zemřelých",
+ "parish": "Přeštice",
+ "records": {
+  "Z": "1864"
+ },
+ "points": [
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1864,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7648",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7648",
+ "signature": "O Nová Říše 1834–1868, inv. č. 6716",
+ "parish": "Nová Říše",
+ "records": {
+  "O": "1834–1868"
+ },
+ "points": [
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1835,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 97,
+   "type": "O",
+   "year": 1859,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1863,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

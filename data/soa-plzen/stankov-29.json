@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stankov-29",
+ "url": "https://www.portafontium.eu/register/soap-pn/stankov-29",
+ "signature": "Staňkov 29, Matrika oddaných",
+ "parish": "Staňkov",
+ "records": {
+  "O": "1896"
+ },
+ "points": [
+  {
+   "scan": 204,
+   "type": "O",
+   "year": 1896,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

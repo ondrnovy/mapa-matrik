@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6402",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6402",
+ "signature": "N Jemnice 1804–1830, inv. č. 10426",
+ "parish": "Jemnice",
+ "records": {
+  "N": "1804–1830"
+ },
+ "points": [
+  {
+   "scan": 171,
+   "type": "N",
+   "year": 1828,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 193,
+   "type": "N",
+   "year": 1822,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 266,
+   "type": "N",
+   "year": 1830,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

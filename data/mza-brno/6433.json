@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6433",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6433",
+ "signature": "N Kdousov 1797–1828, inv. č. 10492",
+ "parish": "Kdousov",
+ "records": {
+  "N": "1797–1828"
+ },
+ "points": [
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1799,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1814,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1824,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

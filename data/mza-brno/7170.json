@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7170",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7170",
+ "signature": "Z Želetava 1851–1901, inv. č. 11129",
+ "parish": "Želetava",
+ "records": {
+  "Z": "1851–1901"
+ },
+ "points": [
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1858,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1860,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

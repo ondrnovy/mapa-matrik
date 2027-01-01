@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6431",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6431",
+ "signature": "NOZ Kdousov 1738–1784, inv. č. 10490",
+ "parish": "NOZ Kdousov",
+ "records": {
+  "N": "1738–1784",
+  "O": "1738–1784"
+ },
+ "points": [
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1752,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 167,
+   "type": "O",
+   "year": 1747,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 202,
+   "type": "O",
+   "year": 1775,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 205,
+   "type": "O",
+   "year": 1777,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

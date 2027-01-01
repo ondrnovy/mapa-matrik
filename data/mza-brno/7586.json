@@ -11,9 +11,23 @@
  },
  "points": [
   {
+   "scan": 30,
+   "type": "N",
+   "year": 1738,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 32,
    "type": "N",
    "year": 1739
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1751,
+   "months": "XI",
+   "by": "matriky-index"
   },
   {
    "scan": 143,
@@ -25,6 +39,10 @@
   {
    "by": "michal-source",
    "date": "2026-12-02"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
   }
  ]
 }

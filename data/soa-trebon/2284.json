@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2284",
+ "url": "https://digi.ceskearchivy.cz/2284",
+ "signature": "Blatná, kniha 17, oddaní 1784–1823",
+ "parish": "Blatná",
+ "records": {
+  "O": "1784–1823"
+ },
+ "points": [
+  {
+   "scan": 126,
+   "type": "O",
+   "year": 1810,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 182,
+   "type": "O",
+   "year": 1819,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 191,
+   "type": "O",
+   "year": 1810,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

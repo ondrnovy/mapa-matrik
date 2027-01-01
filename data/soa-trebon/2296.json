@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2296",
+ "url": "https://digi.ceskearchivy.cz/2296",
+ "signature": "Blatná, kniha 29, zemřelí 1871–1891",
+ "parish": "Blatná",
+ "records": {
+  "Z": "1871–1891"
+ },
+ "points": [
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1881,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

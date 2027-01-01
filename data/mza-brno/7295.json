@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7295",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7295",
+ "signature": "Z Velké Meziříčí 1805–1830, inv. č. 16480",
+ "parish": "Velké Meziříčí",
+ "records": {
+  "Z": "1805–1830"
+ },
+ "points": [
+  {
+   "scan": 172,
+   "type": "Z",
+   "year": 1806,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 175,
+   "type": "Z",
+   "year": 1815,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6347",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6347",
+ "signature": "N O Z Batelov 1771–1784, inv. č. 6188",
+ "parish": "Batelov",
+ "records": {
+  "N": "1771–1784",
+  "O": "1771–1784",
+  "Z": "1771–1784"
+ },
+ "points": [
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1775,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1781,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1773,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 119,
+   "type": "O",
+   "year": 1780,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 165,
+   "type": "Z",
+   "year": 1779,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}

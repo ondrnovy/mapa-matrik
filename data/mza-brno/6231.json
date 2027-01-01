@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6231",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6231",
+ "signature": "O Budišov 1846–1900, inv. č. 10104",
+ "parish": "Budišov",
+ "records": {
+  "O": "1846–1900"
+ },
+ "points": [
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1865,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1870,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 149,
+   "type": "O",
+   "year": 1900,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-01"
+  }
+ ]
+}
