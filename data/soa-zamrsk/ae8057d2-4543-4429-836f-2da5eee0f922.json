@@ -86,8 +86,15 @@
    "scan": 46,
    "type": "N",
    "year": 1770,
-   "months": "IX",
+   "year_to": 1771,
    "by": "pe-pan"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1771,
+   "months": "I–IV",
+   "by": "matriky-index"
   },
   {
    "scan": 54,
@@ -97,18 +104,46 @@
    "by": "pe-pan"
   },
   {
+   "scan": 55,
+   "type": "N",
+   "year": 1774,
+   "months": "IV–VII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 56,
    "type": "N",
    "year": 1774,
-   "months": "VIII",
+   "months": "VIII–XII",
    "by": "pe-pan"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1774,
+   "year_to": 1775,
+   "by": "matriky-index"
   },
   {
    "scan": 58,
    "type": "N",
    "year": 1775,
-   "months": "X",
+   "months": "VII–XII",
    "by": "pe-pan"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1775,
+   "year_to": 1776,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1776,
+   "months": "VI–IX",
+   "by": "matriky-index"
   },
   {
    "scan": 61,
