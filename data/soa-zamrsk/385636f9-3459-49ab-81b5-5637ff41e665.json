@@ -33,6 +33,41 @@
  "order": "by_village",
  "points": [
   {
+   "scan": 188,
+   "type": "N",
+   "year": 1825,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1826,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 193,
+   "type": "N",
+   "year": 1826,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 251,
+   "type": "N",
+   "year": 1826,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 320,
+   "type": "N",
+   "year": 1827,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
    "scan": 365,
    "type": "N",
    "year": 1835,
@@ -54,6 +89,10 @@
   {
    "by": "VitZak",
    "date": "2026-12-26"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
   }
  ]
 }
