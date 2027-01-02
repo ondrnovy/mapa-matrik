@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "11717",
+ "url": "https://digi.ceskearchivy.cz/11717",
+ "signature": "Z Vacov 1925–1942, kniha 33B",
+ "parish": "Z Vacov",
+ "records": {
+  "Z": "1925–1942"
+ },
+ "points": [
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1927,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1930,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1930,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1937,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

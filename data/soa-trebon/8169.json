@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8169",
+ "url": "https://digi.ceskearchivy.cz/8169",
+ "signature": "Z Vacov 1890–1924, kniha 33",
+ "parish": "Z Vacov",
+ "records": {
+  "Z": "1890–1924"
+ },
+ "points": [
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1921,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1922,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 177,
+   "type": "Z",
+   "year": 1904,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 213,
+   "type": "Z",
+   "year": 1911,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 245,
+   "type": "Z",
+   "year": 1924,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

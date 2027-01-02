@@ -1,0 +1,142 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "kasperske-hory-17",
+ "url": "https://www.portafontium.eu/register/soap-pn/kasperske-hory-17",
+ "signature": "Kašperské Hory 17, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Kašperské Hory",
+ "records": {
+  "N": "1665–1716",
+  "O": "1665–1716"
+ },
+ "points": [
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1678,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1683,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1686,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1688,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1692,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1694,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1696,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1698,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1701,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 168,
+   "type": "N",
+   "year": 1704,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 185,
+   "type": "N",
+   "year": 1711,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 199,
+   "type": "N",
+   "year": 1716,
+   "months": "X–XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 230,
+   "type": "O",
+   "year": 1665,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 238,
+   "type": "O",
+   "year": 1677,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 258,
+   "type": "O",
+   "year": 1704,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 262,
+   "type": "O",
+   "year": 1708,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 265,
+   "type": "O",
+   "year": 1712,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

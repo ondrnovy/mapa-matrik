@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8796",
+ "url": "https://digi.ceskearchivy.cz/8796",
+ "signature": "O Zdíkovec 1864–1896, kniha 24",
+ "parish": "O Zdíkovec",
+ "records": {
+  "O": "1864–1896"
+ },
+ "points": [
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1873,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 157,
+   "type": "O",
+   "year": 1885,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

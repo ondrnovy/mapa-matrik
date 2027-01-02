@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "kozojedy-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/kozojedy-12",
+ "signature": "Kozojedy 12, Matrika narozených, oddaných a zemřelých",
+ "parish": "Kozojedy",
+ "records": {
+  "Z": "1867–1889"
+ },
+ "points": [
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1867,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1879,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1889,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

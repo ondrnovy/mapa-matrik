@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2336",
+ "url": "https://digi.ceskearchivy.cz/2336",
+ "signature": "O Bohumilice 1839–1899, kniha 8",
+ "parish": "O Bohumilice",
+ "records": {
+  "O": "1839–1899"
+ },
+ "points": [
+  {
+   "scan": 97,
+   "type": "O",
+   "year": 1873,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

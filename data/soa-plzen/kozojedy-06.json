@@ -7,14 +7,51 @@
  "signature": "Kozojedy 06, Matrika narozených Matrika oddaných Matrika zemřelých",
  "parish": "Kozojedy",
  "records": {
-  "Z": "1838–1846"
+  "Z": "1838–1846",
+  "N": "1832",
+  "O": "1834–1844"
  },
  "points": [
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1834,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1843,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1844,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1832,
+   "months": "II–III",
+   "by": "matriky-index"
+  },
   {
    "scan": 98,
    "type": "Z",
    "year": 1838,
    "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1843,
+   "months": "V",
    "by": "matriky-index"
   },
   {

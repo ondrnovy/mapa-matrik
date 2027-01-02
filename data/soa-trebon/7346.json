@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7346",
+ "url": "https://digi.ceskearchivy.cz/7346",
+ "signature": "O Stachy 1787–1849, kniha 9",
+ "parish": "O Stachy",
+ "records": {
+  "O": "1787–1849"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1788,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1791,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1800,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1801,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1805,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1807,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1809,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1811,
+   "months": "X–XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

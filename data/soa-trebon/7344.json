@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7344",
+ "url": "https://digi.ceskearchivy.cz/7344",
+ "signature": "N Stachy 1893–1906, kniha 7",
+ "parish": "N Stachy",
+ "records": {
+  "N": "1893–1906"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1898,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1901,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 175,
+   "type": "N",
+   "year": 1905,
+   "months": "VII–VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

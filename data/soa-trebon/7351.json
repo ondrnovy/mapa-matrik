@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7351",
+ "url": "https://digi.ceskearchivy.cz/7351",
+ "signature": "Z Stachy 1853–1876, kniha 14",
+ "parish": "Z Stachy",
+ "records": {
+  "Z": "1853–1876"
+ },
+ "points": [
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1857,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1861,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1862,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1863,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1865,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1865,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1866,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

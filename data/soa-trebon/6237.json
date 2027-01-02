@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6237",
+ "url": "https://digi.ceskearchivy.cz/6237",
+ "signature": "Z Pacov 1853–1878, kniha 19",
+ "parish": "Z Pacov",
+ "records": {
+  "Z": "1853–1878"
+ },
+ "points": [
+  {
+   "scan": 156,
+   "type": "Z",
+   "year": 1867,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

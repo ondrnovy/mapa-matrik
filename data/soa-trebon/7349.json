@@ -1,0 +1,104 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7349",
+ "url": "https://digi.ceskearchivy.cz/7349",
+ "signature": "Z Stachy 1787–1847, kniha 12",
+ "parish": "Z Stachy",
+ "records": {
+  "Z": "1787–1847"
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1790,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1798,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1800,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1800,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1800,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1802,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1804,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1805,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1810,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1793,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1800,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1834,
+   "year_to": 1837,
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

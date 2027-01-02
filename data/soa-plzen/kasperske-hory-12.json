@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "kasperske-hory-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/kasperske-hory-12",
+ "signature": "Kašperské Hory 12, Matrika zemřelých",
+ "parish": "Kašperské Hory",
+ "records": {
+  "Z": "1775–1785"
+ },
+ "points": [
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1775,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1785,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6249",
+ "url": "https://digi.ceskearchivy.cz/6249",
+ "signature": "NOZ Pacov 1785–1843, kniha 31",
+ "parish": "NOZ Pacov",
+ "records": {
+  "N": "1785–1843"
+ },
+ "points": [
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1839,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1840,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1842,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

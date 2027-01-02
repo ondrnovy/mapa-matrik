@@ -11,6 +11,13 @@
  },
  "points": [
   {
+   "scan": 28,
+   "type": "O",
+   "year": 1795,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 54,
    "type": "O",
    "year": 1812,
@@ -23,12 +30,23 @@
    "year": 1812,
    "months": "X",
    "by": "jindraj"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1818,
+   "months": "X",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "jindraj",
    "date": "2026-12-14"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
   }
  ]
 }

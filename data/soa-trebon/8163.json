@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8163",
+ "url": "https://digi.ceskearchivy.cz/8163",
+ "signature": "O Vrbice 1829–1918, kniha 27",
+ "parish": "O Vrbice",
+ "records": {
+  "O": "1829–1918"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1848,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

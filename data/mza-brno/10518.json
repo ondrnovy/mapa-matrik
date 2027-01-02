@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10518",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10518",
+ "signature": "O Kněždub 1867–1936, kniha 5430",
+ "parish": "Kněždub",
+ "records": {
+  "O": "1867–1936"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1867,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1880,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1884,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1895,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 117,
+   "type": "O",
+   "year": 1918,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

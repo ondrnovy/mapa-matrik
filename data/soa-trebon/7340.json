@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7340",
+ "url": "https://digi.ceskearchivy.cz/7340",
+ "signature": "N Stachy 1813–1838, kniha 3",
+ "parish": "N Stachy",
+ "records": {
+  "N": "1813–1838"
+ },
+ "points": [
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1819,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1824,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1828,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 184,
+   "type": "N",
+   "year": 1829,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 216,
+   "type": "N",
+   "year": 1832,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 250,
+   "type": "N",
+   "year": 1835,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

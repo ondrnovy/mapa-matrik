@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6238",
+ "url": "https://digi.ceskearchivy.cz/6238",
+ "signature": "Z Pacov 1879–1911, kniha 20",
+ "parish": "Z Pacov",
+ "records": {
+  "Z": "1879–1911"
+ },
+ "points": [
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1890,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 222,
+   "type": "Z",
+   "year": 1902,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 237,
+   "type": "Z",
+   "year": 1904,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 258,
+   "type": "Z",
+   "year": 1907,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

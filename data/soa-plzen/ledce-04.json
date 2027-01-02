@@ -17,6 +17,13 @@
  ],
  "points": [
   {
+   "scan": 23,
+   "type": "N",
+   "year": 1735,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
    "scan": 50,
    "type": "N",
    "year": 1741,
@@ -31,6 +38,13 @@
    "by": "ochaloup"
   },
   {
+   "scan": 75,
+   "type": "N",
+   "year": 1749,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 81,
    "type": "N",
    "year": 1751,
@@ -43,6 +57,20 @@
    "year": 1752,
    "months": "I–III",
    "by": "ochaloup"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1755,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1758,
+   "months": "I",
+   "by": "matriky-index"
   },
   {
    "scan": 208,
@@ -65,6 +93,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-21"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
   }
  ],
  "district": "Plzeň-sever",

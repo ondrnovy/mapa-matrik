@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "11601",
+ "url": "https://digi.ceskearchivy.cz/11601",
+ "signature": "Z Stachy 1903–1945, kniha 15A",
+ "parish": "Z Stachy",
+ "records": {
+  "Z": "1903–1945"
+ },
+ "points": [
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1906,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1930,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 203,
+   "type": "Z",
+   "year": 1942,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 204,
+   "type": "Z",
+   "year": 1942,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

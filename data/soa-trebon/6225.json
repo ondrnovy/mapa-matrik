@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6225",
+ "url": "https://digi.ceskearchivy.cz/6225",
+ "signature": "N Pacov 1811–1825, kniha 7",
+ "parish": "N Pacov",
+ "records": {
+  "N": "1811–1825"
+ },
+ "points": [
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1815,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

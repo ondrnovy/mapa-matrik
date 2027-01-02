@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8777",
+ "url": "https://digi.ceskearchivy.cz/8777",
+ "signature": "N Zdíkovec 1829–1846, kniha 5",
+ "parish": "N Zdíkovec",
+ "records": {
+  "N": "1829–1846"
+ },
+ "points": [
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1834,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

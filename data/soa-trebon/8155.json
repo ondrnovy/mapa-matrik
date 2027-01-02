@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8155",
+ "url": "https://digi.ceskearchivy.cz/8155",
+ "signature": "O Vacov 1829–1912, kniha 19",
+ "parish": "O Vacov",
+ "records": {
+  "O": "1829–1912"
+ },
+ "points": [
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1865,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

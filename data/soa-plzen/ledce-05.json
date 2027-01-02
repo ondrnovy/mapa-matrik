@@ -16,7 +16,7 @@
   "Horní Bříza": 42633
  },
  "records": {
-  "O": "1773–1792",
+  "O": "1773–1801",
   "iN": "1704–1729"
  },
  "scans": 110,
@@ -56,6 +56,13 @@
    "year": 1778,
    "months": "I–VII",
    "by": "ochaloup"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1778,
+   "months": "IX",
+   "by": "matriky-index"
   },
   {
    "scan": 33,
@@ -109,6 +116,13 @@
    "by": "ochaloup"
   },
   {
+   "scan": 37,
+   "type": "O",
+   "year": 1801,
+   "months": "V–XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 39,
    "type": "iN",
    "year": 1704,
@@ -120,17 +134,17 @@
   {
    "scan": 41,
    "type": "iN",
-   "year": 1721,
-   "year_to": 1729,
-   "letters": "Ch",
+   "year": 1704,
+   "year_to": 1728,
+   "letters": "D",
    "by": "ochaloup"
   },
   {
    "scan": 41,
    "type": "iN",
-   "year": 1704,
-   "year_to": 1728,
-   "letters": "D",
+   "year": 1721,
+   "year_to": 1729,
+   "letters": "Ch",
    "by": "ochaloup"
   },
   {
@@ -154,6 +168,10 @@
   {
    "by": "proseo",
    "date": "2026-12-26"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
   }
  ]
 }

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7348",
+ "url": "https://digi.ceskearchivy.cz/7348",
+ "signature": "O Stachy 1865–1907, kniha 11",
+ "parish": "O Stachy",
+ "records": {
+  "O": "1865–1907"
+ },
+ "points": [
+  {
+   "scan": 236,
+   "type": "O",
+   "year": 1901,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

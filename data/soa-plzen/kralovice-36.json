@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "kralovice-36",
+ "url": "https://www.portafontium.eu/register/soap-pn/kralovice-36",
+ "signature": "Kralovice 36, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Kralovice",
+ "records": {
+  "O": "1882–1885",
+  "Z": "1882–1885"
+ },
+ "points": [
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1882,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1885,
+   "months": "III",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

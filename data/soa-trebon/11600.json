@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "11600",
+ "url": "https://digi.ceskearchivy.cz/11600",
+ "signature": "O Stachy 1907–1938, kniha 11A",
+ "parish": "O Stachy",
+ "records": {
+  "O": "1907–1938"
+ },
+ "points": [
+  {
+   "scan": 148,
+   "type": "O",
+   "year": 1927,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

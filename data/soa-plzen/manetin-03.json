@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "manetin-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/manetin-03",
+ "signature": "Manětín 03",
+ "parish": "Manětín",
+ "records": {
+  "O": "1716"
+ },
+ "points": [
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1716,
+   "months": "X",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

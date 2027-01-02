@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8789",
+ "url": "https://digi.ceskearchivy.cz/8789",
+ "signature": "N Zdíkovec 1839–1857, kniha 17",
+ "parish": "N Zdíkovec",
+ "records": {
+  "N": "1839–1857"
+ },
+ "points": [
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1849,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

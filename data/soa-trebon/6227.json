@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6227",
+ "url": "https://digi.ceskearchivy.cz/6227",
+ "signature": "N Pacov 1839–1855, kniha 9",
+ "parish": "N Pacov",
+ "records": {
+  "N": "1839–1855"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1839,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

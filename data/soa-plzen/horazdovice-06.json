@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "horazdovice-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/horazdovice-06",
+ "signature": "Horažďovice 06",
+ "parish": "Horažďovice",
+ "records": {
+  "Z": "1725–1740"
+ },
+ "points": [
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1734,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1736,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

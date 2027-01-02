@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5201",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5201",
+ "signature": "N Strážnice – sv. Martin 1725–1762, kniha 5771",
+ "parish": "Strážnice",
+ "records": {
+  "N": "1725–1762"
+ },
+ "points": [
+  {
+   "scan": 318,
+   "type": "N",
+   "year": 1753,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 354,
+   "type": "N",
+   "year": 1756,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 355,
+   "type": "N",
+   "year": 1756,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

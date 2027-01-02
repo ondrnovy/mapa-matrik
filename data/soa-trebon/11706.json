@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "11706",
+ "url": "https://digi.ceskearchivy.cz/11706",
+ "signature": "O Vacov 1899–1944, kniha 25A",
+ "parish": "O Vacov",
+ "records": {
+  "O": "1899–1944"
+ },
+ "points": [
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1925,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

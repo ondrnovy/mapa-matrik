@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6228",
+ "url": "https://digi.ceskearchivy.cz/6228",
+ "signature": "N Pacov 1856–1870, kniha 10",
+ "parish": "N Pacov",
+ "records": {
+  "N": "1856–1870"
+ },
+ "points": [
+  {
+   "scan": 356,
+   "type": "N",
+   "year": 1869,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

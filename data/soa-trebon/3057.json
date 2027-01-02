@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3057",
+ "url": "https://digi.ceskearchivy.cz/3057",
+ "signature": "O Čkyně 1789–1819, kniha 6",
+ "parish": "O Čkyně",
+ "records": {
+  "O": "1789–1819"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1809,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "kralovice-21",
+ "url": "https://www.portafontium.eu/register/soap-pn/kralovice-21",
+ "signature": "Kralovice 21, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Kralovice",
+ "records": {
+  "O": "1855"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1855,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

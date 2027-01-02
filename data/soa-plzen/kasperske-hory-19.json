@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "kasperske-hory-19",
+ "url": "https://www.portafontium.eu/register/soap-pn/kasperske-hory-19",
+ "signature": "Kašperské Hory 19, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Kašperské Hory",
+ "records": {
+  "N": "1727–1762",
+  "O": "1727–1762"
+ },
+ "points": [
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1728,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1753,
+   "months": "I–III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1762,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 177,
+   "type": "O",
+   "year": 1727,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 187,
+   "type": "O",
+   "year": 1731,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 193,
+   "type": "O",
+   "year": 1735,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 200,
+   "type": "O",
+   "year": 1738,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 211,
+   "type": "O",
+   "year": 1744,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 212,
+   "type": "O",
+   "year": 1744,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 235,
+   "type": "O",
+   "year": 1755,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

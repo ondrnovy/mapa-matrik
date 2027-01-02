@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2334",
+ "url": "https://digi.ceskearchivy.cz/2334",
+ "signature": "N Bohumilice 1838–1900, kniha 6",
+ "parish": "N Bohumilice",
+ "records": {
+  "N": "1838–1900"
+ },
+ "points": [
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1845,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1845,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1873,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

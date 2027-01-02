@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5187",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5187",
+ "signature": "O Radějov 1785–1861, kniha 5739",
+ "parish": "Radějov",
+ "records": {
+  "O": "1785–1861"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1786,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

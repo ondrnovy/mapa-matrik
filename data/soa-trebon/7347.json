@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7347",
+ "url": "https://digi.ceskearchivy.cz/7347",
+ "signature": "O Stachy 1814–1865, kniha 10",
+ "parish": "O Stachy",
+ "records": {
+  "O": "1814–1865"
+ },
+ "points": [
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1829,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1834,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1850,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1851,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 157,
+   "type": "O",
+   "year": 1860,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

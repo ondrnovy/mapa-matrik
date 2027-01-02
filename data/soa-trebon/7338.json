@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7338",
+ "url": "https://digi.ceskearchivy.cz/7338",
+ "signature": "N Stachy 1787–1818, kniha 1",
+ "parish": "N Stachy",
+ "records": {
+  "N": "1787–1818"
+ },
+ "points": [
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1789,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1792,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1794,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1796,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

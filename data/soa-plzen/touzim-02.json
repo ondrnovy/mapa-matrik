@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "touzim-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/touzim-02",
+ "signature": "Toužim 02",
+ "parish": "Toužim",
+ "records": {
+  "N": "1700"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1700,
+   "months": "IV",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

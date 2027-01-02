@@ -35,6 +35,20 @@
  },
  "points": [
   {
+   "scan": 71,
+   "type": "N",
+   "year": 1681,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1684,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 179,
    "type": "O",
    "year": 1679,
@@ -81,6 +95,10 @@
   {
    "by": "ondrnovy",
    "date": "2026-12-27"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
   }
  ]
 }

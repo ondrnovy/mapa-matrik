@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6230",
+ "url": "https://digi.ceskearchivy.cz/6230",
+ "signature": "O Pacov 1765–1833, kniha 12",
+ "parish": "O Pacov",
+ "records": {
+  "O": "1765–1833"
+ },
+ "points": [
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1800,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1806,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 91,
+   "type": "O",
+   "year": 1809,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

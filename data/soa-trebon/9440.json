@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "9440",
+ "url": "https://digi.ceskearchivy.cz/9440",
+ "signature": "N Zhoř 1858–1915, kniha 3A",
+ "parish": "N Zhoř",
+ "records": {
+  "N": "1858–1915"
+ },
+ "points": [
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1867,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

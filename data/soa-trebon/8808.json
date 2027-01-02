@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8808",
+ "url": "https://digi.ceskearchivy.cz/8808",
+ "signature": "NOZ Zhoř 1833–1867, kniha 3",
+ "parish": "NOZ Zhoř",
+ "records": {
+  "N": "1833–1867",
+  "Z": "1833–1867"
+ },
+ "points": [
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1854,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1833,
+   "months": "VII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

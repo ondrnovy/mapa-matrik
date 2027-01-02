@@ -1,0 +1,146 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7350",
+ "url": "https://digi.ceskearchivy.cz/7350",
+ "signature": "Z Stachy 1811–1853, kniha 13",
+ "parish": "Z Stachy",
+ "records": {
+  "Z": "1811–1853"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1813,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1815,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1817,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1824,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1826,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1827,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1829,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1829,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1830,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1831,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1838,
+   "months": "I–II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1838,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1842,
+   "months": "III–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1847,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1849,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1851,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1852,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1853,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

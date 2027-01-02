@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "kozojedy-14",
+ "url": "https://www.portafontium.eu/register/soap-pn/kozojedy-14",
+ "signature": "Kozojedy 14, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Kozojedy",
+ "records": {
+  "Z": "1881–1889"
+ },
+ "points": [
+  {
+   "scan": 182,
+   "type": "Z",
+   "year": 1881,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 184,
+   "type": "Z",
+   "year": 1889,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

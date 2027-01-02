@@ -11,17 +11,42 @@
  },
  "points": [
   {
+   "scan": 7,
+   "type": "O",
+   "year": 1849,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1872,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
    "scan": 17,
    "type": "O",
    "year": 1875,
    "months": "II",
    "by": "jindraj"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1897,
+   "months": "II",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
    "by": "jindraj",
    "date": "2026-12-14"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
   }
  ]
 }

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5207",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5207",
+ "signature": "O Strážnice 1725–1785, kniha 5779",
+ "parish": "Strážnice",
+ "records": {
+  "O": "1725–1785"
+ },
+ "points": [
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1762,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}
