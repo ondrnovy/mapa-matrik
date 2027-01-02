@@ -7,14 +7,32 @@
  "signature": "167-1",
  "parish": "Úpice",
  "records": {
-  "N": "1654–1664"
+  "N": "1653–1664"
  },
  "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1653,
+   "by": "schranka"
+  },
   {
    "scan": 18,
    "type": "N",
    "year": 1654,
    "months": "X",
+   "by": "schranka"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1655,
+   "by": "schranka"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1656,
    "by": "schranka"
   },
   {
@@ -146,6 +164,10 @@
   {
    "by": "schranka",
    "date": "2026-12-27"
+  },
+  {
+   "by": "schranka",
+   "date": "2027-01-02"
   }
  ]
 }

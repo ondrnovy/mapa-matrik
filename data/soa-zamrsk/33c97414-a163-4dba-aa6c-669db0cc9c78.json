@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "33c97414-a163-4dba-aa6c-669db0cc9c78",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/33c97414-a163-4dba-aa6c-669db0cc9c78",
+ "signature": "4-21",
+ "parish": "4-21",
+ "records": {
+  "N": "1866"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1866,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2027-01-02"
+  }
+ ],
+ "scans": 301
+}

@@ -7,7 +7,7 @@
  "signature": "Sbírka matrik Východočeského kraje",
  "parish": "Sbírka matrik Východočeského kraje",
  "records": {
-  "Z": "1731"
+  "Z": "1708–1731"
  },
  "points": [
   {
@@ -23,6 +23,12 @@
    "year": 1707,
    "months": "XII",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1708,
+   "by": "schranka"
   },
   {
    "scan": 52,
@@ -81,11 +87,23 @@
    "by": "RadekSourek"
   },
   {
+   "scan": 138,
+   "type": "Z",
+   "year": 1720,
+   "by": "schranka"
+  },
+  {
    "scan": 141,
    "type": "Z",
    "year": 1721,
    "months": "VI",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 158,
+   "type": "Z",
+   "year": 1725,
+   "by": "schranka"
   },
   {
    "scan": 171,
@@ -151,6 +169,10 @@
   {
    "by": "RadekSourek",
    "date": "2026-12-26"
+  },
+  {
+   "by": "schranka",
+   "date": "2027-01-02"
   }
  ],
  "scans": 251

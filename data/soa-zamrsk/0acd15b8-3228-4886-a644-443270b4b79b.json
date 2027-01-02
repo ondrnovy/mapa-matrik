@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "0acd15b8-3228-4886-a644-443270b4b79b",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0acd15b8-3228-4886-a644-443270b4b79b",
+ "signature": "167-4580",
+ "parish": "167-4580",
+ "records": {
+  "N": "1884–1887"
+ },
+ "points": [
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1884,
+   "by": "schranka"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1885,
+   "by": "schranka"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1886,
+   "by": "schranka"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1887,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2027-01-02"
+  }
+ ],
+ "scans": 95
+}
