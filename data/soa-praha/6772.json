@@ -7,7 +7,7 @@
  "signature": "Kondrac 01 – N 1684–1716 (chronologicky",
  "parish": "Kondrac 01 – N 1684–1716 (chronologicky",
  "records": {
-  "N": "1691–1696"
+  "N": "1691–1703"
  },
  "points": [
   {
@@ -21,12 +21,34 @@
    "type": "N",
    "year": 1696,
    "by": "schranka"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1696,
+   "by": "schranka"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1698,
+   "by": "schranka"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1703,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-25"
+  },
+  {
+   "by": "schranka",
+   "date": "2027-01-02"
   }
  ]
 }
