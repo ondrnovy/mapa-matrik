@@ -7,9 +7,17 @@
  "signature": "Přeštice 32, matrika zemřelých",
  "parish": "Přeštice",
  "records": {
-  "Z": "1864"
+  "Z": "1864",
+  "N": "1853"
  },
  "points": [
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1853,
+   "months": "VII",
+   "by": "matriky-index"
+  },
   {
    "scan": 140,
    "type": "Z",

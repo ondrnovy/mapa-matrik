@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "blovice-11",
+ "url": "https://www.portafontium.eu/register/soap-pn/blovice-11",
+ "signature": "Blovice 11, Matrika narozených",
+ "parish": "Blovice",
+ "records": {
+  "N": "1795"
+ },
+ "points": [
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1795,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

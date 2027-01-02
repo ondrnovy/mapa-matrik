@@ -7,9 +7,60 @@
  "signature": "Vřeskovice 03",
  "parish": "Vřeskovice",
  "records": {
-  "O": "1707–1744"
+  "O": "1707–1744",
+  "N": "1707–1718",
+  "Z": "1711–1726"
  },
  "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1707,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1709,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1712,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1715,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1718,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1726,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 142,
+   "type": "O",
+   "year": 1729,
+   "months": "XI",
+   "by": "matriky-index"
+  },
   {
    "scan": 150,
    "type": "O",
@@ -205,6 +256,20 @@
    "year": 1744,
    "months": "II–VI",
    "by": "pe-pan"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1711,
+   "months": "VI–XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 199,
+   "type": "Z",
+   "year": 1726,
+   "months": "I",
+   "by": "matriky-index"
   }
  ],
  "sources": [

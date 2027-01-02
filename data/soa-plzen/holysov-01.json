@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "holysov-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/holysov-01",
+ "signature": "Holýšov 01, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Holýšov",
+ "records": {
+  "O": "1732"
+ },
+ "points": [
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1732,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

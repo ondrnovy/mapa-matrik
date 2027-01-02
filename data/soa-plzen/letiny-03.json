@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "letiny-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/letiny-03",
+ "signature": "Letiny 03",
+ "parish": "Letiny",
+ "records": {
+  "N": "1851–1874",
+  "O": "1851–1874"
+ },
+ "points": [
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1874,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1851,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

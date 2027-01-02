@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stankov-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/stankov-06",
+ "signature": "Staňkov 06, Matrika narozených",
+ "parish": "Staňkov",
+ "records": {
+  "N": "1794–1805"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1794,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1799,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1804,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 179,
+   "type": "N",
+   "year": 1805,
+   "months": "XI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

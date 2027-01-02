@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8673",
+ "url": "https://digi.ceskearchivy.cz/8673",
+ "signature": "Záboří, kniha 3, narození 1719–1739",
+ "parish": "Záboří",
+ "records": {
+  "N": "1719–1739"
+ },
+ "points": [
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1734,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

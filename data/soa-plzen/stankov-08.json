@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stankov-08",
+ "url": "https://www.portafontium.eu/register/soap-pn/stankov-08",
+ "signature": "Staňkov 08, Matrika narozených",
+ "parish": "Staňkov",
+ "records": {
+  "N": "1807–1819"
+ },
+ "points": [
+  {
+   "scan": 206,
+   "type": "N",
+   "year": 1813,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 243,
+   "type": "N",
+   "year": 1811,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 314,
+   "type": "N",
+   "year": 1810,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 334,
+   "type": "N",
+   "year": 1807,
+   "months": "VI–VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 338,
+   "type": "N",
+   "year": 1810,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 343,
+   "type": "N",
+   "year": 1814,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 344,
+   "type": "N",
+   "year": 1815,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 349,
+   "type": "N",
+   "year": 1819,
+   "months": "IX",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "letiny-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/letiny-02",
+ "signature": "Letiny 02, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Letiny",
+ "records": {
+  "N": "1805–1814",
+  "O": "1805–1814"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1805,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1814,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

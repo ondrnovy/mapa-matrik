@@ -9,7 +9,7 @@
  "records": {
   "N": "1804–1860",
   "O": "1804–1860",
-  "Z": "1804–1860"
+  "Z": "1800–1860"
  },
  "points": [
   {
@@ -52,6 +52,20 @@
    "type": "N",
    "year": 1860,
    "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1800,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1804,
+   "months": "II",
    "by": "matriky-index"
   },
   {

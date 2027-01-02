@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stankov-11",
+ "url": "https://www.portafontium.eu/register/soap-pn/stankov-11",
+ "signature": "Staňkov 11, Matrika oddaných",
+ "parish": "Staňkov",
+ "records": {
+  "O": "1733–1786"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1733,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1735,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1745,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1753,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1759,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1765,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1768,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 107,
+   "type": "O",
+   "year": 1786,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 127,
+   "type": "O",
+   "year": 1786,
+   "months": "V",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

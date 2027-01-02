@@ -7,7 +7,7 @@
  "signature": "Dolní Lukavice 07, Matrika zemřelých Index zemřelých",
  "parish": "Dolní Lukavice",
  "records": {
-  "Z": "1796"
+  "Z": "1794–1796"
  },
  "points": [
   {
@@ -15,6 +15,13 @@
    "type": "Z",
    "year": 1796,
    "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1794,
+   "months": "I",
    "by": "matriky-index"
   }
  ],

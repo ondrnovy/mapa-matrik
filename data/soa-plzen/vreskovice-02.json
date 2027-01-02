@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "vreskovice-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/vreskovice-02",
+ "signature": "Vřeskovice 02, Matrika narozených Matrika oddaných Matrika zemřelých",
+ "parish": "Vřeskovice",
+ "records": {
+  "N": "1681–1706",
+  "O": "1681–1706",
+  "Z": "1681–1706"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1681,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1703,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1704,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1702,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 146,
+   "type": "Z",
+   "year": 1703,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 149,
+   "type": "Z",
+   "year": 1706,
+   "months": "I",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
+ ]
+}

@@ -27,9 +27,30 @@
    "year": 1733
   },
   {
+   "scan": 30,
+   "type": "N",
+   "year": 1733,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 35,
    "type": "N",
    "year": 1735
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1737,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1739,
+   "months": "I",
+   "by": "matriky-index"
   },
   {
    "scan": 51,
@@ -57,6 +78,13 @@
    "year": 1746
   },
   {
+   "scan": 73,
+   "type": "N",
+   "year": 1747,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 76,
    "type": "N",
    "year": 1748
@@ -77,9 +105,65 @@
    "year": 1753
   },
   {
+   "scan": 100,
+   "type": "N",
+   "year": 1760,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1766,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1770,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1773,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 192,
+   "type": "N",
+   "year": 1779,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 198,
+   "type": "N",
+   "year": 1780,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 201,
    "type": "N",
    "year": 1781
+  },
+  {
+   "scan": 207,
+   "type": "N",
+   "year": 1782,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 211,
+   "type": "N",
+   "year": 1783,
+   "months": "III",
+   "by": "matriky-index"
   },
   {
    "scan": 227,
@@ -91,6 +175,27 @@
    "type": "N",
    "year": 1787,
    "by": "schranka"
+  },
+  {
+   "scan": 258,
+   "type": "N",
+   "year": 1786,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 275,
+   "type": "N",
+   "year": 1789,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 276,
+   "type": "N",
+   "year": 1785,
+   "months": "I",
+   "by": "matriky-index"
   }
  ],
  "sources": [
@@ -101,6 +206,10 @@
   {
    "by": "rodokmen",
    "date": "2026-12-31"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
   }
  ]
 }
