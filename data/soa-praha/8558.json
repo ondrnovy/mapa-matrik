@@ -1,0 +1,141 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8558",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8558",
+ "signature": "Minice 01",
+ "parish": "Minice",
+ "records": {
+  "N": "1668–1693",
+  "O": "1669–1685"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1668,
+   "by": "schranka"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1670,
+   "by": "schranka"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1671,
+   "by": "schranka"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1672,
+   "by": "schranka"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1673,
+   "by": "schranka"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1674,
+   "by": "schranka"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1675,
+   "by": "schranka"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1676,
+   "by": "schranka"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1677,
+   "by": "schranka"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1678,
+   "by": "schranka"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1679,
+   "by": "schranka"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1687,
+   "by": "schranka"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1688,
+   "by": "schranka"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1689,
+   "by": "schranka"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1690,
+   "by": "schranka"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1691,
+   "by": "schranka"
+  },
+  {
+   "scan": 92,
+   "type": "O",
+   "year": 1669,
+   "by": "schranka"
+  },
+  {
+   "scan": 102,
+   "type": "O",
+   "year": 1685,
+   "by": "schranka"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1692,
+   "by": "schranka"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1693,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2027-01-02"
+  }
+ ]
+}
