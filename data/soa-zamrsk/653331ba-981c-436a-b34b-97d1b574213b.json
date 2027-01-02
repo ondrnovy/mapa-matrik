@@ -56,18 +56,18 @@
   {
    "scan": 4,
    "type": "O",
-   "year": 1796,
-   "place": "Svinčany",
-   "by": "ochaloup",
-   "months": "V"
-  },
-  {
-   "scan": 4,
-   "type": "O",
    "year": 1795,
    "months": "X–XI",
    "place": "Svinčany",
    "by": "ochaloup"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1796,
+   "place": "Svinčany",
+   "by": "ochaloup",
+   "months": "V"
   },
   {
    "scan": 5,
@@ -76,6 +76,14 @@
    "place": "Svinčany",
    "by": "ochaloup",
    "months": "I–VII"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1797,
+   "months": "XI",
+   "place": "Svinčany",
+   "by": "ochaloup"
   },
   {
    "scan": 6,
@@ -92,14 +100,6 @@
    "place": "Svinčany",
    "by": "ochaloup",
    "months": "I"
-  },
-  {
-   "scan": 6,
-   "type": "O",
-   "year": 1797,
-   "months": "XI",
-   "place": "Svinčany",
-   "by": "ochaloup"
   },
   {
    "scan": 7,
@@ -120,16 +120,24 @@
   {
    "scan": 8,
    "type": "O",
+   "year": 1801,
+   "months": "IX–XI",
+   "place": "Svinčany",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 8,
+   "type": "O",
    "year": 1802,
    "place": "Svinčany",
    "by": "ochaloup",
    "months": "I"
   },
   {
-   "scan": 8,
+   "scan": 9,
    "type": "O",
-   "year": 1801,
-   "months": "IX–XI",
+   "year": 1802,
+   "months": "V–XI",
    "place": "Svinčany",
    "by": "ochaloup"
   },
@@ -142,9 +150,9 @@
    "months": "II"
   },
   {
-   "scan": 9,
+   "scan": 10,
    "type": "O",
-   "year": 1802,
+   "year": 1803,
    "months": "V–XI",
    "place": "Svinčany",
    "by": "ochaloup"
@@ -166,10 +174,10 @@
    "months": "I–VI"
   },
   {
-   "scan": 10,
+   "scan": 11,
    "type": "O",
-   "year": 1803,
-   "months": "V–XI",
+   "year": 1805,
+   "months": "IX–XI",
    "place": "Svinčany",
    "by": "ochaloup"
   },
@@ -190,10 +198,10 @@
    "months": "II"
   },
   {
-   "scan": 11,
+   "scan": 12,
    "type": "O",
-   "year": 1805,
-   "months": "IX–XI",
+   "year": 1807,
+   "months": "VII–IX",
    "place": "Svinčany",
    "by": "ochaloup"
   },
@@ -206,10 +214,10 @@
    "months": "II–V"
   },
   {
-   "scan": 12,
+   "scan": 13,
    "type": "O",
-   "year": 1807,
-   "months": "VII–IX",
+   "year": 1808,
+   "months": "VII–XI",
    "place": "Svinčany",
    "by": "ochaloup"
   },
@@ -236,14 +244,6 @@
    "place": "Svinčany",
    "by": "ochaloup",
    "months": "I"
-  },
-  {
-   "scan": 13,
-   "type": "O",
-   "year": 1808,
-   "months": "VII–XI",
-   "place": "Svinčany",
-   "by": "ochaloup"
   },
   {
    "scan": 14,
@@ -465,6 +465,14 @@
   {
    "scan": 43,
    "type": "O",
+   "year": 1819,
+   "months": "XI",
+   "place": "Jedousov",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 43,
+   "type": "O",
    "year": 1820,
    "place": "Jedousov",
    "by": "ochaloup",
@@ -493,14 +501,6 @@
    "place": "Jedousov",
    "by": "ochaloup",
    "months": "I"
-  },
-  {
-   "scan": 43,
-   "type": "O",
-   "year": 1819,
-   "months": "XI",
-   "place": "Jedousov",
-   "by": "ochaloup"
   },
   {
    "scan": 44,
@@ -814,6 +814,14 @@
   {
    "scan": 72,
    "type": "O",
+   "year": 1806,
+   "months": "XI",
+   "place": "Veselí",
+   "by": "ochaloup"
+  },
+  {
+   "scan": 72,
+   "type": "O",
    "year": 1810,
    "place": "Veselí",
    "by": "ochaloup",
@@ -826,14 +834,6 @@
    "place": "Veselí",
    "by": "ochaloup",
    "months": "IV–IX"
-  },
-  {
-   "scan": 72,
-   "type": "O",
-   "year": 1806,
-   "months": "XI",
-   "place": "Veselí",
-   "by": "ochaloup"
   },
   {
    "scan": 73,
@@ -907,6 +907,10 @@
   },
   {
    "by": "ochaloup",
+   "date": "2027-01-02"
+  },
+  {
+   "by": "matriky-index",
    "date": "2027-01-02"
   }
  ]
