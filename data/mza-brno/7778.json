@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7778",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7778",
+ "signature": "kniha č. 6983 (id 7778)",
+ "parish": "kniha č. 6983 (id 7778)",
+ "records": {
+  "N": "1885–1903"
+ },
+ "points": [
+  {
+   "scan": 292,
+   "type": "N",
+   "year": 1900,
+   "by": "schranka"
+  },
+  {
+   "scan": 299,
+   "type": "N",
+   "year": 1902,
+   "by": "schranka"
+  },
+  {
+   "scan": 305,
+   "type": "N",
+   "year": 1903,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2027-01-02"
+  }
+ ],
+ "scans": 308
+}

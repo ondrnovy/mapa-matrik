@@ -7,21 +7,75 @@
  "signature": "21-6",
  "parish": "Česká Skalice",
  "records": {
-  "O": "1775–1823"
+  "O": "1775–1823",
+  "N": "1782",
+  "Z": "1775–1781"
  },
  "points": [
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1782,
+   "by": "schranka"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1782,
+   "by": "schranka"
+  },
+  {
+   "scan": 191,
+   "type": "O",
+   "year": 1776,
+   "by": "schranka"
+  },
   {
    "scan": 197,
    "type": "O",
    "year": 1777,
    "months": "XI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 245,
+   "type": "Z",
+   "year": 1775,
+   "by": "schranka"
+  },
+  {
+   "scan": 249,
+   "type": "Z",
+   "year": 1777,
+   "by": "schranka"
+  },
+  {
+   "scan": 255,
+   "type": "Z",
+   "year": 1778,
+   "by": "schranka"
+  },
+  {
+   "scan": 261,
+   "type": "Z",
+   "year": 1780,
+   "by": "schranka"
+  },
+  {
+   "scan": 263,
+   "type": "Z",
+   "year": 1781,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2027-01-02"
   }
  ]
 }

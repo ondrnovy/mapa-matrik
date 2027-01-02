@@ -12,6 +12,30 @@
  "scans": 143,
  "points": [
   {
+   "scan": 6,
+   "type": "Z",
+   "year": 1792,
+   "by": "schranka"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1794,
+   "by": "schranka"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1801,
+   "by": "schranka"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1820,
+   "by": "schranka"
+  },
+  {
    "scan": 77,
    "type": "Z",
    "year": 1818,
@@ -24,12 +48,22 @@
    "year": 1819,
    "months": "V",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1811,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2027-01-02"
   }
  ]
 }

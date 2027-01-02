@@ -7,7 +7,7 @@
  "signature": "Sbírka matrik Východočeského kraje",
  "parish": "Sbírka matrik Východočeského kraje",
  "records": {
-  "N": "1801"
+  "N": "1801–1806"
  },
  "points": [
   {
@@ -15,12 +15,22 @@
    "type": "N",
    "year": 1801,
    "by": "schranka"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1806,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-23"
+  },
+  {
+   "by": "schranka",
+   "date": "2027-01-02"
   }
  ],
  "scans": 176

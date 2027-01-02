@@ -7,7 +7,9 @@
  "signature": "21-5",
  "parish": "Česká Skalice",
  "records": {
-  "N": "1758–1775"
+  "N": "1758–1775",
+  "O": "1759–1774",
+  "Z": "1758–1766"
  },
  "scans": 276,
  "points": [
@@ -36,6 +38,60 @@
    "type": "N",
    "year": 1765,
    "by": "schranka"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1768,
+   "by": "schranka"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1772,
+   "by": "schranka"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1772,
+   "by": "schranka"
+  },
+  {
+   "scan": 143,
+   "type": "O",
+   "year": 1759,
+   "by": "schranka"
+  },
+  {
+   "scan": 199,
+   "type": "O",
+   "year": 1774,
+   "by": "schranka"
+  },
+  {
+   "scan": 208,
+   "type": "Z",
+   "year": 1758,
+   "by": "schranka"
+  },
+  {
+   "scan": 210,
+   "type": "Z",
+   "year": 1759,
+   "by": "schranka"
+  },
+  {
+   "scan": 223,
+   "type": "Z",
+   "year": 1762,
+   "by": "schranka"
+  },
+  {
+   "scan": 241,
+   "type": "Z",
+   "year": 1766,
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -50,6 +106,10 @@
   {
    "by": "divisvac",
    "date": "2026-12-28"
+  },
+  {
+   "by": "schranka",
+   "date": "2027-01-02"
   }
  ]
 }

@@ -7,7 +7,7 @@
  "signature": "N Šaratice 1825–1856, kniha č. 13185",
  "parish": "Šaratice",
  "records": {
-  "N": "1833–1856"
+  "N": "1825–1856"
  },
  "points": [
   {
@@ -16,6 +16,12 @@
    "year": 1833,
    "months": "VIII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1850,
+   "by": "schranka"
   },
   {
    "scan": 248,
@@ -28,6 +34,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2027-01-02"
   }
  ]
 }

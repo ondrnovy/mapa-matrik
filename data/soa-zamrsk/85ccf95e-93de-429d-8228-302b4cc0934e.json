@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "85ccf95e-93de-429d-8228-302b4cc0934e",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/85ccf95e-93de-429d-8228-302b4cc0934e",
+ "signature": "46-3",
+ "parish": "46-3",
+ "records": {
+  "Z": "1739–1741"
+ },
+ "points": [
+  {
+   "scan": 223,
+   "type": "Z",
+   "year": 1739,
+   "by": "schranka"
+  },
+  {
+   "scan": 233,
+   "type": "Z",
+   "year": 1741,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2027-01-02"
+  }
+ ],
+ "scans": 403
+}

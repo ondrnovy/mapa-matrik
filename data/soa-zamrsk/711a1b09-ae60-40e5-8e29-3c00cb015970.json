@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "711a1b09-ae60-40e5-8e29-3c00cb015970",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/711a1b09-ae60-40e5-8e29-3c00cb015970",
+ "signature": "46-1",
+ "parish": "46-1",
+ "records": {
+  "N": "1644–1674",
+  "Z": "1657–1673"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1644,
+   "by": "schranka"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1662,
+   "by": "schranka"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1664,
+   "by": "schranka"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1666,
+   "by": "schranka"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1668,
+   "by": "schranka"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1671,
+   "by": "schranka"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1674,
+   "by": "schranka"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1657,
+   "by": "schranka"
+  },
+  {
+   "scan": 144,
+   "type": "Z",
+   "year": 1673,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2027-01-02"
+  }
+ ],
+ "scans": 153
+}
