@@ -7,9 +7,45 @@
  "signature": "Kondrac 09 – O 1684–1784 (chronologicky; pag. 114–115 = 1724 = sn. 61",
  "parish": "Kondrac 09 – O 1684–1784 (chronologicky; pag. 114–115 = 1724 = sn.",
  "records": {
-  "O": "1707–1780"
+  "O": "1691–1780"
  },
  "points": [
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1691,
+   "by": "schranka"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1692,
+   "by": "schranka"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1701,
+   "by": "schranka"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1702,
+   "by": "schranka"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1703,
+   "by": "schranka"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1704,
+   "by": "schranka"
+  },
   {
    "scan": 33,
    "type": "O",
@@ -20,6 +56,12 @@
    "scan": 40,
    "type": "O",
    "year": 1713,
+   "by": "schranka"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1721,
    "by": "schranka"
   },
   {
@@ -51,6 +93,10 @@
   {
    "by": "schranka",
    "date": "2026-12-25"
+  },
+  {
+   "by": "schranka",
+   "date": "2027-01-02"
   }
  ]
 }
