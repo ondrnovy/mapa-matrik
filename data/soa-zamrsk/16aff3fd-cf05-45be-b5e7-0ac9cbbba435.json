@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "16aff3fd-cf05-45be-b5e7-0ac9cbbba435",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/16aff3fd-cf05-45be-b5e7-0ac9cbbba435",
+ "signature": "1208",
+ "parish": "Cerekvice nad Loučnou",
+ "records": {
+  "N": "1618–1784"
+ },
+ "points": [
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1633,
+   "year_to": 1666,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}

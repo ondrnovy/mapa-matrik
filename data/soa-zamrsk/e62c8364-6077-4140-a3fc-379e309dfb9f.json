@@ -7,7 +7,7 @@
  "signature": "136-3",
  "parish": "Přepychy",
  "records": {
-  "N": "1688–1707",
+  "N": "1659–1707",
   "O": "1688–1707",
   "Z": "1688–1707"
  },
@@ -309,6 +309,20 @@
    "year": 1698,
    "months": "XI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1659,
+   "year_to": 1661,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 191,
+   "type": "N",
+   "year": 1661,
+   "year_to": 1666,
+   "by": "pe-pan"
   }
  ],
  "sources": [

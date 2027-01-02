@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "033b1ff8-6570-46de-b7cf-1a449b4e8406",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/033b1ff8-6570-46de-b7cf-1a449b4e8406",
+ "signature": "1240",
+ "parish": "Čistá u Litomyšle",
+ "records": {
+  "N": "1629–1719",
+  "O": "1629–1719"
+ },
+ "points": [
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1700,
+   "year_to": 1708,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1700,
+   "year_to": 1719,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1629,
+   "year_to": 1715,
+   "by": "pe-pan"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
+  }
+ ]
+}
