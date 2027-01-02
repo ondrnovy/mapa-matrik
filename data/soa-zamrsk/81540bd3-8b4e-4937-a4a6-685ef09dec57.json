@@ -462,6 +462,13 @@
   {
    "scan": 379,
    "type": "O",
+   "year": 1740,
+   "year_to": 1742,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 379,
+   "type": "O",
    "year": 1741,
    "months": "VII–XI",
    "note": "zápisy nejsou podle data",
@@ -537,6 +544,13 @@
    "year": 1752,
    "months": "I",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 411,
+   "type": "N",
+   "year": 1753,
+   "months": "IX",
+   "by": "matriky-index"
   },
   {
    "scan": 411,
@@ -799,6 +813,10 @@
   {
    "by": "RadekSourek",
    "date": "2026-12-26"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
   }
  ]
 }
