@@ -1,0 +1,105 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6060",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6060",
+ "signature": "Chvatěruby 01",
+ "parish": "Chvatěruby",
+ "records": {
+  "N": "1679–1702",
+  "O": "1661–1684"
+ },
+ "points": [
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1679,
+   "by": "schranka"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1687,
+   "by": "schranka"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1688,
+   "by": "schranka"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1689,
+   "by": "schranka"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1690,
+   "by": "schranka"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1691,
+   "by": "schranka"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1692,
+   "by": "schranka"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1693,
+   "by": "schranka"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1694,
+   "by": "schranka"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1695,
+   "by": "schranka"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1702,
+   "by": "schranka"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1661,
+   "by": "schranka"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1670,
+   "by": "schranka"
+  },
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1684,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2027-01-02"
+  }
+ ]
+}
