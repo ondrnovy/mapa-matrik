@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6609",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6609",
+ "signature": "Kniha 10744",
+ "parish": "Kniha",
+ "records": {
+  "O": "1816–1819"
+ },
+ "points": [
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1819,
+   "by": "schranka"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1816,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2027-01-02"
+  }
+ ]
+}

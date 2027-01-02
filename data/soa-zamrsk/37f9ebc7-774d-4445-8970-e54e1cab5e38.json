@@ -8,7 +8,7 @@
  "parish": "Sbírka matrik Východočeského kraje",
  "records": {
   "N": "1881",
-  "Z": "1886",
+  "Z": "1873–1886",
   "O": "1884"
  },
  "points": [
@@ -22,6 +22,12 @@
    "scan": 121,
    "type": "N",
    "year": 1881,
+   "by": "schranka"
+  },
+  {
+   "scan": 235,
+   "type": "Z",
+   "year": 1873,
    "by": "schranka"
   },
   {
@@ -39,6 +45,10 @@
   {
    "by": "schranka",
    "date": "2026-12-24"
+  },
+  {
+   "by": "schranka",
+   "date": "2027-01-02"
   }
  ],
  "scans": 267

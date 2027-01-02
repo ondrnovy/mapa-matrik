@@ -26,6 +26,12 @@
    "by": "RadekSourek"
   },
   {
+   "scan": 15,
+   "type": "O",
+   "year": 1748,
+   "by": "schranka"
+  },
+  {
    "scan": 32,
    "type": "O",
    "year": 1753,
@@ -53,6 +59,12 @@
    "by": "vmachek"
   },
   {
+   "scan": 77,
+   "type": "O",
+   "year": 1760,
+   "by": "schranka"
+  },
+  {
    "scan": 81,
    "type": "Z",
    "year": 1746,
@@ -66,11 +78,89 @@
    "by": "vmachek"
   },
   {
+   "scan": 83,
+   "type": "Z",
+   "year": 1746,
+   "by": "schranka"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1746,
+   "by": "schranka"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1746,
+   "by": "schranka"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1746,
+   "by": "schranka"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1747,
+   "by": "schranka"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1747,
+   "by": "schranka"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1747,
+   "by": "schranka"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1748,
+   "by": "schranka"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1749,
+   "by": "schranka"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1750,
+   "by": "schranka"
+  },
+  {
    "scan": 111,
    "type": "Z",
    "year": 1750,
    "months": "VI",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1751,
+   "by": "schranka"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1751,
+   "by": "schranka"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1752,
+   "by": "schranka"
   },
   {
    "scan": 130,
@@ -79,11 +169,35 @@
    "by": "vmachek"
   },
   {
+   "scan": 134,
+   "type": "Z",
+   "year": 1754,
+   "by": "schranka"
+  },
+  {
+   "scan": 142,
+   "type": "Z",
+   "year": 1755,
+   "by": "schranka"
+  },
+  {
    "scan": 147,
    "type": "Z",
    "year": 1756,
    "months": "VI",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 151,
+   "type": "Z",
+   "year": 1756,
+   "by": "schranka"
+  },
+  {
+   "scan": 165,
+   "type": "Z",
+   "year": 1757,
+   "by": "schranka"
   },
   {
    "scan": 178,
@@ -126,6 +240,10 @@
   {
    "by": "RadekSourek",
    "date": "2026-12-26"
+  },
+  {
+   "by": "schranka",
+   "date": "2027-01-02"
   }
  ]
 }
