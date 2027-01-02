@@ -7,9 +7,9 @@
  "signature": "21-2",
  "parish": "21-2",
  "records": {
-  "N": "1673",
-  "Z": "1678",
-  "O": "1678"
+  "N": "1673–1682",
+  "Z": "1678–1682",
+  "O": "1678–1681"
  },
  "points": [
   {
@@ -19,9 +19,33 @@
    "by": "schranka"
   },
   {
+   "scan": 37,
+   "type": "N",
+   "year": 1677,
+   "by": "schranka"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1681,
+   "by": "schranka"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1682,
+   "by": "schranka"
+  },
+  {
    "scan": 107,
    "type": "O",
    "year": 1678,
+   "by": "schranka"
+  },
+  {
+   "scan": 111,
+   "type": "O",
+   "year": 1681,
    "by": "schranka"
   },
   {
@@ -29,12 +53,28 @@
    "type": "Z",
    "year": 1678,
    "by": "schranka"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1681,
+   "by": "schranka"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1682,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-24"
+  },
+  {
+   "by": "schranka",
+   "date": "2027-01-02"
   }
  ],
  "scans": 137

@@ -8,10 +8,16 @@
  "parish": "21-1",
  "records": {
   "O": "1663",
-  "N": "1654",
-  "Z": "1668"
+  "N": "1653–1662",
+  "Z": "1666–1668"
  },
  "points": [
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1653,
+   "by": "schranka"
+  },
   {
    "scan": 13,
    "type": "N",
@@ -19,9 +25,33 @@
    "by": "schranka"
   },
   {
+   "scan": 22,
+   "type": "N",
+   "year": 1656,
+   "by": "schranka"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1657,
+   "by": "schranka"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1662,
+   "by": "schranka"
+  },
+  {
    "scan": 126,
    "type": "O",
    "year": 1663,
+   "by": "schranka"
+  },
+  {
+   "scan": 159,
+   "type": "Z",
+   "year": 1666,
    "by": "schranka"
   },
   {
@@ -35,6 +65,10 @@
   {
    "by": "schranka",
    "date": "2026-12-24"
+  },
+  {
+   "by": "schranka",
+   "date": "2027-01-02"
   }
  ],
  "scans": 179

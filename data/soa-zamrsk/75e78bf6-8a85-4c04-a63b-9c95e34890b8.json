@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "75e78bf6-8a85-4c04-a63b-9c95e34890b8",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/75e78bf6-8a85-4c04-a63b-9c95e34890b8",
+ "signature": "21-13",
+ "parish": "21-13",
+ "records": {
+  "O": "1699"
+ },
+ "points": [
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1699,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2027-01-02"
+  }
+ ],
+ "scans": 103
+}
